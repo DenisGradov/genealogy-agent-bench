@@ -1,32 +1,105 @@
-# DeepHoard Bench
+# Genealogy Agent Bench
 
-A benchmark for automated genealogy research on handwritten archive books
-(parish registers, confession lists, revision lists of the Russian Empire).
+An open benchmark for AI agents and pipelines that build family trees from
+scanned handwritten archive books (parish registers, confession lists,
+revision lists of the Russian Empire, 18th to early 20th century).
 
-Status: design stage. No tasks published yet.
+**Status: version 0.1, scoring rules and tools. Public task sets are being
+prepared; none is published yet.**
 
-## What is measured
+## Why
 
-A system gets a questionnaire about one person and a set of scanned volumes.
-It must return ancestors, each with evidence: volume, frame, quote.
+Model benchmarks for coding or maths say little about genealogy. Here an agent
+must find the right page among hundreds, read old handwriting, tell a person
+from namesakes in the same village, and stop when the books run out instead of
+inventing an ancestor. A tree with one false ancestor is worse than a short
+tree: everything above the false link is wrong.
 
-Truth is the record on the frame, not the answer of any model. A system that
-finds a record missing from the reference set gets credit once the frame and
-quote are verified, and the reference set grows.
+The benchmark answers three questions about any system (a single model, an
+agent with tools, a full pipeline, a human):
 
-## Task families (scored separately, in points)
+1. How much of the provable tree does it find?
+2. How often does it state something false?
+3. What does one verified ancestor cost in money and time?
 
-1. Locate: find a given record in a volume.
-2. Read: transcribe a hard record (names, ages, dates).
-3. Identify: choose the right person among namesakes (with decoys).
-4. Link: connect generations, with a status per link (proved / likely).
-5. Stop: report "books missing" instead of inventing an ancestor.
-6. Cost: money and time per verified ancestor.
+## What a task looks like
 
-A false ancestor costs more points than a missed one. Misses caused by a
-missing book are counted apart from misses in available books.
+Input: a questionnaire about one person (name, approximate birth year, place)
+and a fixed set of scanned volumes. Nothing else: no network, no published
+trees, no indexes made by other people.
+
+Output: `result.json` — ancestors by their place in the pedigree, each with a
+status and evidence (volume, frame, quote). Format: [docs/FORMAT.md](docs/FORMAT.md).
+
+## Truth is the record, not a model
+
+The reference for a task is a list of ancestors, each backed by frames and
+quotes read twice independently. It is not "what the best model found".
+If a system reports an ancestor that the reference lacks, the claim is checked
+on the frame; once confirmed it is added to the reference and the system gets
+the points. So a system can score above the people who built the task.
+
+## Score
+
+Every ancestor of the reference is one slot (root's father `F`, mother `M`,
+father's father `FF`, and so on).
+
+| System says | Reference says | Points |
+|---|---|---|
+| proved, same person | proved | 1 |
+| likely, same person | likely | 1 |
+| likely, same person | proved | 0.5 (too cautious) |
+| proved, same person | likely | 0 and counted as *overclaim* |
+| a different person, proved | anything | −2 and counted as *false* |
+| a different person, likely | anything | −0.5 and counted as *false guess* |
+| nothing | anything | 0 |
+
+Three numbers are always reported together:
+
+- **Score** = points / slots × 100.
+- **False** = number of false ancestors stated as proved. A run with False > 0
+  is marked *not clean*, whatever the score.
+- **Cost** = dollars and minutes per ancestor that earned points.
+
+Misses are split by cause when the reference knows it: the deciding book was
+in the set (a miss of the system) or it was not (a gap in the books).
+
+Full rules: [docs/SCORING.md](docs/SCORING.md).
+
+## Skill tracks
+
+Family tasks measure everything at once. Narrow tracks show where a system
+is weak; each is scored in points on its own.
+
+| Track | Task |
+|---|---|
+| Locate | find a given record in a volume |
+| Read | transcribe a hard record: names, ages, dates |
+| Identify | choose the right person among namesakes, with decoys |
+| Link | connect generations with a status per link |
+| Stop | say "books missing" where the reference says so |
+
+## Run it
+
+```
+python score.py examples/reference.json examples/result.json
+```
+
+The example is an invented family. To run a real task: give the system the
+questionnaire and the volumes, forbid the network, save its `result.json`,
+score it. One run counts; the first run on a task set is the reported one.
+Protocol: [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 ## Data rules
 
-Only public-domain scans and people who died before 1930. A private holdout
-set is kept unpublished so that scores cannot be fitted to it.
+Only public-domain scans and people who died before 1930. Part of the tasks
+stays unpublished, so that scores cannot be fitted to the public part.
+
+## Related
+
+- [DeepHoard](https://github.com/DenisGradov/DeepHoard) — open indexer that
+  finds surnames in handwritten parish registers.
+
+## License
+
+MIT for code. Task data: see the notice inside each task set.

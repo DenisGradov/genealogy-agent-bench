@@ -1,0 +1,158 @@
+{
+ "task": "example",
+ "note": "Invented family. Not real people.",
+ "people": {
+  "R": {
+   "given": "Дарья",
+   "patronymic": "Павлова",
+   "surname": "Образцова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "F": {
+   "given": "Павел",
+   "patronymic": "Титов",
+   "surname": "Образцов",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "M": {
+   "given": "Феодосия",
+   "patronymic": "Андреева",
+   "surname": "Примерова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ],
+   "given_variants": [
+    "Федосья"
+   ]
+  },
+  "FF": {
+   "given": "Тит",
+   "patronymic": "Михайлов",
+   "surname": "Образцов",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Акилина",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ],
+   "given_variants": [
+    "Акулина"
+   ]
+  },
+  "MF": {
+   "given": "Андрей",
+   "patronymic": "Павлов",
+   "surname": "Примеров",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Екатерина",
+   "patronymic": "Трофимова",
+   "surname": "Пробная",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ],
+   "book_in_set": true
+  },
+  "FFF": {
+   "given": "Михаил",
+   "patronymic": "",
+   "surname": "Образцов",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Павел",
+   "patronymic": "",
+   "surname": "Примеров",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Трофим",
+   "patronymic": "",
+   "surname": "Пробный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ],
+   "book_in_set": true
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ],
+   "book_in_set": false
+  }
+ }
+}

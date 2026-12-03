@@ -1,0 +1,128 @@
+{
+ "task": "example",
+ "system": "example system 0.1",
+ "cost_usd": 3.1,
+ "minutes": 9,
+ "people": {
+  "F": {
+   "given": "Павел",
+   "patronymic": "Титов",
+   "surname": "Образцов",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "Андреева",
+   "surname": "Примѣрова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Титъ",
+   "patronymic": "Михайлов",
+   "surname": "Образцов",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Акилина",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Андрей",
+   "patronymic": "Павлов",
+   "surname": "Примерцев",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Екатерина",
+   "patronymic": "Трофимова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Михаил",
+   "patronymic": "",
+   "surname": "Образцов",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Примеров",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "VOL-1",
+     "frame": 1,
+     "quote": "invented"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FMF: no register before 1797"
+ ]
+}
