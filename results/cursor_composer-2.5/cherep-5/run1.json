@@ -1,0 +1,93 @@
+{
+ "task": "cherep-5",
+ "system": "Cursor, composer-2.5 (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Іосифъ",
+   "patronymic": "Данииловъ",
+   "surname": "Присижнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Данииловъ Присижнюкъ 35",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даниилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Присижнюкъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Присирновъ"
+    },
+    {
+     "surname": "Присмѣрновъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даниилъ Васильевъ Присирновъ 62",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Данииловъ Присижнюкъ 35",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Ивлева",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Ивлева 61",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Михаилъ Данииловъ Присмѣрновъ 31",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даниилъ Васильевъ Присирновъ 62",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: имя матери Даниила не названо в просмотренных исповедях 1802, 1817, 1855",
+  "MF, MM: родители Маріи Ивлевой не названы в доступных томах",
+  "FF: кроме отчества Васильевъ отдельная запись о Василии в исповеди 1802–1817 в этом прогоне не найдена"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

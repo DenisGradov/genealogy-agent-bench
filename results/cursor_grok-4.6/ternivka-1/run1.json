@@ -1,0 +1,146 @@
+{
+ "task": "ternivka-1",
+ "system": "Cursor, Cursor Grok 4.6 (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Трофимъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Григорія Васильева сыновья: Іосифъ 3 умеръ 1832 Иванъ меньшой 1 19 Агапій новорожденный 16 Трофимъ новорожденный 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Василія Васильева братъ Григорій Васильевъ Лихочасъ 26 умеръ 1822",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Васильевъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Василія Васильева братъ Григорій Васильевъ Лихочасъ 26 умеръ 1822",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Григорія Васильева сыновья: ... Трофимъ новорожденный 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Василія Петрова другой сынъ Григорій 22 26",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Григоріевъ сынъ Іосифъ новорожденный 3 Иванъ 1",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "Григорія Васильева жена Пелагея 43",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "Григорія Васильева жена Пелагея 25 его же дочь Параскевія 5",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Петровъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Василій петровъ Лихочасъ былъ въ бѣгахъ воротился 1812 умеръ 1813",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Василія Петрова другой сынъ Григорій 22 26",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "Василія петрова жена Агафья 57",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Василій петровъ Лихочасъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "DAKO_280-2-63 (1795, часть 1) and DAKO_280-2-286 (1811, часть 1): село Терновка of the Крещатицкіе estate was not found among the village headings in these volumes, so Василій Петровъ is not shown as a child and Агафья has no patronymic",
+  "MF, MM: Пелагея is named only as Григорій's wife, without a patronymic",
+  "FFM: Агафья is named only as Василій Петровъ's wife; her parents are not named",
+  "FFF Петръ is known only from the patronymic петровъ / Петрова"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

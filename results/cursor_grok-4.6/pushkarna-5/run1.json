@@ -1,0 +1,217 @@
+{
+ "task": "pushkarna-5",
+ "system": "Cursor, Cursor Grok 4.6 (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Герасимъ",
+   "patronymic": "Осиповъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко 20 36 осиповы дети Иванъ 1 умре 1801 года Герасимъ вновь рожденный 6 Григорей вновь рожденный 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осипъ Федоровъ Коттенко 36 40 Осипа Федорова сыновья Герасимъ 6 10 Григорей 2 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко 20 36 осиповы дети Герасимъ вновь рожденный 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осипъ Федоровъ Коттенко 36 40 Осипа Федорова сыновья Герасимъ 6 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7 20 у него жена Анна Степанова дочь 20 у них сынъ рожденный после ревизіи Иванъ 1",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 жена его Марфа Андреева дочь 46 у них дети сыновья Дмитрій 13 Николай 12 Петръ 9 Осипъ 4",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Степанова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "у него жена Анна Степанова дочь 20 взятая в слободу Пушкарную",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "Осипа Федорова жена Анна 40 его же дочь Прасковія 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "Семеновъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 жена его Марфа Андреева дочь 46 у них дети сыновья Дмитрій 13 Николай 12 Петръ 9 Осипъ 4",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 60 у него жена Марфа Ефремова дочь 46 59",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 855,
+     "side": "right",
+     "quote": "Федоръ Семеновъ сынъ Коттенко 60 76",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 894,
+     "quote": "Федоръ Семеновъ Коттенко 76 умре 1812",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Андреева",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Ефремова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "жена его Марфа Андреева дочь 46 у них дети сыновья Дмитрій 13 Николай 12 Петръ 9 Осипъ 4",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "у него жена Марфа Ефремова дочь 46 59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "right",
+     "quote": "Григорій Семеновъ сынъ Котенко 36 Павелъ Семеновъ сынъ Котенко 35 Михайло Семеновъ сынъ Котенко 22",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Андрей",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ефремъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "жена его Марфа Андреева дочь 46",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "у него жена Марфа Ефремова дочь 46 59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степанъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "у него жена Анна Степанова дочь 20",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: Семенъ is not listed living in the 1782 Pushkarna cluster; his wife is not named",
+  "MM: Анна Степанова is named as Osip's wife; her mother is not named",
+  "FFF Семенъ is known only from the patronymic Семеновъ (and same-generation Семеновы Котенко on 1782 frame 504 right) and is not found as a living person",
+  "Two men named Осипъ Федоровъ Котенко appear (1782 ages 22 and 4); the father of Герасимъ is the younger one, wife Анна, 1795 age 20 / 1811 age 36"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

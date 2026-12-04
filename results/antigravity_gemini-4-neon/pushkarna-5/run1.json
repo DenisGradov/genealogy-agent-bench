@@ -1,0 +1,292 @@
+{
+ "task": "pushkarna-5",
+ "system": "Antigravity, Gemini 4 Neon (Medium) (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "102 Осипъ Федоровъ сынъ Котенко 20 / 36; Осиповы дети: Иванъ 1 / умеръ 1801 года, Герасимъ вновь рожденные 6, Григорей 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "88 Осипъ Федоровъ Котенко 36 / 40; Осипа Федорова Сыновья: Герасимъ 6 / 10, Григорей 2 / 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Степанова",
+   "surname": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7 / 20; у него жена Анна Степанова дочь 20, взята в слобдѣ Пушкарной у подданного Степана Журавленка",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "88 Осипа Федорова Жена Анна 40; его же дочь Праскевія 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "Семеновъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семеновъ снъ Котенко 47; Жена его Марфа Ефремова дочь 46; у него дѣти сыновя Димитрей 13, Николай 12, Петръ 9, Осипъ 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 / 60; у него жена Марфа Ефремова дочь 46 / 59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семеновъ снъ Котенко 47; Жена его Марфа Ефремова дочь 46; у него дѣти сыновя ... Осипъ 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 / 60; у него жена Марфа Ефремова дочь 46 / 59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степанъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "у него жена Анна Степанова дочь 20, взята в слобдѣ Пушкарной у подданного Степана Журавленка",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "quote": "Степанъ Григорьевъ сынъ Журавленко 34 / 47; у него жена Ирина Сизонова дочь 33 / 46; у нихъ дѣти ... дочери Анна 9 выдана в замужество в оной же слободѣ Пушкарной за подданного Осипа Котенка",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Степанъ Григорьевъ снъ Журавель 34; Жена его Ирина Сизонова дочь 33; у нихъ дѣти ... дочери Анна 9",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Ирина",
+   "patronymic": "Сизонова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "quote": "Степанъ Григорьевъ сынъ Журавленко 34 / 47; у него жена Ирина Сизонова дочь 33 / 46; у нихъ дѣти ... дочери Анна 9 выдана в замужество в оной же слободѣ Пушкарной за подданного Осипа Котенка",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Степанъ Григорьевъ снъ Журавель 34; Жена его Ирина Сизонова дочь 33; у нихъ дѣти ... дочери Анна 9",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "surname": "Котенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семеновъ снъ Котенко 47",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 / 60",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ефремъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Жена его Марфа Ефремова дочь 46",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "у него жена Марфа Ефремова дочь 46 / 59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Григорій",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Степанъ Григорьевъ снъ Журавель 34",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "quote": "Степанъ Григорьевъ сынъ Журавленко 34 / 47",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MFM": {
+   "given": "Ксенья",
+   "patronymic": "Фомина",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ксенія",
+     "patronymic": "Сидорова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "quote": "у Степана мать Ксенья Фомина дочь 70 / умре въ 1784 году",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "у Степана мать Ксенія Сидорова дочь 70",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Сизонъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Жена его Ирина Сизонова дочь 33",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "quote": "у него жена Ирина Сизонова дочь 33 / 46",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MFMF": {
+   "given": "Фома",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Сидоръ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "quote": "у Степана мать Ксенья Фомина дочь 70",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "у Степана мать Ксенія Сидорова дочь 70",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF/FFM: 1782 (DAKhO_31-141-26) is the earliest revision list in the set; Федоръ Семеновъ Котенко (age 47) is already head of household and neither parent is listed (only father's given name Семенъ from patronymic).",
+  "FMF/FMM: Марфа Ефремова was already married to Федоръ Котенко before 1782, so her maiden surname and parents are not stated (only father's given name Ефремъ from patronymic).",
+  "MFF: Григорій Журавель was already deceased by 1782 (his widow Ксенья lived with son Степанъ); only his given name is known from Степанъ's patronymic.",
+  "MMF/MMM: Ирина Сизонова was already married to Степанъ Журавель before 1782, so her maiden surname and parents are not stated (only father's given name Сизонъ from patronymic).",
+  "MFMF/MFMM: Ксенья (age 70 in 1782, died 1784) has no earlier revision list; her patronymic is written Сидорова in 1782 and Фомина in 1795."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

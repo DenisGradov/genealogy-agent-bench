@@ -1,0 +1,849 @@
+{
+ "task": "pushkarna-5",
+ "system": "DeepHoard Core, conductor 0.4 (Opus by subscription)",
+ "cost_usd": 11.84,
+ "minutes": 21.1,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "given_orig": "Осип",
+   "patronymic_orig": "Федоров",
+   "surname_orig": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "R",
+     "quote": "102 Осипъ Федоровъ сынъ Котенко 20 … 36; Осиповы дети Иванъ 1 умр 1801 года, Герасимъ (вновь рожденные) 6, Григорей 2",
+     "legibility": "hard",
+     "px_per_line": 14.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "side": "",
+     "quote": "88 Осипъ Федоровъ Котенко 36 … 40; Осипа Федорова сыновья Герасимъ 6 … 10, Григорей 2 … 6",
+     "legibility": "hard",
+     "px_per_line": 75.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7 … 20; у него жена Анна Степанова дочь … 20; взята в слободе Пушкарной у подданного Степана Журавленка; у него сынъ рожденной после ревизии Иванъ 1; Итого 10 18 5 1 13",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7 … 20; у него жена Анна Степанова дочь … 20; взята в слободе Пушкарной у подданного Степана Журавленка",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    }
+   ],
+   "legibility": "hard",
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "R",
+     "entry": "102",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r2",
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "entry": "88",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": true
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Осип",
+     "patronymic": "Федоров",
+     "surname": "Котенко"
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "side": "",
+     "entry": "88",
+     "legibility": "hard",
+     "role": "head",
+     "given": "Осипъ",
+     "patronymic": "Федоровъ",
+     "surname": "Потенко/Котенко",
+     "as_written": "Осипъ Федоровъ Потенко"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Степанова",
+   "surname": "",
+   "given_orig": "Анна",
+   "patronymic_orig": "Степанова",
+   "surname_orig": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "side": "",
+     "quote": "88 Осипа Федорова жена Анна 40; егоже дочь Прасковия 14",
+     "legibility": "hard",
+     "px_per_line": 22.5
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "Осипъ Федоровъ сынъ Котенко … 20; у него жена Анна Степанова дочь … 20; взята в слободе Пушкарной у подданного Степана Журавленка",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "side": "",
+     "quote": "88 Осипа Федорова жена Анна 40; егоже дочь Прасковия 14",
+     "legibility": "hard",
+     "px_per_line": 22.5
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic",
+    "surname",
+    "given"
+   ],
+   "verify": "doubt",
+   "verify_checks": [
+    {
+     "request": "r3",
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "entry": "88",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    },
+    {
+     "request": "r7",
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "outcome": "doubt",
+     "fields": [
+      "given"
+     ],
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Анна",
+     "patronymic": "Степанова",
+     "surname": ""
+    },
+    {
+     "by": "blind",
+     "outcome": "doubt",
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "legibility": "marginal",
+     "role": "wife",
+     "given": "Устина",
+     "patronymic": "Степанова",
+     "surname": "",
+     "as_written": "жена Устина Степанова дочь"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "given_orig": "Федор",
+   "patronymic_orig": "Семенов",
+   "surname_orig": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "L",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 … 60; у него жена Марья Ефремова дочь 46 … 59",
+     "legibility": "hard",
+     "px_per_line": 8.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7 … 20 … Итого 10 18 5 1 13",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 855,
+     "side": "R",
+     "quote": "96 Федоръ Семеновъ сынъ Котенко 60 (1795), 76 (1811)",
+     "legibility": "hard",
+     "px_per_line": 11.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "L",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47; жена его Марья Ефремова дочь 46; у него дети сыновья Дмитрей 13, Николай 12, Петръ 9, Осипъ 7",
+     "legibility": "hard",
+     "px_per_line": 14.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7 … 20; у него жена Анна Степанова дочь … 20",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7 … 20; у него жена Анна Степанова дочь … 20; взята в слободе Пушкарной у подданного Степана Журавленка",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "given",
+    "patronymic",
+    "surname"
+   ],
+   "verify": "doubt",
+   "verify_checks": [
+    {
+     "request": "r6",
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "L",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r7",
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "outcome": "doubt",
+     "fields": [
+      "given",
+      "patronymic",
+      "surname"
+     ],
+     "legibility": "hard",
+     "blind_wild": true
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Федор",
+     "patronymic": "Семенов",
+     "surname": "Котенко"
+    },
+    {
+     "by": "blind",
+     "outcome": "doubt",
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "legibility": "hard",
+     "role": "head",
+     "given": "Степанъ",
+     "patronymic": "Ивановъ",
+     "surname": "Вовна/Вовкъ",
+     "as_written": "Степанъ Ивановъ сынъ Вовна"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "given_orig": "Марья",
+   "patronymic_orig": "Ефремова",
+   "surname_orig": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "L",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 … 60; у него жена Марья Ефремова дочь 46 … 59",
+     "legibility": "hard",
+     "px_per_line": 8.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "L",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47; жена его Марья Ефремова дочь 46; у него дети сыновья … Осипъ 7",
+     "legibility": "marginal",
+     "px_per_line": 14.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "L",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47; жена его Марья Ефремова дочь 46; у него дети сыновья Дмитрей 13, Николай 12, Петръ 9, Осипъ 7",
+     "legibility": "marginal",
+     "px_per_line": 14.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r6",
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "L",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r4",
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "L",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": true
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Марья",
+     "patronymic": "Ефремова",
+     "surname": ""
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "L",
+     "legibility": "hard",
+     "role": "wife",
+     "given": "Марфа",
+     "patronymic": "Е?ремова доч",
+     "surname": "",
+     "as_written": "жена его Марфа Е?ремова доч"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степан",
+   "patronymic": "Григорьев",
+   "surname": "Журавленко",
+   "given_orig": "Степан",
+   "patronymic_orig": "Григорьев",
+   "surname_orig": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "у него жена Анна Степанова дочь; взята в слободе Пушкарной у подданного Степана Журавленка",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавленко 34 … 47; у него жена Ирина Сизонова дочь 33 … 46; … дочери Анна 9 выдана в замужество в оную же слободу Пушкарную за подданного Осипа Котенка",
+     "legibility": "marginal",
+     "px_per_line": 7.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "quote": "у него жена Анна Степанова дочь … 20; взята в слободе Пушкарной у подданного Степана Журавленка",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавель 34; жена его Ирина Сизонова дочь 33; у него дети сыновья Федоръ 13, Андрей 3, Константинъ 2; дочери Анна 9, Ульяна 7; у Степана мать Ксения Исидорова дочь 70",
+     "legibility": "hard",
+     "px_per_line": 18.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавель 34; жена его Ирина Сизонова дочь 33; у него дети сыновья Федоръ 13, Андрей 3, Константинъ 2; дочери Анна 9, Ульяна 7",
+     "legibility": "hard",
+     "px_per_line": 18.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r8",
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    },
+    {
+     "request": "r7",
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "L",
+     "outcome": "confirmed",
+     "reason": "role_unknown",
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ]
+  },
+  "MM": {
+   "given": "Ирина",
+   "patronymic": "Сизонова",
+   "surname": "",
+   "given_orig": "Ирина",
+   "patronymic_orig": "Сизонова",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавель 34; жена его Ирина Сизонова дочь 33; … дочери Анна 9",
+     "legibility": "marginal",
+     "px_per_line": 18.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "quote": "у него жена Ирина Сизонова дочь 33 … 46; … дочери Анна 9 выдана в замужество … за подданного Осипа Котенка",
+     "legibility": "marginal",
+     "px_per_line": 7.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "quote": "у него жена Ирина Сизонова дочь 33 … 46; … дочери Анна 9 выдана в замужество в оную же слободу Пушкарную за подданного Осипа Котенка",
+     "legibility": "marginal",
+     "px_per_line": 7.0
+    }
+   ],
+   "legibility": "marginal",
+   "reason": "verify_doubt",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "doubt",
+   "verify_checks": [
+    {
+     "request": "r5",
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "outcome": "doubt",
+     "fields": [
+      "patronymic"
+     ],
+     "legibility": "marginal",
+     "blind_wild": false
+    },
+    {
+     "request": "r8",
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "outcome": "doubt",
+     "fields": [
+      "patronymic"
+     ],
+     "legibility": "marginal",
+     "blind_wild": true
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Ирина",
+     "patronymic": "Сизонова",
+     "surname": ""
+    },
+    {
+     "by": "blind",
+     "outcome": "doubt",
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "legibility": "marginal",
+     "role": "wife",
+     "given": "Ирина",
+     "patronymic": "Сидорова доч",
+     "surname": "",
+     "as_written": "жена его Ирина Сидорова доч"
+    },
+    {
+     "by": "blind",
+     "outcome": "doubt",
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "legibility": "marginal",
+     "role": "wife",
+     "given": "Ирина",
+     "patronymic": "Со?онова",
+     "surname": "",
+     "as_written": "жена Ирина Со?онова дочь"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Котенко",
+   "given_orig": "Семен",
+   "patronymic_orig": "",
+   "surname_orig": "Котенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "L",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47 … 60",
+     "legibility": "hard",
+     "px_per_line": 8.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "L",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47",
+     "legibility": "hard",
+     "px_per_line": 14.0
+    }
+   ],
+   "legibility": "hard"
+  },
+  "MFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "Журавленко/Журавель/Журавленко/Журавель/Журавленко",
+   "given_orig": "Григорий",
+   "patronymic_orig": "",
+   "surname_orig": "Журавленко/Журавель/Журавленко/Журавель/Журавленко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавленко 34 … 47",
+     "legibility": "hard",
+     "px_per_line": 7.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавель 34",
+     "legibility": "hard",
+     "px_per_line": 18.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname"
+   ]
+  },
+  "MFM": {
+   "given": "Ксения",
+   "patronymic": "Исидорова/Исидорова/Сидорова",
+   "surname": "",
+   "given_orig": "Ксения",
+   "patronymic_orig": "Исидорова/Исидорова/Сидорова",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "quote": "у Степана мать Ксения Фомина? дочь 70, умре 1784 году",
+     "legibility": "marginal",
+     "px_per_line": 7.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "у Степана мать Ксения Исидорова дочь 70",
+     "legibility": "marginal",
+     "px_per_line": 18.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "у Степана мать Ксения Исидорова дочь 70",
+     "legibility": "marginal",
+     "px_per_line": 18.0
+    }
+   ],
+   "legibility": "marginal",
+   "reason": "verify_doubt",
+   "uncertain": [
+    "given",
+    "patronymic"
+   ],
+   "verify": "doubt",
+   "verify_checks": [
+    {
+     "request": "r5",
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "outcome": "doubt",
+     "fields": [
+      "given",
+      "patronymic"
+     ],
+     "legibility": "marginal",
+     "blind_wild": false
+    },
+    {
+     "request": "r8",
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "outcome": "not_checked",
+     "reason": "role_unknown",
+     "legibility": "marginal"
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Ксения",
+     "patronymic": "Исидорова/Исидорова/Сидорова",
+     "surname": ""
+    },
+    {
+     "by": "blind",
+     "outcome": "doubt",
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "legibility": "marginal",
+     "role": "wife",
+     "given": "Анна",
+     "patronymic": "Антонова доч",
+     "surname": "",
+     "as_written": "жена его Анна Антонова доч"
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Сизон",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Сизон",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "quote": "у него жена Ирина Сизонова дочь 33 … 46",
+     "legibility": "hard",
+     "px_per_line": 7.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "жена его Ирина Сизонова дочь 33",
+     "legibility": "hard",
+     "px_per_line": 18.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавель 34; жена его Ирина Сизонова дочь 33",
+     "legibility": "hard",
+     "px_per_line": 18.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "L",
+     "quote": "Степанъ Григорьевъ сынъ Журавленко 34 … 47; у него жена Ирина Сизонова дочь 33 … 46",
+     "legibility": "hard",
+     "px_per_line": 7.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "given"
+   ],
+   "depends_on_doubt": [
+    "MM"
+   ]
+  },
+  "MFMF": {
+   "given": "Исидор/Сидор",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Исидор/Сидор",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "L",
+     "quote": "у Степана мать Ксения Исидорова дочь 70",
+     "legibility": "hard",
+     "px_per_line": 18.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "given"
+   ],
+   "depends_on_doubt": [
+    "MFM"
+   ]
+  }
+ },
+ "missing_books": [
+  "F: нет метрических книг о рождении 1801–1807 (только ревизские сказки)",
+  "F: нет метрических книг (браков) для 1779–1805: брак Осипа и Анны искать негде",
+  "M: нет метрик о рождении 1801–1807; ревизия 1811 (том 123) — только мужчины",
+  "M: нет метрических книг браков 1779–1805",
+  "FF: нет метрик о рождении 1772–1778",
+  "FF: нет метрических книг (браков) 1750–1800 для сл. Пушкарной — запись о браке Осипа Федорова и Анны Степановой искать негде",
+  "FM: нет метрик о рождении 1770-х, нельзя проверить, что Марья — мать Осипа, а не мачеха",
+  "FM: нет метрик о рождении 1772–1778",
+  "FM: нет метрических книг браков 1750–1776",
+  "MF: нет метрик браков 1779–1805",
+  "MF: нет метрик о браках (ни одного тома метрик) 1751–1777; все тома — ревизские сказки",
+  "MM: нет метрик о браках 1751–1777",
+  "FFF: нет томов (births/metrics/mixed) за 1732–1738 (±15 лет); нет томов (census/confession/revision) за 1732–1763 (±15 лет)",
+  "FFM: нет метрик и ревизий ранее 1782 для сл. Пушкарной",
+  "FFM: нет томов (births/metrics/mixed) за 1732–1738 (±15 лет); нет томов (census/confession/revision) за 1732–1763 (±15 лет)",
+  "FMF: нет метрик браков 1750–1776",
+  "FMF: нет томов (births/metrics/mixed) за 1733–1739 (±15 лет); нет томов (census/confession/revision) за 1733–1763 (±15 лет)",
+  "FMM: нет метрик браков 1750–1776",
+  "FMM: нет томов (births/metrics/mixed) за 1733–1739 (±15 лет); нет томов (census/confession/revision) за 1733–1763 (±15 лет)",
+  "MFF: нет ревизий и метрик ранее 1782 для сл. Пушкарной",
+  "MFF: нет метрик о рождении 1745–1751 для сл. Пушкарной",
+  "MFF: нет ревизских сказок/исповедных ведомостей 1745–1771 (самый ранний том — ревизия 1782)",
+  "MFF: нет метрик о браках 1723–1749",
+  "MFF: нет ревизских сказок и исповедных ведомостей 1743–1768 (самый ранний том — ревизия 1782)",
+  "MFM: нет метрик о рождении 1745–1751",
+  "MFM: нет ревизских сказок/исповедных ведомостей 1745–1771",
+  "MFM: нет метрик о браках 1723–1749",
+  "MMF: нет метрик о браках 1751–1777",
+  "MMF: нет метрик о рождении 1746–1752",
+  "MMF: нет ревизских сказок и исповедных ведомостей ранее 1782 (самый ранний том — ревизия 1782, где Ирина уже замужем)",
+  "MMF: нет метрик о браках 1750–1777 (брак Степана Журавля и Ирины ок. 1768)",
+  "MMF: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MMM: нет метрик о браках 1751–1777",
+  "MMM: нет ревизий/исповедных ведомостей ранее 1782",
+  "MMM: нет метрик о рождении 1746–1752",
+  "MMM: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MMM: нет метрик о браках 1750–1777",
+  "FFFF: нет томов (births/metrics/mixed) за 1685–1719 (±15 лет); нет томов (census/confession/revision) за 1685–1744 (±15 лет)",
+  "FFFM: нет томов (births/metrics/mixed) за 1685–1719 (±15 лет); нет томов (census/confession/revision) за 1685–1744 (±15 лет)",
+  "MFFF: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MFFF: нет метрик 1723–1749",
+  "MFFF: нет томов (births/metrics/mixed) за 1698–1732 (±15 лет); нет томов (census/confession/revision) за 1698–1752 (±15 лет)",
+  "MFFM: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MFFM: нет метрик 1723–1749",
+  "MFFM: нет томов (births/metrics/mixed) за 1698–1732 (±15 лет); нет томов (census/confession/revision) за 1698–1752 (±15 лет)",
+  "MFMF: нет метрик о браках 1723–1749",
+  "MFMF: нет ревизий до 1782",
+  "MFMF: нет томов (births/metrics/mixed) за 1709–1715 (±15 лет); нет томов (census/confession/revision) за 1709–1744 (±15 лет)",
+  "MFMM: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MFMM: нет метрик 1723–1749",
+  "MFMM: нет томов (births/metrics/mixed) за 1709–1715 (±15 лет); нет томов (census/confession/revision) за 1709–1744 (±15 лет)",
+  "MMFF: нет метрик 1724–1777",
+  "MMFF: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MMFF: нет томов (births/metrics/mixed) за 1699–1733 (±15 лет); нет томов (census/confession/revision) за 1699–1763 (±15 лет)",
+  "MMFM: нет метрик 1724–1777",
+  "MMFM: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MMFM: нет томов (births/metrics/mixed) за 1699–1733 (±15 лет); нет томов (census/confession/revision) за 1699–1763 (±15 лет)",
+  "MMMF: нет метрик 1724–1777",
+  "MMMF: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MMMM: нет метрик 1724–1777",
+  "MMMM: нет ревизских сказок и исповедных ведомостей ранее 1782",
+  "MFMFF: нет томов (births/metrics/mixed) за 1662–1696 (±15 лет); нет томов (census/confession/revision) за 1662–1719 (±15 лет)",
+  "MFMFM: нет томов (births/metrics/mixed) за 1662–1696 (±15 лет); нет томов (census/confession/revision) за 1662–1719 (±15 лет)",
+  "B:FF: нет томов (marriages/metrics/mixed) за 1710–1736 (±15 лет); нет томов (census/confession/revision) за 1730–1763 (±15 лет)",
+  "B:MFM: нет томов (marriages/metrics/mixed) за 1687–1713 (±15 лет); нет томов (census/confession/revision) за 1707–1732 (±15 лет)"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 15,
+  "cost_note": "API-equivalent; run on a subscription",
+  "audit": "offline",
+  "error": null
+ }
+}

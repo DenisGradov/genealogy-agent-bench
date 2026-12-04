@@ -1,0 +1,90 @@
+{
+ "task": "pushkarna-5",
+ "system": "Cursor, composer-2.5 (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Герасимъ",
+   "patronymic": "Осиповъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осиповы дети Герасимъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осиповы дети Герасимъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "Семеновъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 855,
+     "side": "right",
+     "quote": "Федоръ Семеновъ сынъ Котенко 76",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 855,
+     "side": "right",
+     "quote": "Федоръ Семеновъ сынъ Котенко",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM, FFM, FFFF: имена матерей и дедов по женской линии в просмотренных кадрах слободы Пушкарной не установлены",
+  "FM, FFM: жёны Семена и Федора Котенко в просмотренных мужских разделах ревизии 1811 не названы"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

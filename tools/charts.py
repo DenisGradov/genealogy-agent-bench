@@ -42,7 +42,9 @@ PRETTY = {'gpt-6.2-sol': 'GPT-6.2 Sol', 'gpt-6-luna': 'GPT-6 Luna', 'gpt-5.4': '
           'gemini-4-carbon': 'Gemini 4 Carbon', 'gemini-3.8-flash': 'Gemini 3.8 Flash',
           'gemini-3.1-pro-preview': 'Gemini 3.1 Pro', 'deepseek-flash': 'DeepSeek Flash', 'deepseek-v4-pro': 'DeepSeek V4 Pro',
           'grok-4.7': 'Grok 4.7', 'grok-4.3': 'Grok 4.3', 'qwen4-max': 'Qwen 4 Max', 'kimi-k3.1-pro': 'Kimi K3.1 Pro',
-          'glm-5.4': 'GLM 5.4', 'mistral-large-4-0': 'Mistral Large 4', 'hy4': 'Tencent HY4', 'minimax-m4': 'MiniMax M4'}
+          'glm-5.4': 'GLM 5.4', 'gemini-4-neon': 'Gemini 4 Neon', 'gemini-4-hydrogen': 'Gemini 4 Hydrogen',
+          'grok-4.6': 'Grok 4.6', 'grok-4.5': 'Grok 4.5', 'composer-2.5': 'Composer 2.5', 'gpt-6.2-astra': 'GPT-6.2 Astra',
+          'deephoard-core_0.4': 'DeepHoard Core 0.4 (Opus)', 'mistral-large-4-0': 'Mistral Large 4', 'hy4': 'Tencent HY4', 'minimax-m4': 'MiniMax M4'}
 
 
 def base(name):
@@ -52,6 +54,8 @@ def base(name):
 
 def maker(name):
     n = base(name)
+    if name.startswith('deephoard'):
+        return 'Anthropic'      # the engine drives Opus
     for prefix, who in (('claude', 'Anthropic'), ('gpt', 'OpenAI'), ('o3', 'OpenAI'), ('gemini', 'Google'),
                         ('deepseek', 'DeepSeek'), ('grok', 'xAI')):
         if n.startswith(prefix):
@@ -66,6 +70,8 @@ def label(name):
             return f'{product} + {label(base(name))}'
     if name in PRETTY:
         return PRETTY[name]
+    if name.startswith('claude-') and '.' in name:      # app-reported names: claude-opus-5.5
+        name = name.replace('.', '-')
     n = re.sub(r'^claude-', '', name).replace('_effort-high', ' (high effort)')
     m = re.fullmatch(r'(opus|sonnet|haiku|fable)-(\d+)-(\d+)(.*)', n)
     if m:
@@ -113,32 +119,51 @@ def legend(ax, makers, **kw):
 
 
 def chart_whole(rows, stamp):
-    rows = sorted([r for r in rows if r['whole'] is not None], key=lambda r: r['whole'])
-    fig, ax = plt.subplots(figsize=(8, 0.42 * len(rows) + 1.6))
-    for i, r in enumerate(rows):
-        solid = full(r)
+    """Two fair pictures: models on the full task set, and every system on the same six tasks."""
+    import compare
+    full_rows = sorted([r for r in rows if r['whole'] is not None and full(r)], key=lambda r: r['whole'])
+    data = compare.load()
+    title6, tasks6 = compare.SETS[0]
+    six = []
+    for name, by in data.items():
+        if all(t in by for t in tasks6):
+            slots = sum(by[t][0][0]['slots'] for t in tasks6)
+            pts = sum(sum(o['points'] for o, _ in by[t]) / len(by[t]) for t in tasks6)
+            six.append((100 * pts / slots, name.replace('simple-agent_', '')))
+    six.sort()
+    h1, h2 = 0.5 * len(full_rows) + 1.2, 0.5 * len(six) + 1.2
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(8.6, h1 + h2 + 0.9), gridspec_kw={'height_ratios': [h1, h2]})
+    for i, r in enumerate(full_rows):
         c = MAKER[maker(r['name'])]
-        ax.barh(i, r['whole'], height=0.55, color=c if solid else SURFACE, edgecolor=c, linewidth=1.2)
+        a1.barh(i, r['whole'], height=0.55, color=c)
         rs = run_scores(r['name'])
         if len(rs) > 1:
-            ax.plot([min(rs), max(rs)], [i, i], color=INK, lw=1.2, solid_capstyle='butt')
-        ax.text(max(r['whole'], max(rs) if rs else 0) + 1.2, i, f"{r['whole']:.1f}", va='center', fontsize=9.5)
-    ax.axvline(8.3, color=INK2, lw=1, ls=(0, (3, 3)))
-    ax.text(9.5, -0.82, "8.3: father's name taken from the patronymic, no book opened", fontsize=7.5,
-            color=INK2, va='center')
-    ax.set_ylim(-1.15, len(rows) - 0.4)
-    ax.set_yticks(range(len(rows)), [label(r['name']) + ('' if r['tasks'] >= MIN_TASKS else f" ({r['tasks']} task{'s' if r['tasks'] != 1 else ''})")
-                                     for r in rows])
-    ax.set_xlim(0, 100)
-    ax.set_xlabel('End-to-end score, % of the provable ancestors (wrong ancestors subtract)')
-    ax.xaxis.grid(True, color=GRID, lw=0.8)
-    ax.set_axisbelow(True)
-    ax.tick_params(length=0)
-    ax.set_title('Whole task: find the ancestors in the scanned volumes', loc='left', fontsize=12, fontweight='bold')
-    legend(ax, [m for m in MAKERS if m in {maker(r['name']) for r in rows}], loc='lower right')
-    footer(fig, stamp + '.\n' + f'Hollow bar: fewer than {MIN_RUNS} runs or {MIN_TASKS} tasks, not comparable yet. '
-                'Black line: lowest to highest run.')
-    fig.tight_layout(rect=(0, 0.06, 1, 1))
+            a1.plot([min(rs), max(rs)], [i, i], color=INK, lw=1.2, solid_capstyle='butt')
+        a1.text(max([r['whole']] + rs) + 1.5, i, f"{r['whole']:.1f}", va='center', fontsize=9.5)
+    a1.set_yticks(range(len(full_rows)), [label(r['name']) for r in full_rows])
+    a1.axvline(8.3, color=INK2, lw=1, ls=(0, (3, 3)))
+    a1.text(9.5, -0.8, "8.3: father's name taken from the patronymic, no book opened", fontsize=7.5, color=INK2, va='center')
+    a1.set_ylim(-1.15, len(full_rows) - 0.4)
+    a1.set_title('Models in the same simple agent: all 31 tasks, three runs each', loc='left', fontsize=10.5, fontweight='bold')
+    for i, (v, name) in enumerate(six):
+        c = MAKER[maker(name)]
+        system = base(name) != name or name.startswith('deephoard')
+        a2.barh(i, v, height=0.55, color=c, hatch='///' if system else None, edgecolor=SURFACE if system else c, linewidth=0)
+        a2.text(v + 1.5, i, f'{v:.1f}', va='center', fontsize=9.5)
+    a2.set_yticks(range(len(six)), [label(n) for _, n in six])
+    a2.set_ylim(-0.7, len(six) - 0.4)
+    a2.set_title('The same six tasks. Hatched: a product or engine, one run',
+                 loc='left', fontsize=10.5, fontweight='bold')
+    a2.set_xlabel('End-to-end score, % of the provable ancestors (wrong ancestors subtract)')
+    for ax in (a1, a2):
+        ax.set_xlim(0, 100)
+        ax.xaxis.grid(True, color=GRID, lw=0.8)
+        ax.set_axisbelow(True)
+        ax.tick_params(length=0)
+    used = [m for m in MAKERS if m in {maker(r['name']) for r in full_rows} | {maker(n) for _, n in six}]
+    legend(a2, used, loc='lower right')
+    footer(fig, stamp + '.\n' + 'Black line: lowest to highest run. Six tasks: ' + ', '.join(tasks6) + '.')
+    fig.tight_layout(rect=(0, 0.05, 1, 1))
     fig.savefig(os.path.join(OUT, 'whole.png'))
     plt.close(fig)
 

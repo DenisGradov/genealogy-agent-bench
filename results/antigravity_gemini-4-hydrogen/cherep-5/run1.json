@@ -1,0 +1,136 @@
+{
+ "task": "cherep-5",
+ "system": "Antigravity, Gemini 4 Hydrogen (Medium) (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Іосифъ",
+   "patronymic": "Данииловъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Данииловъ Присяжнюкъ 35",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даниилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даниилъ Васильевъ Присяжнюкъ 62",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25 ... Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36 ... дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Иліева",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Иліева 61",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Иліина дочь 20 ... Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36 ... дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ѳедора",
+   "patronymic": "Ѳедорова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36 Жена его Ѳедора Ѳедорова дочь 32 дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "surname": "Присяжнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: Марія Иліева's parents are not named in the 1817 or 1855 confession lists (only her patronymic Иліина/Иліева is recorded), and no marriage record is in the set to link her to a specific 1802 household.",
+  "FFM, FFFF, FFFM: No confession list or metric book earlier than 1802 is in the set; Василій Васильевъ Присяжнюкъ's father Василій is known only from patronymics, and his mother is not named.",
+  "FMF, FMM: Ѳедора Ѳедорова's parents are not named in the 1802 confession list (only her patronymic Ѳедорова is recorded)."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

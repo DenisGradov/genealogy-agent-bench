@@ -1,0 +1,243 @@
+{
+ "task": "cherep-5",
+ "system": "Antigravity, Gemini 4 Carbon (Medium) (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Іосифъ",
+   "patronymic": "Даніиловъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Даніиловъ Присяжнюкъ 35 / жена его Марѳа Даніилова 32 / дѣти ихъ Симеонъ 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25 / жена его Марія Иліина дочь 20 / Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даніилъ",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25 / жена его Марія Иліина дочь 20 / Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Василіевъ Присяжнюкъ 62 / жена его Марія Иліева 61 ... Іосифъ Даніиловъ Присяжнюкъ 35",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36 / Жена его Ѳедора Ѳедорова дочь 32 / дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Иліина",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25 / жена его Марія Иліина дочь 20 / Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Василіевъ Присяжнюкъ 62 / жена его Марія Иліева 61",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36 / Жена его Ѳедора Ѳедорова дочь 32 / дѣти ихъ даніилъ 15 / петръ 8 / Иванъ 6 / ирина 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55 / жена его Ѳеодосія Іоаннова дочь 46 / дѣти ихъ Іоаннъ 17 / Терентій 15 / Даніилъ Васильевъ сынъ Присяжнюкъ 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ѳедора",
+   "patronymic": "Ѳедорова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36 / Жена его Ѳедора Ѳедорова дочь 32 / дѣти ихъ даніилъ 15 / петръ 8 / Иванъ 6 / ирина 10",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Илія",
+   "patronymic": "Иліинъ",
+   "surname": "Столяръ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Иліина дочь 20",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1751,
+     "quote": "Іліа иліининъ сынъ столяръ 29",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "Жена его марфа максимова дочь 26 / дѣти ихъ Маріа 6 / Ксеніа 4",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1391,
+     "quote": "Илія Иліинъ сынъ Столяръ 48 / Жена его Марфа Максимова 38 / дѣти ихъ Ксенія 17 / Татіана 5",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Марфа",
+   "patronymic": "Максимова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "Жена его марфа максимова дочь 26 / дѣти ихъ Маріа 6 / Ксеніа 4",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1391,
+     "quote": "Илія Иліинъ сынъ Столяръ 48 / Жена его Марфа Максимова 38 / дѣти ихъ Ксенія 17 / Татіана 5",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Никита василіевъ сынъ присяжнюкъ 39",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ѳедоръ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Ѳедора Ѳедорова дочь 32",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Илія",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1751,
+     "quote": "Іліа иліининъ сынъ столяръ 29",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1391,
+     "quote": "Илія Иліинъ сынъ Столяръ 48",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Максимъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "Жена его марфа максимова дочь 26",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1391,
+     "quote": "Жена его Марфа Максимова 38",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: mother of Василій Василіевъ Присяжнюкъ is not named in any volume of the set (requires pre-1802 confession lists or the 1795 revision list)",
+  "FMM: mother of Ѳедора Ѳедорова is not named in any volume of the set (requires pre-1802 confession lists or metric marriage records prior to ca. 1787–1792)",
+  "MF, MM: metric marriage record of Даніилъ Василіевъ Присяжнюкъ and Марія Иліина (ca. 1813–1815) is not in the set to explicitly confirm her parentage under Илія Иліинъ Столяръ and Марфа Максимова",
+  "MFM: mother of Илія Иліинъ Столяръ is not explicitly identified in any volume of the set (widow Марія Іаковлева дочь in the same household in 1802 and 1817 has no stated relationship)",
+  "MMM: mother of Марфа Максимова is not named in any volume of the set",
+  "FFF, FMF, MFF, MMF: known only from their children's patronymics; pre-1802 confession lists, revision lists, and metric books are absent from the set"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

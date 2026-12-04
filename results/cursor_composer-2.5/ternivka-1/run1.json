@@ -1,0 +1,90 @@
+{
+ "task": "ternivka-1",
+ "system": "Cursor, composer-2.5 (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Акимовъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 535,
+     "side": "left",
+     "quote": "2-й сынъ Григорій 22",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 535,
+     "side": "left",
+     "quote": "Григорій Акимовъ 22",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Акимъ",
+   "patronymic": "Семеновъ",
+   "surname": "Лихочай",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 535,
+     "side": "left",
+     "quote": "Акимъ Семеновъ Лихочай ум. 1815",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 535,
+     "side": "left",
+     "quote": "2-й сынъ Григорій 22",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ирина",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 535,
+     "side": "right",
+     "quote": "жена его Ирина 53",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 535,
+     "side": "left",
+     "quote": "Акимъ Семеновъ Лихочай",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "R: Трофимъ Григорьевъ Лихочасъ не найден в ревизии 1834 по селу Терновка в просмотренных листах мужеского пола (DAKO_280-2-687, frames 340–363); в семьях Лихочасъ на frame 357 сыновей Трофимъ нет",
+  "M, MF, MM: мать Трофима и её родители в доступных томах не названы",
+  "F: связь Григорія Акимова с Трофимом подкреплена только отчеством из задания; записи «сынъ Трофимъ» у Григорія в этих томах не найдено",
+  "FFM: имя матери Акима Семенова в просмотренных записях не названо",
+  "FFF: кроме отчества Семеновъ отдельная запись о Семене Лихочас/Лихочай в селе Терновка в этом прогоне не найдена (в 1811 найден Семенъ Лихочасъ батракъ, DAKO_280-2-286, без указания родства)"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

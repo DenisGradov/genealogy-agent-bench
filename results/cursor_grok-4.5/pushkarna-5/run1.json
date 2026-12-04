@@ -1,0 +1,193 @@
+{
+ "task": "pushkarna-5",
+ "system": "Cursor, Cursor Grok 4.5 (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Герасимъ",
+   "patronymic": "Осиповъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко 20→36; Осиповы дети: Герасимъ рожденный 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осипъ Федоровъ Котенко 40; Осипа Федорова сыновья Герасимъ 10",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко 20→36; Осиповы дети: Герасимъ рожденный 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47; у него дѣти сыновья: Дмитрій 13, Николай 12, Петръ 9, Осипъ 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ксения",
+     "patronymic": "Степанова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "Осипа Федорова жена Анна 40; его же дочь Праскевія 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "Осипъ Федоровъ сынъ Котенко 7→20; у него жена Ксения Степанова дочь 20; взята той же слободы Пушкарной у подданного Степана Муравленка",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ѳедоръ",
+   "patronymic": "Семеновъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47; у него дѣти сыновья: … Осипъ 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47→60; у него жена Марья Ефремова 46→59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Марѳа"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47; жена его Марья Ефремова дочь 46; у него дѣти сыновья … Осипъ 7",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47→60; у него жена Марья Ефремова 46→59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Ѳедоръ Семеновъ сынъ Котенко 47",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ефремъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "у него жена Марья Ефремова 46→59",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "Муравленко",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Муравленкъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "у него жена Ксения Степанова дочь 20; взята той же слободы Пушкарной у подданного Степана Муравленка",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: 1795 names Осипъ's wife Ксения Степанова; 1816 names her Анна (ages match ~40). No record states which woman bore Герасимъ; motherhood is only by being the father's wife",
+  "FM: named as Ѳедоръ's wife beside his sons (у него дѣти), not explicitly у нихъ дѣти — motherhood of Осипъ not stated in those words",
+  "FFM: mother of Ѳедоръ not named",
+  "MM: mother of Анна/Ксения not named",
+  "Note: another Осипъ Федоровъ Котенко (older, 22 in 1782 / 35 in 1795, exiled 1809) is not Герасимъ's father"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

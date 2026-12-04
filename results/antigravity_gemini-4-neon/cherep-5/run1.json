@@ -1,0 +1,140 @@
+{
+ "task": "cherep-5",
+ "system": "Antigravity, Gemini 4 Neon (Medium) (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "F": {
+   "given": "Даніилъ",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Василіевъ сынъ Присяжнюкъ 25; жена его Марія Иліина дочь 20; Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даниилъ Василіевъ Присяжнюкъ 62; жена его Марія Иліева 61 ... Іосифъ Данииловъ Присяжнюкъ 35",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Иліина",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Василіевъ сынъ Присяжнюкъ 25; жена его Марія Иліина дочь 20; Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даниилъ Василіевъ Присяжнюкъ 62; жена его Марія Иліева 61",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36; Жена его федора федорова дочь 32; дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 55 ... Даніилъ Василіевъ сынъ Присяжнюкъ 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36; Жена его федора федорова дочь 32; дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Илія",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Иліина дочь 20",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Иліева 61",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "surname": "Присяжнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 55",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федоръ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его федора федорова дочь 32",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: no marriage record for Даніилъ Василіевъ Присяжнюкъ and Марія Иліина is in the set, so her maiden surname and parents cannot be proved (only father's given name Илія from patronymic).",
+  "FFF/FFM: 1802 (DAKhmO_315-1-6816) is the earliest volume in the set; Василій Василіевъ Присяжнюкъ (age 36) is already head of household 66, so his parents are not listed (only father's given name Василій from patronymic).",
+  "FMF/FMM: no marriage record for Василій Василіевъ Присяжнюкъ and Федора Федорова is in the set, so her maiden surname and parents cannot be proved (only father's given name Федоръ from patronymic). Note: in 1817 (DAKhmO_315-1-7037, frame 1387) Василій's wife is listed as Ѳеодосія Іоаннова дочь (age 46), likely a second wife after 1802."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

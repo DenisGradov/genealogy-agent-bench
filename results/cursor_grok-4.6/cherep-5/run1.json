@@ -1,0 +1,172 @@
+{
+ "task": "cherep-5",
+ "system": "Cursor, Cursor Grok 4.6 (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "R": {
+   "given": "Іосифъ",
+   "patronymic": "Даніиловъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Даніиловъ Присяжнюкъ 39",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даніилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Даніиловъ Присяжнюкъ 39",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "дѣти ихъ Даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Иванова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Иванова 61",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Иванова дочь 21",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій васильевъ сынъ присяжнюкъ 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "дѣти ихъ Даніилъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодора",
+   "patronymic": "Феодорова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Феодора Феодорова дочь 32",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "дѣти ихъ Даніилъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Феодора Феодорова дочь 46",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій васильевъ сынъ присяжнюкъ 36",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Феодоръ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Феодора Феодорова дочь 32",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Иванъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Иванова 61",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: not named in any volume of the set",
+  "MM: not named in any volume of the set",
+  "FFF is named only by the patronymic Васильевъ of FF and is not listed as a living person in the 1802–1855 parish lists",
+  "No confession list earlier than 1802 is in the set"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

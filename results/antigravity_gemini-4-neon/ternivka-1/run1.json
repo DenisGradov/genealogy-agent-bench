@@ -1,0 +1,134 @@
+{
+ "task": "ternivka-1",
+ "system": "Antigravity, Gemini 4 Neon (Medium) (as the app named itself)",
+ "cost_usd": null,
+ "minutes": null,
+ "people": {
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Васильевъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "2 Василія Васильева Братъ Григорій Васильевъ Лихочасъ 26 / умеръ 1832; Григорія Васильева сыновья: Иванъ 3 / умеръ 1832, Иванъ меншой 1 / 19, Игнатій новорожденный / 16, Трофимъ новорожденный / 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "1 Василія Петрова другой сынъ Григорій 22 / 26",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "1 Григорья Васильева жена Пелагея 25",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "2 Григорія Васильева жена Пелагея 43",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петровъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "1 Василий Петровъ Лихочасъ 40; У него Жена Агафья Петрова 35; У нихъ дѣти Сыны Василий 15, Григорий 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "1 Василій Петровъ Лихочасъ былъ въ бѣгахъ воротился 1812 / умеръ 1813го ... Василія Петрова другой сынъ Григорій 22 / 26",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "1 Василий Петровъ Лихочасъ 40; У него Жена Агафья Петрова 35; У нихъ дѣти Сыны Василий 15, Григорий 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "1 Василья Петрова жена Агафія 51",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "surname": "Лихочасъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "1 Василий Петровъ Лихочасъ 40",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "1 Василій Петровъ Лихочасъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Петръ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "У него Жена Агафья Петрова 35",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: 1816 and 1834 revision lists do not record the patronymic, maiden surname, or parents of Пелагея (wife of Григорій Васильевъ Лихочасъ), and no marriage record is in the set.",
+  "FFF/FFM: 1795 (DAKO_280-2-63) is the earliest revision list in the set; Василий Петровъ Лихочасъ (age 40) is already head of household 1 and neither parent is listed (only father's given name Петръ from patronymic).",
+  "FMF/FMM: Агафья Петрова (age 35 in 1795) was already married to Василий Петровъ Лихочасъ by 1795, so her maiden surname and parents are not stated (only father's given name Петръ from patronymic)."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": null,
+  "audit": "no log: network and folder rules not verified",
+  "error": null
+ }
+}

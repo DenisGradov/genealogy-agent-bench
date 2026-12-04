@@ -22,13 +22,17 @@ TEXT = {
     'en': {'head': '| Scorer | Task set | Tasks | Latest run | End-to-end runs | Reading frames | Linking runs |',
            'cols': '| System | Whole | Find | Read | Link | Honest | $ / right ancestor |',
            'note': 'A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). '
-                   'Every system ran at its API default effort. Full table: [PROFILE.md](PROFILE.md).',
+                   'Every model ran at its API default effort (GPT-5.4 answers without reasoning at its default). Full table: [PROFILE.md](PROFILE.md).',
+           'same': 'Systems run on a few tasks only (engines, coding agents) are compared on exactly the same tasks:',
+           'same_more': 'More such tables: [COMPARE.md](COMPARE.md).',
            'charts': [('whole', 'End-to-end score per system'), ('profile', 'Skill profile'),
                       ('cost', 'Score against cost'), ('generations', 'Reading and linking by model generation')]},
     'ru': {'head': '| Счётчик | Набор задач | Задач | Последний прогон | Прогонов «целиком» | Страниц чтения | Прогонов связывания |',
            'cols': '| Система | Whole (целиком) | Find (найти) | Read (прочитать) | Link (связать) | Honest (честность) | $ за верного предка |',
            'note': 'Прочерк: не измерено или мало прогонов (меньше 3 прогонов «целиком», не все 21 общая страница, не все 31 задача '
-                   'связывания). Каждая система шла с усилием API по умолчанию. Полная таблица: [PROFILE.md](PROFILE.md).',
+                   'связывания). Каждая модель шла с усилием API по умолчанию (GPT-5.4 при нём отвечает без размышления). Полная таблица: [PROFILE.md](PROFILE.md).',
+           'same': 'Системы, прошедшие только несколько задач (движки, агенты для кода), сравниваются строго на одних и тех же задачах:',
+           'same_more': 'Другие такие таблицы: [COMPARE.md](COMPARE.md).',
            'charts': [('whole', 'Балл «целиком» по системам'), ('profile', 'Профиль навыков'),
                       ('cost', 'Балл и цена'), ('generations', 'Чтение и связывание по поколениям моделей')]},
 }
@@ -37,6 +41,8 @@ NEED = {'whole': ('runs', 3), 'find': ('runs', 3), 'honest': ('runs', 3), 'read'
 
 def cell(r, k, digits=1):
     field, n = NEED.get(k, ('runs', 3))
+    if k in ('whole', 'find', 'honest') and r.get('tasks', 0) < 25:
+        return '–'      # end-to-end on a few tasks only: see COMPARE.md, where the tasks are the same
     return '–' if r[k] is None or r[field] < n else format(r[k], f'.{digits}f')
 
 
@@ -54,10 +60,17 @@ def block(lang):
            t['cols'], '|---|---|---|---|---|---|---|']
     shown = [r for r in rows if any(cell(r, k) != '–' for k in ('whole', 'read', 'link'))]
     for r in sorted(shown, key=lambda r: (-(r['whole'] if cell(r, 'whole') != '–' else -1), -(r['read'] or 0))):
-        usd = '–' if r['usd_right'] is None or r['runs'] < 3 else format(r['usd_right'], '.2f')
+        usd = '–' if r['usd_right'] is None or r['runs'] < 3 or r.get('tasks', 0) < 25 else format(r['usd_right'], '.2f')
         out.append(f"| {r['name']} | {cell(r, 'whole')} | {cell(r, 'find')} | {cell(r, 'read')} | {cell(r, 'link')} | "
                    f"{cell(r, 'honest')} | {usd} |")
     out += ['', t['note'], '']
+    cmp_path = os.path.join(ROOT, 'COMPARE.md')
+    if os.path.exists(cmp_path):
+        c = open(cmp_path, encoding='utf-8').read()
+        i = c.find('## ')
+        j = c.find('## ', i + 3)
+        head, _, rest = c[i:j].strip().partition('\n')
+        out += [t['same'], '', '**' + head.replace('## ', '') + '**', rest.strip(), '', t['same_more'], '']
     for name, alt in t['charts']:
         if os.path.exists(os.path.join(ROOT, 'charts', name + '.png')):
             out += [f'![{alt}](charts/{name}.png)', '']
