@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3 (2026-12-04)
+
+A runnable benchmark. Scoring is unchanged: every 0.2.1 score stays the same.
+
+- First public task `tasks/ternivka-1`: four revision lists 1795–1834 on
+  Wikimedia Commons, 6 slots (3 clear, 3 hard).
+- `AGENT.md` / `AGENT.ru.md`: the instruction handed to the system under test.
+- `tools/fetch_volumes.py`: polite, resumable download from Commons with
+  size and sha1 checks; renders pages to `volumes/<id>/NNNN.jpg`.
+- docs/PROTOCOL.md: how to run a system; the model API a system calls is the
+  only network allowed. docs/FORMAT.md: `task.json`; informational `born`
+  and `note`.
+- README rewritten as the front door; skill tracks moved to docs/SCORING.md.
+- Tests: task references score 100 % against themselves; their volumes and
+  frames exist in `task.json`; fetcher parsing, resume and retry logic.
+
 ## 0.2.1 (2026-12-04)
 
 Fixes found by scoring real (private) data.

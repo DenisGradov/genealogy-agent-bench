@@ -101,6 +101,27 @@ Here the clear right page only mentions a Mikhail as godfather; the slot
 stays `marginal` because its deciding record is.
 ```
 
-Top level (optional): `scan` with `frame_px` (`[width, height]`) and
-`px_per_line` (typical line height), so results can be compared across
-image quality.
+Top level (optional): `scan` with `frame_px` (`[width, height]`),
+`px_per_line` (typical line height) and `note`, so results can be compared
+across image quality.
+
+Not scored, for readers (optional): `note` per person or at the top level,
+`born` (year) per person. `R` is the root; it is never a slot.
+
+## task.json (what a system gets)
+```json
+{
+ "task": "ternivka-1",
+ "root": {"given": "...", "patronymic": "...", "surname": "...", "born": [1826, 1828], "place": "..."},
+ "questionnaire": {"ru": "...", "en": "..."},
+ "frame": "frame = page number of the PDF, starting at 1",
+ "volumes": [
+  {"id": "DAKO_280-2-687", "year": 1834, "kind": "revision", "layout": "spread",
+   "pages": 659, "commons_file": "File:....pdf", "url": "https://commons.wikimedia.org/wiki/File:...",
+   "size_bytes": 844823542, "sha1": "...", "licence": "...", "notes": "..."}
+ ]
+}
+```
+`layout` is `single` (one page per frame) or `spread` (two pages per frame;
+evidence gives `side`). `volumes/<id>/NNNN.jpg` is frame NNNN of volume `id`.
+Every `volume` in a reference must be an `id` here.

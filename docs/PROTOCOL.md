@@ -1,16 +1,47 @@
 # Test protocol
 
-1. The system gets the questionnaire and the folder with volumes. Nothing else.
-2. No network. No published family trees, no third-party indexes of the same
-   books. Tools written by the system's authors (scanners, crop tools,
+1. The system gets `AGENT.md` (or `AGENT.ru.md`), the task's `task.json` and
+   the folder with volumes. Nothing else.
+2. No network, except the model API the system itself calls (no web search,
+   no browsing). No published family trees, articles or third-party indexes of
+   the same books: public tasks have answers on the web and in training data. Tools written by the system's authors (scanners, crop tools,
    databases) are allowed and are part of the system.
-3. The reference files of the task must not be readable by the system.
+3. The reference files of the task must not be readable by the system: run it
+   in a separate folder, never inside this repository.
 4. One run per task. The first run on a task set is the reported result;
    later runs are reported as "after tuning".
 5. Report the system exactly: model names and versions, instructions,
    tools, cost and time. A model with better tools is a different system.
 6. Rules of a system must be general. A rule written for one benchmark
    family (its names, its village) disqualifies the result.
+
+## Running a system
+
+1. Install the fetcher's needs and fetch the volumes (0.2–1.7 GB each, polite
+   and resumable; `--dry-run` shows the plan):
+   ```
+   pip install -r requirements.txt
+   python tools/fetch_volumes.py tasks/ternivka-1/task.json --out run/volumes
+   ```
+2. Make the work folder hold only what the system may see:
+   ```
+   run/AGENT.md  run/task.json  run/volumes/<id>/NNNN.jpg
+   ```
+3. Start the system in `run/` with the network off, telling it to follow
+   `AGENT.md` and write `run/result.json`. For a command-line agent, for example:
+   ```
+   cd run && unshare -rn your-agent --prompt "Follow AGENT.md. Write result.json."
+   ```
+   (`unshare -rn` cuts the network on Linux; a container with `--network none`
+   or a firewall works as well. A system that calls a model API needs that one
+   endpoint: allow it alone, turn off its web tools, and say so in the report.)
+   A human runs the same way: AGENT.md, the frames, no web search.
+4. Score it from the repository:
+   ```
+   python score.py tasks/ternivka-1/reference.json run/result.json
+   ```
+5. Report the whole score line, the system (models and versions, instructions,
+   tools), cost and time.
 
 ## Building a reference
 

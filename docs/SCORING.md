@@ -101,3 +101,16 @@ A v0.2 reference and result score the same in 0.2.1 except:
 - where both the reference and the result give a `side`, rule 10 compares
   pages instead of frames (an overclaim may appear or disappear);
 - references that use `deciding` (new in 0.2.1) are scored by rule 13.
+
+## Planned: skill tracks
+
+Family tasks measure everything at once. Narrow tracks will show where a
+system is weak; each is scored in points on its own.
+
+| Track | Task |
+|---|---|
+| Locate | find a given record in a volume |
+| Read | transcribe a hard record: names, ages, dates |
+| Identify | choose the right person among namesakes, with decoys |
+| Link | connect generations with a status per link |
+| Stop | say "books missing" where the reference says so |

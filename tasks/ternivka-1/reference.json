@@ -1,0 +1,174 @@
+{
+ "task": "ternivka-1",
+ "note": "Built from two independent readings of the frames (the second blind: the reader was given 13 pages and no names). Both readings agree on every name of this line. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "1811: pages about 1441x2241 px; 1816 and 1834: spreads read at 1920 px width; 1795: read at 500 px width, hard"
+ },
+ "people": {
+  "R": {
+   "given": "Трофим",
+   "patronymic": "Григорьев",
+   "surname": "Лихочас",
+   "status": "proved",
+   "born": 1827,
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "Григория Васильева сыновья ... Трофимъ, новорожденный, 7",
+     "legibility": "clear",
+     "deciding": true,
+     "side": "left"
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихочас",
+   "status": "proved",
+   "born": 1789,
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "Василия Васильева братъ Григорий Васильевъ Лихочасъ 26, умеръ 1822; Григория Васильева сыновья ... Трофимъ 7",
+     "legibility": "clear",
+     "deciding": true,
+     "side": "left"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Василья Петрова другой сынъ Григорий 22 — 26; Григорьевы сыны Иванъ 3, Иванъ 1",
+     "legibility": "hard",
+     "deciding": false,
+     "side": "left"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1791,
+   "note": "Named only as the wife of Григорий Васильев (1816: 25, 1834: 43); no record calls her the mother of Трофим.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "Григория Васильева жена Пелагея 43",
+     "legibility": "clear",
+     "deciding": true,
+     "side": "right"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Григорья Васильева жена Пелагея 25",
+     "legibility": "hard",
+     "deciding": false,
+     "side": "right"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лихочас",
+   "status": "proved",
+   "born": 1755,
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "Василий Петровъ Лихочасъ 40, бежалъ 1811 года; Васильевы дети ... Григорий 6 — 22",
+     "legibility": "clear",
+     "deciding": true
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Василья Петрова другой сынъ Григорий 22 — 26",
+     "legibility": "hard",
+     "deciding": true,
+     "side": "left"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "Василий Петровъ Лихочасъ 40 ... у нихъ дети сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "deciding": true
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "proved",
+   "born": 1760,
+   "given_variants": [
+    "Агафия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "у него жена Агафья Петрова 35; у нихъ дети сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "deciding": true
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Василья Петрова жена Агафия 51",
+     "legibility": "hard",
+     "deciding": false,
+     "side": "right"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "Василий Петровъ Лихочасъ",
+     "legibility": "hard",
+     "deciding": true
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "жена Агафья Петрова",
+     "legibility": "hard",
+     "deciding": true
+    }
+   ]
+  }
+ }
+}
