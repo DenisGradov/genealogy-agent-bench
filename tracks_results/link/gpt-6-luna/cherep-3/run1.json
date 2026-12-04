@@ -1,0 +1,78 @@
+{
+ "task": "cherep-3",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00597,
+ "minutes": 0.41,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37 [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ их | Давид | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ их | Давид | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григорьев",
+   "surname": "Гилюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58 [second reader: surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37 [second reader: age 38, surname Гилун]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no wife or mother of Иоаким Васильев is identified.",
+  "MF: the records do not identify Ефимия Антонова’s father.",
+  "FFF, FFM: Василий Григорьев is only a likely father of Иоаким; his parents are not identified.",
+  "MFF, MFM: Ефимия Антонова’s parents are not identified."
+ ],
+ "run": {
+  "tokens": {
+   "input": 43840,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 3175
+  },
+  "error": null,
+  "note": null
+ }
+}

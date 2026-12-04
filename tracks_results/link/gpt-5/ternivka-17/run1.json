@@ -1,0 +1,93 @@
+{
+ "task": "ternivka-17",
+ "system": "gpt-5 (link track)",
+ "cost_usd": 0.06923,
+ "minutes": 0.8,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | 8 > 12"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "f | жена Ильи Даниилова | Анна | 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 40"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "f | сестра Ильи Данилова | Катерина Данилова | 28"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: В ревизии 1834 (кадр 31, двор 32) жена Андрея Ильина указана без имени; в представленных выписках более поздних ревизий нет."
+ ],
+ "run": {
+  "tokens": {
+   "input": 254,
+   "cached": 70400,
+   "cache_write": 0,
+   "output": 6011
+  },
+  "error": null,
+  "note": null
+ }
+}

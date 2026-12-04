@@ -1,0 +1,83 @@
+{
+ "task": "ternivka-7",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.0303,
+ "minutes": 0.16,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | сын Андрея Петрова | Николай | 19 > 23"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | сын Андрея Петрова | Никон Андреев | 23 > 41"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | сын Андрея Петрова | Никон Андреев | 23 > 41"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Андрей Петров Уманский | 56 > 60"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | глава | Андрей Петров Цыганский | 60 > - | бежал 1821"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава | Андрей Петров Уманский | 40 > 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record in the provided revisions identifies the wife of Николай/Никон Андреев Уманский as mother of Емельян Николаев Уманский",
+  "FM: mother of Николай/Никон Андреев Уманский is not named in the provided records; Андрей Петров's wife is Марья/Марина but that is grandmother, not mother",
+  "FFFF: no earlier revision than 1795 is provided to identify the father of Петр, father of Андрей Петров Уманский",
+  "FFM: no earlier revision than 1795 is provided to identify the wife of Петр, father of Андрей Петров Уманский"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2301,
+   "cached": 68352,
+   "cache_write": 0,
+   "output": 497
+  },
+  "error": null,
+  "note": null
+ }
+}

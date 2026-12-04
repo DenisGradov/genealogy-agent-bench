@@ -1,0 +1,73 @@
+{
+ "task": "cherep-4",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.02133,
+ "minutes": 0.16,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриилов",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "m | глава | Гавриил Васильев Литвиненко | - > 60 ... m | дѣти ихъ | Тимофей | - > 21 ... m | глава | Никита Гавриилов Литвиненко | - > 26 ..."
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no household with Нестор Никитович Матохнюк or a wife of his father was found in the provided confession lists; the needed later books around 1821+ are missing.",
+  "FM: mother of Никита Гавриилов is not identified in the provided records; no record states which wife of a matching Никита is his mother.",
+  "MF: mother of root not identified, so her parents cannot be traced.",
+  "MM: mother of root not identified, so her mother cannot be traced.",
+  "FFM: wife of Гавриил Петров Матухнюк is Евдокия Иванова in 1763, but there is no independent record here tying her specifically as mother of the matching Никита in a way strong enough for proved; omitted to avoid error.",
+  "FFFF: no earlier record in the provided set identifies the father of Петр, father of Гавриил Петров Матухнюк."
+ ],
+ "run": {
+  "tokens": {
+   "input": 1094,
+   "cached": 42752,
+   "cache_write": 0,
+   "output": 527
+  },
+  "error": null,
+  "note": null
+ }
+}

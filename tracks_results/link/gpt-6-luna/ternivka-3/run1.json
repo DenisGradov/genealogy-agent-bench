@@ -1,0 +1,77 @@
+{
+ "task": "ternivka-3",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00818,
+ "minutes": 0.26,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44 [second reader: surname Третяк]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Якова Васильева | Федосья | 37"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: мать Якова не названа в имеющихся записях.",
+  "MF, MM: родители Федосьи не установлены; записи называют её только женой Якова.",
+  "FFF, FFM: родители Василия не установлены в имеющихся записях."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70652,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 2230
+  },
+  "error": null,
+  "note": null
+ }
+}

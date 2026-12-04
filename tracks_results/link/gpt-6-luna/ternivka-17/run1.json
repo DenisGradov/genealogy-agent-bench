@@ -1,0 +1,108 @@
+{
+ "task": "ternivka-17",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00926,
+ "minutes": 0.54,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | новорожденный > 8"
+    }
+   ]
+  },
+  "M": {
+   "given": "",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "f | жена Андрея Ильина |  | 31"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | новорожденный > 8"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 28"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 44"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: мать Ильи Данилова не названа в доступных записях.",
+  "MF, MM: мать Максима не названа; её родители не установлены.",
+  "FFFF, FFFM: родители Данила не указаны в доступных записях."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70654,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 4395
+  },
+  "error": null,
+  "note": null
+ }
+}

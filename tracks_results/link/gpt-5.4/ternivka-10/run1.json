@@ -1,0 +1,111 @@
+{
+ "task": "ternivka-10",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.03284,
+ "minutes": 0.16,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Матвей Савельев Шевченко | 48 > 52"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Матвей Савельев Шевченко | 32 > 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | глава | Матвей Савельев Шохир | - > 32  [second reader: surname Шоцир]"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Матвей Савельев Шевченко | 32 > 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | глава | Матвей Савельев Шохир | - > 32  [second reader: surname Шоцир]"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | брат Матвея Савельева | Мартын Савельев | - > 25"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "f | сестра Матвея Савельева | Анна Савельева | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no revision entry for Ефим Андреев Шевченко's mother is present in the provided books",
+  "FM: no revision entry identifying Андрей Матвеев Шевченко's mother is present in the provided books",
+  "FFM: no revision entry identifying Матвей Савельев Шевченко's mother is present in the provided books",
+  "FFFFM: no revision entry identifying the wife of the likely father Савелий is present in the provided books"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2303,
+   "cached": 68352,
+   "cache_write": 0,
+   "output": 666
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -80,12 +80,9 @@ def pct(a, b):
     return 100.0 * a / b if b else None
 
 
-def main(argv=None):
-    ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
-    ap.add_argument('--results', default=os.path.join(ROOT, 'results'))
-    ap.add_argument('--out', default=os.path.join(ROOT, 'PROFILE.md'))
-    a = ap.parse_args(argv)
-    w = whole(a.results)
+def build_rows(results=None):
+    """One dict per system with every score of the profile (None = not measured)."""
+    w = whole(results or os.path.join(ROOT, 'results'))
     rd, lk = tracks.read_scores(), tracks.link_scores()
     names = sorted({n[len(PREFIX):] if n.startswith(PREFIX) else n for n in w} | set(rd) | set(lk))
     rows = []
@@ -100,6 +97,7 @@ def main(argv=None):
                'honest': pct(c['claimed'] - c['bad'], c['claimed']) if c else None,
                'cited': pct(c['cited'], c['right']) if c else None,
                'usd_right': c['usd'] / c['right'] if c and c['right'] else None,
+               'usd_task': c['usd'] / c['runs'] if c else None,
                'minutes': c['minutes'] / c['runs'] if c else None,
                'runs': c['runs'] if c else 0, 'frames': r['frames'] if r else 0, 'link_runs': li['runs'] if li else 0}
         four = [row[k] for k in ('find', 'read', 'link', 'honest')]
@@ -110,6 +108,15 @@ def main(argv=None):
                 g *= max(v, 0.0)
             row['mean'] = g ** 0.25
         rows.append(row)
+    return rows
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
+    ap.add_argument('--results', default=os.path.join(ROOT, 'results'))
+    ap.add_argument('--out', default=os.path.join(ROOT, 'PROFILE.md'))
+    a = ap.parse_args(argv)
+    rows = build_rows(a.results)
     f = lambda v, d=1: '–' if v is None else format(v, f'.{d}f')  # noqa: E731
     ts = json.load(open(os.path.join(ROOT, 'tasks', 'TASKSET.json'), encoding='utf-8'))['version']
     lines = ['# Skill profile', '',

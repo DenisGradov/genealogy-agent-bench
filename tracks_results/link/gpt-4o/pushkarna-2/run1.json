@@ -1,0 +1,13 @@
+{
+ "task": "pushkarna-2",
+ "system": "gpt-4o (link track)",
+ "cost_usd": 0.0,
+ "minutes": 0.01,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "tokens": {},
+  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
+  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+ }
+}

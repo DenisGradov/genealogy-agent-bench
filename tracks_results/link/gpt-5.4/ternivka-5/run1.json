@@ -1,0 +1,97 @@
+{
+ "task": "ternivka-5",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.03117,
+ "minutes": 0.15,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефремов",
+   "surname": "Досол",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Григория Ефремова | Андрей Григорьев | новорожденный > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефрем",
+   "patronymic": "Павлов",
+   "surname": "Досол",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | брат Лукьяна | Ефрем Павлов | 50 > - | умер 1833"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Павел",
+   "patronymic": "",
+   "surname": "Зосич",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Лукьян Павлов Зосич | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | брат Лукьяна | Ефим Павлов | - > 30"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Ефима Павлова | Настасья Иванова | 25"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Григория Ефремова | Настасья | 32"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record in the provided revisions identifies the wife of Григорий Ефремов or the mother of Андрей Григорьев",
+  "FM: mother of Григорий Ефремов not stated in the available records; Ефрем appears without wife in 1811 and later revisions",
+  "FFFF: father of Павел not found in the provided revisions",
+  "FFFM: mother of Павел not found in the provided revisions",
+  "FFMM: parents of Настасья Иванова not identifiable from the provided revisions"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2301,
+   "cached": 68352,
+   "cache_write": 0,
+   "output": 555
+  },
+  "error": null,
+  "note": null
+ }
+}

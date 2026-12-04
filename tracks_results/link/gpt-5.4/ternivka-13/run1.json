@@ -1,0 +1,116 @@
+{
+ "task": "ternivka-13",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.03363,
+ "minutes": 0.17,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Корнеев",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "m | глава | Василий Корнеев Клименко | 37 > 55"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "m | сын Василия Корнеева | Васильев Клименко | новорожденный > 10"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Корний",
+   "patronymic": "Климентьев",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "quote": "m | глава | Корний Климов Клименко | 50 > - | умер 1809"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 605,
+     "quote": "m | глава | Василий Корнеев Клименко | 33 > 37"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "f | жена Корния Климентьева | Пелагея Иванова | 45"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 605,
+     "quote": "f | мать Гаврилы Корнеева | Пелагея | 65"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Климент",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "m | глава; хлебопашец | Корний Климентьев Клименко | - > 50"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "m | брат Корния (1-й по смыслу: на кадре 1663 далее «2й Фома») | Кузма Климентьев | - > 40"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Пелагея",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "f | жена Корния Климентьева | Пелагея Иванова | 45"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 605,
+     "quote": "f | мать Гаврилы Корнеева | Пелагея | 65"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no revision entry identifying the mother of Иван Васильев Клименко born about 1832 was found in the provided books; 1834 household 43 lists his father and siblings but no wife, so his mother cannot be supported from these records",
+  "MF: mother's side cannot be traced because the mother is not identified in the provided records",
+  "MM: mother's side cannot be traced because the mother is not identified in the provided records",
+  "FFFF: no earlier book than 1795 is provided, so the father of Климент cannot be found",
+  "FFFM: no earlier book than 1795 is provided, so the mother of Климент cannot be found",
+  "FFMM: no record names the parents of Пелагея Иванова in the provided books"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2298,
+   "cached": 68352,
+   "cache_write": 0,
+   "output": 720
+  },
+  "error": null,
+  "note": null
+ }
+}

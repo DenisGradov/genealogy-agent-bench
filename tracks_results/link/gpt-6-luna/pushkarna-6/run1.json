@@ -1,0 +1,96 @@
+{
+ "task": "pushkarna-6",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00481,
+ "minutes": 0.34,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | глава | Василий Якимов Кнуренко | 26 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | Васильев сын | Яков Васильев | 3 > 7"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "f | Василия Якимова жена | Матрена | 28"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Хнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | глава | Яким Артемов Хнуренко | 39 > - | умер 1808"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | сын Якима | Василей Якимов | 10 > 26"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "m | глава | Яким Артемов Кидренко | - > 26"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "f | жена его | Федосия Петрова | 25"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "f | жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Яким указан как Артемов, но имя его отца не дано.",
+  "FFM: сведений о матери Якима нет.",
+  "MF: отец Матроны не указан.",
+  "MM: мать Матроны не указана."
+ ],
+ "run": {
+  "tokens": {
+   "input": 33983,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 2814
+  },
+  "error": null,
+  "note": null
+ }
+}

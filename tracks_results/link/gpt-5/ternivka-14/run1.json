@@ -1,0 +1,104 @@
+{
+ "task": "ternivka-14",
+ "system": "gpt-5 (link track)",
+ "cost_usd": 0.06823,
+ "minutes": 0.84,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Чорочий",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Андрея Романова | Ефим Андреев Чорочий | новорожденный > 13"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Романа Алексеева | Андрей Романов Чорочий | 29 > - | умер 1823"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфрасия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Андрея Романова | Ефимия | 27"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "f | жена Андрея Романова | Евфрасия | 45"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа Алексеева | Андрей Романов | 25 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | глава | Роман Алексеев Чорочий | 59 > - | бежал 1817"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Екатерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Романа Алексеева | Екатерина | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 253,
+   "cached": 70400,
+   "cache_write": 0,
+   "output": 5911
+  },
+  "error": null,
+  "note": null
+ }
+}

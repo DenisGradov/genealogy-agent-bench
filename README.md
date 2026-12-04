@@ -44,6 +44,37 @@ Two kinds of entrants: **Models** (the same simple agent,
 `agents/simple_agent.py`, for every model) and **Systems** (any engine that
 hands in `result.json`).
 
+<!-- results:start -->
+
+| Scorer | Task set | Tasks | Latest run | End-to-end runs | Reading frames | Linking runs |
+|---|---|---|---|---|---|---|
+| 1.0 | 1.0 | 31 | 2026-12-04 | 157 | 573 | 355 |
+
+| System | Whole | Find | Read | Link | Honest | $ / right ancestor |
+|---|---|---|---|---|---|---|
+| claude-fable-5-2 | 74.5 | 70.6 | 89.5 | 76.8 | 100.0 | 0.46 |
+| claude-opus-5-5 | 66.9 | 65.8 | 91.6 | 67.4 | 97.9 | 0.22 |
+| claude-sonnet-5-5 | 47.9 | 65.3 | 84.7 | 58.6 | 91.0 | 0.14 |
+| claude-opus-4-8 | 43.8 | 31.2 | 77.7 | 63.6 | 90.0 | 0.87 |
+| claude-haiku-5-5 | 7.1 | 16.8 | 53.1 | 40.7 | 79.5 | 0.19 |
+| claude-haiku-4-5 | 0.0 | 0.0 | 7.2 | 15.7 | – | – |
+| claude-opus-4-6 | – | – | – | 73.0 | – | – |
+| gpt-5 | – | – | – | 61.1 | – | – |
+| claude-opus-5-5_effort-high | – | – | – | 72.5 | – | – |
+| gpt-5.4 | – | – | – | 27.5 | – | – |
+
+A dash: not measured or too few runs (fewer than 3 end-to-end runs, 60 frames, 31 linking tasks). Every system ran at its API default effort. Full table: [PROFILE.md](PROFILE.md).
+
+![End-to-end score per system](charts/whole.png)
+
+![Skill profile](charts/profile.png)
+
+![Score against cost](charts/cost.png)
+
+![Reading and linking by model generation](charts/generations.png)
+
+<!-- results:end -->
+
 Floors: an empty answer scores 0 %; the father's name taken from the
 patronymic without opening a book scores 8.3 %.
 

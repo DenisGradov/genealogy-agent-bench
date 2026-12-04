@@ -1,0 +1,88 @@
+{
+ "task": "ternivka-18",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00839,
+ "minutes": 0.31,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Захария Авраамова Онисим Захарьев Ярыгич | новорожденный > 12"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "f | жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | сын Авраама Семенова | Захарий Авраамов | 18 > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "f | жена Авраама Семенова | Авдотья | 42"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Авраам Семенов Ярынич | 40 > 44"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: в записях нет родителей Анны, жены Захария.",
+  "FFM: мать Авраама не названа; указана только его жена Авдотья.",
+  "FFFF/FFFM: родители Семена не установлены; он встречается только в отчестве Авраама."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70653,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 2648
+  },
+  "error": null,
+  "note": null
+ }
+}

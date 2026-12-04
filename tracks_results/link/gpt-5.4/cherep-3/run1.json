@@ -1,0 +1,94 @@
+{
+ "task": "cherep-3",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.02497,
+ "minutes": 0.17,
+ "people": {
+  "F": {
+   "given": "Яким",
+   "patronymic": "Мартинов",
+   "surname": "Маринюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Яким Мартинов Маринюк | - > 43  [second reader: surname Мартинюк]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Якима и Евдокии (дѣти ихъ) | Иван | - > 17"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Якима и Евдокии (дѣти ихъ) | Евстафий | - > 12"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Якима и Евдокии (дѣти ихъ) | Трофим | - > 9"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Якима и Евдокии (дѣти ихъ) | Яков | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "f | жена Якима Мартинова | Евдокия Иванова | 41"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Якима и Евдокии (дѣти ихъ) | Яков | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Мартин",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Яким Мартинов Маринюк | - > 43  [second reader: surname Мартинюк]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | Мартинов сын (брат Якима?) | Илия Мартинов | - > 22"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: Давид Якимович Галун, born about 1816, is not found by exact name/surname in the provided 1817 confession list; no household with Давид Якимов Галун/Гилун is present, so his father cannot be proved from these books alone.",
+  "M: the mother of Давид Якимович Галун is not identifiable in the provided books because the root person is not securely located in any household.",
+  "FM: once the father is not securely identified, his mother cannot be supported.",
+  "MF: the mother of the root person is unknown in these books, so her father cannot be identified.",
+  "MM: the mother of the root person is unknown in these books, so her mother cannot be identified."
+ ],
+ "run": {
+  "tokens": {
+   "input": 1088,
+   "cached": 42752,
+   "cache_write": 0,
+   "output": 771
+  },
+  "error": null,
+  "note": null
+ }
+}

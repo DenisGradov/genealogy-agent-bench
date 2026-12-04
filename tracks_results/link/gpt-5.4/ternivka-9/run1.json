@@ -1,0 +1,82 @@
+{
+ "task": "ternivka-9",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.02993,
+ "minutes": 0.13,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    }
+   ]
+  },
+  "GF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    }
+   ]
+  },
+  "GGF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Иван Лукьянов Головатый | 46 > 50  [second reader: surname Голосатый]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | сродник их (в ревизии 1795 г. ошибкою написан племянником Михайлою Ивановым) | Иван Лукьянов Головатой | 30 > 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother is not named with Taras in the provided revision lists",
+  "GM: no wife of Карп Иванов Головатый is shown in the provided revision lists",
+  "GGM: mother of Иван Лукьянов Головатый is not stated in the provided records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2299,
+   "cached": 68352,
+   "cache_write": 0,
+   "output": 473
+  },
+  "error": null,
+  "note": null
+ }
+}

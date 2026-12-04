@@ -1,0 +1,21 @@
+{
+ "task": "cherep-4",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00519,
+ "minutes": 0.22,
+ "people": {},
+ "missing_books": [
+  "F: No transcription identifies the root or states that a Nikita is his father. The 1763 entry for Гавриил Петров Матухнюк lists a son Никита, but it does not connect that son to Нестор Никитович Матохнюк, born about 1821.",
+  "M: No transcription identifies the root’s mother or states a parent link to him."
+ ],
+ "run": {
+  "tokens": {
+   "input": 43846,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1603
+  },
+  "error": null,
+  "note": null
+ }
+}

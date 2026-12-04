@@ -1,0 +1,128 @@
+{
+ "task": "ternivka-15",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.0356,
+ "minutes": 0.2,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | глава | Роман Иванов Ободовский | 32 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | глава | Иван Евстафиев Ободовский | 56 > - | умер 1796"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | Иванов сын | Роман | 12 > 28"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | жена Ивана Остапова | Прасковья Дмитриева | 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | брат Ивана Остапова, 1-й | Василий Остапов | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | брат Ивана Остапова, 2-й | Леонтий Остапов | - > 45"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | брат Ивана Остапова, 3-й | Иван Остапов | - > 25"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | брат Ивана Остапова, 4-й | Василий Остапов | - > 25"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | сестра | Марья Остапова | 28"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of Данило Романов Ободовский is not named in the provided revisions; 1834 only says «от первой жены сын Романа Иванова | Данило Романов Ободовский», without naming that wife.",
+  "FFM: no record in the provided books names the mother of Иван Остапов Ободовский.",
+  "FMF: no record in the provided books identifies the father of Прасковья Дмитриева.",
+  "FMM: no record in the provided books identifies the mother of Прасковья Дмитриева.",
+  "FFFF: no earlier revision in the provided books names the father of Остап, only that Иван and his siblings are Остаповы.",
+  "FFFM: no earlier revision in the provided books names the mother of Иван Остапов Ободовский and his siblings."
+ ],
+ "run": {
+  "tokens": {
+   "input": 2298,
+   "cached": 68352,
+   "cache_write": 0,
+   "output": 851
+  },
+  "error": null,
+  "note": null
+ }
+}

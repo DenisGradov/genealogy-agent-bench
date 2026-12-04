@@ -1,0 +1,88 @@
+{
+ "task": "ternivka-10",
+ "system": "gpt-5 (link track)",
+ "cost_usd": 0.14613,
+ "minutes": 2.09,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Андрея Матвеева | Ефим Андреев | новорожденный > 1"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Матвей Савельев Шевченко | 32 > 48"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "f | жена Матвея Савельева | Федосья Яковлева | 25"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | сын Матвея Савельева | Андрей | - > 4"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Матвей Савельев Шевченко | 32 > 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | глава | Матвей Савельев Шохир | - > 32"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Мать Ефима (жена Андрея Матвеева) по приведённым строкам 1834 г. не названа; в выписке нет явной записи жены Андрея в этом дворе, более поздних ревизий нет."
+ ],
+ "run": {
+  "tokens": {
+   "input": 255,
+   "cached": 70400,
+   "cache_write": 0,
+   "output": 13701
+  },
+  "error": null,
+  "note": null
+ }
+}

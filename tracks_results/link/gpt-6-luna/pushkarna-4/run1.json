@@ -1,0 +1,65 @@
+{
+ "task": "pushkarna-4",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00426,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no record identifies the father's mother.",
+  "MF: no record identifies the mother's father.",
+  "MM: no record identifies the mother's mother.",
+  "FFF: the father's patronymic gives only his father's given name; no record identifies that ancestor's parents.",
+  "FFM: no record identifies the father's father's mother."
+ ],
+ "run": {
+  "tokens": {
+   "input": 33985,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1722
+  },
+  "error": null,
+  "note": null
+ }
+}

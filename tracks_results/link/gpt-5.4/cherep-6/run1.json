@@ -1,0 +1,106 @@
+{
+ "task": "cherep-6",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.02395,
+ "minutes": 0.17,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "Иванов",
+   "surname": "Маслей",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "m | Иванов сын, глава семьи | Онуфрий Иванов | - > 26"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "f | жена Онуфрия Иванова | Евдокия Петрова | 18"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "m | глава | Иван Иванов Маслей | - > 61"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "m | Иванов сын, глава семьи | Онуфрий Иванов | - > 26"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "f | жена Онуфрия Иванова | Евдокия Петрова | 18"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Евфимия Лукьянова is identified in 1817, but no earlier household matching her father Лукьян with a daughter/wife link to Евфимия is found in the provided transcriptions.",
+  "MM: mother Евфимия Лукьянова is identified in 1817, but no earlier household matching her mother is found in the provided transcriptions.",
+  "FFF: father of Петр is only supported likely via the likely match of Онуфрий Иванов in 1752; no record in the provided books states Петр as his son.",
+  "FFM: mother of Петр is only supported likely via the likely match of Евдокия Петрова in 1752; no record in the provided books states Петр as her son."
+ ],
+ "run": {
+  "tokens": {
+   "input": 1098,
+   "cached": 42752,
+   "cache_write": 0,
+   "output": 701
+  },
+  "error": null,
+  "note": null
+ }
+}

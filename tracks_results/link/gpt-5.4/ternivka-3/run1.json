@@ -1,0 +1,111 @@
+{
+ "task": "ternivka-3",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.03382,
+ "minutes": 0.19,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Ширетенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | брат Якова Васильева | Федор Васильев | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | двоюродный брат Якова Васильева | Степан | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Тустеля",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Василий Прокофьев Тустеля | 40 > - | умер 1809"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Василий Прокофьев Тустеля | 40 > - | умер 1809"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of Каленик Яковлев is not named in the provided revisions; 1834 only says he is \"от второй жены сын Якова Васильева\".",
+  "FM: paternal grandmother (mother of Яков Васильев) cannot be supported because the relevant wife of Василий Прокофьев is not explicitly tied to Яков across the surname-changing records.",
+  "MF: maternal grandfather cannot be found because the mother is unidentified.",
+  "MM: maternal grandmother cannot be found because the mother is unidentified.",
+  "FFM: mother of Василий Прокофьев is not present in the provided revisions.",
+  "FMF: father of the paternal grandmother cannot be found; the paternal grandmother is not securely identified.",
+  "FMM: mother of the paternal grandmother cannot be found; the paternal grandmother is not securely identified.",
+  "FFFFF: father of Прокофий is not present in the provided revisions.",
+  "FFFFM: mother of Прокофий is not present in the provided revisions."
+ ],
+ "run": {
+  "tokens": {
+   "input": 2300,
+   "cached": 68352,
+   "cache_write": 0,
+   "output": 732
+  },
+  "error": null,
+  "note": null
+ }
+}

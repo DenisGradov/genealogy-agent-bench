@@ -1,0 +1,25 @@
+{
+ "task": "cherep-4",
+ "system": "gpt-5 (link track)",
+ "cost_usd": 0.05814,
+ "minutes": 0.86,
+ "people": {},
+ "missing_books": [
+  "F: In these parish confession lists (1802, 1817, 1855) there is no man named Никита with the surname Матохнюк (or close variants) to identify as the father. The only close surname match is much earlier: 1763, frame 1763/168, where \"Гавриил Петров Матухнюк\" is listed with a son Никита, but there are no later Матохнюк/Матухнюк households in 1817 to connect this Никита to Нестор Никитович (b. ~1821). Linking would be speculative.",
+  "M: The mother cannot be identified without finding the father’s household; no 1817 or 1855 household under Матохнюк contains a suitable Nestor (~30s in 1855) or his parents.",
+  "FF: Cannot be determined without first identifying F.",
+  "FM: Cannot be determined without first identifying F.",
+  "MF: Cannot be determined without first identifying M.",
+  "MM: Cannot be determined without first identifying M."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 43520,
+   "cache_write": 0,
+   "output": 5229
+  },
+  "error": null,
+  "note": null
+ }
+}

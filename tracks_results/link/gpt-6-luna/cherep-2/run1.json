@@ -1,0 +1,31 @@
+{
+ "task": "cherep-2",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00555,
+ "minutes": 0.31,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: Иван is inferred from the root’s patronymic; no transcribed archive line identifies him as the root’s father. The 1759 Штокало household is too early to establish the link.",
+  "M: no record identifies the root’s mother.",
+  "FF: no supported link from the root’s father to a father.",
+  "FM: no supported link from the root’s father to a mother.",
+  "MF: no supported link to the root’s mother’s father."
+ ],
+ "run": {
+  "tokens": {
+   "input": 43843,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 2334
+  },
+  "error": null,
+  "note": null
+ }
+}
