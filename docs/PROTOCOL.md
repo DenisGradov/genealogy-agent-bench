@@ -11,3 +11,26 @@
    tools, cost and time. A model with better tools is a different system.
 6. Rules of a system must be general. A rule written for one benchmark
    family (its names, its village) disqualifies the result.
+
+## Building a reference
+
+1. Every slot needs volume, frame and quote of the records it rests on.
+2. **Second reading, blind.** Every `proved` needs a second independent
+   reading of the names. The second reader gets the frame and the place of
+   the record, not the expected names.
+3. **Grade legibility** of each record on the frame as supplied, not on a
+   better copy:
+   - `clear`: the names read at normal zoom;
+   - `hard`: they read only enlarged, single letters stay doubtful;
+   - `marginal`: a word that carries a name cannot be read with confidence
+     even enlarged.
+   Measure `px_per_line` (height of a text line in pixels) where you can.
+4. **Marginal records do not prove.** A slot whose only support is
+   `marginal` records is `likely`. If blind readings of the name disagree,
+   mark it `disputed` and list the other readings in `alternatives`. Any
+   disagreement on a `proved` slot makes it `disputed` until a better record
+   settles it.
+5. **State the scan resolution** in the task description: frame size in
+   pixels and typical line height (`scan` in reference.json). Results on
+   low-resolution scans are not comparable with results on sharp ones
+   without it.

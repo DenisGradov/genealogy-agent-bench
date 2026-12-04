@@ -11,6 +11,10 @@ Read README.md first, then docs/SCORING.md and docs/PROTOCOL.md.
   files, save `result.json` in the format of docs/FORMAT.md, score it with
   `python score.py reference.json result.json`, report the whole line
   (score, false, overclaim, detail errors, cost), never the score alone.
+- Grade the legibility of every reference record (`clear`, `hard`,
+  `marginal`; docs/PROTOCOL.md). Marginal-only support is never `proved`;
+  disagreeing blind readings make a slot `disputed` with `alternatives`.
+  Report the split by legibility with the score line.
 - Do not tune a system on the tasks it is measured on. Rules must be general.
 - Change scoring rules only together with tests in `tests/` and a note in
   the README status line; old scores must stay reproducible.

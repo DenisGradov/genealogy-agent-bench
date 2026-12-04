@@ -1,6 +1,6 @@
 {
  "task": "example",
- "note": "Invented family. Not real people.",
+ "note": "Invented family. Not real people. Frames are 2400x1600 px, text lines about 30 px high.",
  "people": {
   "R": {
    "given": "Дарья",
@@ -11,7 +11,8 @@
     {
      "volume": "VOL-1",
      "frame": 1,
-     "quote": "invented"
+     "quote": "invented",
+     "legibility": "clear"
     }
    ]
   },
@@ -23,8 +24,9 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 12,
+     "quote": "invented",
+     "legibility": "clear"
     }
    ]
   },
@@ -36,8 +38,9 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 12,
+     "quote": "invented",
+     "legibility": "clear"
     }
    ],
    "given_variants": [
@@ -52,8 +55,9 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 30,
+     "quote": "invented",
+     "legibility": "clear"
     }
    ]
   },
@@ -65,8 +69,10 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 31,
+     "quote": "invented",
+     "legibility": "hard",
+     "px_per_line": 18
     }
    ],
    "given_variants": [
@@ -81,8 +87,9 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 40,
+     "quote": "invented",
+     "legibility": "clear"
     }
    ]
   },
@@ -94,8 +101,9 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 41,
+     "quote": "invented",
+     "legibility": "clear"
     }
    ],
    "book_in_set": true
@@ -108,8 +116,35 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 55,
+     "quote": "invented",
+     "legibility": "marginal",
+     "px_per_line": 11,
+     "readings": [
+      {
+       "by": "reference author",
+       "blind": false,
+       "text": "Михаилъ"
+      },
+      {
+       "by": "second reader",
+       "blind": true,
+       "text": "Мина"
+      },
+      {
+       "by": "third reader",
+       "blind": true,
+       "text": "Мина"
+      }
+     ]
+    }
+   ],
+   "disputed": true,
+   "alternatives": [
+    {
+     "given": "Мина",
+     "patronymic": "",
+     "surname": "Образцов"
     }
    ]
   },
@@ -121,8 +156,10 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 62,
+     "quote": "invented",
+     "legibility": "hard",
+     "px_per_line": 18
     }
    ]
   },
@@ -134,8 +171,9 @@
    "evidence": [
     {
      "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "frame": 70,
+     "quote": "invented",
+     "legibility": "clear"
     }
    ],
    "book_in_set": true
@@ -147,12 +185,19 @@
    "status": "likely",
    "evidence": [
     {
-     "volume": "VOL-1",
-     "frame": 1,
-     "quote": "invented"
+     "volume": "OUTSIDE",
+     "frame": "",
+     "quote": "invented: known from a family letter"
     }
    ],
    "book_in_set": false
   }
+ },
+ "scan": {
+  "frame_px": [
+   2400,
+   1600
+  ],
+  "px_per_line": 30
  }
 }

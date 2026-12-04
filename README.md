@@ -4,8 +4,10 @@ An open benchmark for AI agents and pipelines that build family trees from
 scanned handwritten archive books (parish registers, confession lists,
 revision lists of the Russian Empire, 18th to early 20th century).
 
-**Status: version 0.1, scoring rules and tools. Public task sets are being
-prepared; none is published yet.**
+**Status: version 0.2, scoring rules and tools. Version 0.2 adds the
+legibility of the deciding record (see [CHANGELOG.md](CHANGELOG.md)); old
+references score as before. Public task sets are being prepared; none is
+published yet.**
 
 ## Why
 
@@ -64,6 +66,14 @@ Three numbers are always reported together:
 Misses are split by cause when the reference knows it: the deciding book was
 in the set (a miss of the system) or it was not (a gap in the books).
 
+**Legibility.** On poor scans a name can be at the limit of what anyone can
+read. The reference grades each record `clear`, `hard` or `marginal`. A slot
+resting only on marginal records is never `proved`; if blind readers disagree
+it is `disputed`, and any of the listed readings scores as a `likely` answer.
+Claiming `proved` from marginal frames only is an overclaim. The score is
+also reported per legibility class, so one can see whether a system fails on
+hard images or everywhere.
+
 Full rules: [docs/SCORING.md](docs/SCORING.md).
 
 ## Skill tracks
@@ -85,7 +95,13 @@ is weak; each is scored in points on its own.
 python score.py examples/reference.json examples/result.json
 ```
 
-The example is an invented family. To run a real task: give the system the
+It prints one row per slot and the line
+
+```
+Score 45.0 % (4.5 of 10), false 0, false guesses 1, overclaim 1, detail errors 1, missed 2 (book in set 1, not in set 1), $ per scored ancestor 0.52, minutes 9, NOT CLEAN
+```
+
+followed by the split by legibility. The example is an invented family. To run a real task: give the system the
 questionnaire and the volumes, forbid the network, save its `result.json`,
 score it. One run counts; the first run on a task set is the reported one.
 Protocol: [docs/PROTOCOL.md](docs/PROTOCOL.md).
