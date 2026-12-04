@@ -12,7 +12,8 @@
      "volume": "VOL-1",
      "frame": 1,
      "quote": "invented",
-     "legibility": "clear"
+     "legibility": "clear",
+     "deciding": true
     }
    ]
   },
@@ -26,7 +27,8 @@
      "volume": "VOL-1",
      "frame": 12,
      "quote": "invented",
-     "legibility": "clear"
+     "legibility": "clear",
+     "deciding": true
     }
    ]
   },
@@ -40,7 +42,8 @@
      "volume": "VOL-1",
      "frame": 12,
      "quote": "invented",
-     "legibility": "clear"
+     "legibility": "clear",
+     "deciding": true
     }
    ],
    "given_variants": [
@@ -57,7 +60,8 @@
      "volume": "VOL-1",
      "frame": 30,
      "quote": "invented",
-     "legibility": "clear"
+     "legibility": "clear",
+     "deciding": true
     }
    ]
   },
@@ -72,7 +76,8 @@
      "frame": 31,
      "quote": "invented",
      "legibility": "hard",
-     "px_per_line": 18
+     "px_per_line": 18,
+     "deciding": true
     }
    ],
    "given_variants": [
@@ -89,7 +94,8 @@
      "volume": "VOL-1",
      "frame": 40,
      "quote": "invented",
-     "legibility": "clear"
+     "legibility": "clear",
+     "deciding": true
     }
    ]
   },
@@ -103,7 +109,8 @@
      "volume": "VOL-1",
      "frame": 41,
      "quote": "invented",
-     "legibility": "clear"
+     "legibility": "clear",
+     "deciding": true
     }
    ],
    "book_in_set": true
@@ -136,7 +143,17 @@
        "blind": true,
        "text": "Мина"
       }
-     ]
+     ],
+     "deciding": true,
+     "side": "left"
+    },
+    {
+     "volume": "VOL-1",
+     "frame": 55,
+     "side": "right",
+     "quote": "invented: Михаил Образцов, godfather; does not state whose father he is",
+     "legibility": "clear",
+     "deciding": false
     }
    ],
    "disputed": true,
@@ -159,7 +176,8 @@
      "frame": 62,
      "quote": "invented",
      "legibility": "hard",
-     "px_per_line": 18
+     "px_per_line": 18,
+     "deciding": true
     }
    ]
   },
@@ -173,7 +191,8 @@
      "volume": "VOL-1",
      "frame": 70,
      "quote": "invented",
-     "legibility": "clear"
+     "legibility": "clear",
+     "deciding": true
     }
    ],
    "book_in_set": true
@@ -187,7 +206,8 @@
     {
      "volume": "OUTSIDE",
      "frame": "",
-     "quote": "invented: known from a family letter"
+     "quote": "invented: known from a family letter",
+     "deciding": true
     }
    ],
    "book_in_set": false

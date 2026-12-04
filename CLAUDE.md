@@ -12,7 +12,9 @@ Read README.md first, then docs/SCORING.md and docs/PROTOCOL.md.
   `python score.py reference.json result.json`, report the whole line
   (score, false, overclaim, detail errors, cost), never the score alone.
 - Grade the legibility of every reference record (`clear`, `hard`,
-  `marginal`; docs/PROTOCOL.md). Marginal-only support is never `proved`;
+  `marginal`; docs/PROTOCOL.md), flag the records that decide the link
+  (`deciding: true`) and give `side` on two-page frames. Marginal-only
+  deciding support is never `proved`;
   disagreeing blind readings make a slot `disputed` with `alternatives`.
   Report the split by legibility with the score line.
 - Do not tune a system on the tasks it is measured on. Rules must be general.

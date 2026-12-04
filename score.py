@@ -1,4 +1,4 @@
-"""Genealogy Agent Bench scorer, version 0.2.
+"""Genealogy Agent Bench scorer, version 0.2.1.
 
 Usage: python score.py reference.json result.json [--json]
 Rules: docs/SCORING.md.
@@ -13,11 +13,95 @@ _MAP = str.maketrans({'ё': 'е', 'ѣ': 'е', 'і': 'и', 'ї': 'и', 'ѳ': 'ф'
 
 LEGIBILITY = ('clear', 'hard', 'marginal')  # best first
 CLASSES = LEGIBILITY + ('unknown',)
+STATUSES = ('proved', 'likely')
+MIN_STEM = 3  # shorter stems are never equated by the form rules
 
 
 def norm(s):
     s = (s or '').strip().lower().translate(_MAP)
     return ' '.join(w[:-1] if w.endswith('ъ') else w for w in s.split())
+
+
+# Form-tolerant comparison of patronymics and surnames (docs/SCORING.md, rule 2).
+# Each ending belongs to one family; two forms are equal only when they share
+# the stem and the family. Different families (Иванов / Иванин) never match.
+_PATRONYMIC_ENDINGS = (  # (ending, family), longest first within a family
+    ('ович', 'ov'), ('овна', 'ov'), ('ова', 'ov'), ('ов', 'ov'),
+    ('евич', 'ev'), ('евна', 'ev'), ('ева', 'ev'), ('ев', 'ev'),
+    ('инична', 'in'), ('ична', 'in'), ('ина', 'in'), ('ин', 'in'), ('ич', 'in'),
+)
+_SURNAME_ENDINGS = (  # (ending, family, gender)
+    ('ская', 'sk', 'f'), ('ский', 'sk', 'm'), ('ской', 'sk', 'm'),
+    ('цкая', 'ck', 'f'), ('цкий', 'ck', 'm'), ('цкой', 'ck', 'm'),
+    ('ова', 'ov', 'f'), ('ов', 'ov', 'm'), ('ева', 'ev', 'f'), ('ев', 'ev', 'm'),
+    ('ина', 'in', 'f'), ('ин', 'in', 'm'), ('ына', 'yn', 'f'), ('ын', 'yn', 'm'),
+    ('ая', 'adj', 'f'), ('яя', 'adj', 'f'), ('ый', 'adj', 'm'), ('ой', 'adj', 'm'),
+    ('ий', 'adj', 'm'),
+)
+_VOWELS = set('аеиоуыэюяй')
+_SEX_WORDS = ('дочь', 'дочерь', 'сын')
+
+
+def patronymic_forms(s):
+    """(stem, family) pairs of a normalised patronymic; 'Семенова дочь' -> ('семен', 'ov')."""
+    words = [w for w in norm(s).split() if w not in _SEX_WORDS]
+    if len(words) != 1:
+        return set()
+    w = words[0]
+    out = set()
+    for end, fam in _PATRONYMIC_ENDINGS:
+        if end == 'ич' and (w.endswith('ович') or w.endswith('евич')):
+            continue
+        if w.endswith(end) and len(w) - len(end) >= MIN_STEM:
+            out.add((w[:-len(end)], fam))
+    return out
+
+
+def surname_forms(s):
+    """(stem, family, gender) triples of a normalised surname."""
+    w = norm(s)
+    if ' ' in w:
+        return set()
+    out = set()
+    for end, fam, sex in _SURNAME_ENDINGS:
+        if w.endswith(end) and len(w) - len(end) >= MIN_STEM:
+            out.add((w[:-len(end)], fam, sex))
+    if w and w[-1] not in _VOWELS and w[-1] != 'ь' and len(w) >= MIN_STEM:
+        # A surname without an ending (Писарец, Ткач) has a female form in
+        # -ова/-ева, with the fleeting vowel of -ец/-ок/-ек dropped.
+        stems = {w}
+        for end, short in (('ец', 'ц'), ('ок', 'к'), ('ек', 'к')):
+            if w.endswith(end):
+                stems.add(w[:-len(end)] + short)
+        out |= {(st, fam, 'm') for st in stems for fam in ('ov', 'ev')}
+    return out
+
+
+def same_patronymic(a, b):
+    return norm(a) == norm(b) or bool(patronymic_forms(a) & patronymic_forms(b))
+
+
+def same_surname(a, b):
+    if norm(a) == norm(b):
+        return True
+    fa, fb = surname_forms(a), surname_forms(b)
+    return any((st, fam, sb) in fb for st, fam, sa in fa for sb in ('m', 'f') if sb != sa)
+
+
+def detail_errors(slot, who, g, reference_people):
+    """Patronymic and surname of the answer that differ from the reference in more than form.
+    An empty field on either side is not compared."""
+    n = 0
+    if who.get('patronymic') and g.get('patronymic'):
+        accepted = [who['patronymic']] + list(who.get('patronymic_variants', []))
+        n += not any(same_patronymic(a, g['patronymic']) for a in accepted)
+    if who.get('surname') and g.get('surname'):
+        accepted = [who['surname']] + list(who.get('surname_variants', []))
+        husband = reference_people.get(slot[:-1] + 'F') if slot.endswith('M') else None
+        if husband and husband.get('surname'):  # maiden versus married name
+            accepted += [husband['surname']] + list(husband.get('surname_variants', []))
+        n += not any(same_surname(a, g['surname']) for a in accepted)
+    return n
 
 
 def same_person(ref, got):
@@ -27,6 +111,8 @@ def same_person(ref, got):
 
 def status_of(p):
     st = p.get('status')
+    if st not in STATUSES:
+        return 'likely'  # missing or unknown status: a claim, not a proof
     if st == 'proved' and not p.get('evidence'):
         return 'likely'  # a proof without evidence is only a guess
     return st
@@ -36,33 +122,45 @@ def _frame(e):
     return (str(e.get('volume', '')), str(e.get('frame', '')))
 
 
+def _side(e):
+    return str(e.get('side') or '').strip().lower()
+
+
+def deciding_evidence(r):
+    """Evidence items the slot's status rests on: those flagged `deciding`, else all."""
+    ev = r.get('evidence', [])
+    flagged = [e for e in ev if e.get('deciding') is True]
+    return flagged or ev
+
+
 def slot_legibility(r):
-    """Best legibility among the slot's evidence items; 'unknown' if none is graded."""
-    graded = [e['legibility'] for e in r.get('evidence', []) if e.get('legibility') in LEGIBILITY]
+    """Best legibility among the slot's deciding evidence; 'unknown' if none is graded."""
+    graded = [e['legibility'] for e in deciding_evidence(r) if e.get('legibility') in LEGIBILITY]
     return min(graded, key=LEGIBILITY.index) if graded else 'unknown'
 
 
-def marginal_frames(r):
-    """Frames of a reference slot whose every graded record there is marginal."""
-    by_frame = {}
-    for e in r.get('evidence', []):
-        by_frame.setdefault(_frame(e), []).append(e.get('legibility'))
-    return {f for f, ls in by_frame.items() if ls and all(l == 'marginal' for l in ls)}
+def on_marginal_record(r, cited):
+    """True when every reference record of the slot at the cited place is marginal.
+    The place is (volume, frame, side) when both items state a side, else the frame."""
+    here = [e for e in deciding_evidence(r) if _frame(e) == _frame(cited)
+            and (not _side(e) or not _side(cited) or _side(e) == _side(cited))]
+    return bool(here) and all(e.get('legibility') == 'marginal' for e in here)
 
 
 def reference_status(slot, r, warnings):
     """Status the slot is scored against. Marginal-only or disputed slots count as likely."""
     rs = r['status']
-    ev = r.get('evidence', [])
+    ev = deciding_evidence(r)
     marginal_only = bool(ev) and all(e.get('legibility') == 'marginal' for e in ev)
     if rs == 'proved' and (marginal_only or r.get('disputed')):
         warnings.append(f"{slot}: reference says proved but rests on "
                         f"{'a disputed reading' if r.get('disputed') else 'marginal records only'}; "
                         f"scored as likely")
         rs = 'likely'
-    graded = sum(1 for e in ev if e.get('legibility') in LEGIBILITY)
-    if 0 < graded < len(ev):
-        warnings.append(f'{slot}: legibility given for {graded} of {len(ev)} evidence items')
+    graded = sum(1 for e in r.get('evidence', []) if e.get('legibility') in LEGIBILITY)
+    if 0 < graded < len(r.get('evidence', [])):
+        warnings.append(f"{slot}: legibility given for {graded} of {len(r['evidence'])} "
+                        f"evidence items")
     if r.get('disputed') and not r.get('alternatives'):
         warnings.append(f'{slot}: disputed without alternatives')
     return rs
@@ -84,6 +182,10 @@ def agent_doubt(g):
 def score(reference, result):
     ref = {k: v for k, v in reference['people'].items() if k != 'R'}
     got = {k: v for k, v in result.get('people', {}).items() if k != 'R'}
+    odd = sorted((k for k, v in got.items() if v.get('status') not in STATUSES),
+                 key=lambda k: (len(k), k))
+    result_warnings = ([f"status missing or not proved/likely in {', '.join(odd)}; "
+                        f"scored as likely"] if odd else [])
     out = {'slots': len(ref), 'points': 0.0, 'exact': 0, 'cautious': 0, 'overclaim': 0,
            'false': 0, 'false_guess': 0, 'missed': 0, 'missed_book_in_set': 0,
            'missed_book_not_in_set': 0, 'detail_errors': 0, 'beyond_reference': [], 'rows': []}
@@ -116,9 +218,8 @@ def score(reference, result):
                 extra['agent_doubt_on_marginal'] += 1
         gs = status_of(g)
         who = matched_person(r, g)
-        weak = marginal_frames(r)
-        on_marginal = (gs == 'proved' and bool(weak) and bool(g.get('evidence'))
-                       and all(_frame(e) in weak for e in g['evidence']))
+        on_marginal = (gs == 'proved' and bool(g.get('evidence'))
+                       and all(on_marginal_record(r, e) for e in g['evidence']))
         if who is None:
             pts, kind = (-2.0, 'false') if gs == 'proved' else (-0.5, 'false_guess')
             out[kind] += 1
@@ -134,9 +235,7 @@ def score(reference, result):
             if on_marginal:
                 extra['overclaim_legibility'] += 1
         if kind in ('exact', 'cautious', 'overclaim'):
-            for f in ('patronymic', 'surname'):
-                if who.get(f) and g.get(f) and norm(who[f]) != norm(g[f]):
-                    out['detail_errors'] += 1
+            out['detail_errors'] += detail_errors(slot, who, g, reference['people'])
         if kind in cell:
             cell[kind] += 1
         cell['points'] += pts
@@ -153,6 +252,7 @@ def score(reference, result):
     out['legibility'] = legibility
     out['by_legibility'] = {c: v for c, v in by_leg.items() if v['slots']}
     out['reference_warnings'] = warnings
+    out['result_warnings'] = result_warnings
     return out
 
 
@@ -190,6 +290,8 @@ def main(argv):
         print('Beyond reference, to be checked on the frames:', ', '.join(o['beyond_reference']))
     for w in o['reference_warnings']:
         print('Reference warning:', w)
+    for w in o['result_warnings']:
+        print('Result warning:', w)
     return 0
 
 

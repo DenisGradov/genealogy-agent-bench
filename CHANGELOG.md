@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.2.1 (2026-12-04)
+
+Fixes found by scoring real (private) data.
+
+- Status: an answer whose status is missing or neither `proved` nor
+  `likely` is scored as `likely` (before: 0 and an overclaim when the person
+  matched) with a result warning listing the slots (`result_warnings` in the
+  JSON output).
+- Details: patronymics and surnames are compared by form. Forms of one
+  patronymic (Семенов / Семенович / Семеновна / Семенова дочь) and the male
+  and female forms of one surname (Иванов / Иванова, Писарец / Писарцова)
+  are equal under a conservative stem rule (docs/SCORING.md, rule 2); a
+  mother's married surname (her husband's in the reference) is not an
+  error; new optional `patronymic_variants` and `surname_variants`. An empty
+  field on either side is not compared, as before.
+- Spreads: optional `side` on evidence items; the unreadable-record rule
+  compares (volume, frame, side) when both items give a side, else frames.
+- Deciding records: optional `deciding` on reference evidence items; when a
+  slot flags any, only those count for its legibility and the marginal
+  rules. The example reference flags them and adds a clear non-deciding
+  mention to FFF; its score and split are unchanged.
+- What can change in old scores: docs/SCORING.md, «What can change between
+  0.2 and 0.2.1».
+
 ## 0.2 (2026-12-04)
 
 - Legibility of the deciding record. Reference evidence items may carry

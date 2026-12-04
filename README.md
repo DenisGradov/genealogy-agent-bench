@@ -4,9 +4,11 @@ An open benchmark for AI agents and pipelines that build family trees from
 scanned handwritten archive books (parish registers, confession lists,
 revision lists of the Russian Empire, 18th to early 20th century).
 
-**Status: version 0.2, scoring rules and tools. Version 0.2 adds the
-legibility of the deciding record (see [CHANGELOG.md](CHANGELOG.md)); old
-references score as before. Public task sets are being prepared; none is
+**Status: version 0.2.1, scoring rules and tools. Version 0.2 added the
+legibility of the deciding record; 0.2.1 flags the deciding records, compares
+pages of a spread, treats an unknown status as `likely` and ignores pure form
+differences in patronymics and surnames (see [CHANGELOG.md](CHANGELOG.md)
+for what can change in old scores). Public task sets are being prepared; none is
 published yet.**
 
 ## Why
@@ -67,10 +69,13 @@ Misses are split by cause when the reference knows it: the deciding book was
 in the set (a miss of the system) or it was not (a gap in the books).
 
 **Legibility.** On poor scans a name can be at the limit of what anyone can
-read. The reference grades each record `clear`, `hard` or `marginal`. A slot
-resting only on marginal records is never `proved`; if blind readers disagree
+read. The reference grades each record `clear`, `hard` or `marginal` and flags the
+records that decide the link (`deciding`); a clear record that only mentions
+the person does not lift a marginal deciding one. A slot resting only on
+marginal deciding records is never `proved`; if blind readers disagree
 it is `disputed`, and any of the listed readings scores as a `likely` answer.
-Claiming `proved` from marginal frames only is an overclaim. The score is
+Claiming `proved` from marginal frames (or marginal pages of a spread) only
+is an overclaim. The score is
 also reported per legibility class, so one can see whether a system fails on
 hard images or everywhere.
 
