@@ -1,0 +1,104 @@
+{
+ "task": "cherep-5",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.6782,
+ "minutes": 3.2,
+ "people": {
+  "F": {
+   "given": "Данилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даниил Васильев Присяжнюк 62 / жена его Мария Ивнова 61 / сын их Павел 16; next lines: Иосиф Данилов Присяжнюк 35, жена Мария Данилова, дети Семен, Аграфена...",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Данило Васильев сын Присяжный 25, жена его Марья ...дочь 20, [Иосиф?] сын их 2 (household 78 of Василий Васильев сын Присяжный)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Марія",
+     "patronymic": "Ивановна"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марья ...дочь 20 (wife of Данило Васильев)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Мария Ивнова 61",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильевъ",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василий Васильев сын Присяжный 55, жена его Феодосия Иоанново дочь 46, дети Иоанн 17, ... ; следом Данило Васильев сын Присяжный 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Өеодосія",
+   "patronymic": "Иоанновна",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Феодосия Иоанново дочь 46",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother's parents are not named in the volumes I checked (1817 gives only 'Мария ... дочь' without a clear father's name)",
+  "FFF, FFM, FMF, FMM: I searched 1802 (frames 1745-1747 only) and did not find Василий Васильев's household; not checked fully",
+  "1802 and 1855 volumes were not scanned in full"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 28,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 58,
+   "cached": 1902003,
+   "cache_write": 134763,
+   "output": 15102
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

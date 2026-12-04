@@ -1,0 +1,63 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1041,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Никита",
+   "patronymic": "Васильевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "legibility": "hard",
+     "quote": "Никита Васильевъ Кривенчукъ, 49 (household 44; next line 'Отецъ его Василiй Степановъ')"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василiй",
+   "patronymic": "Степановъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "legibility": "hard",
+     "quote": "Отецъ его Василiй Степановъ (age ~80), listed in the household of Никита Васильевъ Кривенчукъ, 49"
+    }
+   ]
+  },
+  "FF": {
+   "given": "",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely"
+  }
+ },
+ "missing_books": [
+  "FF (Степан, father of Василий Степанов): not found. The 1855 record gives only the patronymic 'Степановъ' for Василий, with no surname for him. I checked 1817 frames 1380-1391 (partly) and 1802 frame 1731 (the first frame of the parish) for a Степан Кривенчукъ with a son Василий, and found none; the 1802 parish frames 1732-1773 were not checked.",
+  "FM, MF, MM and deeper: the mother of Никита is not named in the 1855 entry I read (wife 'Кириллина?' not clearly legible); the mother's parents and the other ancestors were not searched.",
+  "Wife of Василий Степанов (mother of Никита): not named in the record found."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 40,
+   "cached": 607053,
+   "cache_write": 72366,
+   "output": 11412
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

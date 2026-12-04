@@ -1,24 +1,112 @@
 {
  "task": "ternivka-12",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.5827,
+ "minutes": 2.4,
+ "people": {
+  "R": {
+   "given": "Елеазаръ",
+   "patronymic": "Никифоровъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Никифора Алексеева сынъ Елеазаръ — новорожденный — 12",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Никифоръ",
+   "patronymic": "Алексеевъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексѣя Григорьева сынъ Никифоръ 16 умеръ 1827 / Никифора Алексѣева сынъ Елеазаръ 12",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексѣй",
+   "patronymic": "Григорьевъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "61. Алексѣй Григорьевъ Заграничный 50 ... 68; Алексѣя Григорьева сынъ Никифоръ 16 умеръ 1827",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексѣй Григорьевъ Заграничный (отчество отца)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Донка"
+    },
+    {
+     "given": "Дунька"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "right",
+     "quote": "61. Никифора Алексѣева жена Домна 29",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF's parents, FM, MF, MM, FFM: Alexey Grigoryev Zagranichny (aged 50 in 1816) was not located in the 1816 list of Ternovka (frames ~612-623 searched, only a different Zagranichny family, Grigory Nikiforov, no. 65 at frame 614, was found); 1795 and 1811 volumes not searched",
+  "Mother's parents are not named in any record I read; 1834 lists only Nikifor's wife Домна, 29, without her origin"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 26,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 54,
+   "cached": 1369083,
+   "cache_write": 124354,
+   "output": 13480
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnKuX5fefTe5omYQi6L, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

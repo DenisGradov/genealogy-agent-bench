@@ -1,0 +1,48 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0633,
+ "minutes": 1.0,
+ "people": {
+  "R": {
+   "given": "Давидъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2995,
+     "side": "",
+     "quote": "Давидъ ... 44 (head of household 1, wife Марія ... 36; children Анисья 13, Михаилъ 8, Ольга 11, ... Феодосій 2)",
+     "legibility": "marginal"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: father not named in any frame I examined; the 1855 head entry (frame 2995, household 1) is hard to read and states no patronymic link to a father",
+  "M: mother not named in any frame examined",
+  "FF and beyond: no record found linking the root to a father, so no further ancestors can be stated",
+  "1817 (DAKhmO_315-1-7037, frames 1380-1386 checked): household heads with Якимовъ patronymics (Филиппъ Якимовъ, Нахимъ Якимовъ, both сынъ Пророкъ, frame 1382) are not shown to be the root's father; no Давидъ aged about 1 found in the frames checked; remaining parish frames 1387-1406 unchecked",
+  "1802 (DAKhmO_315-1-6816, frames 1731-1733 checked): peasant lists with no Yakim household seen; root too young to appear"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 30,
+   "cached": 260045,
+   "cache_write": 42296,
+   "output": 9526
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1355,
+ "minutes": 2.1,
+ "people": {
+  "R": {
+   "given": "Никита",
+   "patronymic": "Васильевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "side": "",
+     "quote": "Никита Васильевъ Кривенчукъ, 49; сынъ его Никифоръ, 18",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Степановъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "side": "",
+     "quote": "Отецъ его Василій Степановъ, 82",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: father's father is not identified. The 1802 list (DAKhmO_315-1-6816, frames 1731-1747 checked) does not show a Степанъ with a son Василій of about the right age; frames 1748-1773 were not checked. The 1817 volume (frames 1380-1386 partly checked) was not resolved.",
+  "M: mother's name is not given in the 1855 household (frame 3003); the wife's entry gives only a first name and no parentage. Not identified in any volume checked.",
+  "Root's birth year is consistent with the 1855 age (49), but no 1802 or 1817 entry for Nikita himself was identified."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 22,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 46,
+   "cached": 874478,
+   "cache_write": 100697,
+   "output": 11536
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

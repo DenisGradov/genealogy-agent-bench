@@ -1,0 +1,36 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0753,
+ "minutes": 1.0,
+ "people": {
+  "R": {
+   "given": "Нестор",
+   "patronymic": "Никитович",
+   "surname": "Матохнюк",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: Nestor's father is not named in any record I could read. The 1855 list (DAKhmO_315-1-8330, frames 2996-2998) has Matokhniuk-family households headed by Nikolai Nikitich (about 37) and Nikita Nikitich (about 31). The shared patronymic suggests a father Nikita, but no record states the link, and I could not read Nestor's own household, so I did not name a father.",
+  "M: no record of the mother was read.",
+  "FF and beyond: not reached. The 1802 volume (frames 1731-1773) and 1817 volume (frames 1380-1406) were only partly checked and did not show the family clearly; the 1817 surnames are given only for heads, and the handwriting is hard to read."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 30,
+   "cached": 335892,
+   "cache_write": 55221,
+   "output": 9589
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.6369,
+ "minutes": 3.8,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "Матохнюкъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Никита",
+     "note": "entry may be a different Nestor/Nikolai; surname not read on the line"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3011,
+     "quote": "Ирина Андреева [вдова] 64 / сынъ ея Нестеръ(?) Никитовъ ... женатый 29, жена Пелагея(?) 26, сынъ Федоръ 3",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ирина",
+   "patronymic": "Андреева",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3011,
+     "quote": "Ирина Андреева ... 64; сынъ ея Нестеръ(?) Никитовъ ... 29",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F and M are only weakly identified from the 1855 list. The Nestor line (age 29) did not match the expected birth year of about 1821, and the surname on that line is not clearly Матохнюкъ.",
+  "I did not find Nestor's household or his father's household in the 1817 list (frames 1380-1402 checked). Nobody there clearly matches Nikita with a wife Irina.",
+  "FF, FM, MF and MM: no record stating them was found. I did not check the 1802 volume or the 1855 frames after 3013."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 32,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 66,
+   "cached": 1994758,
+   "cache_write": 122619,
+   "output": 13075
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

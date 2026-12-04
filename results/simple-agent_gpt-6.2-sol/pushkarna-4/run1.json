@@ -1,0 +1,113 @@
+{
+ "task": "pushkarna-4",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3332,
+ "minutes": 1.5,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ пивненко … 41; Степановъ сынъ Степанъ … 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степановъ пивненко … 41 … 45. Степановы сыновья: Степанъ … 11 … 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ пивненко … 25 … 41; Степановъ сынъ Степанъ … 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степановъ пивненко … 41 … 45. Степановы сыновья: Степанъ … 11 … 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ пѣвень … 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "328 Степана Степанова жена Марья … 38",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ пивненко … 25 … 41",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ пѣвень … 25",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM и более ранние предки по отцовской линии: запись 1795 года о причислении 25-летнего Степана не называет его родителей отдельно; имя его отца известно лишь по отчеству.",
+  "MF и MM: в женской части сказки 1816 года Марья названа женой Степана Степанова, без отчества, девичьей фамилии или указания на родителей. Её материнство по отношению к младшему Степану прямо не оговорено."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 12,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 121631,
+   "cached": 616339,
+   "cache_write": 0,
+   "output": 2828
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

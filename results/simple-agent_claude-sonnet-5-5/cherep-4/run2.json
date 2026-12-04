@@ -1,0 +1,108 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.5857,
+ "minutes": 3.3,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриловъ",
+   "surname": "Матухнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гаврилов сынъ Матухнюкъ 26; жена его Мария Никитова 20; сынъ Феодосий 2 (в доме Гаврила Матухнюка)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Нестор Никитов Матохнюкъ 34; жена его Параскевы Федорова 22 (hh 188)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гаврилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Матухнюкъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Гаврилъ",
+     "patronymic": "Петровъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гаврилъ Васильевъ сынъ Матухнюкъ 60; жена его Евдокия Иванова дочь 51; дети Тимофей, Симеон, Матрона",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврил Петров сын Матухнюкъ 46; Жена его Евдокия Иванова дочь 40; детих Никита 9, Тимофей 7, Евфимия 8",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Ивановна",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его Евдокия Иванова дочь 40; детих Никита 9, Тимофей 7, Евфимия 8",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Евдокия Иванова дочь 51",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Никитова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Мария Никитова 20 (жена Никиты Гаврилова Матухнюка)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Nestor's own mother is not named in any volume; Maria Nikitova is only Nikita's wife in 1817 (Nestor born ~1821, after that volume)",
+  "FF/FM: no records of Gavril's parents or of Evdokia's parents beyond the patronymic; Gavril's patronymic differs between 1802 (Петров) and 1817 (Васильев)",
+  "MF/MM: Nestor's mother's parents are not identifiable"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 28,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 58,
+   "cached": 1675381,
+   "cache_write": 115187,
+   "output": 13006
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

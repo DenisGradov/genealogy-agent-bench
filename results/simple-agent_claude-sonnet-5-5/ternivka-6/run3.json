@@ -1,24 +1,88 @@
 {
  "task": "ternivka-6",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.5273,
+ "minutes": 2.4,
+ "people": {
+  "F": {
+   "given": "Романъ",
+   "patronymic": "Никоновъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Романа Никонова сыновья: Василий (3 / ныне 21), Оксентъ, Ефремъ — семья №3, с. Терновка 1834",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавронья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "Романа Никонова жена Хавронья 45",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Никонъ",
+   "patronymic": "Степановъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Никонъ Степановъ Колесникъ ... умеръ 1826; Никона Степанова сынъ Романъ 34",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Никонъ Степановъ Колесникъ (patronymic only)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM, FFM, FFF's parents: the 1816 and 1811 revisions were not located; Ternovka was not found in the 1816 volume (frames 40-240 are Branitsky estates, Gorodishche etc.) within the step limit",
+  "MF/MM: Khavronya's parents are not named in the 1834 record"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 22,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 46,
+   "cached": 991056,
+   "cache_write": 109080,
+   "output": 15540
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnM5JigoKeNpyKZvDLb, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

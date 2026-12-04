@@ -331,6 +331,63 @@ class OpenAIProvider:
         return calls, m.content or '', r.choices[0].finish_reason
 
 
+class OpenAIResponsesProvider:
+    """OpenAI Responses API: the newer OpenAI models take function tools together with reasoning
+    only here. The conversation is kept on the server (previous_response_id); each turn sends
+    the tool outputs, and every image as a user message after them."""
+
+    def __init__(self, model, system, api_key_env='OPENAI_API_KEY'):
+        import openai
+        key = os.environ.get(api_key_env)
+        if not key:
+            raise AgentError(f'environment variable {api_key_env} is not set')
+        self.client = openai.OpenAI(api_key=key)
+        self.model, self.system, self.prev, self.pending = model, system, None, []
+        self.tools = [{'type': 'function', 'name': t['name'], 'description': t['description'],
+                       'parameters': t['parameters']} for t in TOOLS]
+
+    def start(self, text):
+        self.pending = [{'role': 'user', 'content': text}]
+
+    def results(self, results, note=None):
+        items, pictures = [], []
+        for r in results:
+            items.append({'type': 'function_call_output', 'call_id': r['id'], 'output': r['text']})
+            if r['image']:
+                url = 'data:image/jpeg;base64,' + base64.standard_b64encode(r['image']).decode('ascii')
+                pictures += [{'type': 'input_text', 'text': 'Image: ' + r['text']},
+                             {'type': 'input_image', 'image_url': url}]
+        if note:
+            pictures.append({'type': 'input_text', 'text': note})
+        if pictures:
+            items.append({'role': 'user', 'content': pictures})
+        self.pending = items
+
+    def nudge(self, text):
+        self.pending = [{'role': 'user', 'content': text}]
+
+    def turn(self, meter):
+        r = self.client.responses.create(model=self.model, instructions=self.system, input=self.pending,
+                                         tools=self.tools, max_output_tokens=MAX_OUTPUT_TOKENS,
+                                         previous_response_id=self.prev)
+        self.prev = r.id
+        u = r.usage
+        d = getattr(u, 'input_tokens_details', None)
+        cached = (getattr(d, 'cached_tokens', 0) or 0) if d else 0
+        meter.add((u.input_tokens or 0) - cached, cached, 0, u.output_tokens or 0)
+        calls, text = [], ''
+        for item in r.output:
+            if item.type == 'function_call':
+                try:
+                    args = json.loads(item.arguments or '{}')
+                except ValueError:
+                    args = None
+                calls.append({'id': item.call_id, 'name': item.name, 'input': args})
+            elif item.type == 'message':
+                text += ' '.join(c.text for c in item.content if getattr(c, 'type', '') == 'output_text')
+        return calls, text, r.status
+
+
 # ---------- the loop ----------
 
 def run(provider, volumes, meter, max_steps, log=lambda rec: None):
@@ -410,7 +467,9 @@ def make_provider(a, system):
     if a.provider == 'anthropic':
         return AnthropicProvider(a.model, system, a.effort, a.api_key_env, a.thinking)
     if a.provider == 'openai':
-        return OpenAIProvider(a.model, system, a.base_url, a.api_key_env or KEY_ENV['openai'])
+        if a.base_url:   # an OpenAI-style server of someone else: Chat Completions
+            return OpenAIProvider(a.model, system, a.base_url, a.api_key_env or KEY_ENV['openai'])
+        return OpenAIResponsesProvider(a.model, system, a.api_key_env or KEY_ENV['openai'])
     if a.provider == 'google':
         return OpenAIProvider(a.model, system, a.base_url or GOOGLE_COMPAT_URL,
                               a.api_key_env or KEY_ENV['google'], new_style=False)

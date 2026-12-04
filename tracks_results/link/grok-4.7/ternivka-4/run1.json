@@ -1,0 +1,128 @@
+{
+ "task": "ternivka-4",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.25824,
+ "minutes": 8.83,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "m | сын Степана | Лев | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "m | двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | двоюродный брат Якова Васильева | Степан | 20 > 24"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "f | жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исакий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Исакия | Степан | 4 > 20"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | брат Василия Прокофьева | Исакий | 30 > - | отдан в милицию 1806"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Исая | Степан | - > 4"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | брат Василия Прокофьева, вдов | Исай | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "Притыка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | брат Василия Прокофьева, вдов | Исай | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Василий Прокофьев Тустеля | 40 > - | умер 1809  [second reader: surname Пустельга]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | брат Василия Прокофьева | Исакий | 30 > - | отдан в милицию 1806"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: 1795 lists Исай as a widower and does not name his wife; she is in no later list, and no earlier revision is transcribed",
+  "FFM: mother of Исакий / wife of Прокофий is not named in any transcribed record",
+  "MF: Мария appears only in 1834 as Степан's wife, with no patronymic, and cannot be matched to a parental household",
+  "MM: mother of Мария is not named",
+  "FMF: cannot be found; FM is unnamed",
+  "FMM: cannot be found; FM is unnamed",
+  "MFF: cannot be found; MF is unidentified",
+  "MFM: cannot be found; MF is unidentified",
+  "FFFF: Прокофий is known only from his sons' patronymic; no record names his father, and the transcribed revisions begin in 1795",
+  "FFFM: not named; no earlier book is transcribed"
+ ],
+ "run": {
+  "tokens": {
+   "input": 114,
+   "cached": 71168,
+   "cache_write": 0,
+   "output": 37071
+  },
+  "error": null,
+  "note": null,
+  "max_out": 16000
+ }
+}

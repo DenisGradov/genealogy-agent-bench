@@ -1,0 +1,57 @@
+{
+ "task": "cherep-2",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0501,
+ "minutes": 0.7,
+ "people": {
+  "R": {
+   "given": "Иванъ",
+   "patronymic": "Ивановичъ",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": []
+  },
+  "F": {
+   "given": "Иоаннъ",
+   "patronymic": "Иоанновъ",
+   "surname": "Стокалъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Иванъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Іоаннъ Іоанновъ сынъ Стокалъ ... 34; жена его Ирина Гаврилова дочь ... 22",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "R: no record in the 1817 or 1855 volumes was found that names Иван Иванович Штокало as a son or lists him with a parent; the 1817 household of Иоаннъ Иоанновъ Стокалъ (frame 1380) is only a name-and-age candidate for the father, with no child Иван listed in it.",
+  "F: the candidate father Иоаннъ Иоанновъ Стокалъ (1817, age 34) is not linked to the root by any stated record; the surname reading is hard, so F is only likely.",
+  "FF and all further ancestors: not found. The 1802 volume (parish frames 1731-1773) was sampled (frames 1745, 1760) but no Stokalo household with a link was identified; the 1855 volume (frames 2995-3000) was sampled without finding the root's household.",
+  "M: the mother is not named in any volume checked."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 9,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 20,
+   "cached": 128444,
+   "cache_write": 40333,
+   "output": 7396
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

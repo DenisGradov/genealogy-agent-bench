@@ -1,0 +1,35 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1644,
+ "minutes": 1.9,
+ "people": {
+  "R": {
+   "given": "Давидъ",
+   "patronymic": "Якимовичъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F (Яким, father of Давидъ Якимовичъ): not found. Checked the 1817 list (frames 1380-1394) and the 1855 list (frames 2995-3015); the only Якимовъ-named heads were unrelated (e.g. Филиппъ Якимовъ, frame 1382), and no household shows Давидъ as a son of Яким. The 1855 Давидъ entries (frames 2995, 3003) carry other patronymics. The 1802 list (frames 1731-1773) was not searched.",
+  "FF, FM, M, MF, MM and all further ancestors: not reached, since the father is not identified. The mother is not named in any record checked so far."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 24,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 50,
+   "cached": 1213861,
+   "cache_write": 112968,
+   "output": 13223
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

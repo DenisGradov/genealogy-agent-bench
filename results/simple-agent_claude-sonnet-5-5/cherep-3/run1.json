@@ -1,0 +1,94 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4207,
+ "minutes": 2.2,
+ "people": {
+  "F": {
+   "given": "Гоакимъ",
+   "patronymic": "Васильевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Гоакимъ Васильевъ сынъ Галунъ 30 / жена его Ефимiя Антонова 27 / Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василiй Григорьевъ сынъ Галунъ 47 / жена его Анна Иванова дочь / дѣти ихъ Якимъ 15, Пелагiя, Параскева, Елена",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимiя",
+   "patronymic": "Антонова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Ефимiя Антонова 27 / Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василiй",
+   "patronymic": "Григорьевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василiй Григорьевъ сынъ Галунъ 47 ... дѣти ихъ Якимъ 15",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василiй Григорьевъ сынъ Галунъ 58 / дѣти его Параскевiя 23, Марья 15 (same household 213 as Гоакимъ Васильевъ)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорiй",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василiй Григорьевъ сынъ Галунъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Yakim's mother is not named; in 1802 Vasily's wife Анна Иванова (29) is too young to be the mother of Якимъ (15), and no other wife is listed",
+  "MF: Ефимiя's father Антонъ is only a patronymic, with no record of him in these volumes",
+  "FFM and FFF's parents: not named in the available volumes (FFF Григорій is only a patronymic)"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 24,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 50,
+   "cached": 1078359,
+   "cache_write": 92595,
+   "output": 8128
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "task": "ternivka-13",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.0848,
+ "minutes": 4.8,
+ "people": {
+  "R": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "left",
+     "quote": "Василія Афанасьева сынъ Иванъ … 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Афанасьевъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "left",
+     "quote": "Афанасія Кузьмина сынъ Василій … 3 … 21. Василія Афанасьева сынъ Иванъ … 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "quote": "Афонасьевъ сынъ Василь … 3",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Дарія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "right",
+     "quote": "Василія Афанасьева жена Дарія … 21",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасій",
+   "patronymic": "Кузьминъ",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "left",
+     "quote": "Афанасій Кузьминъ Клименко … 25 … 43. Афанасія Кузьмина сынъ Василій … 3 … 21",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "quote": "Кузьмы Климова сынъ Афонасей … 21 … 25. Афонасьевъ сынъ Василь … 3",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Ильева",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Илиева"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "right",
+     "quote": "Афонасія Кузьмина жена Настасья Ильева … 18",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "right",
+     "quote": "Афанасія Кузьмина жена Настасья … 36",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Кузьма",
+   "patronymic": "Климовъ",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "quote": "Кузьма Климовъ Клименко … 50 … умеръ 815. Кузьмы Климова сынъ Афонасей … 21 … 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Маланья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Маланка"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "right",
+     "quote": "Кузьмы Климова жена Маланья … 50",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Климъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "quote": "Кузьма Климовъ Клименко",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "The 1811 Ternovka return begins at DAKO_280-2-286, frame 471, but the matching Klimenko household was not located in the frames examined.",
+  "The 1795 Ternovka household was not located in DAKO_280-2-63. No direct entry for Klim was verified.",
+  "Daria and Nastasia are listed as wives, not expressly as mothers; their parents and Malania's parents were not identified in the records examined."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 26,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 334235,
+   "cached": 3403313,
+   "cache_write": 0,
+   "output": 7597
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

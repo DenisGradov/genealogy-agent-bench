@@ -1,24 +1,164 @@
 {
  "task": "pushkarna-2",
  "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.788,
+ "minutes": 1.9,
+ "people": {
+  "R": {
+   "given": "Павелъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "373 Григорей Даниловъ сынъ Журавленко 35 41; Григорьевы дети Марко 12 28, Лукьянъ 3 19, Григорей вновь рожденные 14, Павелъ 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "312 Григорей Даниловъ Журавель 41 45 ... Его же четвертой сынъ Павелъ 10 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Даниловъ",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко 35 41; Григорьевы дети ... Павелъ 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "Григорей Даниловъ Журавель 41 45; Его же четвертой сынъ Павелъ 10 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко 22 35, у него жена Анна Антонова дочь 22 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Григорей Даниловъ сынъ Журавель 22, жена его Анна Антонова дочь 22",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Антонова дочь",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко ... у него жена Анна Антонова дочь 22 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "жена его Анна Антонова дочь 22",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 995,
+     "quote": "312 Григорія Данилова жена Дарья 46; Григорія Данилова падчерицы Василья Яковлева дочери Евдокия 18, Агафия 8 (Дарья is a later wife, a widow with her own daughters, so Анна is taken as Павел's mother; this is inferred)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьевъ",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель 42, жена его Ирина Терентьева дочь 41, у них дети сыновья Акимъ 20, Павелъ 11, Иванъ ...; Данило Даниловъ сынъ Журавель 24; Григорей Даниловъ сынъ Журавель 22",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель 42 55, у него жена Ирина Терентьева дочь 41 54 ... (same household, before the next Итого) Григорей Даниловъ сынъ Журавленко 22 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "371 Данило Григорьевъ сынъ Журавель 55 умеръ 1807 года",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ирина",
+   "patronymic": "Терентьева дочь",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель 42, жена его Ирина Терентьева дочь 41",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "quote": "у него жена Ирина Терентьева дочь 41 54",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: the link to Григорей rests on his patronymic and on his living in the same household in 1782 and 1795. Neither record calls him Данило's son",
+  "FFF (Григорий, from Данило's patronymic only), FMF, MF (Антон, from the mother's patronymic only) and MM: no earlier revision than 1782 in the set, so not recorded",
+  "M: no record names Павел's mother. Анна Антонова дочь was Григорей's wife in 1782 and 1795, and by 1816 the wife is Дарья, a widow with daughters of her own"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 21,
   "max_steps": 60,
   "max_usd": 6.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 44,
+   "cached": 903823,
+   "cache_write": 86771,
+   "output": 8658
   },
   "image_max_px": 1568,
   "effort": "medium",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnGE9eeHSwKFP3kNEji, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

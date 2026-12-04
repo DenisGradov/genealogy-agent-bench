@@ -1,24 +1,172 @@
 {
  "task": "pushkarna-1",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0723,
- "minutes": 0.3,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.3267,
+ "minutes": 1.8,
+ "people": {
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Ивановъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "277 Иванъ Яковлевъ сынъ Колесникъ ... Ивановъ сынъ Степанъ 14 | 30; Степановы дети Гордей, Михайло",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "227 Степанъ Ивановъ Колисникъ(ов) 30 / 34; Степановы сыновья Гордей 3/7, Михаилъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова жена Христина 32; Ея же дочь Евдокия 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ ... Ивановъ сынъ Степанъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35/48, у него жена Евдокия Захарьева дочь; ... дети Андрей, Степанъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Яковъ Михайловъ с. Колесникъ ... у нихъ дети: Иванъ 35, жена его Евдокия Захарьева дочь, у нихъ дети сыновья Иванъ, Андрей, Степанъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "жена его Евдокия Захарьева дочь 34; у нихъ дети сыновья Иванъ, Андрей, Степанъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "у него жена Евдокия Захарьева дочь 34/44; дети Андрей, Степанъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова мать Евдокия",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яковъ",
+   "patronymic": "Михайловъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Яковъ Михайловъ с. Колесникъ 58, жена его Варвара ... дочь, у нихъ дети: Иванъ 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58/71, у него жена Варвара ... дочь; следом Иванъ Яковлевъ сынъ Колесникъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Варвара",
+     "patronymic": "Трентьева"
+    },
+    {
+     "given": "Варвара",
+     "patronymic": "Степанова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "жена его Варвара Терентьева дочь 57; у нихъ дети: Иванъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "у него жена Варвара ... дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M (Христина): her parents are not named in any of the four volumes; 1811 lists men only, 1816 gives only her first name",
+  "FFFF: Яков's father (Михаил) appears only as a patronymic, no earlier revision in the set",
+  "FMF/FMM: Евдокия's parents (Захарий ...) are not named beyond the patronymic"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 17,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 14,
-   "cached": 38347,
-   "cache_write": 20989,
-   "output": 1596
+   "input": 36,
+   "cached": 574577,
+   "cache_write": 69194,
+   "output": 9617
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnGLda8R4wJs3465asC, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

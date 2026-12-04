@@ -1,24 +1,137 @@
 {
  "task": "pushkarna-3",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.5592,
+ "minutes": 3.3,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Матвеевъ",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "Осипа Матвеева Брат. Степан Матвеев Начовка 16",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "Матвей Иванов сынъ Начовка ... Матвеевы дети Осип 2, Степан (вновь рожден.) 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Ивановъ",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "22 Матвей Иванов сынъ Начовка 32 умер 1798 года; Матвеевы дети Осип, Степан",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "Осипа Матвеева брат Степан Матвеев Начовка",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "right",
+     "quote": "Матвей Иванов сынъ Начовна у него жена Ефросиния Федорова дочь, у него вторая жена ... Григорьева дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфония",
+   "patronymic": "Григорьева дочь",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евдокия"
+    },
+    {
+     "given": "Евфимия"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "quote": "у него вторая жена Евфония Григорьева дочь, взята хотмижской округи в слободу Ивановскую ... Григория Хмелевого; у них дети рожденные после ревизии сына: Осип, дочь Татьяна",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Степановъ",
+   "surname": "Начовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "Иванъ Степановъ сынъ Начовна, у него жена Евдокия Матвеева дочь (умре 1792); затем Петръ, Влас, Матвей Ивановы сыновья Начовна",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "Матвей Иванов сынъ Начовка",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Матвеева дочь",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "у него жена Евдокия Матвеева дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Иван Степанов's father is named only by patronymic (Степан); his own record would be in the 1782 revision, which I did not search.",
+  "MF/MM: mother's father is named only by patronymic (Григорий, Хмелевой of слобода Ивановка, Хотмыжский округ); her parents are not in the Pushkarna volumes.",
+  "FMF/FMM: Евдокия's parents are not named beyond the patronymic (Матвеев)."
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 27,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 56,
+   "cached": 1331432,
+   "cache_write": 100557,
+   "output": 17455
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnHF1WjNXzy5xd9bmc3, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

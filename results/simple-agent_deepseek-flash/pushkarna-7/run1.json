@@ -1,0 +1,24 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 compat:deepseek-flash",
+ "cost_usd": 0.0,
+ "minutes": 0.0,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "stop": "error",
+  "steps": null,
+  "max_steps": 60,
+  "max_usd": 0.5,
+  "tokens": {
+   "input": 0,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 0
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": "APIStatusError: Error code: 402 - Insufficient Balance (request_id: 6fa9a8f0-23b2-476c-9247-b169c5ea759b)"
+ }
+}

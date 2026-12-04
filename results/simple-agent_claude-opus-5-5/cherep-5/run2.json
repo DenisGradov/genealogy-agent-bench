@@ -1,0 +1,152 @@
+{
+ "task": "cherep-5",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.1194,
+ "minutes": 2.7,
+ "people": {
+  "R": {
+   "given": "Іосифъ",
+   "patronymic": "Данііловъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Данііловъ Присяжнюкъ 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даніилъ",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Василіевъ сынъ Присяжнюкъ 25 / жена его Марія Ильина дочь 20 / Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Василіевъ Присяжнюкъ 62 ... Іосифъ Данііловъ Присяжнюкъ 35",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Ильина дочь 20 / Іосифъ сынъ ихъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Ильева 61",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36 / Жена его Федора Федорова дочь 32 / дѣти ихъ Даніилъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 55 ... Даніилъ Василіевъ сынъ Присяжнюкъ 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Федора Федорова дочь 32 / дѣти ихъ Даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "Присяжнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Илья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Ильина дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Василий Василиев's father is known only from his patronymic; no list before 1802 is in the set",
+  "MF/MM: Мария Ильина's family is not identified in the 1802/1817 lists for Черепашинцы (no surname given)",
+  "FFM: not named in any volume of the set",
+  "In 1817 Василий's wife is listed as Ѳеодосія Іоаннова дочь 46, probably a second wife; FM rests on the 1802 entry"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 30,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 62,
+   "cached": 1747457,
+   "cache_write": 117994,
+   "output": 8985
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

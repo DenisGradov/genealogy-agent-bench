@@ -1,0 +1,92 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4497,
+ "minutes": 2.2,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефановъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефановъ сынъ Кривенчукъ 36 / жена его Анастасия Афанасьева дочь 31 / дети их Никита 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Афанасьева дочь 31 / дети их Никита 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Иоанновъ",
+   "surname": "Кривенчукъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Иоанновъ сынъ Кривенчукъ 74 (listed right after the children of Василий Стефановъ Кривенчукъ; Василий's patronymic is Стефановъ)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефановъ сынъ Кривенчукъ 36",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Афанасий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Афанасьева дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: the mother of the father is not named in the 1817 household entry; the 1802 volume was only sampled (about 10 of 43 frames) and the family was not found in it",
+  "MM: the mother's mother is not named in any record I found",
+  "FFM, FFF: no record found stating Stefan Ioannov's wife or his father",
+  "The 1855 volume was not checked, so Nikita's age (8 in 1817, about 1809) is not cross-checked against the stated birth year of about 1806"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 22,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 46,
+   "cached": 979248,
+   "cache_write": 97644,
+   "output": 10758
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

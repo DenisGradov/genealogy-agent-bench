@@ -1,0 +1,24 @@
+{
+ "task": "ternivka-18",
+ "system": "simple_agent/1.0 compat:deepseek-flash",
+ "cost_usd": 0.0957,
+ "minutes": 5.6,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "stop": "error",
+  "steps": null,
+  "max_steps": 60,
+  "max_usd": 0.5,
+  "tokens": {
+   "input": 74029,
+   "cached": 1401472,
+   "cache_write": 0,
+   "output": 54277
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": "APIStatusError: Error code: 402 - Insufficient Balance (request_id: f2781c80-333d-4e0b-aa96-3954d4dda03b)"
+ }
+}

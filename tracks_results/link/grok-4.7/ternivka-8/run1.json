@@ -1,0 +1,113 @@
+{
+ "task": "ternivka-8",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.28088,
+ "minutes": 4.37,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "жена Демьяна Афонасьева | Федосья | 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "афанасиев сын | Демьян | 10 > 14"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "жена Афанасия Иванова | Авдотья | 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "жена Афонасия Иванова | Авдотья | 52"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "Ремез",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "глава | Афонасий Иванов Ремез | 40 > 58"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no revision names the mother of Афанасий Иванов; in 1795 his brothers Лаврентий, Афанасий and Семен are listed with no mother, and she is absent in 1811-1834",
+  "FMF: Авдотья, wife of Афанасий, is recorded without a patronymic, so her father cannot be identified",
+  "FMM: the mother of Авдотья is not named in any revision",
+  "FFFF: Иван himself appears in no revision (by 1795 his sons are already a fatherless household), and no patronymic of his survives",
+  "FFFM: the mother of Иван is not named in any revision",
+  "MF: Федосья, wife of Демьян, is recorded only in 1834 and without a patronymic, so her father cannot be identified",
+  "MM: the mother of Федосья is not named in any revision"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70132,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 23340
+  },
+  "error": null,
+  "note": null,
+  "max_out": 16000
+ }
+}

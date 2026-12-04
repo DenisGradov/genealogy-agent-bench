@@ -1,0 +1,125 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.443,
+ "minutes": 2.3,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефановъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефановъ сынъ Кривенчукъ 36; жена его Анастасия Даниловаdочь 31; дети ихъ Никита 8",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Васильевъ сынъ кривенчукъ 51; жена его Ксения Федорова дочь; дети ихъ Афанасий 20, Василий 18, Иванъ 16, Максимъ 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Даниловна",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Даниилова дочь 31; дети ихъ Никита 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Васильевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Васильевъ сынъ кривенчукъ 51 ... дети ихъ Афанасий, Василий 18, Иванъ, Максимъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефановъ сынъ Кривенчукъ 36",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федоровна",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Жена его ксения федорова дочь 42",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Васильевъ сынъ кривенчукъ 51",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Даниил",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Даниилова дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Nikita's own 1855 entry was not located (not needed for the line, so his age was not cross-checked: 1817 gives Nikita 8, i.e. born about 1809, versus the questionnaire's 1806)",
+  "FFF's wife and the parents of FM and M are not named in any volume of the set",
+  "MF's surname and his own parents are not stated in the volumes"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 24,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 50,
+   "cached": 1013975,
+   "cache_write": 89609,
+   "output": 11749
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4933,
+ "minutes": 2.8,
+ "people": {
+  "F": {
+   "given": "Іоакимъ",
+   "patronymic": "Васильевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Гилунъ 30; жена его Евфимия Антонова 27; Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3033,
+     "quote": "Якимъ Васильев Галунъ вдовъ 67; Давидъ Якимов Галунъ 39",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорієвъ сынъ Гилунъ; жена его Анна Иванова дочь; дети их Якимъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Евфимия Антонова 27; Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Григорьевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорієвъ сынъ Гилунъ 47; жена его Анна Иванова дочь; дети их Якимъ 15, Пелагія 11, Параскева 8, Елена 4",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Гилунъ ... Василій Григорьевъ сынъ Гилунъ 58, дочери Параскевія, Марія",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Жена его Анна Иванова дочь 29; дети их Якимъ 15 (wife's age makes stepmother possible)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорій",
+   "patronymic": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорієвъ сынъ Гилунъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антонъ",
+   "patronymic": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Евфимия Антонова",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFFF, FFM, FMF, FMM, MM, MFM: no parents of these people are named in the 1802, 1817 or 1855 volumes (no earlier book)",
+  "Mother of Давид: only 1817 gives her name; her own parents' households are not found in the village lists"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 24,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 50,
+   "cached": 1304955,
+   "cache_write": 104065,
+   "output": 10250
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

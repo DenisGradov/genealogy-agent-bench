@@ -1,24 +1,140 @@
 {
  "task": "ternivka-18",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.5176,
+ "minutes": 2.3,
+ "people": {
+  "R": {
+   "given": "Онисимъ",
+   "patronymic": "Захарьевъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Захария Авраамова сынъ Онисимъ (новорожденный) 12",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамовъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраама Семенова сынъ Захарий 18 → 36; Захария Авраамова сынъ Онисимъ новорожденный 12",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ 40/44; Авраамовъ сынъ Захарий 14/18",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "right",
+     "quote": "Захария Авраамова жена Анна 37",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраамъ",
+   "patronymic": "Семеновъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ 44, умеръ 1820; Авраама Семенова сынъ Захарий",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ 40 / 44; Авраамовъ сынъ Захарий 14 / 18",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евдокия"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "right",
+     "quote": "Авраамъ Семенова жена Авдотья 42",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "patronymic": "",
+   "surname": "Ярыничъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ ... братъ Евстафий Семеновъ Ярыничъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF Семенъ: his own record (1795/1811 revisions) was not located; only the patronymic of Авраамъ and Евстафий is known",
+  "FFM: father's grandmother not found",
+  "M (Анна): her parents/patronymic not named in the volumes searched",
+  "MF, MM: not found; mother's family not identified"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 23,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 48,
+   "cached": 1141969,
+   "cache_write": 105851,
+   "output": 13867
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnMxLJJMducjn7neWe1, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

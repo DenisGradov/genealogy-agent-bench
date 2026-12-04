@@ -1,0 +1,91 @@
+{
+ "task": "cherep-6",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.5493,
+ "minutes": 2.1,
+ "people": {
+  "F": {
+   "given": "Петръ",
+   "patronymic": "Онуфріевъ",
+   "surname": "Штельмахъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ Штельмахъ 30; жена его Ефимія Лукьянова дочь 25; Моисей сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимія",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евфимія"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его Ефимія Лукьянова дочь 25 / Моисей сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ Штельмахъ 30",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьянъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его Ефимія Лукьянова дочь 25",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF/FM: Онуфрій Штельмахъ's household was not found in the 1802 confession list (frames 1731-1751 and 1757 checked, not the rest), so the father's link to Онуфрій is from the patronymic only and his wife is unknown.",
+  "MF/MM: Лукьянъ is known only from the mother's patronymic; no record of his household was found.",
+  "Only the 1817 list names Moisei's parents; the 1855 list (frames 2995-3037) was not searched."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 40,
+   "cached": 1076115,
+   "cache_write": 137760,
+   "output": 9722
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

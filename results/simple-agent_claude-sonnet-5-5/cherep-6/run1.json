@@ -1,0 +1,71 @@
+{
+ "task": "cherep-6",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4826,
+ "minutes": 2.1,
+ "people": {
+  "F": {
+   "given": "Петръ",
+   "patronymic": "Онуфріевъ",
+   "surname": "Штельмахъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ Штельмахъ 30; жена его Евфимія Лукьянова дочь 25; Моисей сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимія",
+   "patronymic": "Лукьянова дочь",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его Евфимія Лукьянова дочь 25 / Моисей сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ Штельмахъ (patronymic only)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Онуфрій (known only from his son's patronymic). I paged through the 1802 list for Cherepashintsy (frames 1731-1772, 1773 not viewed) and found no clear Штельмах household with a son Петръ of about 15. The only candidate was Петръ aged 11 in a household of Иосифъ Васильевъ Баковецкій (frame 1768), and I did not accept it.",
+  "FM, MF, MM: the parents of Петръ's wife Евфимія are not named in any volume I checked, and Петръ's mother is not named either.",
+  "The 1855 volume was not checked."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 21,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 44,
+   "cached": 971795,
+   "cache_write": 119030,
+   "output": 8771
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1524,
+ "minutes": 1.7,
+ "people": {
+  "R": {
+   "given": "Давидъ",
+   "patronymic": "Якимовичъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father is not identified. The root's patronymic gives the father's name Якимъ, but I did not find a Галунъ household headed by Якимъ or listing Давидъ as a son in the 1817 parish frames 1380-1395 or the 1855 frames 2995-3015. I did not check the 1855 frames 3016-3037, the 1802 parish frames 1731-1773, or the rest of the 1817 parish (1396-1406). Frames 1382 and 1392 contain only Пророкъ and other Галунъ households with different fathers.",
+  "M: mother is not identified in any volume checked so far (no record of Давидъ's household with a named wife and parents yet).",
+  "FF, FM, MF, MM and deeper: cannot be reached until F and M are identified."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 20,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 42,
+   "cached": 982640,
+   "cache_write": 113417,
+   "output": 12926
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

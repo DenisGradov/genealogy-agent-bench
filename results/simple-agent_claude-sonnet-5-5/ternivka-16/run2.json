@@ -1,24 +1,137 @@
 {
  "task": "ternivka-16",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.5778,
+ "minutes": 2.7,
+ "people": {
+  "F": {
+   "given": "Демидъ",
+   "patronymic": "Федоровъ",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "quote": "85 Федоръ Петровъ Безвершенко 40 / 58; Федора Петрова сынъ Демидъ 8 / 26; Демида Федорова сынъ Ефимъ новорожденный / 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "quote": "62 Федоръ Петровъ безверхенко 36 / 40; Федора Петрова сыновъ: Демидъ 4 / 8, Петръ 1 / 5",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Лукерья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "right",
+     "quote": "Демида Федорова жена Лукерья 24 (его же дочери Ульяна 7, Софья 5)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "Петровъ",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "quote": "Федоръ Петровъ Безвершенко 40/58; Федора Петрова сынъ Демидъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "quote": "Федоръ Петровъ безверхенко 36/40; Федора Петрова сыновъ Демидъ 4/8",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Полагея"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "right",
+     "quote": "Федора Петрова жена Полагея (Пелагея) 38; дочери Варвара 12, Софья 3",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "right",
+     "quote": "Федора Петрова жена ... 56 (имя неразборчиво)",
+     "legibility": "marginal"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "quote": "Федоръ Петровъ Безвершенко",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "quote": "Федоръ Петровъ безверхенко",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF Петръ: named only by patronymic of Федоръ (1816, 1834); his own record in the 1795/1811 revisions was not located (village Терновка not found in those volumes within the step limit)",
+  "FFM, MF, MM, FMF, FMM: no record located naming them; the mother's parents are not stated in the 1816/1834 lists"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 30,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 62,
+   "cached": 1436786,
+   "cache_write": 114158,
+   "output": 14861
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnHyxfKvAptN3aEvvru, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

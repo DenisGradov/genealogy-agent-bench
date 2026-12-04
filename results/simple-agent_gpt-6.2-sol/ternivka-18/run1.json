@@ -1,0 +1,139 @@
+{
+ "task": "ternivka-18",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.0797,
+ "minutes": 4.5,
+ "people": {
+  "R": {
+   "given": "Онисимъ",
+   "patronymic": "Захарьевъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Захарія авраамова сынъ онисимъ ... 12",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Захарій",
+   "patronymic": "Авраамовъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраама Семенова сынъ Захарій ... 18 ... 36; Захарія авраамова сынъ онисимъ ... 12",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "аврамъ Семеновъ Ярыничъ ... 40 ... 44; аврамовъ сынъ захарій ... 14 ... 18",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "right",
+     "quote": "Захарія авраамова жена анна ... 37",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраамъ",
+   "patronymic": "Семеновъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ ... 44 ... умеръ 1820; Авраама Семенова сынъ Захарій ... 18 ... 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "аврамъ Семеновъ Ярыничъ ... 40 ... 44; аврамовъ сынъ захарій ... 14 ... 18",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "right",
+     "quote": "аврама Семенова жена евдотья ... 42",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "patronymic": "",
+   "surname": "Ярыничъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "аврамъ Семеновъ Ярыничъ ... аврамовъ братъ евстафій Семеновъ Ярыничъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "The Ternovka family entry was not located in the supplied 1795 (DAKO_280-2-63) or 1811 (DAKO_280-2-286) volume. Semen is inferred from the patronymic, and his parents and wife were not established.",
+  "The 1834 list names Anna as Zakhariy's wife, and the 1816 list names Evdotya as Avraam's wife. Neither entry explicitly identifies the woman as the child's mother or names her parents."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 339613,
+   "cached": 3108866,
+   "cache_write": 0,
+   "output": 8957
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

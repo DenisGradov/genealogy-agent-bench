@@ -1,0 +1,132 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 0.8599,
+ "minutes": 2.1,
+ "people": {
+  "R": {
+   "given": "Давидъ",
+   "patronymic": "",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ ... жена его Ефимія Антонова 27 / Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Іоакимъ",
+   "patronymic": "Васильевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ; жена его Ефимія Антонова; Давидъ сынъ ихъ 2 (двор 213)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Галунъ 47 ... дѣти ихъ Якимъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимія",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Ефимія Антонова 27 ... Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Григорьевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Гилунъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій григорьевъ сынъ галунъ 47 / Жена его анна иванова дочь 29 / дѣти ихъ Якимъ 15, Пелагія 11, Параскева 8, Елена 1 / Павелъ васильевъ сынъ 19",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василій Григорьевъ сынъ Галунъ 58, дѣти его Параскевія 23, Марія 13 (same двор 213 as Іоакимъ Васильевъ сынъ Галунъ)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Жена его анна иванова дочь 29 / дѣти ихъ Якимъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорій",
+   "patronymic": "",
+   "surname": "Галунъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій григорьевъ сынъ галунъ 47",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Анна Иванова is listed in 1802 as Василий's wife with 'дѣти ихъ Якимъ 15', but she is only 29, so she may be a stepmother. Яким's own mother is not otherwise named.",
+  "MF/MM: the 1817 list names Ефимія Антонова only as Іоаким's wife; her parents were not searched for or found.",
+  "FFF: Григорій is known only from Василий's patronymic, and there is no confession list earlier than 1802.",
+  "The 1855 volume (DAKhmO_315-1-8330) was only sampled, so Давид as an adult was not confirmed there."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 26,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 54,
+   "cached": 1137755,
+   "cache_write": 96739,
+   "output": 7423
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

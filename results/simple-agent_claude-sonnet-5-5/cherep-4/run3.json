@@ -1,0 +1,111 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4213,
+ "minutes": 2.1,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "Матохнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Нестеръ Никитовъ Матохнюкъ 34",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавриловъ сынъ Матохнюкъ 26, жена его Марія Никитова 20, Феодосій сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Никитова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Марія Никитова 20",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гаврилъ",
+   "patronymic": "Петровъ",
+   "surname": "Матухнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ Петровъ сынъ Матухнюкъ 46; жена его Евдокія Иванова дочь 40; дѣтихъ: Никита 9, Тимофей 7, Евфимія 8",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавриловъ сынъ Матохнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокія",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его евдокія иванова дочь 40; дѣти Никита, Тимофей, Евфимія",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ Петровъ сынъ Матухнюкъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: no record states that Nestor is the son of Nikita; 1855 gives only the patronymic Никитовъ. Nestor (b. ~1821) is absent from the 1817 list, which pre-dates his birth, so the link is by patronymic and surname only.",
+  "M: Nestor's mother is not named in any record; the 1817 wife of Nikita Gavrilov is taken as the probable mother.",
+  "FFF's parents and FMs parents: not traceable in the available volumes."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1012150,
+   "cache_write": 85678,
+   "output": 10581
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

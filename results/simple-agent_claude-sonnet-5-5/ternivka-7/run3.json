@@ -1,24 +1,117 @@
 {
  "task": "ternivka-7",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.3742,
+ "minutes": 2.1,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "quote": "82 Андрей Петров Уманский ... Андрея Петрова сынъ Николай 23 / 41; Николая Андреева сынъ Емельянъ новорожденный 13",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "quote": "59 андрей петровъ уманский 56/60; андрея петрова сыновья тимофей, николай 19/23, Савелий, Касьян",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксенья",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Аксинья"
+    },
+    {
+     "given": "Ксения"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "right",
+     "quote": "Николая Андреева жена Аксенья 38",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "right",
+     "quote": "Николай Андреева жена Ксения 20",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "quote": "Андрей Петров Уманский (умер 1821); Андрея Петрова сынъ Николай",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "quote": "андрей петровъ уманский ... андрея петрова сыновья ... николай",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Уманский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "quote": "Андрей Петров Уманский",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Андрей's wife is written 'Мефина/Мелина' in 1816 (frame 613), reading uncertain and not stated as mother of Николай, so omitted",
+  "FFF and earlier: the 1811 and 1795 volumes were not searched for Terновка (village not located within step budget)",
+  "MF, MM: the mother's parents are not named in any volume examined"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 21,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 44,
+   "cached": 654799,
+   "cache_write": 70230,
+   "output": 13308
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnMQrDkczA1CZbfaMDq, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

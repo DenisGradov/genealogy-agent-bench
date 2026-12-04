@@ -1,24 +1,142 @@
 {
  "task": "ternivka-12",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.2801,
- "minutes": 1.6,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.7489,
+ "minutes": 3.3,
+ "people": {
+  "R": {
+   "given": "Елеазаръ",
+   "patronymic": "Никифоровъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Никифора Алексѣева сынъ Елеазаръ ... 12",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Никифоръ",
+   "patronymic": "Алексѣевъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексѣй Григорьевъ Заграничный ... Алексѣева сынъ Никифоръ 16 умеръ 1827; Никифора Алексѣева сынъ Елеазаръ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "43. Алексѣй Григорьевъ Заграничный 46/50; Алексѣевъ сынъ Никита(Никифоръ) 12/16",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Дарья"
+    },
+    {
+     "given": "Дунья"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "right",
+     "quote": "Никифора Алексѣева жена Домна 29",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексѣй",
+   "patronymic": "Григорьевъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "61. Алексѣй Григорьевъ Заграничный 50 / 68; Алексѣева сынъ Никифоръ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "43. Алексѣй Григорьевъ Заграничный 46 / 50; Алексѣевъ сынъ Никифоръ 12 / 16",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "right",
+     "quote": "43. Алексѣя Григорьева жена Марья 48",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексѣй Григорьевъ Заграничный",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF Григорий and FFM: his own record and wife were not located in the 1795 volume (Ternovka is at frames ~1660-1676; I checked 1660, 1664-1668, 1671-1673 and did not find Alexei's family)",
+  "M: her parents are not named in the volumes checked",
+  "FM: Alexei's wife Marya's parents are not named in the volumes checked"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 38,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 40,
-   "cached": 499019,
-   "cache_write": 55811,
-   "output": 9057
+   "input": 78,
+   "cached": 2684487,
+   "cache_write": 140335,
+   "output": 12941
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnGAri1wtRRYRHcqhmQ, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

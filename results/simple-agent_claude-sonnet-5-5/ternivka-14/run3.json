@@ -1,24 +1,98 @@
 {
  "task": "ternivka-14",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.508,
+ "minutes": 2.4,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романа Алексеева сынъ Андрей ... умеръ 1823; Андрея Романова сыновья: Семенъ, Ефимъ (новорожденные) 17, 13",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфалия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евфимия"
+    },
+    {
+     "given": "Евфаліа"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "right",
+     "quote": "Андрея Романова жена Евфаліа 45",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Романъ",
+   "patronymic": "Алексеевъ",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожній 59, бежалъ 1817; Романа Алексеева сынъ Андрей 29, умеръ 1823",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "Порожний",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожній (patronymic only)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Роман Алексеев's wife is not named; no earlier record located (1816, 1811 and 1795 volumes were not searched to the village)",
+  "MF and further maternal line: the mother's parents are not named in the 1834 record; the 1816 book was probed but the Ternovka section was not found within the step limit",
+  "FFM, FFFF: 1816/1811/1795 Ternovka sections not located"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 24,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 50,
+   "cached": 1063804,
+   "cache_write": 101883,
+   "output": 14682
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnLcRx3buHW4AanFFDy, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

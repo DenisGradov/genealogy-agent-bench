@@ -1,0 +1,136 @@
+{
+ "task": "ternivka-4",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.695,
+ "minutes": 3.4,
+ "people": {
+  "R": {
+   "given": "Левъ",
+   "patronymic": "Степановъ",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "quote": "Степановы сыновья: Федоръ … Левъ … 3",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Исакіевъ",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Исаакіевъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "quote": "Якова Васильева третьяка двоюродный братъ Степанъ Исакіевъ … 24 … 42. Степановы сыновья: Федоръ … Левъ … 3",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Яковъ Васильевъ третякъ … Якова Васильева двоюродной братъ Степанъ … 20 … 24",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "right",
+     "quote": "Степана Исакіева жена Марія … 32",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иссай",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Васильей Прокофьев Третякъ … У него братъ Иссай вдовъ … У него дѣти … Григорій … Степанъ … 4",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Якова Васильева двоюродной братъ Степанъ … 20 … 24",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "quote": "Якова Васильева третьяка двоюродный братъ Степанъ Исакіевъ … 24 … 42",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Прокофей"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Васильей Прокофьев Третякъ … У него братъ Иссай вдовъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: в сказке 1795 года Иссай записан вдовцом; имя матери Степана не указано.",
+  "MF, MM: в сказке 1834 года Марія названа женой Степана без отчества и девичьей фамилии; её родителей установить не удалось.",
+  "FFM и более ранние предки: не установлены; имя отца Иссая выводится из отчества его брата Василия.",
+  "DAKO_280-2-286 (1811): запись этой семьи не найдена; возраст Степана по предыдущей ревизии указан в сказке 1816 года."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 227857,
+   "cached": 1811194,
+   "cache_write": 0,
+   "output": 5817
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

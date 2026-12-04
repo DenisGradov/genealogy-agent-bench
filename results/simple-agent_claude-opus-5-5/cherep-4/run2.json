@@ -1,0 +1,159 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.0796,
+ "minutes": 2.4,
+ "people": {
+  "R": {
+   "given": "Несторъ",
+   "patronymic": "Никитовъ",
+   "surname": "Матохнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ 34; жена его Параскевія Федорова 22",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриловъ",
+   "surname": "Матохнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавриловъ сынъ Матохнюкъ 26; жена Марія Никитова 20; Феодосій сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ Матухнюкъ 46 ... дѣти ихъ Никита 9",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Никитова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена Марія Никитова 20 (wife of Никита Гавриловъ Матохнюкъ)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гаврилъ",
+   "patronymic": "Петровъ",
+   "surname": "Матухнюкъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Гаврилъ",
+     "patronymic": "Васильевъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ Матухнюкъ 46; Жена его евдокія иванова дочь 40; дѣти ихъ Никита 9, Тимофей 7, Евфимія 8",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гаврилъ Васильевъ сынъ Матохнюкъ 60; жена его Евдокія Іоаннова дочь 51; дѣти ихъ Тимофей 21 ...; Никита Гавриловъ сынъ Матохнюкъ 26",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокія",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его евдокія иванова дочь 40; дѣти ихъ Никита 9",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Евдокія Іоаннова дочь 51",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Василій"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ Матухнюкъ 46",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена Марія Никитова 20",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: 1855 list gives Nestor only the patronymic Никитовъ; no record in the set names him as Никита's son (born c.1821, after the 1817 list)",
+  "M: Марія Никитова is Никита's wife in 1817; no record names her as Nestor's mother",
+  "FFF: patronymic of Гаврилъ reads Петровъ in 1802 but Васильевъ in 1817; there is no earlier book to settle it",
+  "MF/FFM/FMF: no earlier volume names the parents of Марія Никитова or of Гаврилъ and Евдокія"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 26,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 54,
+   "cached": 1544066,
+   "cache_write": 117918,
+   "output": 9050
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,24 +1,123 @@
 {
  "task": "ternivka-18",
  "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.1492,
+ "minutes": 2.0,
+ "people": {
+  "R": {
+   "given": "Онисимъ",
+   "patronymic": "Захарьевъ",
+   "surname": "Ярычъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Ярынічъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Захарія Афанасьева сынъ Онисимъ (12, новорожденный)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Захарій",
+   "patronymic": "Афанасьевъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Захарія Афанасьева сынъ Онисимъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Афанасія Семенова сынъ Захарій (18 / 36)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасій",
+   "patronymic": "Семеновъ",
+   "surname": "Ярычъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Ярынічъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Афанасій Семеновъ Ярычъ (44, умеръ 1820); Афанасія Семенова сынъ Захарій",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "right",
+     "quote": "Захарія Афанасьева жена Анна (37)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Афанасія Семенова (patronymic only; father's given name Семенъ)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M (Анна): her parents are not named in any volume checked; only 'жена Анна' is recorded in 1834 family 111, Терновка.",
+  "FFF (Семенъ): named only by patronymic in the 1834 record; no volume checked gives his full name or surname.",
+  "FM and beyond: Афанасий's wife and further ancestors not recorded in the 1834 entry; 1795/1811/1816 volumes not searched for Захарій or Афанасій, so no independent confirmation was obtained."
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 21,
   "max_steps": 60,
   "max_usd": 1.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 44,
+   "cached": 972390,
+   "cache_write": 109823,
+   "output": 12784
   },
   "image_max_px": 1568,
   "effort": "medium",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnJzYBFP5mjgQS6xcR9, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

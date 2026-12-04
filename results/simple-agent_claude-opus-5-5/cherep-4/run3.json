@@ -1,0 +1,170 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.1247,
+ "minutes": 2.5,
+ "people": {
+  "R": {
+   "given": "Несторъ",
+   "patronymic": "Никитовъ",
+   "surname": "Матохнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ 34; жена его Параскева Федорова 22",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриловъ",
+   "surname": "Матохнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ 34",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавриловъ сынъ Матохнюкъ 26; жена Марія Никитова 20; Феодосій сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46 ... дети ихъ Никита 9",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Никитова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена Марія Никитова 20 (wife of Никита Гавриловъ сынъ Матохнюкъ, 1817, before Nestor's birth)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гаврилъ",
+   "patronymic": "Петровъ",
+   "surname": "Матухнюкъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Васильевъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46; жена его евдокія иванова дочь 40; дети ихъ Никита 9, Тимофей 7, Евфимія 8",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гавриилъ ...евъ сынъ Матухнюкъ 60; жена его Евдокія Іоаннова дочь 51; дети ихъ Тимофей 21, Симеонъ 12, Матрона 14; Никита Гавриловъ сынъ Матохнюкъ 26",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокія",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его евдокія иванова дочь 40; дети ихъ Никита 9",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Евдокія Іоаннова дочь 51",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Василій"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гавриилъ Васильевъ(?) сынъ Матухнюкъ 60 (patronymic hard to read, may conflict)",
+     "legibility": "marginal"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена Марія Никитова 20",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "R–F: Nestor (born c.1821) falls between the 1817 and 1855 lists, so no list names him as Никита's son. The link rests on his patronymic and surname in 1855.",
+  "M: Марія Никитова is only Никита's wife in 1817, four years before Nestor was born. No later record confirms she was his mother.",
+  "FFM, FMF, FMM, MM and higher: their parents are not named in the 1802/1817/1855 volumes; Евдокія's maiden family is not given.",
+  "FFF: the 1802 list gives Гаврилъ's patronymic as Петровъ. The 1817 list seems to read Васильевъ, so no record of FFF himself was found."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 29,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 60,
+   "cached": 1667737,
+   "cache_write": 122045,
+   "output": 9035
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

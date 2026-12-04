@@ -1,0 +1,114 @@
+{
+ "task": "cherep-2",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.3358,
+ "minutes": 2.4,
+ "people": {
+  "F": {
+   "given": "Иоаннъ",
+   "patronymic": "Стефановъ",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Иоаннъ Стефановъ сынъ Штокало 33; жена его Софія Афанасьева дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иванъ Ивановъ Штокало 39; жена Анна Мироновна; Филиппъ Ивановъ Штокало 30; Семенъ Ивановъ Штокало 30 (root and brothers, son of an Ivan)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Софія",
+   "patronymic": "Афанасьева",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "жена его Софія Афанасьева дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Федоровъ",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ Федоровъ сынъ штокало 43; Жена его Анастасия Данилова дочь; дѣти ихъ Иванъ 16, Евфросиния, Параскева, Мелания",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасія",
+   "patronymic": "Данилова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Жена его Анастасия Данилова дочь",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ Федоровъ сынъ штокало",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Афанасій",
+   "patronymic": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Софія Афанасьева дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "R is not listed as a child in the 1817 household of Иоаннъ Стефановъ Штокало (no children there; he may have been born after the list), so the link R to F is by name, surname and age only, not proved.",
+  "FFF/MF: only patronymics are given; the parents of Стефанъ's wife and of Софія are not named in the set."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 48,
+   "cached": 667679,
+   "cache_write": 61260,
+   "output": 11576
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "task": "cherep-6",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1471,
+ "minutes": 2.0,
+ "people": {
+  "R": {
+   "given": "Моисей",
+   "patronymic": "Петровъ",
+   "surname": "Штельмахъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "quote": "Моисей сынъ его (age 2), listed under Петръ Скуфрасевъ сынъ Штельмахъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Петръ",
+   "patronymic": "Скуфрасевъ",
+   "surname": "Штельмахъ",
+   "status": "proved",
+   "uncertain": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "quote": "Петръ Скуфрасевъ сынъ Штельмахъ (age 30), head of household, with wife Ермилія Луківна and son Моисей сынъ его (2)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ермилія",
+   "patronymic": "Луківна",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "quote": "жена его Ермилія Луківна дочь (age 25), wife of Петръ Скуфрасевъ Штельмахъ, mother of Моисей",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: father's father (Скуфрасъ, patronymic source for Петръ) not found in the 1802 parish pages I checked (frames 1731-1756); 1802 frames 1757-1773 and the 1817 and 1855 pages were not searched fully.",
+  "FM, FFM: not found.",
+  "MF: Ermilia Lukovna's father is named only by patronymic 'Луківна' (Лука); her surname and the rest of the line are illegible on frame 1380, so no ancestor could be stated.",
+  "MM: not found."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 26,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 54,
+   "cached": 974723,
+   "cache_write": 86070,
+   "output": 17799
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

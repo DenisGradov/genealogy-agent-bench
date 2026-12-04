@@ -1,0 +1,50 @@
+{
+ "task": "ternivka-3",
+ "system": "simple_agent/1.0 compat:deepseek-flash",
+ "cost_usd": 0.1899,
+ "minutes": 12.0,
+ "people": {
+  "R": {
+   "given": "Каленик",
+   "patronymic": "Яковлев",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": []
+  },
+  "F": {
+   "given": "Яковъ",
+   "surname": "Третякъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 1,
+     "side": "left",
+     "quote": "(patronymic only: root is recorded as \"Каленикъ Яковлевъ Третякъ\" in the task questionnaire; no revision-list entry for the family was located)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F, M, FF, FM, MF and all deeper slots: no entry for the Третякъ family was found. In the 1834 revision DAKO_280-2-687 the s. Терновка part of Черкасский уезд was searched page by page over the reachable range of frames (roughly frames 430-660, containing the headers '...Черкасского уезда села Терновки' / '...Черкасского уезда селения Терновки', plus the volume's list of settlements on frame 2, which runs: Волынское (с. Панкратьевка/Трушовка, кр. Трушовка), Лебедин (м. Павловка, Подольское, с. Яцювка/Яреськи?), Красовское? (с. Каменка, кр. Красновка?), Заньковское (м. Кабановка, д. Романштыровка, с. Маньковка/Летавка), Занибское (с. Трушовка?) ... Мофна? (м. Ивановка), Матушевское? (с. Трубовка), Машинобенское (с. Терновка, кр. Терновка, д. Голяковка?), Каменка (с. Домованиновка)). The names in the Терновка sheets read on frames 496-506 (e.g. Вареникъ, Буденко, Тимошенко, Яременко, Сахно/Собченко, Коваленко, Зализнякъ, Романъ) contain no Третякъ; the 1834 volume also contains no family list index that would point me straight to the Третякъ household, and the step budget ran out before the remaining frames of the Терновка section (and the earlier indexes of the other owners' parts of Терновка) could be scanned.",
+  "M (mother): women of the household are only recorded in the right-hand (женский пол) pages of the same entry as their husband, so she cannot be identified while the Третякъ entry itself was not located.",
+  "DAKO_280-2-286 (1811) and DAKO_280-2-369 (1816) and DAKO_280-2-63 (1795) were not searched, so no earlier generations could be established."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 60,
+  "max_steps": 60,
+  "max_usd": 0.5,
+  "tokens": {
+   "input": 100989,
+   "cached": 2997248,
+   "cache_write": 0,
+   "output": 118007
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

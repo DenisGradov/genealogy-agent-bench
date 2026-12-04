@@ -1,0 +1,37 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0657,
+ "minutes": 1.0,
+ "people": {
+  "R": {
+   "given": "Нестор",
+   "patronymic": "Никитович",
+   "surname": "Матохнюк",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not identified. The 1855 parish list (DAKhmO_315-1-8330, frames 2995-3004) has a household head 'Никитов Матохнюк' aged 43 at frame 2996 (line 21, surname only partly legible). His age does not fit the root (born about 1821, so about 34 in 1855), and no record names Нестор as his son, so I did not link him.",
+  "M: mother not identified in any volume.",
+  "FF and beyond: no record found linking the root to a father named Никита in the 1802, 1817 or 1855 parish lists. The 1855 volume was only partly searched (frames 2995-3004 of the parish range 2995-3037), and the 1817 list was only checked at its first page (frame 1380).",
+  "Root not found as a stated son in any record; the 1817 and 1802 lists predate his birth."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 32,
+   "cached": 286914,
+   "cache_write": 43771,
+   "output": 9575
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

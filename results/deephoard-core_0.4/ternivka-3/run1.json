@@ -1,0 +1,441 @@
+{
+ "task": "ternivka-3",
+ "system": "DeepHoard Core, conductor 0.4 (Opus by subscription)",
+ "cost_usd": 11.45,
+ "minutes": 23.5,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "given_orig": "Яков",
+   "patronymic_orig": "Васильев",
+   "surname_orig": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "L",
+     "quote": "8. Яковъ васильевъ Третякъ … 26 … 44. … Его же от второй жены сыновья: Семенъ, Яковъ, Калеників. новорожденный … 1.",
+     "legibility": "marginal",
+     "px_per_line": 12.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "L",
+     "quote": "6. Яковъ васильевъ третякъ … 22 … 26. Якова васильева сынъ Емельянъ новорожденной 1. Якова васильева братъ федоръ васильевъ 20 … 24. Якова васильева двоюродной братъ Степанъ 20 … 24",
+     "legibility": "marginal",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "R",
+     "quote": "6 якова васильева жена Анна … 23. якова васильева сестры прасковья большая … бежала 1815 … прасковья меньшая 16",
+     "legibility": "hard",
+     "px_per_line": 11.0
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "L",
+     "quote": "8. Яковъ васильевъ Третякъ … 26 … 44. Якова васильева от первой жены сынъ Емельянъ 1 … 19. Его же от второй жены сыновья: Семенъ, Яковъ, Калеників. новорожденный … 1. Якова васильева братъ Федоръ 24 … 42",
+     "legibility": "marginal",
+     "px_per_line": 12.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "L",
+     "quote": "6. Яковъ васильевъ третякъ … 22 … 26. Якова васильева сынъ Емельянъ новорожденной 1. Якова васильева братъ федоръ васильевъ 20 … 24",
+     "legibility": "marginal",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "side": "",
+     "quote": "Васильевы дѣти: Иванъ 16 умеръ 1806 года; Яковъ 6 … 22; Федоръ 4 … 20; Матвѣй 2 умеръ 1799 года",
+     "legibility": "clear",
+     "px_per_line": 32.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "patronymic",
+    "surname"
+   ],
+   "verify": "partial",
+   "verify_checks": [
+    {
+     "request": "r2",
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "L",
+     "entry": "6",
+     "outcome": "not_checked",
+     "reason": "role_unknown",
+     "legibility": "marginal"
+    },
+    {
+     "request": "r4",
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "L",
+     "entry": "8",
+     "outcome": "partial",
+     "fields": [
+      "surname"
+     ],
+     "given_agrees": true,
+     "surname_state": "differs",
+     "legibility": "marginal",
+     "blind_wild": true
+    }
+   ],
+   "given_agrees": true,
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Яков",
+     "patronymic": "Васильев",
+     "surname": "Третяк"
+    },
+    {
+     "by": "blind",
+     "outcome": "partial",
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "L",
+     "entry": "8",
+     "legibility": "marginal",
+     "role": "head",
+     "given": "Яковъ",
+     "patronymic": "Василиевъ",
+     "surname": "?ретенк?",
+     "as_written": "Яковъ Василиевъ ?ретенк?"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Федосья",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "R",
+     "quote": "8. Якова васильева жена Федосья … 37. Его же от второй жены дочери: Авдотья 14, Федосья 8, Прасковья 4",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "L",
+     "quote": "Его же от второй жены сыновья: Семенъ, Яковъ, Калеників",
+     "legibility": "hard",
+     "px_per_line": 12.0
+    }
+   ],
+   "legibility": "hard"
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Третяк",
+   "given_orig": "Василий",
+   "patronymic_orig": "Прокофьевъ",
+   "surname_orig": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "L",
+     "quote": "6. Яковъ васильевъ третякъ … 22 … 26. … Якова васильева братъ федоръ васильевъ 20 … 24",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "L",
+     "quote": "8. Яковъ васильевъ Третякъ … 26 … 44",
+     "legibility": "hard",
+     "px_per_line": 12.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": "",
+     "quote": "6. Василий Прокофьевъ Третякъ … 40. … умеръ 1809 года",
+     "legibility": "clear",
+     "px_per_line": 32.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "side": "",
+     "quote": "Васильевы дѣти: Иванъ 16 умеръ 1806 года; Яковъ 6 … 22; Федоръ 4 … 20; Матвѣй 2 умеръ 1799 года",
+     "legibility": "clear",
+     "px_per_line": 32.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "L",
+     "quote": "6. Яковъ васильевъ третякъ … 22 … Якова васильева братъ федоръ васильевъ 20",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "quote": "6 Василий прокофьевъ Третяки 40 … У него жена Авдотья Ѳедорова 38 … У них дѣти сыны Иванъ 16, Яковъ 6, Ѳедоръ 4, Матвѣй 2; дочь Прасковья 15; у него братъ Исай вдовъ 30",
+     "legibility": "marginal",
+     "px_per_line": 30.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "quote": "6 Василий прокофьевъ Третяки 40 / У него жена Авдотья Ѳедорова 38 / У них дѣти … сыны … Яковъ 6",
+     "legibility": "marginal",
+     "px_per_line": 30.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "patronymic",
+    "surname"
+   ],
+   "verify": "partial",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "outcome": "not_checked",
+     "reason": "role_missing",
+     "legibility": "clear"
+    },
+    {
+     "request": "r3",
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "entry": "6",
+     "outcome": "partial",
+     "fields": [
+      "surname"
+     ],
+     "given_agrees": true,
+     "surname_state": "differs",
+     "legibility": "marginal",
+     "blind_wild": true
+    }
+   ],
+   "given_agrees": true,
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Василий",
+     "patronymic": "Прокофьевъ",
+     "surname": "Третяк"
+    },
+    {
+     "by": "blind",
+     "outcome": "partial",
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "entry": "6",
+     "legibility": "marginal",
+     "role": "head",
+     "given": "Василий",
+     "patronymic": "Прокофьевъ",
+     "surname": "Пр?таки",
+     "as_written": "Василий Прокофьевъ Пр?таки"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Федорова",
+   "surname": "",
+   "given_orig": "Авдотья",
+   "patronymic_orig": "Ѳедорова",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "quote": "6 Василий прокофьевъ Третяки 40 / У него жена Авдотья Ѳедорова 38 / У них дѣти … сыны … Яковъ 6",
+     "legibility": "marginal",
+     "px_per_line": 30.0
+    }
+   ],
+   "legibility": "marginal",
+   "reason": "legibility",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r3",
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "entry": "6",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "Третяк",
+   "given_orig": "Прокофий",
+   "patronymic_orig": "",
+   "surname_orig": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "quote": "6 Василий прокофьевъ Третяки 40",
+     "legibility": "hard",
+     "px_per_line": 30.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": "",
+     "quote": "6. Василий Прокофьевъ Третякъ … 40.",
+     "legibility": "clear",
+     "px_per_line": 32.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "quote": "6 Василий прокофьевъ третякъ 40",
+     "legibility": "clear",
+     "px_per_line": 30.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": "",
+     "quote": "6. Василий Прокофьевъ Третякъ … 40.",
+     "legibility": "hard",
+     "px_per_line": 32.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": "",
+     "quote": "6. Василий Прокофьевъ Третякъ … 40. … умеръ 1809 года",
+     "legibility": "clear",
+     "px_per_line": 32.0
+    }
+   ],
+   "legibility": "clear"
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Ѳедор",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "quote": "У него жена Авдотья Ѳедорова 38",
+     "legibility": "hard",
+     "px_per_line": 30.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": "",
+     "quote": "6 Василий прокофьевъ третякъ 40 … У него Жена авдотья Ѳедорова 38",
+     "legibility": "hard",
+     "px_per_line": 30.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "given"
+   ]
+  }
+ },
+ "missing_books": [
+  "F: нет метрик о рождении 1829–1835 (в списке только ревизские сказки)",
+  "F: нет метрических книг (браки, рождения) за 1807–1833",
+  "F: нет исповедных ведомостей села Терновка",
+  "M: нет метрик о рождении 1829–1835",
+  "M: нет метрических книг о браках 1816–1820 (вторичный брак Якова с Федосьей)",
+  "FF: ревизская сказка 1811 (DAKO_280-2-286) и 1795 (DAKO_280-2-63) по Терновке не просмотрены",
+  "FM: нет метрик о браке около 1770–1790",
+  "MF: нет метрических книг о браках 1816–1820",
+  "MF: нет метрических книг о рождении 1794–1800 (с. Терновка)",
+  "MM: нет метрических книг о браках 1816–1820",
+  "MM: нет метрических книг о рождении 1794–1800 (с. Терновка)",
+  "FFF: нет метрик о рождении 1752–1758 (с. Терновка)",
+  "FFF: нет ревизских сказок 1762 и 1782 по Черкасскому уезду",
+  "FFF: нет метрик о браках 1730–1756 (с. Терновка)",
+  "FFF: нет исповедных ведомостей и ревизий 1750–1782 (с. Терновка)",
+  "FFM: нет метрик 1750-х; нет ревизии 1782",
+  "FFM: нет метрик о рождении 1752–1758 (с. Терновка)",
+  "FFM: нет ревизских сказок 1762 и 1782 по Черкасскому уезду",
+  "FFM: нет метрик о браках 1730–1756 (с. Терновка)",
+  "FFM: нет исповедных ведомостей и ревизий 1750–1782 (с. Терновка)",
+  "FMF: нет метрик о браке около 1770–1790",
+  "FMF: нет метрических книг о рождении 1754–1760 (с. Терновка)",
+  "FMF: нет ревизских сказок/исповедных ведомостей до 1795 (ревизия 1782 отсутствует)",
+  "FMF: нет метрических книг о браках 1770–1790 (с. Терновка)",
+  "FMF: нет ревизских сказок и исповедных ведомостей ранее 1795",
+  "FMM: нет метрик о браке/рождении около 1755–1790",
+  "FMM: нет метрических книг о рождении 1754–1760 (с. Терновка)",
+  "FMM: нет ревизских сказок/исповедных ведомостей до 1795 (ревизия 1782 отсутствует)",
+  "FMM: нет метрических книг о браках и рождениях 1750–1790 (с. Терновка)",
+  "FMM: нет ревизских сказок и исповедных ведомостей ранее 1795",
+  "FFFF: нет метрик и ревизий ранее 1795 (с. Терновка)",
+  "FFFF: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FFFM: нет метрик и ревизий ранее 1795 (с. Терновка)",
+  "FFFM: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FFMF: нет метрик и ревизий ранее 1795 (с. Терновка)",
+  "FFMM: нет метрик и ревизий ранее 1795 (с. Терновка)",
+  "FMFF: нет метрик и ревизий ранее 1795 (с. Терновка)",
+  "FMFF: нет томов (births/metrics/mixed) за 1707–1741 (±15 лет); нет томов (census/confession/revision) за 1707–1763 (±15 лет)",
+  "FMFM: нет метрик и ревизий ранее 1795 (с. Терновка)",
+  "FMFM: нет томов (births/metrics/mixed) за 1707–1741 (±15 лет); нет томов (census/confession/revision) за 1707–1763 (±15 лет)",
+  "FMMF: нет метрик и ревизий ранее 1795 (с. Терновка)",
+  "FMMM: нет метрик и ревизий ранее 1795 (с. Терновка)"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 13,
+  "cost_note": "API-equivalent; run on a subscription",
+  "audit": "offline",
+  "error": null
+ }
+}

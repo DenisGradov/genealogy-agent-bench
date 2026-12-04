@@ -1,24 +1,124 @@
 {
  "task": "ternivka-17",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.441,
+ "minutes": 1.8,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильичъ",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "quote": "Илья Даниловъ Мельниченко ... Ильи Данилова сыновья: Павелъ, Андрей 12 / 30 ... Андрея Ильича сыновья: Антонъ 6, Максимъ 3",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "quote": "Илья Даниловъ Мельниченко 54/55; Ильи Данилова сыновья: Павелъ 17, Андрей 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефросинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Афросинья"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "right",
+     "quote": "Андрея Ильича жена Афросиния 31 (дочери: Лукерья 8, Мавра 3)",
+     "legibility": "marginal"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Даниловъ",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "quote": "Илья Даниловъ Мельниченко 54 / 55; Ильи Данилова сыновья Павелъ, Андрей",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "quote": "Илья Даниловъ Мельниченко 55 умеръ 1833; Ильи Данилова сыновья ... Андрей",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "right",
+     "quote": "Ильи Данилова жена Анна 48",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "quote": "Илья Даниловъ Мельниченко (patronymic only)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF's own record, and the parents of FM and M, were not found. The 1795 and 1811 books were not searched for Ternovka (large, no clear village order). Ilya Danilov's father is known only from the patronymic.",
+  "M: her parents are not named in the searched volumes."
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 19,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 40,
+   "cached": 950238,
+   "cache_write": 101906,
+   "output": 9114
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnMdAP2ER2aNpPx64jV, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

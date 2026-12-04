@@ -1,0 +1,138 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 0.2858,
+ "minutes": 0.9,
+ "people": {
+  "R": {
+   "given": "Никита",
+   "patronymic": "Васильевич",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василій Стефановъ сынъ Кривенчукъ 36 / жена его Анастасія Афанасіева дочь 31 / дѣти их Никита 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Стефановъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василій Стефановъ сынъ Кривенчукъ 36 ... дѣти их Никита 8",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ 51 ... дѣти ихъ Аѳанасій 20, Василій 18, Иванъ 16",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасія",
+   "patronymic": "Афанасіева",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Аѳанасьева (reading of patronymic doubtful)"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасія Афанасіева дочь 31 / дѣти их Никита 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Василіевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ 51 / Жена его Ксенія Федорова дочь 42 / дѣти ихъ Аѳанасій 20, Василій 18, Иванъ 16, Максимъ 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Іоанновъ сынъ Кривенчукъ 74 (1817; patronymic here differs)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксенія",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Жена его Ксенія Федорова дочь 42 / дѣти ихъ ... Василій 18",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Іоаннъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ 51",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: the mother Анастасія is named only as the wife in 1817; no surname or birth family is given, so her parents cannot be identified",
+  "FMF/FMM: Ксенія Федорова's family is not given in the 1802 or 1817 lists",
+  "FFF is known only from Стефан's patronymic in 1802 (the 1817 list writes it as Іоанновъ), and no earlier book is in the set",
+  "1855 volume not examined (it would cover only Никита's own household)"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 11,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 24,
+   "cached": 150889,
+   "cache_write": 33030,
+   "output": 4517
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

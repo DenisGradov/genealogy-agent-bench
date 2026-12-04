@@ -1,24 +1,132 @@
 {
  "task": "ternivka-10",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.4443,
+ "minutes": 2.8,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеевъ",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Андрея Матвеева сынъ Ефимъ (новорожденный, 1) — под Матвей Савельевъ Шевченко: Матвея Савельева сынъ Андрей 24 / 42",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "Матвей Савельевъ Шевченко 48/52; Матвеевъ сынъ Андрей 20/24",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Акурина"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Андрея Матвеева жена Акулина 33",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельевъ",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "97 Матвей Савельевъ Шевченко 52 умер 1832; Матвея Савельева сынъ Андрей 24",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "73 Матвей Савельевъ Шевченко 48 / 52; Матвеевъ сынъ Андрей 20 / 24; Матвеевъ братъ Мартынъ Савельевъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "right",
+     "quote": "Матвея Савельева жена Федосья 45",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Матвея Савельева жена Федора(Федосья) 63",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "Матвей Савельевъ Шевченко ... братъ Мартынъ Савельевъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвей Савельевъ шевченко; Матвея Савельева братъ мертвый Савельевъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: the mother's parents are not named; revision lists give no maiden names or origin for Акулина",
+  "FFF's own record and FFM: the 1811 and 1795 lists were not located. I could not find the Ternovka section in those large volumes within the step limit, so Савелий rests on the patronymic only",
+  "FMF/FMM: no parents are named for Федосья"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 25,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 52,
+   "cached": 870724,
+   "cache_write": 78878,
+   "output": 15995
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnKBqpoWPz3okguDDR2, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

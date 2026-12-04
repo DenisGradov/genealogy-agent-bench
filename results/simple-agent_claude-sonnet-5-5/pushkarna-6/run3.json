@@ -1,24 +1,154 @@
 {
  "task": "pushkarna-6",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.7362,
+ "minutes": 3.3,
+ "people": {
+  "R": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Васильев сын Яков (вновь рожденные) 3",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Василиев сынове Яков 3 (7); Матвей новорожденный",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимовы дети ... Василий 10 (26); Васильев сын Яков вновь рожденные 3",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Василий Якимов Кнуренко 26 (30); Василиев сынове Яков 3",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Якимъ",
+   "patronymic": "Артемов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимъ Артемов сынъ Кнуренко 39 умер 1808. Якимовы дети Дмитрий, Василей",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко 26/39; у него жена Феодосия Перфиловадочь; рожденные после ревизии сыновья Дмитрей, Василей",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко 26; жена его Феодосия Перфилова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "Василия Якимова жена Матрена 28; Еиже дочь Наталия",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосия",
+   "patronymic": "Перфилова дочь",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Домникия",
+     "patronymic": "Федорова дочь"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "у него жена Феодосия Перфиловадочь (умерла 1791); у него вторая жена Домникия Федоровадочь; рожденные после ревизии сыновья Дмитрей, Василей",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артемъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко 26",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Matrena (wife of Vasily) is named only in the 1816 women's page; her father is not named",
+  "FFM: Yakim's mother is not named in any volume; his father Artem is not listed in the 1782 or 1795 entries (he seems to have died before 1782)",
+  "FM: Feodosia Perfilova's parents are not named",
+  "Artem's own entry is not in the set"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 27,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 56,
+   "cached": 2098202,
+   "cache_write": 147960,
+   "output": 15634
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnJThHjmKjMNKWi9Rso, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

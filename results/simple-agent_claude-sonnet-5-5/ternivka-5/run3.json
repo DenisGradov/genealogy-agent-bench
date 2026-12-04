@@ -1,24 +1,125 @@
 {
  "task": "ternivka-5",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.5782,
+ "minutes": 2.4,
+ "people": {
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Ефимовъ",
+   "surname": "Зосичъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Ефима павлова сынъ Григорій 16 / 34; Григорія Ефимовъ сынъ Андрей новорожденный 6 (сем.7, с. Терновки)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Лукьянъ Павловъ Зосичъ ... Лукьянов братъ Ефимъ Павловъ ... Ефима павлова сыновъ Григорій 12/16",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефимъ",
+   "patronymic": "Павловъ",
+   "surname": "Зосичъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Еремъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Лукьянъ павловъ Зосичъ 60 умер 1833; Лукьяна братъ Ефимъ Павловъ 50 умер 1833; Ефима павлова сынъ Григорій 16",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Лукьянъ Павловъ зосичъ 56; Лукьяновъ братъ Ефимъ Павловъ 46; Ефима павлова сыновья Григорій 12",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Павелъ",
+   "patronymic": "",
+   "surname": "Зосичъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Ефимъ Павловъ (брат Лукьяна Павлова Зосича)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "quote": "Григорія Ефимова жена Анастасья 32",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "right",
+     "quote": "Ефима павлова жена Анастасья 40, его же дочь Афросинья 13",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF Павелъ: only a patronymic from the 1816 and 1834 records; the 1811 and 1795 entries for Ternivka were not located in the steps available",
+  "M and FM: no maiden name or parents given; FM is only the wife of Ефимъ in 1816 (her link as Grigory's mother is not stated)",
+  "MF, MM and further lines: the mother's parents are not named in the records found"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 27,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 56,
+   "cached": 1632976,
+   "cache_write": 121242,
+   "output": 11173
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnLjsRsPqxrdup4v3Wp, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

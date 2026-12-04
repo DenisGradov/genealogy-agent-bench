@@ -1,0 +1,44 @@
+{
+ "task": "cherep-2",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.6104,
+ "minutes": 2.8,
+ "people": {
+  "F": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "Штокало",
+   "status": "likely",
+   "uncertain": false,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иванъ Ивановъ Штокало 39 / жена его Анна Мироновъ 28 / дети Гаврил, Анна, Софья; брат Филипъ Ивановъ Штокало 30; Симонъ Ивановъ Штокало 30",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: the father's own record was not found. In 1817 the household of Штокало was not located; the surname is hard to read in the small pale hand. His name is inferred only from the root's patronymic, which is why it is marked likely.",
+  "M, FF, FM, MF, MM: no record naming the root's mother or any grandparents was found.",
+  "The 1802 volume was not searched, and about 1817 frames 1396-1398 and 1405-1406 were not opened."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1469356,
+   "cache_write": 141855,
+   "output": 10874
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

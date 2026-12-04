@@ -1,0 +1,129 @@
+{
+ "task": "ternivka-3",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.1106,
+ "minutes": 5.4,
+ "people": {
+  "R": {
+   "given": "Каленикъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третякъ … Его же отъ второй жены сыновья: Семеонъ … Яковъ … Каленикъ … 1",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третякъ … 26 … 44 … Его же отъ второй жены сыновья … Каленикъ … 1",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Яковъ Васильевъ третякъ … 22 … 26",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "quote": "Якова Васильева жена Федосья … 37",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Его же отъ второй жены сыновья … Каленикъ … 1",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Прокофьевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Василій Прокофьевъ третякъ … 40 … умеръ 1809 года",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "Васильевы дѣти: Иванъ … Яковъ … 6 … 22 … Федоръ … 4 … 20",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Яковъ Васильевъ третякъ … 22 … 26 … Якова Васильева братъ Федоръ Васильевъ … 20 … 24",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Василій Прокофьевъ третякъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "1795 (DAKO_280-2-63): the matching Ternovka household was not located. The 1811 return carries forward the 1795 ages but does not name Vasilii’s wife.",
+  "FM: Yakov’s mother was not identified. The wife listed with Yakov in 1816 belongs to his own generation.",
+  "MF and MM: the 1834 return gives Fedosya’s given name only; her parents were not identified."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 26,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 324499,
+   "cached": 3517969,
+   "cache_write": 0,
+   "output": 10982
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.2354,
+ "minutes": 1.9,
+ "people": {
+  "R": {
+   "given": "Семенъ",
+   "patronymic": "Остаповъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Остаповъ сынъ Семенъ … 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остаповъ сынъ Семенъ … 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Остапъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остапъ Григорьевъ Мартыненко … 29 … умеръ 1813го … Остаповъ сынъ Семенъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко … Григорьевы дети Остапъ … 13 … 29 … Остаповъ сынъ Семенъ … 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "у нихъ детки роженные послѣ ревизии сыновья Остапъ … 13",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко … 49 … умеръ 1809го года … Григорьевы дети Остапъ … 13 … 29",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко … 36 … 49",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "quote": "Григорей Алексеевъ снъ Мартыненко … 36",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ульяна",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Уляна"
+    },
+    {
+     "given": "Улiана"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 851,
+     "quote": "Остапа Григорьева мать Ульяна Афонасьева … 50",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "у него второбрачная жена Ульяна Афанасьева дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "quote": "Григорей Алексеевъ снъ Мартыненко",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Афанасей",
+   "patronymic": "",
+   "surname": "Безухъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Безуха"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "Ульяна Афанасьева дочь … у обывателя Афанасея Безуха",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M, MF, MM и более дальняя материнская линия: в найденных записях Пушкарной мать Семена не названа. Для проверки нужны запись о его крещении около 1805 года или ревизская сказка места, куда он был перечислен в 1814 году (перечисление отмечено в DAKhO_31-141-145, кадр 850).",
+  "FFM и более ранняя линия Григория: в найденных записях названо лишь имя его отца через отчество; мать не названа. Нужна более ранняя посемейная запись.",
+  "FMM и более ранняя линия Ульяны: ее мать не названа. Для проверки семьи Афанасея нужна сказка по месту происхождения Ульяны в Миропольском округе, указанному на кадре 238 дела DAKhO_31-141-57."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 10,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 82545,
+   "cached": 294121,
+   "cache_write": 0,
+   "output": 4093
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

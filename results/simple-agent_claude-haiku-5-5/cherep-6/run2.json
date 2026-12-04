@@ -1,0 +1,81 @@
+{
+ "task": "cherep-6",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0889,
+ "minutes": 1.3,
+ "people": {
+  "R": {
+   "given": "Моисей",
+   "patronymic": "Петровъ",
+   "surname": "Штельмахъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "side": "",
+     "quote": "Брат его Мойсей Петровъ (Штельмахъ), 38 лет; жена его Марія Никифорова, 23",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "Штельмахъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "side": "",
+     "quote": "Никита Петровъ Штельмахъ, 33; Мойсей Петровъ (брат его)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": "",
+     "quote": "Петръ ... сынъ Штельмахъ, 30 (1817)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокія",
+   "patronymic": "Тимофеевна",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "side": "",
+     "quote": "Мать его Евдокія Тимофеева, 68",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: father's father of Моисей is not named in any of the three volumes (1802 frames 1731-1773 and 1817 frames 1380-1406 not identified for Петр's parents)",
+  "MF: Евдокія Тимофеевна's father is named only by patronymic (Тимофей); surname and further ancestors not found",
+  "FM and MM: the mother of Петр and the mother of Евдокія are not named"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 16,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 34,
+   "cached": 444302,
+   "cache_write": 58577,
+   "output": 12027
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

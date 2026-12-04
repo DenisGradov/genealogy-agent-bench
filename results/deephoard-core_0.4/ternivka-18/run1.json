@@ -1,0 +1,629 @@
+{
+ "task": "ternivka-18",
+ "system": "DeepHoard Core, conductor 0.4 (Opus by subscription)",
+ "cost_usd": 10.96,
+ "minutes": 22.0,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярынич",
+   "given_orig": "Захарій",
+   "patronymic_orig": "Авраамов",
+   "surname_orig": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "quote": "111. Авраамъ Семеновъ Ярыничъ 44 умеръ 1820. Авраама Семенова сынъ Захарій 18 — 36. Захарія Авраамова сынъ Онисимъ новорожденный — 12.",
+     "legibility": "marginal",
+     "px_per_line": 12.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "L",
+     "quote": "87. аврамъ Семеновъ Ярынич 40 — 44. аврамовъ сынъ захарій 14 — 18",
+     "legibility": "hard",
+     "px_per_line": 10.5
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "quote": "111. Авраамъ Семеновъ Ярыничъ 44 умеръ 1820. Авраама Семенова сынъ Захарій 18 — 36. Захарія Авраамова сынъ Онисимъ новорожденный — 12.",
+     "legibility": "marginal",
+     "px_per_line": 12.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "L",
+     "entry": "87",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r4",
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "entry": "111",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Анна",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "R",
+     "quote": "111. Захарія Авраамова жена Анна — 37. Его же дочери: Марѳа 7, Зиновія 5, Параскевія 2",
+     "legibility": "hard",
+     "px_per_line": 14.5
+    }
+   ],
+   "legibility": "hard"
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "given_orig": "Авраам",
+   "patronymic_orig": "Семенов",
+   "surname_orig": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "L",
+     "quote": "87. аврамъ Семеновъ Ярынич 40 — 44. аврамовъ сынъ захарій 14 — 18",
+     "legibility": "marginal",
+     "px_per_line": 10.5
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "quote": "111. Авраамъ Семеновъ Ярыничъ 44 умеръ 1820. Авраама Семенова сынъ Захарій 18 — 36.",
+     "legibility": "marginal",
+     "px_per_line": 12.0
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "quote": "111. Авраамъ Семеновъ Ярыничъ 44 умеръ 1820. Авраама Семенова сынъ Захарій 18 — 36.",
+     "legibility": "marginal",
+     "px_per_line": 12.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "дочери ... арина вдова [Николаевы] 46. У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24. У него Жена Авдотья Мартинова 22.",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24. У него Жена Авдотья Мартинова 22.",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24. У него Жена Авдотья Мартинова 22.",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "clear",
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "L",
+     "entry": "87",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": true
+    },
+    {
+     "request": "r4",
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "entry": "111",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": true
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Авраам",
+     "patronymic": "Семенов",
+     "surname": "Ярынич"
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "L",
+     "entry": "87",
+     "legibility": "hard",
+     "role": "head",
+     "given": "Аврамъ",
+     "patronymic": "Семеновъ",
+     "surname": "Ярыни?ъ",
+     "as_written": "аврамъ Семеновъ Ярыни?ъ"
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "entry": "111",
+     "legibility": "marginal",
+     "role": "head",
+     "given": "Авр??мъ",
+     "patronymic": "Семеновъ",
+     "surname": "?рыничъ/?рыгичъ",
+     "as_written": "Авр??мъ Семеновъ ?рыничъ"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Мартинова",
+   "surname": "",
+   "given_orig": "Авдотья",
+   "patronymic_orig": "Мартинова",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "R",
+     "quote": "87. аврама Семенова жена авдотья — 42.",
+     "legibility": "marginal",
+     "px_per_line": 17.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "Аврамъ 24. У него Жена авдотья мартинова 22. У авдотьи мать татьяна Иванова вдова 40",
+     "legibility": "marginal",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "Аврамъ 24. У него Жена авдотья мартинова 22. У авдотьи мать татьяна Иванова вдова 40",
+     "legibility": "marginal",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "marginal",
+   "reason": "legibility",
+   "uncertain": [
+    "given",
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r2",
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "R",
+     "entry": "87",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    },
+    {
+     "request": "r3",
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "entry": "66",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Ярынич",
+   "given_orig": "Семен",
+   "patronymic_orig": "",
+   "surname_orig": "Ярынич",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "L",
+     "quote": "87. аврамъ Семеновъ Ярынич 40 — 44. аврамовъ сынъ захарій 14 — 18",
+     "legibility": "hard",
+     "px_per_line": 10.5
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "арина вдова ... У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "арина вдова Николаевы 46. У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "L",
+     "quote": "87. аврамъ Семеновъ Ярынич 40 — 44.",
+     "legibility": "hard",
+     "px_per_line": 10.5
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "арина вдова Николаевы 46. У нея дети: Андрей 10, Сыны Евстафий Семеновы 20, Авраамъ 24",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "L",
+     "quote": "111. Авраамъ Семеновъ Ярыничъ 44 умеръ 1820.",
+     "legibility": "hard",
+     "px_per_line": 12.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "арина вдова Николаевы 46. У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "surname"
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "Малиборода",
+   "given_orig": "Арина",
+   "patronymic_orig": "Николаева",
+   "surname_orig": "Малиборода",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "дочери прасковья, арина вдова Николаевы 12, 46. У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "дочери прасковья, арина вдова Николаевы 12, 46. У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "дочери прасковья, арина вдова Николаевы 12, 46. У нея дети: Андрей 10, Сыны Евстафий Семеновы 20, Авраамъ 24. У него Жена авдотья Мартинова 22.",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "дочери прасковья, арина вдова Николаевы 12, 46. У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "patronymic",
+    "surname"
+   ]
+  },
+  "FMF": {
+   "given": "Мартин",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Мартин",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "У него Жена авдотья мартинова 22. У авдотьи мать татьяна Иванова вдова 40. У нея дети: Сын Степан 8, ... дочери ... мартиновы",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "У него Жена авдотья мартинова 22. У авдотьи мать татьяна Иванова вдова 40. У нея дети: Сын Степан 8 ... дочери ... Мартиновы",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "У него Жена авдотья мартинова 22. У авдотьи мать татьяна Иванова вдова 40. У нея дети: Сын Степан 8, дочери Зиновья 11, Агафья? 12, Катерина 15 Мартиновы",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "patronymic",
+    "surname"
+   ]
+  },
+  "FMM": {
+   "given": "Татьяна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "given_orig": "Татьяна",
+   "patronymic_orig": "Иванова",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "У авдотьи мать татьяна Иванова вдова 40",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "У него Жена авдотья мартинова 22. У авдотьи мать татьяна Иванова вдова 40",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "patronymic"
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Малиборода",
+   "given_orig": "Николай",
+   "patronymic_orig": "Иванов",
+   "surname_orig": "Малиборода",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": "",
+     "quote": "64 Николай Ивановъ Малибороди 119. У него Жена Настасья Лукьянова 60.",
+     "legibility": "hard",
+     "px_per_line": 39.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "дочери прасковья, арина вдова Николаевы 12, 46. У нея дети ... Аврамъ 24",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": "",
+     "quote": "64 Николай Ивановъ Малибороди 119. У него Жена Настасья Лукьянова 60.",
+     "legibility": "hard",
+     "px_per_line": 39.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "дочери прасковья, арина вдова Николаевы 12, 46. У нея дети: Сыны Андрей 10, Евстафий Семеновы 20, Аврамъ 24",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname"
+   ]
+  },
+  "FMMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Иван",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": "",
+     "quote": "У авдотьи мать татьяна Иванова вдова 40",
+     "legibility": "clear",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "patronymic"
+   ]
+  },
+  "FFMFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "Малиборода",
+   "given_orig": "Иван",
+   "patronymic_orig": "",
+   "surname_orig": "Малиборода",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": "",
+     "quote": "64 Николай Ивановъ Малибороди 119. У него Жена Настасья Лукьянова 60.",
+     "legibility": "clear",
+     "px_per_line": 39.0
+    }
+   ],
+   "legibility": "clear"
+  }
+ },
+ "missing_books": [
+  "F: нет метрик о рождении 1818–1824 (среди томов только ревизские сказки)",
+  "F: нет метрических книг (браков) 1796–1822 — брак Захария и Анны не найти",
+  "M: нет метрик о рождении 1818–1824",
+  "M: нет метрик о браках 1796–1822 (девичья фамилия Анны неизвестна)",
+  "FF: нет метрик о рождении 1795–1801 (Захарий Авраамов, род. ок. 1798)",
+  "FF: нет метрик о браках 1773–1799",
+  "FM: нет метрик о браках и рождениях 1790–1801",
+  "FM: нет метрик о браках 1773–1799",
+  "MF: нет метрик о браках 1796–1822 — девичья фамилия Анны и её отец не названы",
+  "MF: нет метрик о браках 1796–1822 (девичья фамилия Анны не названа)",
+  "MF: нет метрик о браках 1796–1834 (брак Захария Авраамова и Анны, девичья фамилия Анны не названа)",
+  "MF: нет метрик о рождении 1794–1800",
+  "MF: нет исповедных ведомостей с. Терновка",
+  "MM: нет метрик о браках 1796–1822",
+  "MM: нет метрик о браках 1796–1834",
+  "MM: нет метрик о рождении 1794–1800",
+  "FFF: нет метрик о браках 1773–1799",
+  "FFF: нет метрических книг о рождении 1765–1780 по Терновке/Тарнавке",
+  "FFF: нет метрических книг (браков) 1747–1773 по Терновке",
+  "FFF: нет ревизских сказок до 1795 (3-я ревизия 1763, 4-я 1782)",
+  "FFM: нет метрик о браках 1773–1799",
+  "FFM: нет метрических книг о рождении 1765–1780",
+  "FFM: нет метрических книг (браков) 1747–1773",
+  "FMF: нет метрик о браках 1773–1799",
+  "FMF: нет метрик о рождении 1771–1777 (Терновка)",
+  "FMF: ревизская сказка 1782 (4-я ревизия) в томах отсутствует",
+  "FMF: нет метрик о браках 1749–1775",
+  "FMF: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FMM: нет метрик о браках 1773–1799",
+  "FMM: нет метрик о рождении 1771–1777 (Терновка)",
+  "FMM: нет метрик о браках 1749–1775",
+  "FFFF: нет метрик и ревизских сказок до 1795",
+  "FFFF: нет метрик о рождении 1722–1756",
+  "FFFF: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FFFM: нет метрик и ревизских сказок до 1795",
+  "FFFM: нет метрик о рождении 1722–1756",
+  "FFFM: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FFMF: нет метрик о рождении 1746–1752 (самый ранний том — ревизская сказка 1795)",
+  "FFMM: нет метрик о браках 1720–1750",
+  "FFMM: нет метрик о рождении 1746–1752",
+  "FFMM: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FMFF: нет метрик о браках и рождениях 1720–1775",
+  "FMFF: нет ревизских сказок до 1795",
+  "FMFF: нет метрик о рождении 1724–1758 (Терновка)",
+  "FMFF: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FMFM: нет метрик о браках и рождениях 1720–1775",
+  "FMFM: нет ревизских сказок до 1795",
+  "FMFM: нет метрик о рождении 1724–1758 (Терновка)",
+  "FMFM: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FMMF: нет метрик о браках 1749–1775",
+  "FMMF: нет метрик о рождении 1750–1760",
+  "FMMF: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FMMF: нет метрик о браках 1730–1790 (брак Мартина и Татьяны не найти)",
+  "FMMM: нет метрик о браках и рождениях 1730–1775",
+  "FMMM: нет ревизских сказок до 1795",
+  "FMMM: нет метрик о рождении 1750–1760",
+  "FMMM: нет метрик о браках 1730–1760",
+  "FMMM: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FFMFF: нет томов (births/metrics/mixed) за 1673–1679 (±15 лет); нет томов (census/confession/revision) за 1673–1699 (±15 лет)",
+  "FFMFM: нет томов (births/metrics/mixed) за 1673–1679 (±15 лет); нет томов (census/confession/revision) за 1673–1699 (±15 лет)",
+  "FMMFF: нет метрик и ревизских сказок до 1795",
+  "FMMFF: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FMMFM: нет метрик и ревизских сказок до 1795",
+  "FMMFM: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FMMMF: нет метрик и ревизских сказок до 1795",
+  "FMMMM: нет метрик и ревизских сказок до 1795",
+  "B:FFM: нет томов (marriages/metrics/mixed) за 1724–1750 (±15 лет); нет томов (census/confession/revision) за 1744–1769 (±15 лет)",
+  "B:FFMF: нет томов (marriages/metrics/mixed) за 1651–1677 (±15 лет); нет томов (census/confession/revision) за 1671–1696 (±15 лет)"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 18,
+  "cost_note": "API-equivalent; run on a subscription",
+  "audit": "offline",
+  "error": null
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "task": "cherep-5",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.6378,
+ "minutes": 3.2,
+ "people": {
+  "F": {
+   "given": "Даниилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даниилъ Васильевъ сынъ Присяжнюкъ 25; жена его Марья ... дочь 20; Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Иосифъ Даниловъ Присяжнюкъ 35 (hh 110, с братьями Максимъ, Галактионъ, Осипъ Даниловы Присяжнюкъ); Даниилъ Васильевъ Присяжнюкъ 62",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марья",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Марья",
+     "patronymic": "Пилипова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марья Ильина дочь 20; Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даниилъ Васильевъ Присяжнюкъ 62, жена его Мария Ильева 61",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "66: Василий Васильев сын присяжнюк 36; жена его Федора Федорова дочь 32; дети их Даниил 15, Петр 8, Иван 6, Ирина 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55 ... Даниилъ Васильевъ сынъ Присяжнюкъ 25 (тот же двор 78)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евдокия",
+     "patronymic": "Иоаннова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Федора Федорова дочь 32; дети их Даниил 15, Петр 8, Иван 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Евдосия Иоаннова дочь 46 (жена Василия в 1817, возможно мачеха)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: the mother's parents (Ilya ...) are not named in any of the volumes",
+  "FFF/FFM beyond Vasily: Vasily's own parents not identified (the 1802 list shows only his patronymic Vasilyev; his brother Nikita is in hh 65)",
+  "FMF/FMM: the parents of Fedora are not named beyond her patronymic"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 27,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 56,
+   "cached": 1522934,
+   "cache_write": 126026,
+   "output": 17034
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

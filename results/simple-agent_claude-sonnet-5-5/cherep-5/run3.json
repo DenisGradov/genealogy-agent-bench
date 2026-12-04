@@ -1,0 +1,91 @@
+{
+ "task": "cherep-5",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.6184,
+ "minutes": 2.9,
+ "people": {
+  "R": {
+   "given": "Иосифъ",
+   "patronymic": "Даниловъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Иосифъ Даниловъ Присяжнюкъ 35; жена его Марія Даниловна 32; дѣти Симеонъ, Аринина, Анастасія, Евфросинія",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даниилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Данилъ Васильевъ Присяжнюкъ 62; жена его Марія Ивиева 61; сынъ ихъ Павелъ 16 (adjacent household of Иосифъ Даниловъ Присяжнюкъ; link inferred from patronymic, surname and neighbouring household)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Ивановна",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Марія",
+     "patronymic": "Ильинична"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Ивиева 61 (wife of Данилъ Васильевъ Присяжнюкъ)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "Присяжнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Данилъ Васильевъ Присяжнюкъ 62 (father's patronymic only)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM, MF, MM and FFM: not found; the 1817 and 1802 lists were not located for the Присяжнюк family within the step budget (only partly scanned).",
+  "FF Василий is known only from Даниил's patronymic in the 1855 list; Даниил was not found in 1817 or 1802."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 27,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 56,
+   "cached": 1663638,
+   "cache_write": 124011,
+   "output": 14189
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

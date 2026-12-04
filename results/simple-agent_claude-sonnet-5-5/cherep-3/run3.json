@@ -1,0 +1,83 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.3662,
+ "minutes": 2.0,
+ "people": {
+  "F": {
+   "given": "Гоакимъ",
+   "patronymic": "Васильевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Гоакимъ Васильевъ сынъ Галунъ 30; жена его Ефимия Антонова 27; Давидъ сынъ ихъ 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Галунъ ... дѣти ихъ Якимъ 15, Пелагія, Параскева, Елена",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Ефимия Антонова 27",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Григорьевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Галунъ; жена его Анна Иванова дочь; дѣти ихъ Якимъ 15 ...",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василій Григорьевъ сынъ Галунъ 58, дѣти его Параскевія, Марія (same household 213 as Гоакимъ Васильевъ)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Анна Иванова is the wife of Василій Галунъ in 1802, but she was 29 and Якимъ 15, so she may be a stepmother; not claimed.",
+  "MF: Антонъ is known only from the mother's patronymic; his own record was not found.",
+  "FFF and further back: Григорій Галунъ is not in the 1802 list as a father; no earlier book in the set."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 20,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 42,
+   "cached": 808785,
+   "cache_write": 82394,
+   "output": 7922
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

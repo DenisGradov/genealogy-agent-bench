@@ -1,0 +1,146 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 0.7947,
+ "minutes": 2.0,
+ "people": {
+  "R": {
+   "given": "Давидъ",
+   "patronymic": "",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ ... жена его Евфимія Антонова 27 ... Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Іоакимъ",
+   "patronymic": "Васильевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ; жена его Евфимія Антонова; Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Галунъ 47 ... дѣти ихъ Якимъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимія",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Евфимія Антонова [дочь] 27 ... Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Григорьевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Галунъ 47, Жена его Анна Иванова дочь 29, дѣти ихъ Якимъ 15, Пелагія 11, Параскева 8, Елена 1",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василій Григорьевъ сынъ Галунъ 58, дѣти его Параскевія 23, Марія 13 (same household no. 213 as Іоакимъ Васильевъ сынъ Галунъ)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Жена его Анна Иванова дочь 29, дѣти ихъ Якимъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорій",
+   "patronymic": "",
+   "surname": "Галунъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Галунъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антоній",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Антонъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Евфимія Антонова",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Анна Иванова is named in 1802 as the wife of Василій, with Якимъ listed among 'дѣти ихъ'. But she was 29 and Якимъ 15, so she may be his stepmother. Marked likely.",
+  "FFF Григорій: known only from Василій's patronymic. No earlier confession list than 1802 is in the set.",
+  "MF and MM: Евфимія Антонова's family was not traced. Only her patronymic is known.",
+  "1855 volume not checked for the root as an adult. It is not needed for the ancestor links."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 24,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 50,
+   "cached": 1031055,
+   "cache_write": 90868,
+   "output": 6695
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

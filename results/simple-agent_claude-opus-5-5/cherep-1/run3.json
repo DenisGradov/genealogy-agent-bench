@@ -1,0 +1,184 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 0.3761,
+ "minutes": 1.3,
+ "people": {
+  "R": {
+   "given": "Никита",
+   "patronymic": "Васильевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Василіевъ Кривенчукъ 49 ... сынъ его Климентій 16 ... Отецъ его Василій Стефановъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефановъ сынъ Кривенчукъ 36 / жена его Анастасия ... дочь 31 / дѣти ихъ Никита 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Стефановъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Отецъ его Василій Стефановъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефановъ сынъ Кривенчукъ 36 ... дѣти ихъ Никита 8",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ 51 / Жена его Ксенія Федорова дочь 42 / дѣти ихъ Афанасій 20, Василій 18, Иванъ 16, Максимъ 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасія",
+   "patronymic": "Афанасіева",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Анастасія",
+     "patronymic": "Даниилова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Афанасиева дочь 31 / дѣти ихъ Никита 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Василіевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ 51 ... дѣти ихъ Афанасій 20, Василій 18, Иванъ 16",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Иоанновъ (?) сынъ Кривенчукъ 74",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксенія",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Жена его Ксенія Федорова дочь 42 / дѣти ихъ ... Василій 18",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Іоаннъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ 51",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Иоанновъ сынъ Кривенчукъ 74 (conflicting patronymic)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Афанасій",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Даниилъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Анастасия Афанасиева дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федоръ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Ксенія Федорова дочь",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF/FFM: earliest volume is 1802, Stefan is already head of household; his parents are not listed (patronymic only; 1817 gives a conflicting patronymic)",
+  "MM and the mother's family: maiden household not identified; the mother's surname is not stated",
+  "FMM: Ksenia's parents are not listed in any volume"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 32,
+   "cached": 266014,
+   "cache_write": 39603,
+   "output": 6240
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

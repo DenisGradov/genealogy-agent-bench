@@ -1,0 +1,139 @@
+{
+ "task": "ternivka-6",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.4245,
+ "minutes": 1.9,
+ "people": {
+  "R": {
+   "given": "Василій",
+   "patronymic": "Романовъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Романовы сыновья: Василій … 3",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Романа Николаева сыновья: Василій … 3 … 21",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Романъ",
+   "patronymic": "Николаевъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Николая Степанова сынъ Романъ … 34 … 52. Романа Николаева сыновья: Василій … 3 … 21",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Николаевъ сынъ Романъ … 30 … 34. Романовы сыновья: Василій … 3",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хевронья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Хавронья"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "Романа Николаева жена Хевронья … 45",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "Романа Николаева жена Хавронья … 27",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степановъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Николай Степановъ Колесникъ … 80 … умеръ 1826. Николая Степанова сынъ Романъ … 34 … 52",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Николай Степановъ Колесникъ … 76 … 80. Николаевъ сынъ Романъ … 30 … 34",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Николай Степановъ Колесникъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Семейную запись в ревизиях 1795 и 1811 годов найти не удалось; имя отца Николая известно только из отчества.",
+  "FM: мать Романа не установлена.",
+  "MF, MM: родители Хевроньи не установлены; в найденных записях она названа только женой Романа.",
+  "FFM и более ранние предки не установлены."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 13,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 155644,
+   "cached": 807954,
+   "cache_write": 0,
+   "output": 3245
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

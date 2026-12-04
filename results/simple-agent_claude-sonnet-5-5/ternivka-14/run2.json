@@ -1,24 +1,149 @@
 {
  "task": "ternivka-14",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.4905,
+ "minutes": 2.5,
+ "people": {
+  "R": {
+   "given": "Ефимъ",
+   "patronymic": "Андреевъ",
+   "surname": "Порожній",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Андрея романова сыновья: Семенъ, Ефимъ (новорожденные, ныне 17 и 13)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романовъ",
+   "surname": "Порожній",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романа Алексеева сынъ Андрей 29, умер 1823; Андрея романова сыновья: Семенъ, Ефимъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "quote": "романовъ сынъ Андрей 25 / 29",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфалья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евфимья"
+    },
+    {
+     "given": "Афилья"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "right",
+     "quote": "Андрея романова жена Евфалья 45",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "quote": "Андрея романова жена Афилія 27",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Романъ",
+   "patronymic": "Алексеевъ",
+   "surname": "Порожній",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожній 59 ... Романа Алексеева сынъ Андрей",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "quote": "романъ алексеевъ пороной 55/59; романовъ сынъ Андрей",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "quote": "Романа Алексеева жена Катерина 50",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожній",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: mother's parents are not named in the 1816 or 1834 lists",
+  "FFF (Алексей): known only from Roman's patronymic; his own household was not found (the 1795/1811 volumes were not searched)",
+  "FM: her parents are not named in the volumes searched"
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 28,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 58,
+   "cached": 1212008,
+   "cache_write": 89482,
+   "output": 14550
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnH9JiT8vMb5wJD11jW, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }

@@ -1,0 +1,118 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.2358,
+ "minutes": 1.3,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефановъ",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефанов сын Кривенчук 36 / жена его Анастасия Афанасьева дочь 31 / дети их Никита 8",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Афанасьева дочь 31",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Васильевъ",
+   "surname": "кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефан василиев сын кривенчук 51; жена его Ксения федорова дочь; дети их Афанасий 20, Василий 18, Иван 16, Максим 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефанов сын Кривенчук 36",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Жена его ксения федорова дочь 42",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефан василиев сын кривенчук 51",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Афанасий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Анастасия Афанасьева дочь 31",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MM, FFM and further: mothers' parents/ancestors not traced; maternal line (Анастасия Афанасьева) not located in 1802 list",
+  "Nikita's age in 1817 (8) is about 3 years below the stated birth year ~1806; identification rests on the name and the patronymic Васильевич"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 16,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 34,
+   "cached": 323015,
+   "cache_write": 50473,
+   "output": 7721
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

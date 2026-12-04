@@ -1,0 +1,36 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0991,
+ "minutes": 1.5,
+ "people": {
+  "R": {
+   "given": "Нестор",
+   "patronymic": "Никитович",
+   "surname": "Матохнюк",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: the root's father is not named with a sure link in any volume. The 1855 list (DAKhmO_315-1-8330, frames 2996-2998) has a Nestor Nikitich Matokhnyuk, but his age there reads about 21-24, not the about 34 expected for the root, and his household is hard to read, so I did not treat him as the root.",
+  "M: the mother is not named with a sure link. A 'Мать его Марія' aged 61 appears in the 1855 frame 2998 household, but only with that unclear Nestor entry, so I did not record her.",
+  "FF, FM, MF, MM and deeper: no ancestor could be tied to the root with confidence. The 1817 (DAKhmO_315-1-7037, frames 1380-1406) and 1802 (DAKhmO_315-1-6816, frames 1731-1773) lists were only partly searched; Matokhnyuk entries there (e.g. frame 1398, Nikita Matokhnyuk 26 with wife Maria) are not linked to the root in any record."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 21,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 44,
+   "cached": 608006,
+   "cache_write": 53691,
+   "output": 14065
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

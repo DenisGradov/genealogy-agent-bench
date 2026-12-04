@@ -1,0 +1,532 @@
+{
+ "task": "ternivka-1",
+ "system": "DeepHoard Core, conductor 0.4 (Opus by subscription)",
+ "cost_usd": 9.41,
+ "minutes": 20.8,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихачас/Лихочас/Лихочас/Лихачас",
+   "given_orig": "Григорий",
+   "patronymic_orig": "Васильев",
+   "surname_orig": "Лихачас/Лихочас/Лихочас/Лихачас",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "L",
+     "quote": "2. Василiя Васильева братъ Григорiй Васильевъ Лихачасъ … 26. умеръ 1822 / Григорiя Васильева сыновья: Иванъ … Иванъ меньшой … Иустий … Трофимъ — новорожденный … 7.",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "василья Петрова другой сынъ Григорий … 22 … 26 / Григорьевы сыны Иванъ, Иванъ … вновь рожденные",
+     "legibility": "marginal",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "L",
+     "quote": "2. Василiя Васильева братъ Григорiй Васильевъ Лихачасъ … 26. умеръ 1822 / Григорiя Васильева сыновья: Иванъ … Иванъ меньшой … Иустий … Трофимъ — новорожденный",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40 / у него жена агафия петрова 35 / у них дети сыны василий 15 григорий 6",
+     "legibility": "clear",
+     "px_per_line": 34.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "surname",
+    "patronymic"
+   ],
+   "verify": "partial",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "entry": "1",
+     "outcome": "partial",
+     "fields": [
+      "patronymic"
+     ],
+     "legibility": "marginal",
+     "blind_wild": false,
+     "partial_kind": "patronymic"
+    },
+    {
+     "request": "r4",
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "L",
+     "entry": "2",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": true
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Григорий",
+     "patronymic": "Васильев",
+     "surname": "Лихачас/Лихочас/Лихочас/Лихачас"
+    },
+    {
+     "by": "blind",
+     "outcome": "partial",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "entry": "1",
+     "legibility": "marginal",
+     "role": "son",
+     "given": "Григорий",
+     "patronymic": "Петрова",
+     "surname": "",
+     "as_written": "василия Петрова другой сынъ Григорий"
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "L",
+     "entry": "2",
+     "legibility": "hard",
+     "role": "head",
+     "given": "Григорій",
+     "patronymic": "Васильевъ",
+     "surname": "Лихач?",
+     "as_written": "Василія Васильева братъ Григорій Васильевъ Лихач?"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Пелагея",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "R",
+     "quote": "2 Григорiя Васильева жена Пелагея … 43.",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "quote": "Григорiя Васильева жена Пелагѣя … 25 / его же дочь Параскевья … 5",
+     "legibility": "marginal",
+     "px_per_line": 13.0
+    }
+   ],
+   "legibility": "hard",
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r2",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "entry": "1",
+     "outcome": "confirmed",
+     "reason": "role_unknown",
+     "legibility": "marginal",
+     "blind_wild": true
+    },
+    {
+     "request": "r5",
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "R",
+     "entry": "2",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Пелагея",
+     "patronymic": "",
+     "surname": ""
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "entry": "1",
+     "legibility": "marginal",
+     "role": "other",
+     "given": "Пелаг?я",
+     "patronymic": "",
+     "surname": "",
+     "as_written": "Григория васильева жена Пелаг?я"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лихочас",
+   "given_orig": "Василій",
+   "patronymic_orig": "Петров",
+   "surname_orig": "Лихочас",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "1 василий петровъ Лихочасъ былъ въ бѣгахъ воротился 1812 умеръ 1813 / василья Петрова сынъ василий … василья Петрова другой сынъ Григорий",
+     "legibility": "marginal",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40 / у него жена агафия петрова 35 / у них дети сыны василий 15 григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40 / у него жена агафия петрова 35 / у них дети сыны василий 15 григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname"
+   ],
+   "verify": "partial",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "entry": "1",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": true
+    },
+    {
+     "request": "r3",
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "entry": "1",
+     "outcome": "partial",
+     "fields": [
+      "surname"
+     ],
+     "given_agrees": true,
+     "surname_state": "differs",
+     "legibility": "hard",
+     "blind_wild": true
+    }
+   ],
+   "given_agrees": true,
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Василій",
+     "patronymic": "Петров",
+     "surname": "Лихочас"
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "entry": "1",
+     "legibility": "marginal",
+     "role": "head",
+     "given": "Василий",
+     "patronymic": "петровъ",
+     "surname": "Лихоча?ъ",
+     "as_written": "Василий петровъ Лихоча?ъ"
+    },
+    {
+     "by": "blind",
+     "outcome": "partial",
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "entry": "1",
+     "legibility": "hard",
+     "role": "head",
+     "given": "василий",
+     "patronymic": "пѣтровъ",
+     "surname": "Лихола?ъ",
+     "as_written": "василий пѣтровъ Лихола?ъ"
+    }
+   ],
+   "link_support": {
+    "child": "F",
+    "by": "verify",
+    "volume": "DAKO_280-2-369",
+    "frame": 598
+   }
+  },
+  "FM": {
+   "given": "Агафия",
+   "patronymic": "Петрова",
+   "surname": "",
+   "given_orig": "Агафія",
+   "patronymic_orig": "Петрова",
+   "surname_orig": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "quote": "1 василья петрова жена агафія … 51",
+     "legibility": "marginal",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "у него жена агафия петрова 35 / у них дети сыны василий 15 григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "у него жена агафия петрова 35 / у них дети сыны василий 15 григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r2",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "entry": "1",
+     "outcome": "confirmed",
+     "reason": "role_unknown",
+     "legibility": "marginal",
+     "blind_wild": false
+    },
+    {
+     "request": "r3",
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "entry": "1",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Лихочас",
+   "given_orig": "Петр",
+   "patronymic_orig": "",
+   "surname_orig": "Лихочас",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "василий петровъ Лихочасъ … василья Петрова сынъ",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40",
+     "legibility": "clear",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "1 василий петровъ Лихочасъ былъ въ бѣгахъ воротился 1812 умеръ 1813",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40 / у него жена агафия петрова 35 / у них дети сыны василий 15 григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "1 василий петровъ Лихочасъ былъ въ бѣгахъ воротился 1812 умеръ 1813 / василья Петрова сынъ василий … василья Петрова другой сынъ Григорий",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "given"
+   ]
+  },
+  "FMF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Петр",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "у него жена агафия петрова 35",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "у него жена агафия петрова 35",
+     "legibility": "clear",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40 / у него жена агафия петрова 35",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 василий петровъ Лихочасъ 40 / у него жена агафия петрова 35",
+     "legibility": "clear",
+     "px_per_line": 34.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "given"
+   ]
+  }
+ },
+ "missing_books": [
+  "F: нет метрик о рождении 1823–1829 (в наборе только ревизские сказки)",
+  "F: нет метрик о браках 1801–1827 (в списке только ревизские сказки)",
+  "M: нет метрик о рождении 1823–1829",
+  "M: нет метрик о браках 1801–1827",
+  "FF: ревизская сказка 1795 (DAKO_280-2-63) по Терновке не просмотрена",
+  "FF: нет метрик о браках 1765–1791 (запись брака Василия Петрова и Агафии не может быть найдена)",
+  "FF: нет ревизских сказок/исповедных ведомостей Терновки до 1795",
+  "FM: нет метрик о браках 1765–1791 — девичья фамилия неизвестна",
+  "MF: нет метрик о браках 1801–1827",
+  "MF: нет метрик о браках и рождениях 1785–1827 (девичья фамилия Пелагеи неизвестна)",
+  "MF: ревизская сказка 1811 (280-2-286) только мужской пол",
+  "MF: нет метрик о рождениях 1785–1800",
+  "MF: ревизская сказка 1811 (280-2-286) — только мужской пол",
+  "MM: нет метрик о браках 1801–1827",
+  "MM: нет метрик о браках и рождениях 1785–1827",
+  "MM: нет метрик о рождениях 1785–1800",
+  "FFF: нет метрик и ревизий Терновки до 1795",
+  "FFF: нет метрик о рождении 1752–1758",
+  "FFF: нет ревизий и исповедных ведомостей Терновки до 1795",
+  "FFF: нет метрик о браках 1730–1791",
+  "FFM: нет метрик о браках 1765–1791",
+  "FFM: нет ревизий Терновки до 1795",
+  "FFM: нет метрик о рождении 1752–1758",
+  "FFM: нет ревизий и исповедных ведомостей Терновки до 1795",
+  "FFM: нет метрик о браках 1730–1791",
+  "FMF: нет метрик о браках 1765–1791",
+  "FMF: нет метрик о рождении 1762–1768",
+  "FMF: нет ревизских сказок и исповедных ведомостей до 1795 (Агафия в 1795 уже замужем, при отце не записана)",
+  "FMF: нет метрик о браках 1740–1795 (брак Василия Петрова Лихочаса и Агафии не найти)",
+  "FMF: нет ревизий и исповедных ведомостей Терновки до 1795",
+  "FMM: нет метрик о браках 1765–1791",
+  "FMM: нет метрик о рождении 1762–1768",
+  "FMM: нет метрик о браках 1745–1768",
+  "FMM: нет ревизских сказок и исповедных ведомостей до 1795",
+  "FMM: нет метрик о браках и рождениях 1740–1795",
+  "FMM: нет ревизий Терновки до 1795",
+  "FMM: нет ревизских сказок и исповедных ведомостей Терновки до 1795",
+  "FFFF: нет метрик и ревизий Терновки до 1795",
+  "FFFF: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FFFM: нет метрик и ревизий Терновки до 1795",
+  "FFFM: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FFMF: нет метрик о браках 1730–1791",
+  "FFMM: нет метрик о браках 1730–1791",
+  "FMFF: нет метрик и ревизий Терновки до 1795",
+  "FMFF: нет томов (births/metrics/mixed) за 1715–1749 (±15 лет); нет томов (census/confession/revision) за 1715–1769 (±15 лет)",
+  "FMFM: нет метрик и ревизий Терновки до 1795",
+  "FMFM: нет томов (births/metrics/mixed) за 1715–1749 (±15 лет); нет томов (census/confession/revision) за 1715–1769 (±15 лет)",
+  "FMMF: нет метрик и ревизий Терновки до 1795",
+  "FMMM: нет метрик и ревизий Терновки до 1795"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 14,
+  "cost_note": "API-equivalent; run on a subscription",
+  "audit": "catalogue step searched Wikimedia Commons (found nothing, answer not affected)",
+  "error": null
+ }
+}

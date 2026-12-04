@@ -1,0 +1,27 @@
+{
+ "task": "ternivka-4",
+ "system": "simple_agent/1.0 compat:deepseek-flash",
+ "cost_usd": 0.2578,
+ "minutes": 13.0,
+ "people": {},
+ "missing_books": [
+  "F: In the 1834 revision (DAKO_280-2-687) the Терновка section (frames ~22-61, headed «Киевской губернии Черкасского уезда Села Терновки») contains Третяк/Третяченко households, but no household of a Степан Третяк with a son Лев (b. ~1831) could be read; the surname entries found there (e.g. frame 56) do not state that link, and no record naming Лев Степанов Третяк was located in the frames examined.",
+  "M, FF, FM: No record naming the wife of Степан or the parents of Степан was found; the 1811 and 1816 volumes were not searched to the point of locating a Степан Третяк household within the step budget."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 56,
+  "max_steps": 60,
+  "max_usd": 0.5,
+  "tokens": {
+   "input": 192014,
+   "cached": 4128256,
+   "cache_write": 0,
+   "output": 146183
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

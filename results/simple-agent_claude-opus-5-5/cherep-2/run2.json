@@ -1,0 +1,133 @@
+{
+ "task": "cherep-2",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 0.9857,
+ "minutes": 2.9,
+ "people": {
+  "R": {
+   "given": "Иванъ",
+   "patronymic": "Ивановъ",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иванъ Ивановъ Штокало 39, жена его Анна Миронова 28, дѣти ихъ Іосифъ 1, Анна 11, Софія 9; Филиппъ Ивановъ Штокало 30; Сила Ивановъ Штокало 30",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Іоаннъ",
+   "patronymic": "Стефановъ",
+   "surname": "Штокало",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Іосифъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ Штокало 33, жена его Софія Афанасіева дочь 26, Параскева Стефанова дочь 16, Марія Стефанова дочь 10 (household 147, next to Московка as in 1855)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иванъ Ивановъ Штокало 39 (only patronymic links root to this Іоаннъ; no infant Іоаннъ listed in the 1817 household)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Софія",
+   "patronymic": "Афанасіева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "жена его Софія Афанасіева дочь 26",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Федоровъ",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ Федоровъ сынъ Штокало 43, Жена его Анастасія Данилова дочь 33, дѣти ихъ Иванъ 16, Евфросинія 14, Параскева 10, Меланія 7",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ Штокало 33",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасія",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Жена его Анастасія Данилова дочь 33, дѣти ихъ Иванъ 16",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ Федоровъ сынъ Штокало 43",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "R→F: the 1817 Shtokalo household (frame 1396) has no infant Іоаннъ, so the father rests on the patronymic and the surname; no birth register in the set",
+  "M: named only as the wife of Іоаннъ Стефановъ in 1817; her parents are not named",
+  "MF/MM: not found in any volume",
+  "FFF/FFM: Федоръ is known only from Стефанъ's patronymic; no volume earlier than 1802",
+  "Not every frame of 1817 (1385-1394, 1400-1406) or 1855 (3026-3037) was checked for other Штокало households"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 48,
+   "cached": 1102090,
+   "cache_write": 96238,
+   "output": 14197
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

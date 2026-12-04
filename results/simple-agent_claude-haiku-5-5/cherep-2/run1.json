@@ -1,0 +1,35 @@
+{
+ "task": "cherep-2",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0843,
+ "minutes": 1.2,
+ "people": {
+  "R": {
+   "given": "Иванъ",
+   "patronymic": "Ивановъ",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not found. The 1817 list (DAKhmO_315-1-7037, frames 1380-1383) has Иоаннъ Иоанновъ сынъ Стокалъ, age 34, with wife Ирина Гаврилова дочь, age 22 (frame 1380). His patronymic and age fit a father of the root, but no record I read names a child Иванъ in that household, so the link is not established. I did not include him.",
+  "F, FF, M and further ancestors: the 1855 list (frames 2995-3002) and the 1802 list (frames 1731-1735) were only partly read. I found no record naming Штокало's parents or a link to any other ancestor. The 1855 Штокало household was not located, because the surname is hard to read in the scans."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 16,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 34,
+   "cached": 405155,
+   "cache_write": 58365,
+   "output": 10999
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

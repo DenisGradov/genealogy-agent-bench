@@ -1,24 +1,103 @@
 {
  "task": "ternivka-9",
  "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
- "cost_usd": 0.0,
- "minutes": 0.0,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.4608,
+ "minutes": 2.3,
+ "people": {
+  "F": {
+   "given": "Карпъ",
+   "patronymic": "Ивановъ",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Карпа Иванова сынъ Тарасъ — новорожденный — 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "Ивана Лукьянова другие сыновья: Карпъ 7 (11)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Карпа Иванова жена Агафья 24; Его же дочь Устинья 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Лукьяновъ",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Иванъ Лукьяновъ Головатый 50 умер 1832; Ивана Лукьянова сыновья: Матвей, Карпъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "Иванъ Лукьяновъ Головатый 46 (50); Ивана Лукьянова другие сыновья Карпъ, Иванъ, Семенъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "right",
+     "quote": "Ивана Лукьянова жена Аксинья 49",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: Karp's wife Agafya is named only as his wife (age 24 in 1834); her parents are not named in the revision lists found.",
+  "FFF (Lukyan) and FFM: Ivan Lukyanov's household in the 1795/1811 volumes was not located within the step limit; only his patronymic Лукьяновъ is known.",
+  "FM: Aksinya is listed as Ivan's wife in 1816, but no record states that she is Karp's mother."
+ ],
  "run": {
-  "stop": "error",
-  "steps": null,
+  "stop": "submitted",
+  "steps": 22,
   "max_steps": 60,
   "max_usd": 3.0,
   "tokens": {
-   "input": 0,
-   "cached": 0,
-   "cache_write": 0,
-   "output": 0
+   "input": 46,
+   "cached": 879976,
+   "cache_write": 85535,
+   "output": 15888
   },
   "image_max_px": 1568,
   "effort": "high",
   "thinking": null,
-  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnJxEGpo3X93wshLp3A, path: /v1/messages, type: invalid_request_error)"
+  "error": null
  }
 }
