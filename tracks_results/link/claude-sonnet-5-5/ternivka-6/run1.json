@@ -1,0 +1,102 @@
+{
+ "task": "ternivka-6",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.02432,
+ "minutes": 0.19,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Романа Николаева | Василий Романов | - > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Романа Николаева | Василий Романов | 3 > 21"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавроня",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Романа Николаева | Хавроня | 27"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Романа Николаева | Хевронья | 45"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 30 > 34"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Николая Степанова | Катерина Афанасьева | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Николай Степанов Колесник | - > 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother's patronymic and parents are not given in any record; only her first name appears as the wife of Роман Николаев.",
+  "FFM, FFFF and beyond: no earlier revision lists in the transcriptions to trace them; Николай's father is known only from the patronymic."
+ ],
+ "run": {
+  "tokens": {
+   "input": 298,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1474
+  },
+  "error": null,
+  "note": null
+ }
+}

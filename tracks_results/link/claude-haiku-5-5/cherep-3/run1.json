@@ -1,0 +1,68 @@
+{
+ "task": "cherep-3",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.00871,
+ "minutes": 0.19,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37 [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2 [second reader: name Даниил]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григорьев",
+   "surname": "Гилюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58 [second reader: surname Гилун]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: the wife of Василий Гилюк (Иоаким's mother) is not named in any record found",
+  "MF: the maternal grandfather of David is not given; Ефимия Антонова's father is not named in the transcriptions",
+  "MM: no record names Ефимия Антонова's mother",
+  "FFF: Василий Гилюк's father is not named; the patronymic Григорьев belongs to the household head and is not linked to a further generation"
+ ],
+ "run": {
+  "tokens": {
+   "input": 311,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 2351
+  },
+  "error": null,
+  "note": null
+ }
+}

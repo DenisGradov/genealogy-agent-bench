@@ -1,0 +1,141 @@
+{
+ "task": "pushkarna-5",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4228,
+ "minutes": 2.5,
+ "people": {
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "102 Осипъ федоровъ сынъ котенко 20 — 36; Осиповы дети: Иванъ, Герасимъ 6, Григорей 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "86 Осипъ Федоровъ Котенко 36 — 40; Осипа Федорова сыновья Герасимъ 6 — 10, Григорей 2 — 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Степанова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "86 Осипа федорова жена Анна — 40; Его же дочь Прасковія 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "Осипъ федоровъ сынъ Котенко ... у него жена Анна Степанова дочь, взята в слободе Пушкарной подданного Степана Суравленка",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "Семеновъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семенов сын Котенко 47; жена его Марфа Ефимова дочь; у них дети сыновья Дмитрей 13, Николай 12, Петра 9, Осия 7; дочь Анастасия",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федора семенов сын Котенко 47 — 60; жена Марфа Ефремова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "жена его Марфа Ефимова дочь; у них дети сыновья Дмитрей, Николай, Петра, Осия",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "Суравленко",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Управленко"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "жена Анна Степанова дочь. Взята в слободе Пушкарной подданного Степана Суравленка",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "patronymic": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семенов сын Котенко (отчество отца Федора)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF Семенъ: named only by Fedor's patronymic; no earlier revision in the set.",
+  "MM: Anna's mother is not named in any volume",
+  "FFM and further: no earlier books in the set"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1049338,
+   "cache_write": 80124,
+   "output": 11743
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "task": "cherep-2",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.40157,
+ "minutes": 3.81,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "patronymic": "Стефанов",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Федоров",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | глава | Стефан Федоров Штокало | - > 45  [second reader: age 43]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Даниилова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "f | жена его | Анастасия Даниилова | 33"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: Иван Стефанов Штокало (born ~1786, age 16 in 1802) does not appear as an adult head of household in the 1817 (DAKhmO_315-1-7037) or 1855 (DAKhmO_315-1-8330) confession lists; the link to the root person rests entirely on the matching surname, the root's patronymic 'Иванович' implying a father named Иван, appropriate birth year, and same parish—no record names him explicitly as father of the root.",
+  "FFF: Стефан Федоров Штокало's father Федор (implied by patronymic Федоров) is absent from all available records; 1802 is the earliest source for this family line, making further paternal ancestry untraceable.",
+  "FFM: Mother of Стефан Федоров Штокало not found in any available record; the 1802 list is the earliest source and contains no earlier generation for this household."
+ ],
+ "run": {
+  "tokens": {
+   "input": 281,
+   "cached": 0,
+   "cache_write": 51825,
+   "output": 13759
+  },
+  "error": null,
+  "note": null
+ }
+}

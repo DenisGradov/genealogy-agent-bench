@@ -1,0 +1,158 @@
+{
+ "task": "pushkarna-1",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4042,
+ "minutes": 2.2,
+ "people": {
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Ивановъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "277 Иванъ Яковлевъ сынъ Колесникъ 48 умеръ 1801; Ивановъ сынъ Степанъ 14 ... 30; Степановы дети Гордей 3, Михайло 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "227 Степанъ Ивановъ Колисникъ 30; Степановы сыновья Гордей 3, Михаилъ 2 умер 1811",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова жена Христина 32; Егоже дочь Евдокия 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 48 умеръ 1801 года; Ивановъ сынъ Степанъ 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35/48; у него жена Евдокия Захарьева дочь; Андрей, Степанъ 1/14",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева дочь",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евдокия",
+     "patronymic": "Родіонова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "у него жена Евдокия Захарьева дочь 34/44; дети родившиеся после ревизии: Андрей, Степанъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Иванъ 35 / жена его Евдокия Захарьева дочь 34 / у них дети Иванъ?(Андрей) 4, Степанъ 1, дочь Дарья 14",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова мать Евдокія Родіонова 80 (patronymic differs from 1782/1795)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яковъ",
+   "patronymic": "Михайловъ",
+   "surname": "Колесникъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58/71, у него жена Варвара Степанова дочь; следом Иванъ Яковлевъ сынъ Колесникъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58; жена его Варвара Степанова дочь; затем Иванъ 35, Власъ Яковлевъ сынъ Колесникъ 28",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Степанова дочь",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "жена его Варвара Степанова дочь 57",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Христина's parents are not named in the revision lists (wife only, no patronymic)",
+  "FFFF, FFMF etc.: Яковъ Михайловъ's father and Варвара's parents are not in these volumes (earliest is 1782)",
+  "FMF: Захарій (Евдокия's father) appears only as a patronymic; no record of him in these volumes"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 18,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 38,
+   "cached": 830424,
+   "cache_write": 85317,
+   "output": 10776
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

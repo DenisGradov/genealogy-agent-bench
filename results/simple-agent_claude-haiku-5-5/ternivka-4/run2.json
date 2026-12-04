@@ -1,0 +1,61 @@
+{
+ "task": "ternivka-4",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1324,
+ "minutes": 1.9,
+ "people": {
+  "R": {
+   "given": "Левъ",
+   "patronymic": "Степановъ",
+   "surname": "Третякъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "quote": "Лев 3 (в семье с Степановым сыном Федором 5)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "quote": "брат Степана ... 42; Степанова сынъ Федоръ 5; Левъ 3 (новорожденный)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F's patronymic and surname are not clearly stated in the 1834 record (family 9, Terновка, frame 26); the head's line is only partly legible.",
+  "M: mother of Lev not named in the 1834 entry (frame 26 lists no wife for Stepan's household on the left page; the women's page was not traced).",
+  "FF, FM, MF, MM and further ancestors: not found in the volumes checked; the 1816 and 1811 revisions were not searched for Stepan's own parents (Terновка section location not identified)."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 48,
+   "cached": 894188,
+   "cache_write": 80469,
+   "output": 14955
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

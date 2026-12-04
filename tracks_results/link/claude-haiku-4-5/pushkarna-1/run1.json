@@ -1,0 +1,107 @@
+{
+ "task": "pushkarna-1",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.05674,
+ "minutes": 0.21,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Власов",
+   "surname": "Колисников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "household 278: m | глава | Влас Яковлев Колесников | 41 > - | умер 1798"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 958,
+     "quote": "household 228: m | глава | Семен Власов Колисников | 21 > 25"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 958,
+     "quote": "household 228: m | Семена Власова брат | Петр Власов Колисников | 19 > 23"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Власий",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "household 278: m | глава | Влас Яковлев Колесников | 41 > - | умер 1798"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Федосия",
+   "patronymic": "Артемова",
+   "surname": null,
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "household 278: m | Семена Власова братъ | Петр Власов Колисников | 19 > 23"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 959,
+     "quote": "household 228: f | Семена Власова мать | Федосья Артемова | 60"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "household 276: m | глава | Яков Михайлов Колесников | 71 > - | умер 1797"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "household 278: m | глава | Влас Яковлев Колесников | 41 > - | умер 1798"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": null,
+   "surname": "Колесник",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "household L1: m | глава | Яков Михайлов Колесник | - > 58"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no independent confirmation of mother's identity",
+  "FFM patronymic: not explicitly stated in records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 279,
+   "cached": 0,
+   "cache_write": 41270,
+   "output": 975
+  },
+  "error": null,
+  "note": null
+ }
+}

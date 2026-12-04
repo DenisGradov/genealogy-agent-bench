@@ -1,0 +1,76 @@
+{
+ "task": "ternivka-10",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01316,
+ "minutes": 0.25,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Андрея Матвеева | Ефим Андреев | новорожденный > 1  [second reader: name Ериан]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | сын Матвея | Андрей Матвеев | 20 > 24"
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "f | жена Андрея Матвеева | Акулина | 33"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | глава | Матвей Савельев Шохир | - > 32  [second reader: surname Шоцир]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the father of Matvei Savelyev (patronymic Savelyev, so presumably a Savel) is not named in any record; the brother Martyn Savelyev and sister Anna Savelyeva show the sibling link but no record names their father, so no household of Savel is in the transcriptions.",
+  "M: the mother Akulina has no patronymic or surname in any record, so her parentage cannot be traced; she appears only as the wife of Andrei Matveev in 1834."
+ ],
+ "run": {
+  "tokens": {
+   "input": 303,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3407
+  },
+  "error": null,
+  "note": null
+ }
+}

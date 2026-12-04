@@ -1,0 +1,46 @@
+{
+ "task": "cherep-2",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.51429,
+ "minutes": 1.59,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "Шпотало (Шиткало)",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "глава | Иван Иванов Шпотало | - > 39  [second reader: surname Шиткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "глава | Семен Иванов Шпотало | - > 30  [second reader: name Сила, surname Шиткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "глава | Филипп Иванов Шпотало | - > 30  [second reader: surname Шиткало]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Root (Иван Иванович Штокало, b. ~1816) is matched to 'Иван Иванов Шпотало [Шиткало]', 39, frame 3022/1855; his father's name 'Иван' is known only from the patronymic, so F is at best 'likely' (no record of the father himself with a stated link). Three brothers (Иван, Семен, Филипп) all 'Иванов Шпотало' corroborate the father's given name only.",
+  "M: the 1855 household names only the wife (Анна Миронова), not Иван's mother; no mother can be supported.",
+  "FF and deeper: no record names the father of Иван Шпотало. Earlier similarly-named entries (1817 frame 1396 Иоанн Стефанов Шеткало; 1759 frame 1759 Стефан Федоров Штокало) have differing patronymics/spellings and no stated link, so cannot be safely attached."
+ ],
+ "run": {
+  "tokens": {
+   "input": 320,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 7131
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "task": "ternivka-14",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.1548,
+ "minutes": 2.5,
+ "people": {
+  "R": {
+   "given": "Ефимъ",
+   "patronymic": "Андреевъ",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Андрея романова Сыновья: Семенъ ... Ефимъ — новорожденный — 13",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романовъ",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романа Алексеева сынъ Андрей 29 умеръ 1823; Андрея романова Сыновья: Семенъ 17, Ефимъ 13",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "quote": "романовъ сынъ андрей 25 ... 29",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ефимія"
+    },
+    {
+     "given": "Афимія"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "right",
+     "quote": "Андрея романова жена Евфимья 45",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "quote": "андрея романова жена Ефимія 27",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Романъ",
+   "patronymic": "Алексеевъ",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "103 Романъ Алексеевъ Порожний 59 бежалъ 1817; Романа Алексеева сынъ Андрей",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "quote": "80 романъ алексеевъ порожний 55 ... 59; романовъ сынъ андрей",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "quote": "80 романа алексеева жена Катерина 50",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "Порожний",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожний (patronymic only)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "stop": "submitted",
+  "steps": 29,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 60,
+   "cached": 1855599,
+   "cache_write": 123184,
+   "output": 8377
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

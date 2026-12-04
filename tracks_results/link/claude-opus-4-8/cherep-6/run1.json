@@ -1,0 +1,80 @@
+{
+ "task": "cherep-6",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.10308,
+ "minutes": 0.61,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "глава | Петр Онуфриев Штельмах | - > 30 ... сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "глава | Конон Петров Штельмах | - > 33 ... брат его | Моисей Петров | - > 38"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no record names the wife of Онуфрий Штельмах (father's mother not recorded).",
+  "MM: Евфимия Лукьянова's mother is not named in any available list.",
+  "Deeper generations: records do not reach beyond the 1817 list for this family."
+ ],
+ "run": {
+  "tokens": {
+   "input": 325,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 2988
+  },
+  "error": null,
+  "note": null
+ }
+}

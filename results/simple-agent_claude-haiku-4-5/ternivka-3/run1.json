@@ -1,0 +1,24 @@
+{
+ "task": "ternivka-3",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-4-5",
+ "cost_usd": 0.4391,
+ "minutes": 6.0,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "stop": "submitted",
+  "steps": 52,
+  "max_steps": 60,
+  "max_usd": 1.5,
+  "tokens": {
+   "input": 5514,
+   "cached": 2288512,
+   "cache_write": 94243,
+   "output": 17393
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

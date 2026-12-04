@@ -1,0 +1,118 @@
+{
+ "task": "cherep-3",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.28791,
+ "minutes": 2.92,
+ "people": {
+  "F": {
+   "given": "Іоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "глава | Іоаким Васильев Гилюк | - > 37"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "сынъ ихъ | Давид | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его | Ефимия Антонова | 27"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "сынъ ихъ | Давид | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григориев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "дѣти ихъ | Яким | - > 15"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "глава | Василий Григорьев Гилюк | - > 58"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "жена его | Анна Иванова | 29"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "глава | Василий Григориев Гилун | - > 47"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Ефимия Антонова's father Антон/Антоний cannot be specifically identified among the many men of that name in the records",
+  "FFM: no earlier records available to identify a wife of Григорий",
+  "FFF beyond patronymic: no records earlier than 1802 are available for the Гилун family"
+ ],
+ "run": {
+  "tokens": {
+   "input": 275,
+   "cached": 51825,
+   "cache_write": 0,
+   "output": 10425
+  },
+  "error": null,
+  "note": null
+ }
+}

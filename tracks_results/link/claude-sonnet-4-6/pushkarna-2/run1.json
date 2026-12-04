@@ -1,0 +1,13 @@
+{
+ "task": "pushkarna-2",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.6356,
+ "minutes": 8.16,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "tokens": {},
+  "error": "Truncated: output limit reached before an answer",
+  "note": "Truncated: output limit reached before an answer"
+ }
+}

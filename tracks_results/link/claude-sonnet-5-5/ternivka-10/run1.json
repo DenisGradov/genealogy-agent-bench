@@ -1,0 +1,109 @@
+{
+ "task": "ternivka-10",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.24399,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Андрея Матвеева | Ефим Андреев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "жена Андрея Матвеева | Акулина | 33"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Матвеев сын | Андрей | 4 > 20"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "жена Матвея Савельева | Федосья Яковлева | 25"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "жена Матвея Савельева | Федосья | 63"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother Акулина is given without a patronymic or surname, so her parents cannot be found",
+  "FFM: only Матвей's wife is recorded, not his mother",
+  "FMF, FMM: Федосья Яковлева is named only by patronymic, with no further records",
+  "FFF's own parents: Савелий appears only as a patronymic, in no earlier book"
+ ],
+ "run": {
+  "tokens": {
+   "input": 303,
+   "cached": 0,
+   "cache_write": 89809,
+   "output": 1886
+  },
+  "error": null,
+  "note": null
+ }
+}

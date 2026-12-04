@@ -1,0 +1,95 @@
+{
+ "task": "pushkarna-7",
+ "system": "claude-fable-5-2 (link track)",
+ "cost_usd": 0.12622,
+ "minutes": 0.42,
+ "people": {
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "сын Остапа (внук Григория) | Семен Остапов Мартыненко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "глава | Остап Григорьев Мартыненко | 29 > - | умер 1813; сын Остапа | Семен | 6 > -"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "глава | Григорей Алексеев Мартыненко | 36 > 49; сын (рожденный после ревизии) | Остап | - > 13"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "глава | Григорей Алексеев Мартыненко | 49 > - | умер 1809; сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "глава | Григорей Алексеев Марченко | - > 36 [second reader: surname Мартыненко]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евросинья",
+   "patronymic": "Тимофеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "у него жена | Евросинья Тимофеева | 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "жена Григорея Алексеева | Евфросиния Тарасова | 35 > - | умре в 1790 году"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "сын (рожденный после ревизии) | Остап | - > 13"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no wife of Остап Григорьев is recorded; the 1811 list has males only, and in 1816 (frame 851) his household lists only his mother, his brother's wife and sisters",
+  "FM: named only as the father's wife. Остап was born about 1782, before the first wife died in 1790, so she is taken as his mother; her patronymic is Тимофеева in 1782 and Тарасова in 1795. The 1816 list (frame 851) calls the second wife Ульяна Афонасьева 'мать Остапа Григорьева', which appears to mean stepmother",
+  "FFF: the father of Григорей Алексеев is known only from the patronymic (Алексей); no record lists him",
+  "FFM: no record",
+  "FMF / FMM: the parents of Евросинья are not recorded",
+  "MF / MM: the mother is unknown"
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 2878
+  },
+  "error": null,
+  "note": null
+ }
+}

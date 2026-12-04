@@ -1,0 +1,59 @@
+{
+ "task": "ternivka-17",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01205,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 32,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | 8 > 12"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 32,
+     "quote": "m | глава | Илья Данилов Мовчиченко | 55 > - | умер 1833"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | глава | Илья Даниилов Мельниченко | 51 > 55"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the mother is not named. In the 1834 list, Andrei Ilyin's wife (age 31) is recorded with no name, and no other record gives her name.",
+  "FFF: Ilya Danilov's father is not named in any record. His brother Grigory Danilov (1795) gives no father either, and a Danilov head such as Matvei Danilov in 1795 is only a patronymic match, so it is not supported.",
+  "FM and deeper maternal lines: the mother's parentage is not recorded, so nothing further can be traced."
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2964
+  },
+  "error": null,
+  "note": null
+ }
+}

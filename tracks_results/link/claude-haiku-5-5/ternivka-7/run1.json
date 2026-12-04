@@ -1,0 +1,85 @@
+{
+ "task": "ternivka-7",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01865,
+ "minutes": 0.39,
+ "people": {
+  "F": {
+   "given": "Никон",
+   "patronymic": "Андреев",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | сын Андрея Петрова | Никон Андреев | 23 > 41  [second reader: name Николай]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | сын Андрея | Николай | 3 > 19"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "f | жена Никона Андреева | Аксинья | 38"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | глава | Андрей Петров Цыганский | 60 > - | бежал 1821  [second reader: surname Уманский]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава | Андрей Петров Уманский | 40 > 56"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "f | жена Андрея Петрова | Марья Самойлова | 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: the mother of Andrei Petrov Umanskii is not named in any transcription; the 1795 list gives no parents for the household head",
+  "FMF: the father of Marya Samoilova is not recorded in these transcriptions",
+  "M-side (MF, MM and beyond): the mother Aksinia's parents are not named in the transcribed books"
+ ],
+ "run": {
+  "tokens": {
+   "input": 303,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 5604
+  },
+  "error": null,
+  "note": null
+ }
+}

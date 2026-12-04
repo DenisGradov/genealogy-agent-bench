@@ -1,0 +1,110 @@
+{
+ "task": "pushkarna-6",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.24833,
+ "minutes": 0.25,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | глава | Василий Якимов Кнуренко | 26 > 30 ; Васильев сын | Яков Васильев | 3 > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | сын Якима | Василей Якимов | 10 > 26 ; m | сын Василия | Яков Васильев | вновь рожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "f | Василия Якимова жена | Матрена | 28"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Хнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | глава | Яким Артемов Хнуренко | 39 > - | умер 1808 ; m | сын Якима | Василей Якимов | 10 > 26"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "m | рожденные после ревизии сыновья | Василей Якимов | - > 10"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "m | глава | Яким Артемов Кидренко | - > 26"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "f | жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "f | жена его | Федосия Петрова | 25"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артем",
+   "patronymic": "",
+   "surname": "Кидренко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "m | глава | Яким Артемов Кидренко | - > 26"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Матрена is recorded without patronymic or maiden surname, so her parents cannot be identified",
+  "MM: same reason, mother's family is not identified",
+  "FFM: Артем (father of Яким) does not appear in any transcribed list; his wife is unknown",
+  "FMF: Феодосья Петрова's father is known only by the patronymic Петр, with no record to identify him",
+  "FFFF: the earliest list (1782) gives only the patronymic Артемов; no earlier revision is available"
+ ],
+ "run": {
+  "tokens": {
+   "input": 328,
+   "cached": 0,
+   "cache_write": 42459,
+   "output": 1736
+  },
+  "error": null,
+  "note": null
+ }
+}

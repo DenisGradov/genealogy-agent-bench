@@ -1,0 +1,113 @@
+{
+ "task": "ternivka-12",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.029,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | сын Никифора Алексеева | Елеазар Никифоров Загородний | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | сын Алексея | Никифор | 12 > 16"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "f | жена (вдова) Никифора Алексеева | Домна | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | глава | Алексей Григорьев Загородний | 50 > 68"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "m | Алексеев сын | Никифор | - > 12 | вновь рожденный"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | глава | Алексей Григорьев Заграничный | 46 > 50"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "f | жена Алексея Григорьева | Марья | 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | муж Марьи Остаповой (сестры) | Алексей Григорьев | - > 30"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "Загородний",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | глава | Алексей Григорьев Загородний | 50 > 68"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the mother Домна is named only as the widow of Никифор Алексеев, with no patronymic or surname, so her parents cannot be found",
+  "FFF: only the patronymic Григорьев gives his name, and no earlier book lists him",
+  "FMF: Остап Ободовский (Остапов) is a possible father of Марья but the link is not stated, so he is not claimed"
+ ],
+ "run": {
+  "tokens": {
+   "input": 303,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1941
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.0988,
+ "minutes": 0.7,
+ "people": {
+  "F": {
+   "given": "Остапъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 49 ... Григорьевы дети Остапъ 13 ... Остаповъ сынъ Семенъ 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остапъ Григорьевъ Мартыненко 29 умер 1813; Остаповъ сынъ Семенъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 49 ... Григорьевы дети Остапъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "Григорий Алексеевъ сынъ Мартыненко ... унихъ детей родившихся после ревизии Остапъ 13",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "quote": "Григорий Алексеевъ сынъ Мартыненко 36",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ульяна",
+   "patronymic": "Афонасьева",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евросинья",
+     "patronymic": "Тимофеева"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 851,
+     "quote": "Остапа Григорьева мать Ульяна Афонасьева 50",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "у него второбрачная жена Ульяна Афанасьева дочь; первая жена Евросинья ... дочь умре в 1790",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Semen's mother is not named in any volume (Ostap's wife not listed in 1811/1816)",
+  "FFF's own parents/wife: not found; Alexey is only a patronymic",
+  "FM: 1795 shows Ulyana as Grigory's second wife and the first wife died in 1790, so Ostap's mother is ambiguous"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 9,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 20,
+   "cached": 78874,
+   "cache_write": 19933,
+   "output": 4107
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "task": "ternivka-17",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01191,
+ "minutes": 0.09,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "сын Ильи Данилова | Андрей Ильин Мельниченко | 12 > 30"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "глава | Илья Данилов Мельниченко | 51 > 55"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "жена Ильи Данилова | Анна | 48"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данилов",
+   "patronymic": "",
+   "surname": "Мельниченко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "брат Ильи Данилова | Григорий Данилов | 41 > умер 1815"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: не найдена мать Андрея Ильина",
+  "MF, MM, MFF, etc.: материнская линия не может быть определена из доступных записей"
+ ],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 566
+  },
+  "error": null,
+  "note": null
+ }
+}

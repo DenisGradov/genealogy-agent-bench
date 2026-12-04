@@ -1,0 +1,150 @@
+{
+ "task": "pushkarna-1",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.27736,
+ "minutes": 0.47,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "сын Степана (внук Ивана) | Гордей Степанов Колесников | вновь рожден > 3"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "сын Ивана | Степан Иванов Колесников | 14 > 30"
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "глава | Степан Иванов Кулишенко | 30 > 34; Степановъ сынъ | Евдоким Степанов | 3 > 7 [second reader: Егорий]; Степановъ сынъ | Михайло | 2 > - | умеръ 1811го"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова жена | Христина | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "сын Ивана (написанный в последнего предела ревизии) | Степан Иванов Полесник | 1 > 14"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "жена Ивана Яковлева | Евдокия Захарьева | 34 > 47"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "глава | Яков Михайлов Колесник | - > 58; у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "[по отчеству сын Якова] | Иван Яковлев Полесник | 35 > 48"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "жена его (Якова) | Варвара Терентьева | 57"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789 году"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "глава | Яков Михайлов Колесник | - > 58"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the 1816 entry for Степан Иванов is written under the surname Кулишенко, and his mother there, Евдокия Родионова 80, does not match Евдокия Захарьева. The identification of his wife Христина rests on matching ages and the death of the son Михайло in 1811, so it stays likely. No record gives her patronymic or her parents.",
+  "MF, MM: the mother's patronymic is not recorded, and no confession or marriage records are available.",
+  "FMF, FMM: Евдокия Захарьева's family of origin is not identified in these lists.",
+  "FFFM and earlier: the 1782 revision is the earliest volume; earlier revisions (1763 and before) are not transcribed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 0,
+   "cache_write": 42459,
+   "output": 3188
+  },
+  "error": null,
+  "note": null
+ }
+}

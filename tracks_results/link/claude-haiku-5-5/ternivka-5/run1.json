@@ -1,0 +1,85 @@
+{
+ "task": "ternivka-5",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01399,
+ "minutes": 0.29,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефремов",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | сын Ефима Павлова | Григорий Ефимов | 12 > 16"
+    }
+   ]
+  },
+  "M": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Григория Ефремова | Настасья | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефрем",
+   "patronymic": "Павлов",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | брат Лукьяна Павлова | Ефрем Павлов | 50 > - | умер 1833"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | брат Лукияна Павлова | Ефим Павлов | 46 > 50"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "f | жена Ефима Павлова | Анастасья | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: father of the brothers Efrem and Lukyan Pavlov (Pavel) is not named in any record; the 1795 and 1811 lists give no parent for them",
+  "MF and MM: the mother Nastasya's parentage is not recorded; she appears only as the wife of Grigory Efremov, with no patronymic or family link",
+  "FMF and beyond: Anastasia's (FM) parentage is not recorded in the transcriptions"
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3739
+  },
+  "error": null,
+  "note": null
+ }
+}

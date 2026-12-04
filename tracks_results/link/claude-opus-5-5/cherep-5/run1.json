@@ -1,0 +1,95 @@
+{
+ "task": "cherep-5",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.0678,
+ "minutes": 0.4,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава семьи | Даниил Васильев Присяжнюк | - > 25; m | сын их | Іосиф | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "m | глава | Данил Васильев Присяжнюк | - > 62"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "m | глава | Иосиф Данилов Присяжнюк | - > 35"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "f | жена его | Мария Ильева | 61"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава | Василий Васильев Присяжнюк | - > 55"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | глава | Василий Василиев Присяжнюк | - > 36; m | сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "f | жена Василия Василиева | Федора Федорова | 32"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Мария Ильина's father is known only from her patronymic (Илья); no household of hers appears in these transcriptions",
+  "FFF: Василий Васильев's father is known only from his patronymic; no record earlier than 1802 is available",
+  "FMF/FMM: no record of Федора Федорова's parents"
+ ],
+ "run": {
+  "tokens": {
+   "input": 339,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 2787
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "task": "cherep-4",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.51375,
+ "minutes": 2.34,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "глава | Гавриил Петров Матухнюк | - > 46"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "жена его | Евдокия Иванова | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record of Никита Матухнюк's wife found in the provided transcriptions; the 1817 and 1855 lists may contain his household on frames not transcribed here",
+  "MF, MM: mother not identified, so her parents cannot be traced",
+  "FFF: patronymic 'Петров' implies father named Петр, but no record of him is found in the transcriptions",
+  "FFM: no record of Гавриил Петров Матухнюк's mother found"
+ ],
+ "run": {
+  "tokens": {
+   "input": 288,
+   "cached": 0,
+   "cache_write": 51825,
+   "output": 7536
+  },
+  "error": null,
+  "note": null
+ }
+}

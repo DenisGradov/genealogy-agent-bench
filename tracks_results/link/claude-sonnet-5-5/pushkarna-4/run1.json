@@ -1,0 +1,58 @@
+{
+ "task": "pushkarna-4",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.01557,
+ "minutes": 0.15,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "глава | Степан Степанов Пивненко | 25 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "сын Степана | Степан Степанов | вновь рожденный > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "жена Степана Степанова | Марфа | 38"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: the father's patronymic is Степанов, but no record shows his father. The 1795 list has only Степан Степанов, 25, who returned from flight in 1793. This is the father himself.",
+  "FM, MF, MM: the records name no parents of the father or the mother. The mother appears only as 'Марфа', wife of Степан Степанов."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 1067
+  },
+  "error": null,
+  "note": null
+ }
+}

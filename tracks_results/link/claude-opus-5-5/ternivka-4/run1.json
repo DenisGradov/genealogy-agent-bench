@@ -1,0 +1,92 @@
+{
+ "task": "ternivka-4",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.05436,
+ "minutes": 0.26,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42; сын Степана | Лев | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "двоюродный брат Якова Васильева | Степан | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "сын Исакия | Степан | 4 > 20"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исай",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "брат Василия Прокофьева, вдов | Исай | - > 30; сын Исая | Степан | - > 4"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "брат Василия Прокофьева | Исакий | 30 > - | отдан в милицию 1806; сын Исакия | Степан | 4 > 20"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "глава | Василий Прокофьев Притыка | - > 40; брат Василия Прокофьева, вдов | Исай | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: in 1795 Исай is recorded as a widower. His wife is not named in any of the transcribed books.",
+  "MF: Мария, the wife of Степан Исакиев, appears only in 1834, without a patronymic. The 1816 list shows Степан unmarried, so her parents cannot be identified.",
+  "MM: Мария's family is not identified, so her mother cannot be found.",
+  "FFM: Прокофий's wife does not appear in any list; the 1795 list is the earliest available.",
+  "FFF: Прокофий's own ancestry would need revision lists earlier than 1795, which are not in the transcriptions."
+ ],
+ "run": {
+  "tokens": {
+   "input": 299,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1760
+  },
+  "error": null,
+  "note": null
+ }
+}

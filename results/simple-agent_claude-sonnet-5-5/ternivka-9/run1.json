@@ -1,0 +1,103 @@
+{
+ "task": "ternivka-9",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4135,
+ "minutes": 1.8,
+ "people": {
+  "F": {
+   "given": "Карпъ",
+   "patronymic": "Ивановъ",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Карпа Иванова сынъ Тарасъ — новорожденный 2 (Села Терновки, сем. 96; Карпъ 11 → 29)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "72. Ивана Лукьянова другие сыновья: Карпъ 7 / 11, Иванъ, Семенъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Карпа Иванова жена Агафья 24 / Его же дочь Устинья 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Лукьяновъ",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "96. Иванъ Лукьяновъ Головатый 50 умер 1832; Ивана Лукьянова сыновья: Матвей, Карпъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "72. Иванъ Лукьяновъ Головатый 46 / 50; Ивана Лукьянова другие сыновья Карпъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьянъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "Иванъ Лукьяновъ Головатый (patronymic only)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Ivan Lukyanov's wife in 1816 is Аксинья (49), but his sons Karp/Ivan/Semyon are listed as 'другие сыновья' and she was too old to be their mother; not proved, so omitted",
+  "FFF and further: Ternivka section was not located in 1811 (DAKO_280-2-286) or 1795 (DAKO_280-2-63) within the step limit",
+  "M parents: not named in the available volumes (wife Agafya listed only as Karp's wife)"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 17,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 36,
+   "cached": 764261,
+   "cache_write": 100825,
+   "output": 8489
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

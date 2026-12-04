@@ -1,0 +1,100 @@
+{
+ "task": "ternivka-12",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.0147,
+ "minutes": 0.3,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | сын Никифора Алексеева | Елеазар Никифоров Загородний | новорожденный > 12"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "f | жена (вдова) Никифора Алексеева | Домна | 29  [second reader: name Дунька]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | глава | Алексей Григорьев Загородний | 50 > 68"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | глава | Алексей Григорьев Заграничный | 46 > 50  [second reader: surname Загороничный]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | сын Алексея | Никифор | 12 > 16"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | сестра | Марья Остапова | 28"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | дочь Алексея Григорьева и Марьи | Прасковья | 3"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "f | жена Алексея Григорьева | Марья | 48"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: the father of Марья Остапова is not named in any record; the 1795 list gives only the patronymic 'Остапов' for her brothers (Ivan, Vasily, Leontiy), so her father is only indicated as 'Остап' and cannot be identified with a full name.",
+  "FFM: the mother of Алексей Григорьев Загородний is not named in the transcribed volumes.",
+  "Mother's (Домна's) parentage and surname are not recorded in any volume; she appears only as the widowed wife of Никифор Алексеев in the 1834 list."
+ ],
+ "run": {
+  "tokens": {
+   "input": 303,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 4024
+  },
+  "error": null,
+  "note": null
+ }
+}

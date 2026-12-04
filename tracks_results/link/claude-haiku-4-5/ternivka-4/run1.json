@@ -1,0 +1,67 @@
+{
+ "task": "ternivka-4",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01171,
+ "minutes": 0.09,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Лукьянов",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44 [second reader: surname Третяк]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 26,
+     "quote": "m | двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Лукьян",
+   "patronymic": "Павлов",
+   "surname": "Досол",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 25,
+     "quote": "m | глава | Лукьян Павлов Досол | 60 > - | умер 1833 [second reader: surname Досов]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 26,
+     "quote": "f | жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: No records found for maternal grandfather",
+  "FFM: No records found for paternal grandmother",
+  "FMM: No records found for paternal grandmother's mother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 262,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 527
+  },
+  "error": null,
+  "note": null
+ }
+}

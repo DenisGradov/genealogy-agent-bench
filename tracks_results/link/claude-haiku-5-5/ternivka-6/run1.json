@@ -1,0 +1,92 @@
+{
+ "task": "ternivka-6",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01061,
+ "minutes": 0.18,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | сын Николая Степанова | Роман | 14 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 30 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 34 > 52"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавронья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Романа Николаева | Хавроня | 27"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Романа Николаева | Хевронья | 45  [second reader: name Хавронья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Николай Степанов Колесник | - > 60"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Николай Степанов Ковешник | 60 > 76  [second reader: surname Колесник]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the father of Николай Степанов Колесник is not named in any record; the name Степан appears only as a son of Николай, so no link upward can be stated",
+  "FM: the mother of Роман Николаев is not named in any record of the 1795, 1811, 1816 or 1834 lists",
+  "M-side (MF, MM and above): the wife Хавронья has no patronymic, surname or parents recorded, so her family cannot be traced"
+ ],
+ "run": {
+  "tokens": {
+   "input": 298,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2387
+  },
+  "error": null,
+  "note": null
+ }
+}

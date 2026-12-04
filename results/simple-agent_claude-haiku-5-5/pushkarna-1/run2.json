@@ -1,0 +1,75 @@
+{
+ "task": "pushkarna-1",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1102,
+ "minutes": 1.3,
+ "people": {
+  "R": {
+   "given": "Гордей",
+   "patronymic": "Степановъ",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Степановы дети: Гордей, Михайло (3, 2)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Ивановъ",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ ... Иванова сынъ Степанъ ... Степановы дети: Гордей, Михайло",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ (48, умеръ 1801); Иванова сынъ Степанъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of Gordei is not named in the 1811 household (frame 873 lists only Stepan's children Gordei and Mikhailo)",
+  "FM: Stepan's mother not named in any volume checked",
+  "FF's parents (Yakov Kolesnikov, the father of Ivan Yakovlev) not found: the 1782 volume (frames 498-523) and 1795 volume were only partly searched (1782 frame 498 and 510 checked, no Kolesnikov seen), and the 1811 record gives only the patronymic Yakovlev",
+  "Stepan's household in 1816 (volume DAKhO_31-141-145, Pushkarna frames 849-1005) was not checked; it would be a second record of the same link"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 30,
+   "cached": 555721,
+   "cache_write": 89834,
+   "output": 10498
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

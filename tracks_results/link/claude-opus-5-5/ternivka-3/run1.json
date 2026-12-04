@@ -1,0 +1,95 @@
+{
+ "task": "ternivka-3",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.47949,
+ "minutes": 0.21,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Ширетенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44  [second reader: surname Третяк]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Василия Прокофьева | Яков | - > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Василий Прокофьев Тустеля | 40 > - | умер 1809  [second reader: surname Пустельга]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Одония",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Василия Прокофьева | Одония Федорова | 38  [second reader: name Авдотья]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Прокофий known only from the patronymic of Василий Прокофьев; no record of him",
+  "MF, MM: the mother Федосья is recorded without a patronymic or a maiden household, so her parents cannot be traced",
+  "FMF, FMM: Одония Федорова's parents do not appear in the records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 306,
+   "cached": 0,
+   "cache_write": 89809,
+   "output": 1461
+  },
+  "error": null,
+  "note": null
+ }
+}

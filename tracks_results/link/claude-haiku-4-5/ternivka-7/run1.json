@@ -1,0 +1,84 @@
+{
+ "task": "ternivka-7",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01242,
+ "minutes": 0.11,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "глава | Андрей Петров Уманский | 56 > 60 ... сын Андрея Петрова | Николай | 19 > 23"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Петр",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "брат Андрея Петрова | Матвей Петров | 36 > 52"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "брат Андрея Петрова (по отчеству; родство не указано) | Василий Петров | 26 > 42"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Николая Андреева | Ксения | 20"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Мария",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-287",
+     "frame": 485,
+     "quote": "жена Андрея Петрова | Марья Самойлова | 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: not found in available records",
+  "FFF: records do not extend to this generation"
+ ],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 669
+  },
+  "error": null,
+  "note": null
+ }
+}

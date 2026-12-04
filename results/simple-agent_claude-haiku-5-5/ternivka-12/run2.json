@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-12",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0771,
+ "minutes": 1.0,
+ "people": {
+  "R": {
+   "given": "Елеазар",
+   "patronymic": "Никифоровъ",
+   "surname": "Заграничный",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father (Никифоръ, by the root's patronymic) not found. The 1834 revision list of the village of Ternovka (DAKO_280-2-687, frames 5-7, with the men's list on the left page and women's on the right) has nine households and no Никифоровъ or Заграничный. The root, aged about 12 in 1834, is not in those households.",
+  "M: mother not identified; the root is not found in any household read.",
+  "FF, FM, MF, MM and deeper: no ancestor could be identified because the father was not found.",
+  "Coverage: DAKO_280-2-687 frames 8-30 and 60 (the villages of Bilyagorodka, Stupovka and Sverdlovka) were sampled but not read in full. DAKO_280-2-369 (1816) was checked at frames 3-5 and 40, which are not Ternovka. The 1811 and 1795 volumes were not searched, since the root (born about 1822) cannot appear in them. A full read of the remaining 1834 frames, or of the 1816 Ternovka section, is the next step."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 13,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 28,
+   "cached": 305269,
+   "cache_write": 62106,
+   "output": 9199
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "task": "ternivka-13",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01259,
+ "minutes": 0.12,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Корнеев",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 605,
+     "quote": "глава | Василий Корнеев Клименко | 33 > 37; сын Василия Корнеева | Роман | 1 > 5"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Корней",
+   "patronymic": "Гаврилов",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 605,
+     "quote": "глава | Гаврило Корнеев Клименко | 34 > отдан в рекруты 1812; брат Гаврилы | Лукьян Корнеев Клименко | 17 > 21"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "quote": "Корнеев брат | Козьма | 40 > 56; Козьмин сын | Афанасий | 5 > 21"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 605,
+     "quote": "мать Гаврилы Корнеева | Пелагея | 65"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Гаврило",
+   "patronymic": "",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "quote": "Корнеев сын | Гаврила | 20 > 34"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no mother recorded for Василий Корнеев",
+  "FM: no mother recorded for Корней Гаврилов",
+  "MF, MM, MFF, MFM, etc.: mother's line not traced in available records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 260,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 705
+  },
+  "error": null,
+  "note": null
+ }
+}

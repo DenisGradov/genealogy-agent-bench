@@ -1,0 +1,80 @@
+{
+ "task": "cherep-5",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01366,
+ "minutes": 0.32,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава семьи | Даниил Васильев Присяжнюк | - > 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | сын их | Іосиф | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава | Василий Васильев Присяжнюк | - > 55"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Феодосия",
+   "patronymic": "Іоаннова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Василия) | Феодосия Іоаннова | 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: the mother of Daniil Vasilyev is not named in any transcription; the 1817 list gives only the household head's wife, not Daniil's parents.",
+  "MF: the mother's father is not found; the 1817 Mariya Ilyina has no stated parents in the transcriptions.",
+  "FFF and further ancestors: Vasilyev's own father is not named; the 1744 and 1817 Prisyazhnyuk households do not state a link to him, so the chain stops at Vasily Vasilyev."
+ ],
+ "run": {
+  "tokens": {
+   "input": 339,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 4328
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "task": "ternivka-2",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.04722,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Алексеев сын | Михайло | вновь рожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "другой сын Алексея Романова | Михайло Алексеев | 2 > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романов сын | Алексей | 18 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Романа | Алексей Романов | 34 > 38"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the 1834 list says Mikhailo is the son of Aleksei's second wife, but she is never named. The 1816 wife Агафья is tied to children of a different (third) wife, so she cannot safely be called his mother.",
+  "FFF: only Roman's patronymic (Самойлов) is known. No record of Самойло himself survives in these books, which start in 1795.",
+  "FMF/FMM: Настасья Иванова's parents are not recorded."
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1402
+  },
+  "error": null,
+  "note": null
+ }
+}

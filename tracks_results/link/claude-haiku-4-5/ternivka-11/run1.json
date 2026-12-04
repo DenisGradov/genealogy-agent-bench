@@ -1,0 +1,74 @@
+{
+ "task": "ternivka-11",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.11325,
+ "minutes": 0.09,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 56 > 60; m | сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 56 > 60"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Екатерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Степана Алексеева | Екатерина | 55"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Агафия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Емельяна Алексеева | Агафия | 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: No clear identification found in the records",
+  "FFM: Mother of Stepan Alekseev Alekseenko not named in revision lists"
+ ],
+ "run": {
+  "tokens": {
+   "input": 262,
+   "cached": 0,
+   "cache_write": 88085,
+   "output": 576
+  },
+  "error": null,
+  "note": null
+ }
+}

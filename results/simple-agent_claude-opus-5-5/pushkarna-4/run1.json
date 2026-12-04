@@ -1,0 +1,108 @@
+{
+ "task": "pushkarna-4",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.0089,
+ "minutes": 2.3,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ Пивненко 25 — 41; Степановъ сынъ Степанъ вновь рожденный 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степановъ Пивненко 41 / 45; Степановы сыновья Степанъ 11 / 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "Степанъ Степановъ сынъ Пивненко 25 — 41; Степановъ сынъ Степанъ вновь рожденный 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степановъ Пивненко 41 ... Степановы сыновья Степанъ 11 15, Андрей, Иванъ новорожденные",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ Пивень явившийся ... причисленъ по указу Харьковской казенной палаты въ 1793 году 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "328 Степана Степанова жена Марфа 38; Его жъ дочери Анна 10, Настасія 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "Степанъ Степановъ сынъ Пивненко (patronymic only)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: known only from the father's patronymic. In 1795 (DAKhO_31-141-57 frame 330) the father is listed alone, aged 25, as newly entered in 1793 by order of the Kharkov treasury chamber, so his parents are not in the Pushkarna lists. A Гаврило Степановъ сынъ Пивень (1811 frame 870, #245) may be a brother, but no record states it.",
+  "FM: not named in any volume; the father came to Pushkarna from elsewhere in 1793.",
+  "MF/MM: the mother Марфа is named only as Степан's wife in 1816; her maiden name and parents are not given.",
+  "1782 revision (DAKhO_31-141-26) not searched: the family arrived in Pushkarna only in 1793."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 48,
+   "cached": 1439445,
+   "cache_write": 117355,
+   "output": 6703
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

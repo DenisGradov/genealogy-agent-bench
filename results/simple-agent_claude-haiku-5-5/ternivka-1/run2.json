@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-1",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1167,
+ "minutes": 1.5,
+ "people": {
+  "R": {
+   "given": "Трофим",
+   "patronymic": "Григорьев",
+   "surname": "Лихочас",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father (Григорий, patronymic Трофимов/Григорьев line) not found: the village of Терновка was not located in DAKO_280-2-687 (1834) after sampling about 30 frames across the Cherkassy uezd sections (Гуляйгородка f.10-20, Тутовка f.30, Сидоровка f.60, Мытежка Ротмистровка f.140-180, Мельниковка f.220-240, Ковалёвка f.120, Морозов estates f.450-520, Гололаты? f.620), and no frame gave a header reading Терновка",
+  "F, M, FF, FM, MF, MM: no ancestor identified; DAKO_280-2-369 (1816) frame 4 is a Cherkassy uezd list whose village name is not legible, and its entries (e.g. Коробейников family) do not name Лихочас or Трофим's parents; the 1795, 1811 volumes were not searched",
+  "Root (born c.1827) would be a child of about 7 in the 1834 revision; his parents are not named in any frame checked so far"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 17,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 36,
+   "cached": 622856,
+   "cache_write": 99146,
+   "output": 9449
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

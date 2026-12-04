@@ -1,0 +1,26 @@
+{
+ "task": "ternivka-4",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-4-5",
+ "cost_usd": 0.4219,
+ "minutes": 5.1,
+ "people": {},
+ "missing_books": [
+  "All ancestors: Терновка village entries were not found in any of the available revision list volumes (1795, 1811, 1816, 1834). The volumes contain many other villages from Cherkassy uezd, Kiev guberniya, but the specific revision lists for Терновка where Лев Степанов Третяк and his ancestors would be recorded are either not included in this collection or the entries are not easily locatable through visual scanning of the documents."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 60,
+  "max_steps": 60,
+  "max_usd": 1.5,
+  "tokens": {
+   "input": 5551,
+   "cached": 2650872,
+   "cache_write": 82082,
+   "output": 9737
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

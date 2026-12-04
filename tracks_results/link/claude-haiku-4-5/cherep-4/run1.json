@@ -1,0 +1,51 @@
+{
+ "task": "cherep-4",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.00757,
+ "minutes": 0.08,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гаврилов",
+   "surname": "Матухнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "household 168: m | глава | Гавриил Петров Матухнюк | - > 46 ... m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "household 168: m | глава | Гавриил Петров Матухнюк | - > 46 ... m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no confession lists found that identify Никита's mother by name",
+  "FFM: no records found identifying Гавриил's mother",
+  "FFM: no records found identifying Петров's patronymic father",
+  "MF: no records found for the maternal grandfather",
+  "MM: no records found for the maternal grandmother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 288,
+   "cached": 51824,
+   "cache_write": 0,
+   "output": 419
+  },
+  "error": null,
+  "note": null
+ }
+}

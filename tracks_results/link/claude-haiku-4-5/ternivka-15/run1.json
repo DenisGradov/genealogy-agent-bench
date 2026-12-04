@@ -1,0 +1,101 @@
+{
+ "task": "ternivka-15",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.0136,
+ "minutes": 0.14,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | глава | Иван Евстафиев Ободовский | 56 > - | умер 1796"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | Иванов сын | Роман | 12 > 28"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Роман Иванов Ободовский | 28 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Евстафиев",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | глава | Иван Евстафиев Ободовский | 56 > - | умер 1796"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | Иванов сын | Роман | 12 > 28"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Евстафий",
+   "patronymic": "",
+   "surname": "Ободовский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | глава | Леонтий Остафиев Ободовский | 61 > - | умер 1814"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | брат Петра Иванова | Прокофий Иванов Ободовский | 22 > - | бежал 1815"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "f | жена Романа Иванова | Марья | 52"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: not found in available records",
+  "FMF: not found in available records",
+  "FMM: not found in available records",
+  "FFFF: patronymic of Евстафий not established; records do not go further back"
+ ],
+ "run": {
+  "tokens": {
+   "input": 262,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 906
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "task": "pushkarna-6",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1239,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Кнуренко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "R: Яков Васильев Кнуренко (b. c.1808) is not named as a child in any Kнуренко household I checked: 1811 frames 850 (Василий Семенов Кнуренко 53 with sons Никита, Тимофей, Александр; Иван Васильев 26 with Петр, Дмитрий, Иван; Алексей Васильев 15) and 1816 frames 868-870 (Никита Васильев 29, Тимофей Васильев 26, Иван Васильев 42 with sons Петр, Дмитрий, Иван, Василий; Алексей Васильев 31 with no children listed). His father is therefore not identified; no ancestor is given.",
+  "F: father (patronymic Васильевъ implies Василий, but no household links a Яков to a Василий in the checked frames; not guessed).",
+  "Not searched: 1816 frames 878-1004 and 1811 frames 859-884 and 1795 volume (frames 238-330) for a Яков Васильев listed as a son; 1782 volume for the grandfather line."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 16,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 34,
+   "cached": 607109,
+   "cache_write": 88751,
+   "output": 15217
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

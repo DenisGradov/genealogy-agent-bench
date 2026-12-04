@@ -1,0 +1,89 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.12607,
+ "minutes": 0.34,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "глава | Матвей Иванов Начовка | 32 > - | умер 1798"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | жена Матвея Иванова | Евфросиния Федорова | 18 > - | умре в 1790 году"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "(по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "глава | Иван Степанов Почовка | 60 > - | умер 1792"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the father of Евдокия Григорьева is not named in any record (only the patronymic Григорьева)",
+  "FFF, FFM: no earlier revision list for Иван Степанов Почовка's parents"
+ ],
+ "run": {
+  "tokens": {
+   "input": 324,
+   "cached": 0,
+   "cache_write": 42459,
+   "output": 1927
+  },
+  "error": null,
+  "note": null
+ }
+}

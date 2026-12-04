@@ -1,0 +1,108 @@
+{
+ "task": "ternivka-7",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.15556,
+ "minutes": 0.93,
+ "people": {
+  "F": {
+   "given": "Никон",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Никона Андреева | Емельян Никонов | новорожденный > 13"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Андрея Петрова | Никон Андреев | 23 > 41  [second reader: name Николай]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "сын Андрея Петрова | Николай | 19 > 23"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "жена Никона Андреева | Аксинья | 38"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "глава | Андрей Петров Уманский | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40  [second reader: surname Уманеной]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "жена Андрея Петрова | Марья Самойлова | 36"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: mother Аксинья is named only as Никон's wife, with no patronymic or parents in any list.",
+  "FFM: wife of Петр (Андрей's mother) does not appear; records do not go back before Андрей Петров.",
+  "FMF, FMM: parents of Марья Самойлова are not recorded (only her patronymic is given)."
+ ],
+ "run": {
+  "tokens": {
+   "input": 301,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 4366
+  },
+  "error": null,
+  "note": null
+ }
+}

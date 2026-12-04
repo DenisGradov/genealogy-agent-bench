@@ -1,0 +1,103 @@
+{
+ "task": "ternivka-11",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.48039,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "сын Василия Степанова | Давыд Васильев Алексеенко | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "жена Василия Степанова | Фекла | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Степанов сын | Василий | вновь рожденный > 7"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "жена Степана Алексеева | Катерина Иванова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "жена Степана Алексеева | Екатерина | 55"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "глава | Степан Алексеев Алексеенко | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the wife Фекла is written with no patronymic and no maiden family, so her parents cannot be traced.",
+  "FMF, FMM: Катерина Иванова's parents are not named in any of the books.",
+  "FFM and further: Степан Алексеев's parents never appear in the records. His father is known only from his patronymic, and the earliest book here (1795) does not list them."
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 0,
+   "cache_write": 89809,
+   "output": 1507
+  },
+  "error": null,
+  "note": null
+ }
+}

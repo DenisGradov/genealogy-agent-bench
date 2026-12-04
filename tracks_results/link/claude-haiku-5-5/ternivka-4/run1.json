@@ -1,0 +1,54 @@
+{
+ "task": "ternivka-4",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01174,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "m | двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "m | сын Степана | Лев | новорожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "f | жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: the father of Stepan Isakiev is not named in any record. The 1834 list gives only the patronymic \"Исакиев\", and the 1816 list (DAKO_280-2-369, frame 599, household 6) names Stepan only as a cousin of Yakov Vasiliev Tretyak, with no father's name. The link cannot be fixed without a record naming Stepan's father.",
+  "FM: the mother of Stepan Isakiev is not recorded in the transcriptions.",
+  "MF and MM: the parents of Maria, Stepan's wife, are not recorded. Her surname and origin are not given in the 1834 list."
+ ],
+ "run": {
+  "tokens": {
+   "input": 299,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2839
+  },
+  "error": null,
+  "note": null
+ }
+}

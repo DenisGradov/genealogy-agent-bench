@@ -1,0 +1,112 @@
+{
+ "task": "ternivka-3",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.03541,
+ "minutes": 0.3,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44 [second reader: surname Третяк]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | двоюродный брат Якова Васильева | Степан | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Исакия | Степан | 4 > 20"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Василия Прокофьева | Яков | - > 6"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Одония",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Василия Прокофьева | Одония Федорова | 38"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother Федосья is named only as the wife of Яков, with no patronymic or surname, so her parents cannot be identified",
+  "FFFF, FFM, FMF, FMM: no earlier revision list is available, so the ancestors of Прокофий and Одония cannot be traced"
+ ],
+ "run": {
+  "tokens": {
+   "input": 306,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2582
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "task": "cherep-3",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.04519,
+ "minutes": 0.26,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григорьев",
+   "surname": "Гилюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Василий Григорьев Гилюк has no wife listed in household 213 of the 1817 list, and no other record names her.",
+  "MF: the mother's father is known only from her patronymic (Антон); no household of his can be identified.",
+  "FFF: Григорий is known only from Василий's patronymic. In the 1771 list, Василий Григориев Гилун (47, son Яким 15) cannot be the 1817 Василий (58): the ages do not fit. No earlier link survives.",
+  "General: the 1817 list is the only record that links Давид to his parents. The second reader reads the boy's name as Даниил, and Давид does not appear by name in the 1855 list."
+ ],
+ "run": {
+  "tokens": {
+   "input": 311,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 1662
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-18",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1097,
+ "minutes": 1.3,
+ "people": {
+  "R": {
+   "given": "Онисимъ",
+   "patronymic": "Захарьевъ",
+   "surname": "Ярынич",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not found. The 1834 revision (DAKO_280-2-687) is the only volume where a man born c.1822 would appear. I did not locate the Terновка packet in it. The packet index on frame 2 names Крестьяновых / Тутовка (frames c.28-55), Коваливка (c.70-100), Мельниковка (c.240), Лозоватка (c.298) and others, but no Терновка packet. I could not find Онисим Захарьев or his father Захар in the frames I viewed (roughly 45 of 659), so this is a search gap, not a proven absence.",
+  "M: not found. No record of the mother was located.",
+  "FF, FM, MF, MM and deeper: not reachable, because the father and mother were not identified. The 1795, 1811 and 1816 volumes were not searched for a Захарь entry for the same village; 1816 (DAKO_280-2-369) shows Черкасский уезд but only frames 3-4 were checked."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 40,
+   "cached": 635763,
+   "cache_write": 80606,
+   "output": 11020
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

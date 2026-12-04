@@ -1,0 +1,146 @@
+{
+ "task": "ternivka-15",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.29235,
+ "minutes": 2.62,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "брат Петра Иванова | Роман Иванов Ободовский | 28 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иванов сын | Роман | 12 > 28"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "жена Романа Иванова | Анна | 31"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "жена Романа Иванова | Марья | 52"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иван Евстафиев Ободовский | 56 > - | умер 1796"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "жена Ивана Остапова | Прасковья Дмитриева | 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "quote": "мать Петра Иванова | Прасковья | 60"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иван Евстафиев Ободовский | 56 > - | умер 1796"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Дмитрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "жена Ивана Остапова | Прасковья Дмитриева | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Mother Анна has no recorded patronymic or origin, so her father cannot be identified",
+  "FFM: No record names the wife of Остап/Евстафий",
+  "FFFF: No record earlier than 1795 to identify Остап's father"
+ ],
+ "run": {
+  "tokens": {
+   "input": 262,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 9880
+  },
+  "error": null,
+  "note": null
+ }
+}

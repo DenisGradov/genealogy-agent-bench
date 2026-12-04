@@ -1,0 +1,113 @@
+{
+ "task": "ternivka-1",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.24643,
+ "minutes": 0.24,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Григория Васильева | Трофим Григорьев | новорожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | брат Василия Васильева (глава двора 2) | Григорий Васильев Лихач | 26 > - | умер 1822"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Григория Васильева | Пелагея | 43"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Григория Васильева | Пелагея | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лифочак",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | сын Василия Петрова | Григорий | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Василия Петрова | Григорий | - > 6"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Василия Петрова | Агафия | 51"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Василий Петров Лиховась | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother Пелагея appears only as the wife of Григорий Васильев, with no patronymic or surname, so her parents cannot be identified.",
+  "FFM and FMF/FMM: no earlier lists are available that give Василий Петров's mother or Агафья's parents.",
+  "FFF's own parents and wife: his name rests on the patronymic alone and no earlier lists are present."
+ ],
+ "run": {
+  "tokens": {
+   "input": 307,
+   "cached": 0,
+   "cache_write": 89809,
+   "output": 2129
+  },
+  "error": null,
+  "note": null
+ }
+}

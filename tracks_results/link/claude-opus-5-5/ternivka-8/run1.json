@@ -1,0 +1,102 @@
+{
+ "task": "ternivka-8",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.05115,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "афанасиев сын | Демьян | 10 > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "жена Демьяна Афонасьева | Федосья | 35  [second reader: name Федора]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афонасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "глава | Афонасий Иванов Ремез | 40 > 58"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "брат Лаврентия | Афанасий | 20 > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "жена Афанасия Иванова | Авдотья | 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "жена Афонасия Иванова | Авдотья | 52"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: the mother Федосья is listed without a patronymic or maiden surname, so her parents cannot be identified",
+  "MM: the mother's family is not named in the records",
+  "FFF: Афанасий Иванов and his brothers (Лаврентий/Мартын, Семен) appear in 1795 and 1811 without a father in the household; only the patronymic Иван is known",
+  "FFM: Афанасий Иванов's mother does not appear in the transcribed books",
+  "FMF/FMM: Авдотья, wife of Афанасий, is listed without a patronymic, so her parents cannot be identified"
+ ],
+ "run": {
+  "tokens": {
+   "input": 298,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1600
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "task": "ternivka-7",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.02942,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Никона Андреева | Емельян Никонов | новорожденный > 13 [second reader: name Елисей]; сын Андрея Петрова | Никон Андреев | 23 > 41 [second reader: name Николай]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "сын Андрея Петрова | Николай | 19 > 23"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "жена Никона Андреева | Аксинья | 38"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Николая Андреева | Ксения | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "глава | Андрей Петров Уманский | 56 > 60; сын Андрея Петрова | Николай | 19 > 23"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "глава | Андрей Петров Уманский | 40 > 56; сын Андрея | Николай | 3 > 19"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марина",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Андрея Петрова | Марина | 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "жена Андрея Петрова | Марья Самойлова | 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother Аксинья/Ксения is named only as a wife, with no patronymic or surname, so her parents cannot be identified",
+  "FFF: only the patronymic Петров is given, and no earlier record names this man",
+  "FMF: only the patronymic Самойлов is implied for the wife of Андрей Петров, with no household of her own father"
+ ],
+ "run": {
+  "tokens": {
+   "input": 303,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1983
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.25133,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "глава | Матвей Иванов Начовка | 32 > - | умер 1798; сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "(по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "брат Осипа Матвеева | Степан Матвеев Начовка | 16 > -"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "глава | Иван Степанов Почовка | 60 > - | умер 1792  [second reader: surname Ночовка]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "(по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "глава | Иван Степанов Почовка | 60 > - | умер 1792"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: the mother is known only by her patronymic (Григорьева) and no record of her birth family has survived.",
+  "FFM: Иван Степанов's household is not in the transcribed 1782 frames, and no earlier revision is present.",
+  "FMF/FMM: Евдокия Демьянова's parents are not recorded.",
+  "Revisions before 1782 (e.g., 1763) and parish birth records for ~1796 are not among the transcriptions."
+ ],
+ "run": {
+  "tokens": {
+   "input": 324,
+   "cached": 0,
+   "cache_write": 42459,
+   "output": 1887
+  },
+  "error": null,
+  "note": null
+ }
+}

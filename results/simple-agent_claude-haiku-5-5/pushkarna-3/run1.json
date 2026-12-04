@@ -1,0 +1,86 @@
+{
+ "task": "pushkarna-3",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1048,
+ "minutes": 1.4,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Матвеевъ",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "Осипа Матвеева брат Степанъ Матвеевъ Начовка 16",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "Матвеевы дети: Осипъ 2 ... Степанъ (вновь родился) 15",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "Матвей Иванов сынъ Начовка 32 умеръ 1798 года; Матвеевы дети ... Степанъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "Осип Матвеевъ Начовка 18; Осипа Матвеева брат Степанъ Матвеевъ Начовка 16",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "Начовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "Матвей Иванов сынъ Начовка",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Ivan Nachovka appears only as the patronymic of Matvey (and of Petro Ivanov Nachovka, 1811 frame 846/848); his own entry was not found in the 1795 or 1782 lists I searched, so his patronymic and own record are unknown",
+  "FM / MF / M: the mother of Stepan (wife of Matvey, died c.1798 or otherwise) is not named in any volume checked; no record of her parents",
+  "Note: the ages of Stepan (15 in 1811, 16 in 1816) fit a birth c.1796-1800 but the 1816 age is one year off the questionnaire; the 1795 volume was not searched for his newborn entry"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 18,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 38,
+   "cached": 578296,
+   "cache_write": 74667,
+   "output": 11690
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

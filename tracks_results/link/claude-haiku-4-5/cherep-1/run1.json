@@ -1,0 +1,49 @@
+{
+ "task": "cherep-1",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.06671,
+ "minutes": 0.13,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "глава | Никита Васильев Кривенчук | - > 49"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "",
+   "surname": "Кривенчук",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "глава семьи | Евстафий Іоаннов Кривенчук | - > 74"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no mother recorded in confession lists for the given household",
+  "FM: no father's mother identifiable from records",
+  "FFM: no father's father's mother identifiable from records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 291,
+   "cached": 0,
+   "cache_write": 51824,
+   "output": 328
+  },
+  "error": null,
+  "note": null
+ }
+}

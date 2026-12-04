@@ -1,0 +1,96 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.16824,
+ "minutes": 1.21,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "глава | Матвей Иванов Начовка | 32 > - | умер 1798"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "брат Осипа Матвеева | Степан Матвеев Начовка | 16 > - | переведены Курской губернии..."
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "жена Матвея Иванова | Евфросиния Федорова | 18 > - | умре в 1790 году"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "глава | Иван Степанов Почовка | 60 > - | умер 1792  [second reader: surname Ночовка]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "(по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Евдокия is named only by patronymic Григорьева; her father Григорий appears in no record.",
+  "MM: mother's mother is not named in any surviving list.",
+  "FFF: Иван Степанов's father is implied only by patronymic (Степан); no record names or lists him.",
+  "FFM: wife/mother of Иван Степанов's own generation beyond his wife is not recorded."
+ ],
+ "run": {
+  "tokens": {
+   "input": 322,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 5816
+  },
+  "error": null,
+  "note": null
+ }
+}

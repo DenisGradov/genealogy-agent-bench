@@ -1,0 +1,13 @@
+{
+ "task": "ternivka-18",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.50724,
+ "minutes": 8.4,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "tokens": {},
+  "error": "Truncated: output limit reached before an answer",
+  "note": "Truncated: output limit reached before an answer"
+ }
+}

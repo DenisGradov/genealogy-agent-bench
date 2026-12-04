@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-1",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1248,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Трофимъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Лихочасъ",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: Trofim Grigoriev is not found in the 1834 Ternovka list (frames 5-7, Черкасский уезд, Терновка men's list): Grigory Ivanov (frame 7, age 53) has sons Averkiy, Prokhor, Antoniy, none named Trofim, so no link to the root is stated; no father is proved.",
+  "M: no record of the mother found in the volumes checked.",
+  "FF, FM, MF, MM and further ancestors: cannot be reached because the father is not identified.",
+  "Other volumes checked: DAKO_280-2-369 (1816) Ternovka supplementary list frame 11 and dvorovye frame 4 show no Grigory Ivanov family; DAKO_280-2-687 (1834) Bliaihorodka section frames 10-15 scanned, no Trofim Grigoriev; DAKO_280-2-286 (1811) and DAKO_280-2-63 (1795) not searched in full."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 20,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 42,
+   "cached": 762494,
+   "cache_write": 81747,
+   "output": 14212
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "error": null
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "task": "ternivka-11",
+ "system": "claude-fable-5-2 (link track)",
+ "cost_usd": 0.13128,
+ "minutes": 0.41,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | сын Василия Степанова | Давыд Васильев Алексеенко | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "f | жена Василия Степанова | Фекла | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | Степанов сын | Василий | вновь рожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | другой сын Степана | Симеон Степанов | 7 > 11  [second reader: name Самуил]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 60 > - | умер 1830"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | жена Степана Алексеева | Катерина Иванова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Степана Алексеева | Екатерина | 55"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | глава | Степан Алексеев Алексеенко | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | брат Степана Алексеева | Емельян Алексеев | - > 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: the 1816 list (frame 617) names the 11-year-old son of Степан as Симеон/Самуил, not Василий; ages in 1811 (7), 1816 (11) and 1834 (11 > 29) show it is the same boy, so the 1816 name is taken as a reading error",
+  "MF, MM: Фекла is entered in 1834 only as the wife of Василий Степанов, with no patronymic or maiden surname, and there is no marriage record",
+  "FFF: Алексей is known only from the patronymic of Степан and his brothers Емельян and Иван; he is not in the 1795 list and no earlier revision is available",
+  "FFM: no record names the wife of Алексей",
+  "FMF, FMM: Катерина Иванова is known only as the wife of Степан Алексеев; her family of origin is not identified"
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2773
+  },
+  "error": null,
+  "note": null
+ }
+}

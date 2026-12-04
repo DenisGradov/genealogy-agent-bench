@@ -1,0 +1,35 @@
+{
+ "task": "ternivka-18",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1306,
+ "minutes": 1.7,
+ "people": {
+  "R": {
+   "given": "Онисим",
+   "patronymic": "Захарьев",
+   "surname": "Ярынич",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not identified. The 1834 revision (DAKO_280-2-687) frames 5-7 list the Terновка-area households of the Коминский/Лонтьев estate, but no Ярынич household with a son aged about 11-13 is readable there. The name in frame 6 («Еремина Андреева сынъ ...», died 1813) is too doubtful to use as the father. Frames 10-20 are Гуляйгородок, not Терновка.",
+  "F, M, FF, FM, MF, MM: not found. The 1816 spread volume (DAKO_280-2-369) has an empty Terновка men/women table at frames 5-6 and an addendum at frames 10-11 that lists no Ярынич. The 1811 (DAKO_280-2-286) and 1795 (DAKO_280-2-63) volumes were not searched for Терновка households. The root's father Захарий is not named in any frame I checked."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 21,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 44,
+   "cached": 841741,
+   "cache_write": 85232,
+   "output": 14084
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

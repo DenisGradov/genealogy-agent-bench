@@ -1,0 +1,75 @@
+{
+ "task": "pushkarna-1",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1139,
+ "minutes": 1.2,
+ "people": {
+  "R": {
+   "given": "Гордей",
+   "patronymic": "Степанов",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Степановы дети: Гордей 3, Михайло 2 (family 277, Иванъ Яковлевъ сынъ Колесниковъ)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Ивановъ",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванова сынъ Степанъ 14 (family 277); Степановы дети: Гордей 3",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ, 48, умеръ 1801 года; Иванова сынъ Степанъ 14",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of the root is not named in any volume I opened",
+  "FM: wife of Ivan Yakovlev Kolesnikov is not named in the 1811 entry",
+  "FFF: father of Ivan Yakovlev (Yakov) is not found; 1795 and 1816 Pushkarna entries for the Kolesnikov household were not located within the budget",
+  "MF, MM and further ancestors: maternal line not identified in any volume"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 32,
+   "cached": 612256,
+   "cache_write": 97824,
+   "output": 8856
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

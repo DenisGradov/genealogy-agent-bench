@@ -1,0 +1,80 @@
+{
+ "task": "cherep-6",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.29476,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30 ; m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38 (brother of Конон Петров Штельмах)"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25 ; m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Онуфрий is known only from the patronymic of Петр Онуфриев. No Штельмах household or Онуфрий with a son Петр (born about 1787) appears in the 1802 confession list, and there is no list between 1802 and 1817.",
+  "MF: Лукьян is known only from the patronymic of Евфимия Лукьянова. Her parents' household cannot be identified in the 1802 list, which is before her birth (about 1792 would make her about 10), and her maiden household is not identifiable.",
+  "FM, MM and earlier generations: no records name them; the confession lists for 1803-1816 are missing."
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 1296
+  },
+  "error": null,
+  "note": null
+ }
+}

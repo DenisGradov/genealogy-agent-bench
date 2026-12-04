@@ -1,0 +1,77 @@
+{
+ "task": "ternivka-15",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.0162,
+ "minutes": 0.35,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | глава | Роман Иванов Ободовский | 32 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | Иванов сын | Роман | 12 > 28"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | жена Ивана Остапова | Прасковья Дмитриева | 40"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "quote": "f | мать Петра Иванова | Прасковья | 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the mother of Danilo is the first wife of Roman Ivanov, listed only as 'от первой жены' and never named; the 1834 wife Marya (52) is not marked as the first wife, so she cannot be assigned as the mother",
+  "FFF: Ivan's father is implied only by the patronymic 'Остапов' shared by his brothers (Vasily, Leonty, Ivan); no record gives his given name",
+  "FFM: Ivan's mother is not named in any record"
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 4622
+  },
+  "error": null,
+  "note": null
+ }
+}

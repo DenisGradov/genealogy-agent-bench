@@ -1,0 +1,77 @@
+{
+ "task": "ternivka-17",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.02561,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "сын Ильи Даниилова | Андрей | 8 > 12"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "жена Ильи Даниилова | Анна | 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "жена Ильи Данилова | Анна Яковлева | 28"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the 1834 list names Андрей Ильин's wife only as a blank entry, aged 31, with no name",
+  "FFF: Илья Данилов's father (Данил) does not appear in any of the lists, which begin in 1795",
+  "FFM, FMF, FMM: no record names them"
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1602
+  },
+  "error": null,
+  "note": null
+ }
+}

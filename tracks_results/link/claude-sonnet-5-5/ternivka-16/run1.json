@@ -1,0 +1,122 @@
+{
+ "task": "ternivka-16",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.03022,
+ "minutes": 0.24,
+ "people": {
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "сын Демида Федорова | Ефим Демидов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "сын Федора Петрова | Демид Федоров | 8 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Лукерья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "жена Демида Федорова | Лукерья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "сын Федора Петрова | Демид Федоров | 8 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "сын Федора Петрова | Демид | 4 > 8"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Федора Петрова | Пелагея | 38"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "жена Федора (сына Пелагеи) | Пелагея Иванова | 18"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Пелагея",
+   "patronymic": "Семенова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "сын Пелагеи Семеновой | Федор Петров | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "глава; сын умершей вдовы Пелагеи Семеновой | Савелий Петров Безверхенко | 25 > - | умер 1797"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Безверхенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "сын Пелагеи Семеновой | Федор Петров | - > 20"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother Лукерья is named only as the wife of Демид; no patronymic or birth family is given",
+  "MF, MM and all further maternal ancestors: no maternal line can be traced in these books",
+  "FFF: Петр is known only from the patronymic of his sons; no record of him is present",
+  "FMF, FMM: Пелагея Иванова's parents are not named in these lists"
+ ],
+ "run": {
+  "tokens": {
+   "input": 330,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2058
+  },
+  "error": null,
+  "note": null
+ }
+}

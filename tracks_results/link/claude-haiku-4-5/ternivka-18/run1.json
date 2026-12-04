@@ -1,0 +1,71 @@
+{
+ "task": "ternivka-18",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01191,
+ "minutes": 0.09,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 555,
+     "quote": "м | глава | Авраам Семенов Ярынич | 40 > 44 ... м | сын Авраама | Захарий Авраамов | 14 > 18"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 555,
+     "quote": "м | глава | Авраам Семенов Ярынич | 40 > 44"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Устинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 555,
+     "quote": "м | племянник Авраама Семенова | Авксентий Евстафьев Ярыгич ... f | мать Авксентия Евстафьева | Устинья | 53"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Ярынич",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 555,
+     "quote": "м | глава | Авраам Семенов Ярынич | 40 > 44"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 271,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 567
+  },
+  "error": null,
+  "note": null
+ }
+}

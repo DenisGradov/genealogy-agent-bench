@@ -1,0 +1,141 @@
+{
+ "task": "ternivka-3",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.36393,
+ "minutes": 3.3,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "глава | Яков Васильев Ширетенко [second reader: surname Третяк] | 26 > 44"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "глава | Яков Васильев Третяк | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "сын Василия Прокофьева | Яков | 6 > 22"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "сын Василия Прокофьева | Яков | - > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "глава | Василий Прокофьев Тустеля | 40 > - | умер 1809"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "сын Василия Прокофьева | Яков | 6 > 22"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Одония",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "жена Василия Прокофьева | Одония Федорова | 38"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "глава | Василий Прокофьев Тустеля | 40 > - | умер 1809"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "жена Василия Прокофьева | Одония Федорова | 38"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Федосья has no patronymic recorded in the 1834 revision, cannot trace her father",
+  "FFM: no records before 1795 to identify Прокофий's wife",
+  "FFFF: no records before 1795 to trace further patrilineal ancestors"
+ ],
+ "run": {
+  "tokens": {
+   "input": 268,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 12742
+  },
+  "error": null,
+  "note": null
+ }
+}

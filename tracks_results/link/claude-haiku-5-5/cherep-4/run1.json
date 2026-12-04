@@ -1,0 +1,22 @@
+{
+ "task": "cherep-4",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.00751,
+ "minutes": 0.17,
+ "people": {},
+ "missing_books": [
+  "F: the father, Nikita (patronymic Nikitovich, surname Matokhniuk or a close variant), is not named in any transcription. No head or son named Nikita with a matching surname and a son Nestor appears in the 1802, 1817 or 1855 lists. A Nestor Nikitov Mityashonok (age 34, frame 3027, household ?3) has a similar given name and patronymic, but his surname differs and he is not shown as the root's father, so I did not use him.",
+  "FF and further ancestors: depend on identifying F, so they cannot be reached from these transcriptions.",
+  "M: the mother is not named in any record linked to a Nikita Matokhniuk household, so she cannot be identified."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 1868
+  },
+  "error": null,
+  "note": null
+ }
+}

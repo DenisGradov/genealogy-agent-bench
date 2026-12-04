@@ -1,0 +1,123 @@
+{
+ "task": "ternivka-7",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.2572,
+ "minutes": 2.29,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Андрея Петрова | Никон Андреев | 23 > 41 [second reader: name Николай]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Никона Андреева | Емельян Никонов | новорожденный > 13"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "сын Андрея Петрова | Николай | 19 > 23"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "сын Андрея | Николай | 3 > 19"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "сын Андрея Петрова | Николай | - > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксинья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "жена Никона/Николая Андреева | Аксинья | 38"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Николая Андреева | Ксения | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "глава | Андрей Петров Цыганский | 60 > - | бежал 1821 [second reader: surname Уманский]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "глава | Андрей Петров Уманский | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Самойлова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "жена Андрея Петрова | Марья Самойлова | 36"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Mother Аксинья (Ксения) has no patronymic or family recorded in any source",
+  "FFM: No record of a wife of Петр (FFF) exists in these sources",
+  "FMF: Only patronymic Самойлова known for FM; no further record of her father Самойло"
+ ],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 8473
+  },
+  "error": null,
+  "note": null
+ }
+}

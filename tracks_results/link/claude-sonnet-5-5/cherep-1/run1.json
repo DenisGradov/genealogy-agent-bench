@@ -1,0 +1,84 @@
+{
+ "task": "cherep-1",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.15454,
+ "minutes": 0.26,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Васильев Кривенчук | - > 49; отец его | Василий Стефанов | - > 90"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "глава семьи | Василий Стефанов Кривенчук | - > 36; дети их | Никита | - > 8"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Василиев",
+   "surname": "Кривенчук",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "глава | Стефан Василиев Кривенчук | - > 51; сын Стефана и Ксении | Василий | - > 18"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "глава семьи (вдов?) | Евстафий Іоаннов Кривенчук | - > 74 [second reader: name Стефан]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "жена Стефана Василиева | Ксения Федорова | 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MFM and the mother's line: the 1817 list gives the mother only as Анастасия Данилова, with no father or surname in these books",
+  "FFF and further back: the 1802 patronymic Василиев conflicts with the 1817 Іоаннов, and no earlier lists are provided"
+ ],
+ "run": {
+  "tokens": {
+   "input": 331,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 2011
+  },
+  "error": null,
+  "note": null
+ }
+}

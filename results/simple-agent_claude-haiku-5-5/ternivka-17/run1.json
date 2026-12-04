@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-17",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1282,
+ "minutes": 1.2,
+ "people": {
+  "R": {
+   "given": "Максим",
+   "patronymic": "Андреев",
+   "surname": "Мельниченко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not identified. The 1834 revision (DAKO_280-2-687, the volume that should list a child born c.1831) has many Cherkassy uezd village sections, but I did not find a section headed 'Терновка' in the frames I checked (about 45 of 659, including Goliaigorodka, Turovka, Sidorovka, Kovalevka, Mytovka Rotmistrovoy, Melnikovka, Lozovatka, Radigorodka and the Morozov estate villages). The volume may contain a Ternovka section I did not reach, so it is not ruled out.",
+  "M: not identified (same reason as F).",
+  "FF, FM, MF, MM and deeper: not reached, because no parent of the root has been found.",
+  "1816 (DAKO_280-2-369) and 1811 (DAKO_280-2-286) were only sampled (first pages: Mytovka in 1816; a separate Spasskoe-type list in 1811). The root (born c.1831) could not appear as a child in those, so they were not searched for him. The 1795 volume was not examined."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 32,
+   "cached": 680369,
+   "cache_write": 114477,
+   "output": 9057
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

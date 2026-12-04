@@ -1,0 +1,76 @@
+{
+ "task": "ternivka-1",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.0642,
+ "minutes": 0.31,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | брат Василия Васильева (глава двора 2) | Григорий Васильев Лихач | 26 > - | умер 1822"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Григория Васильева | Трофим Григорьев | новорожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Григория Васильева | Пелагея | 43"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лихочай",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Василий Петров Лифочак | - > - | умер 1813"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the father of Василий Петров Лихочай is not named in any record; the 1795 and 1811 lists give only his own name, age and fate, with no father or patronymic link.",
+  "M: the mother's maiden name and patronymic are not recorded; the wife is named only as Пелагея in the household of Григорий Васильев."
+ ],
+ "run": {
+  "tokens": {
+   "input": 307,
+   "cached": 0,
+   "cache_write": 89809,
+   "output": 3167
+  },
+  "error": null,
+  "note": null
+ }
+}

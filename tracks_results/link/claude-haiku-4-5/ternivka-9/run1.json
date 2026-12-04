@@ -1,0 +1,68 @@
+{
+ "task": "ternivka-9",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01175,
+ "minutes": 0.08,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Лукьян",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 265,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 536
+  },
+  "error": null,
+  "note": null
+ }
+}

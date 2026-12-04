@@ -1,0 +1,77 @@
+{
+ "task": "ternivka-3",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.12447,
+ "minutes": 0.68,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "глава | Яков Васильев Ширетенко | 26 > 44  [second reader: surname Третяк]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "глава | Яков Васильев Третяк | 22 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "глава | Яков Васильев Третяк | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: mother of Яков Васильев Третяк is not named in any available list",
+  "FFF/FFM: Василий Третяк is only inferred from the patronymic 'Васильев'; no household record of him survives, so his parents cannot be identified",
+  "MF/MM: the wife Федосья is listed only by given name with no patronymic or household of origin"
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3122
+  },
+  "error": null,
+  "note": null
+ }
+}

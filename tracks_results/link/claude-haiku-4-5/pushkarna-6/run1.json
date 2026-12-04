@@ -1,0 +1,67 @@
+{
+ "task": "pushkarna-6",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.00739,
+ "minutes": 0.1,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | глава | Василий Якимов Кнуренко | 26 > 30\nm | Васильев сын | Яков Васильев | 3 > 7"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | глава | Яким Артемов Хнуренко | 39 > - | умер 1808"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | Василия Якимова племянник | Иван Дмитриев Кнуренко | 5 > 9"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Федосья",
+   "patronymic": "Петрова",
+   "surname": "Артемова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "m | [без пометы родства; по отчеству сын Артема] | Яким Артемов Хнуренко | 26 > 39\nf | жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no information about Vasily's mother",
+  "MF: no information about paternal grandfather",
+  "MFM: no information about paternal grandmother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 283,
+   "cached": 41270,
+   "cache_write": 0,
+   "output": 597
+  },
+  "error": null,
+  "note": null
+ }
+}

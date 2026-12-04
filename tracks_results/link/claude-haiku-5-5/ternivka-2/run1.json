@@ -1,0 +1,71 @@
+{
+ "task": "ternivka-2",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01207,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | сын Романа Самойлова | Алексей Романов Бугер | 38 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | сын Романа | Алексей Романов | 34 > 38"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | глава | Роман Самойлов Бугер | 85 > - | умер 1818"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Роман Самойлов Бугер | - > 65"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the mother of Mikhailo Alekseev is not named; he is listed only as the son of Alexei's second wife, and no record names her.",
+  "FFM: the mother of Roman Samoilov Buger is not recorded in any of the transcriptions."
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2971
+  },
+  "error": null,
+  "note": null
+ }
+}

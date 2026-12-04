@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-8",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.118,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Петр",
+   "patronymic": "Демьянов",
+   "surname": "Ремез",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not found. The village Терновка (Cherkassy uezd) was not located in DAKO_280-2-687 (1834); I sampled about 40 frames and found Гуляйгородок, Лозоватка, Мытная/Ротмистровка, Пруды, Мельниковка and other villages but not Терновка. The 1816 (DAKO_280-2-369) and 1811 (DAKO_280-2-286) volumes were only opened at the covers and first pages. The 1795 volume (DAKO_280-2-63) was not opened.",
+  "M: not found, same reason as F. No record naming the root's parents was located.",
+  "FF, FM, MF, MM and deeper: not reached, because no parent of the root was identified in the volumes examined."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 17,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 36,
+   "cached": 718480,
+   "cache_write": 101123,
+   "output": 7536
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "task": "ternivka-10",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.11471,
+ "minutes": 0.12,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | сын Матвея | Андрей Матвеев | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Матвея Савельева | Андрей Матвеев | 20 > 24"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Акулина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Андрея Матвеева | Акулина | 33"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Матвей Савельев Шевченко | 48 > 52"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Ефросия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Матвея Савельева | Ефросия | 45"
+    }
+   ]
+  },
+  "FFB": {
+   "given": "Мартын",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | брат Матвея | Мартын Савельев | 41 > 45"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Матвей Савельев Шевченко | 32 > 48"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 0,
+   "cache_write": 88085,
+   "output": 868
+  },
+  "error": null,
+  "note": null
+ }
+}

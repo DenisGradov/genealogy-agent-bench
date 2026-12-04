@@ -1,0 +1,79 @@
+{
+ "task": "pushkarna-7",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.04184,
+ "minutes": 0.24,
+ "people": {
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Остапа (внук Григория) | Семен Остапов Мартыненко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | сын Остапа | Семен | 6 > - | по решению Гражданской палаты переведены Ахтырского уезда в казенное слободу [Злодеевку?] 1814 года"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | сын (рожденный после ревизии) | Остап | - > 13"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евросинья",
+   "patronymic": "Тимофеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "f | у него жена | Евросинья Тимофеева | 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "f | жена Григорея Алексеева | Евфросиния Тарасова | 35 > - | умре в 1790 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Ostap Grigoryev's wife is not named in any of the transcribed lists (1795 lists Ostap as a child, he died in 1813, and his wife does not appear in the 1811 or 1816 female lists)",
+  "FFF: Aleksey, the father of Grigorey Alekseev, is known only from the patronymic; Grigorey already heads his own household in 1782 and no earlier revision is available",
+  "FFM: no record names Grigorey Alekseev's mother",
+  "FM note: Ostap was born about 1782, while Evfrosiniya (1782: Tимофеева, 1795: Тарасова) was Grigorey's wife. Ulyana Afanasyeva, called 'мать Остапа' in 1816, became Grigorey's second wife after 1790, so she is a stepmother",
+  "MF/MM: the mother is unknown, so her parents cannot be traced"
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 1602
+  },
+  "error": null,
+  "note": null
+ }
+}

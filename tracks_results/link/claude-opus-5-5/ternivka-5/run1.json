@@ -1,0 +1,95 @@
+{
+ "task": "ternivka-5",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.04606,
+ "minutes": 0.19,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефремов",
+   "surname": "Досол",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Григория Ефремова | Андрей Григорьев | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    }
+   ]
+  },
+  "M": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Григория Ефремова | Настасья | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефим",
+   "patronymic": "Павлов",
+   "surname": "Зосич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | сын Ефима | Григорий | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | сын Ефима Павлова | Григорий Ефимов | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | брат Лукьяна | Ефрем Павлов | 50 > - | умер 1833"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Ефима Павлова | Настасья Иванова | 25"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "f | жена Ефима Павлова | Анастасья | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Павел, father of Ефим and Лукьян Павловы, is known only from their patronymic. No record of him appears in these books, because the earliest list here is 1795 and the brothers already head their own household in it.",
+  "FFM: no record names the mother of Ефим Павлов. Earlier revisions (before 1795) would be needed.",
+  "MF/MM: the mother Настасья appears only with her given name in 1834. Her patronymic and her family of origin are not recorded, and the 1816 list already had no wife for Григорий Ефимов. A marriage record (about 1827) or confession lists would be needed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1344
+  },
+  "error": null,
+  "note": null
+ }
+}

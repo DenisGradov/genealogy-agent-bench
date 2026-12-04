@@ -1,0 +1,146 @@
+{
+ "task": "pushkarna-1",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.51546,
+ "minutes": 2.71,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "сын Степана (внук Ивана) | Гордей Степанов Колесников | вновь рожден > 3"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "сын Ивана (написанный в последнего предела ревизии) | Степан Иванов Полесник | 1 > 14"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "глава | Яков Михайлов Полесник | 58 > 71 ... Иван Яковлев Полесник | 35 > 48"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "жена Ивана Яковлева | Евдокия Захарьева | 34 > 47"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "глава | Яков Михайлов Полесник | 58 > 71"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "глава | Яков Михайлов Колесников | 71 > - | умер 1797"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "жена его (Якова) | Варвара Терентьева | 57"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789 году"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "глава | Яков Михайлов Колесник | - > 58"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Степан Иванов Колесников's household is absent from the 1816 revision transcription (which records females); his wife / Гордей's mother cannot be identified",
+  "MF, MM: mother unknown, maternal line cannot be traced",
+  "FFFM: no records old enough to identify the wife of Михайло (Яков's father, born ca. 1724)"
+ ],
+ "run": {
+  "tokens": {
+   "input": 279,
+   "cached": 0,
+   "cache_write": 41271,
+   "output": 10245
+  },
+  "error": null,
+  "note": null
+ }
+}

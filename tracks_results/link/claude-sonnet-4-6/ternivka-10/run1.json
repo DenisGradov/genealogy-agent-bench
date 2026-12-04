@@ -1,0 +1,152 @@
+{
+ "task": "ternivka-10",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.62853,
+ "minutes": 4.71,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Андрея Матвеева | Ефим Андреев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | сын Матвея | Андрей Матвеев | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | Матвеев сын | Андрей | 4 > 20"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | сын Матвея Савельева | Андрей | - > 4"
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "f | жена Андрея Матвеева | Акулина | 33"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Матвей Савельев Шевченко | 48 > 52"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Матвей Савельев Шевченко | 32 > 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | глава | Матвей Савельев Шохир | - > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "f | жена Матвея Савельева | Федосья Яковлева | 25"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "f | жена Матвея Савельева | Федосья | 63"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Матвея Савельева | Ефросия | 45"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | глава | Матвей Савельев Шохир | - > 32"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | брат Матвея Савельева | Мартын Савельев | - > 25"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Яков",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "f | жена Матвея Савельева | Федосья Яковлева | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Акулина has no patronymic recorded in any surviving revision; her parentage cannot be traced",
+  "FFM: Савелий (FFF), father of Матвей Савельев, was apparently deceased before 1795; his wife is not named in any available record",
+  "FFFF and beyond: Савелий (FFF) does not appear as a household head in 1795 or any later revision; no pre-1795 revisions are included in this dataset",
+  "FMFF and beyond: Яков (FMF), father of Федосья Яковлева, is known only from her patronymic in the 1795 record; he does not appear as a household head in any available revision"
+ ],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 0,
+   "cache_write": 88086,
+   "output": 19827
+  },
+  "error": null,
+  "note": null
+ }
+}

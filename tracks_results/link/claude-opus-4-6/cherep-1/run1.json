@@ -1,0 +1,123 @@
+{
+ "task": "cherep-1",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.53571,
+ "minutes": 2.32,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "отец его | Василий Стефанов | - > 90"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "глава семьи | Василий Стефанов Кривенчук | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "дети их | Никита | - > 8"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его (Василия) | Анастасия Данилова | 31"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "дети их | Никита | - > 8"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Василиев",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "глава | Стефан Василиев Кривенчук | - > 51"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "глава семьи (вдов?) | Евстафий Іоаннов Кривенчук | - > 74"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "жена Стефана Василиева | Ксения Федорова | 42"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "глава | Стефан Василиев Кривенчук | - > 51"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Анастасия Данилова's patronymic suggests father Даниил, but no record identifies him specifically",
+  "FFM: no record mentions Стефан Василиев Кривенчук's mother",
+  "FFF: patronymic conflict — 1802 gives Василиев, 1817 gives Іоаннов; only patronymic-based identification possible"
+ ],
+ "run": {
+  "tokens": {
+   "input": 291,
+   "cached": 0,
+   "cache_write": 51825,
+   "output": 8414
+  },
+  "error": null,
+  "note": null
+ }
+}

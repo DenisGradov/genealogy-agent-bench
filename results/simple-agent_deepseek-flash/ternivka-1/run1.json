@@ -1,0 +1,49 @@
+{
+ "task": "ternivka-1",
+ "system": "simple_agent/1.0 compat:deepseek-flash",
+ "cost_usd": 0.1648,
+ "minutes": 14.4,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Григорій"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 7,
+     "side": "left",
+     "quote": "Трофима Григорьева сынъ ... новорожденный",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: only the patronymic of the root (Григорьевъ) supports the father's given name Григорий; no record read in the volumes states the link 'сынъ Трофима' to a named father in a way that could be verified, so the father is left as likely and without surname.",
+  "M, FF, FM, MF and all earlier generations: not found. The 1834 revision (DAKO_280-2-687) is organised by household head with patronymics but the pages I could inspect did not yield a household where Трофим Григорьевъ (b. ca. 1827) is listed together with a stated father; the volume is large (659 frames, spread layout, many villages of Cherkassy uezd) and the Ternovka households with the surname Лихочас were not located within the step budget.",
+  "DAKO_280-2-286 (1811, males only), DAKO_280-2-369 (1816) and DAKO_280-2-63 (1795) were not searched through; without the 1834 entry for Трофим Григорьевъ a search of the earlier revisions by household could not be anchored."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 60,
+  "max_steps": 60,
+  "max_usd": 0.5,
+  "tokens": {
+   "input": 94343,
+   "cached": 2181760,
+   "cache_write": 0,
+   "output": 102855
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "error": null
+ }
+}

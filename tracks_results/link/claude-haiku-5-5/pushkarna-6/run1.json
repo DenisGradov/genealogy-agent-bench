@@ -1,0 +1,85 @@
+{
+ "task": "pushkarna-6",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.0153,
+ "minutes": 0.4,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | глава | Василий Якимов Кнуренко | 26 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | Васильев сын | Яков Васильев | 3 > 7"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "f | Василия Якимова жена | Матрена | 28"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Нчуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "m | [без пометы родства] | Яким Артемов Нчуренко | 26 > 39"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "m | рожденные после ревизии сыновья | Василей Якимов | - > 10"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "f | жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: father of Yakim Artemov (patronymic Артемов only); no record names an Artem Knurenko as a head or as a listed father, and the brothers Fedor and Yakim Artemov appear only in the 1811 and 1795 lists without a stated parent link",
+  "MM and MF: parents of Matrena (wife of Vasily) are not named anywhere in the transcriptions",
+  "FMM and beyond: Feodosia Petrova's parents are not named; the 1795 list gives her only as Yakim's wife, and the second wife Domnikia Fedorova cannot be linked to Vasily's mother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 328,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 5207
+  },
+  "error": null,
+  "note": null
+ }
+}

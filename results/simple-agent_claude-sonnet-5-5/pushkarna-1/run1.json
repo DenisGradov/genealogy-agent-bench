@@ -1,0 +1,178 @@
+{
+ "task": "pushkarna-1",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.538,
+ "minutes": 2.4,
+ "people": {
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Ивановъ",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "right",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ 48 умер 1801 / Ивановъ сынъ Степанъ 14 / Степановы дети Гордей (вновь рожденный) 3, Михайло 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "227. Степанъ Ивановъ Колисниковъ 30. Степановы сыновья Гордей 3 (7), Михаилъ 2 умер 1811",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова жена Христина 32 / Его же дочь Евдокия 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "right",
+     "quote": "277. Иванъ Яковлевъ сынъ Колесниковъ 48 умер 1801 / Ивановъ сынъ Степанъ 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35/48, у него жена Евдокия Захарьева дочь; дети Андрей, Степанъ 1/14",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Иванъ 35; жена его Евдокия Захарьева дочь 34; Иванъ 8, Андрей 4, Степанъ (новорожд.), Дарья",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евдокия",
+     "patronymic": "Родионова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова мать Евдония Родионова 60",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "у него жена Евдокия Захарьева дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "жена его Евдокия Захарьева дочь 34",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яковъ",
+   "patronymic": "Михайловъ",
+   "surname": "Колесникъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Яков Михайлов сын Колесник 58/71, у него жена Варвара Степнеева дочь; следом Иван Яковлев сын Колесник",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Яков Михайлов сын Колесник 58; жена его Варвара Терентьева дочь; далее в той же записи Иван 35",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Варвара",
+     "patronymic": "Степнеева"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "жена его Варвара Терентьева дочь 57",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "у него жена Варвара Те(?)ти...ева дочь",
+     "legibility": "marginal"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Христина's parents are not named in any volume (she is only listed as wife of Степан in 1816)",
+  "FMF/FMM: Евдокия's parents appear in no volume as a daughter record in this sloboda that I could identify",
+  "FFFF: Яков Михайлов's father Михайло is named only by patronymic; no earlier revision in the set"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 20,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 42,
+   "cached": 1207095,
+   "cache_write": 116525,
+   "output": 12592
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "error": null
+ }
+}

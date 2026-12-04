@@ -1,0 +1,94 @@
+{
+ "task": "pushkarna-6",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.02019,
+ "minutes": 0.2,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "глава | Василий Якимов Кнуренко | 26 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Васильев сын | Яков Васильев | 3 > 7"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "Василия Якимова жена | Матрена | 28"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Хнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "глава | Яким Артемов Хнуренко | 39 > - | умер 1808"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "сын Якима | Василей Якимов | 10 > 26"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "рожденные после ревизии сыновья | Василей Якимов | - > 10"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "жена его | Федосия Петрова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: the mother Матрена is named without a patronymic or surname, so her parents cannot be identified",
+  "FFF/FFM: the father of Яким Артемов Кидренко (Артем) is not listed in any of the records, and no record names Яким's mother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 328,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 1529
+  },
+  "error": null,
+  "note": null
+ }
+}

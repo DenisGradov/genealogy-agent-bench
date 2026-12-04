@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-11",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0643,
+ "minutes": 0.6,
+ "people": {
+  "R": {
+   "given": "Давыд",
+   "patronymic": "Васильев",
+   "surname": "Алексеенко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not found. The 1834 revision (DAKO_280-2-687) is the only book where a son born c.1828 would be listed with his father. I looked at about 30 sampled frames, but none headed the village of Ternovka (Терновка). The 1834 book covers many Cherkassy uezd villages (for example Гуляйгородка, Мытежка Ротмистровки, Лозоватка, Мельниковка, Раздольное, Чистая Круть), and I did not scan all ~590 frames of the book. The name Давыд Васильев was not seen in any frame checked.",
+  "M: not found, because the father was not located.",
+  "FF and beyond: not reachable without the father's record.",
+  "1811 (DAKO_280-2-286) and 1816 (DAKO_280-2-369) were only spot-checked (cover and first frames); Давыд, born c.1828, is too young to appear there as a head of household. 1795 (DAKO_280-2-63) was not opened."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 10,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 22,
+   "cached": 199209,
+   "cache_write": 66449,
+   "output": 5110
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

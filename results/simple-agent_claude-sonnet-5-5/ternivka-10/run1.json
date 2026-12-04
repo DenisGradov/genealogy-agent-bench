@@ -1,0 +1,135 @@
+{
+ "task": "ternivka-10",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.5124,
+ "minutes": 2.6,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "97 Матвей Савельев шевченко 52 умер 1832 / Матвея Савельева сынъ Андрей 24 (нынѣ 42) / Андрея матвеева сынъ Ефимъ новорожденный 1",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "73 Матвѣй Савельевъ Шевченко 48 (52) / Матвѣевъ сынъ Андрей 20 (24)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Акурина"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Андрея матвеева жена Акулина 33",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвея Савельева сынъ Андрей 24 (нынѣ 42)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "Матвѣй Савельевъ Шевченко 52 / Матвѣевъ сынъ Андрей 24",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Феодосия"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Матвея Савельева жена Федора 63",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "right",
+     "quote": "Матвѣя Савельева жена Феодосія 45",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвей Савельев шевченко; Матвея Савельева брат Мартын Савельев 45 умер 1817",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF and further: Савелий (Матвея Савельева отец) was not located in the 1811 and 1795 revisions; the Терновка section of those volumes was not found within the step budget",
+  "M's parents: not named in the 1834/1816 records located (women listed only by husband)"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1112024,
+   "cache_write": 98303,
+   "output": 15535
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "error": null
+ }
+}

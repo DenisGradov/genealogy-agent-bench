@@ -1,0 +1,165 @@
+{
+ "task": "ternivka-18",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.04145,
+ "minutes": 0.42,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "сын Захария Авраамова | Онисим Захарьев Ярыгич | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Авраама | Захарий Авраамов | 14 > 18"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Авраама | Захарий Авраамов | 14 > 18"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Мартинова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "жена Авраама Семенова | Авдотья | 42"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "жена (Аврама?) | Авдотья Мартинова | 22"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "глава | Авраам Семенов Ярынич | 40 > 44"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "сын вдовы Арины Николаевой | Аврам | - > 21"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочь Николая Иванова, вдова | Арина Николаева | 46"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    }
+   ]
+  },
+  "FFMM": {
+   "given": "Настасья",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Николая Иванова | Настасья Лукьянова | 60"
+    }
+   ]
+  },
+  "FMM": {
+   "given": "Татьяна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "мать Авдотьи Мартиновой, вдова | Татьяна Иванова | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother Анна appears only as the wife of Захарий in 1834; no record gives her origin or parents",
+  "FMF: Авдотья's father appears only as the patronymic 'Мартинова'; no person is named",
+  "FFF: Семен is known only from the patronymic; no record of him as a person"
+ ],
+ "run": {
+  "tokens": {
+   "input": 307,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3186
+  },
+  "error": null,
+  "note": null
+ }
+}

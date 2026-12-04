@@ -1,0 +1,116 @@
+{
+ "task": "ternivka-15",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.16722,
+ "minutes": 0.95,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "глава | Роман Иванов Ободовский | 32 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "жена Романа Иванова | Анна | 31"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава | Иван Остапов Ободовский | - > 56; сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "глава | Иван Евстафиев Ободовский | 56 > - | умер 1796; Иванов сын | Роман | 12 > 28"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "жена Ивана Остапова | Прасковья Дмитриева | 40; сын Ивана и Прасковьи | Роман | - > 12"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "Ободовский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава | Иван Остапов Ободовский | - > 56"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Дмитрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "жена Ивана Остапова | Прасковья Дмитриева | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM and all maternal lines: the mother (Roman's first wife, named only Анна in 1816) has no patronymic or parents recorded; her ancestry cannot be traced.",
+  "FFM: wife of Остап (FFF) is not recorded in any available list.",
+  "FFFF and deeper paternal line: records stop at the 1795 revision, which gives Иван Остапов as household head without naming his father beyond the patronymic."
+ ],
+ "run": {
+  "tokens": {
+   "input": 298,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 4833
+  },
+  "error": null,
+  "note": null
+ }
+}

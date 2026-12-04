@@ -1,0 +1,24 @@
+{
+ "task": "cherep-3",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.0059,
+ "minutes": 0.02,
+ "people": {},
+ "missing_books": [
+  "F: Яким not found in provided transcriptions",
+  "M: not identified",
+  "FF: not found in provided transcriptions",
+  "FM: not found in provided transcriptions",
+  "MF: not found in provided transcriptions"
+ ],
+ "run": {
+  "tokens": {
+   "input": 275,
+   "cached": 51824,
+   "cache_write": 0,
+   "output": 88
+  },
+  "error": null,
+  "note": null
+ }
+}

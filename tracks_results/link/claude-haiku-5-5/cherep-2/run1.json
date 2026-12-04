@@ -1,0 +1,22 @@
+{
+ "task": "cherep-2",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.03802,
+ "minutes": 0.16,
+ "people": {},
+ "missing_books": [
+  "F: The transcriptions contain no Ivan Ivanov Shtokalo (or any Ivan with a Shtokalo-line son) whose son would fit a birth around 1816. The only Shtokalo household is Stefan Fedorov Shtokalo (1802 list, frame 1759, household 139), with a son Ivan aged 16. That son's patronymic would be Stefanovich, not Ivanovich, so the link to the root person cannot be supported. The father's household is not in these volumes.",
+  "M: No wife of an Ivan Ivanov Shtokalo appears in these volumes, and no record names the root person's mother.",
+  "FF and beyond: Nothing in the transcriptions links a Shtokalo father to a grandfather. The 1802 Stefan household has no stated parents, and the 1817 and 1855 lists contain no Shtokalo household that could be traced further back."
+ ],
+ "run": {
+  "tokens": {
+   "input": 322,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 1768
+  },
+  "error": null,
+  "note": null
+ }
+}

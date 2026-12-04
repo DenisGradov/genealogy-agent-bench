@@ -1,0 +1,113 @@
+{
+ "task": "ternivka-9",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.13302,
+ "minutes": 0.69,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "другой сын Ивана Лукьянова | Карп | 7 > 11"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "жена Карпа Иванова | Агафья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сродник их ... | Иван Лукьянов Головатой | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сын Ивана | Карп | вновь рожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "глава | Иван Лукьянов Головатый | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "жена Ивана Лукьянова | Аксинья | 49"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "Головатый",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "Иван Лукьянов Головатой | 30 > 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: wife of Лукьян never named; no record earlier than 1811 for this family",
+  "MF, MM and all maternal line: mother Агафья given without patronymic or origin household, so her parents cannot be traced",
+  "FFF ancestors: records stop; Лукьян appears only as a patronymic in 1811 and no earlier revision for him survives here"
+ ],
+ "run": {
+  "tokens": {
+   "input": 298,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3465
+  },
+  "error": null,
+  "note": null
+ }
+}

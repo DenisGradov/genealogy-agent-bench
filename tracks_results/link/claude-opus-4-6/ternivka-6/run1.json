@@ -1,0 +1,133 @@
+{
+ "task": "ternivka-6",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.31082,
+ "minutes": 2.98,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "сын Николая Степанова | Роман | 14 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "сын Николая Степанова | Роман Николаев | 30 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "сын Романа Николаева | Василий Романов | - > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "сын Николая Степанова | Роман Николаев | 34 > 52"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "сын Романа Николаева | Василий Романов | 3 > 21"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавронья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "жена Романа Николаева | Хавроня | 27"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "жена Романа Николаева | Хевронья | 45"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "глава | Николай Степанов Колесник | - > 60"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "глава | Николай Степанов Ковешник | 60 > 76"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "глава | Николай Степанов Колесник | 76 > 80"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "глава | Николай Степанов Колесник | 80 > - | умер 1826"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "жена Николая Степанова | Катерина Афанасьева | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "глава | Николай Степанов Колесник | - > 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Хавронья's patronymic is not recorded; no information to identify her father",
+  "FFM: No records before 1795 to identify the wife of FFF Степан",
+  "FMF: Only Катерина's patronymic Афанасьева is known; no independent record to confirm her father Афанасий"
+ ],
+ "run": {
+  "tokens": {
+   "input": 260,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 10619
+  },
+  "error": null,
+  "note": null
+ }
+}

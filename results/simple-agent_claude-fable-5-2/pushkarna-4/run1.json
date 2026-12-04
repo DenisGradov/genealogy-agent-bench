@@ -1,0 +1,116 @@
+{
+ "task": "pushkarna-4",
+ "system": "simple_agent/1.0 anthropic:claude-fable-5-2",
+ "cost_usd": 2.1021,
+ "minutes": 3.0,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ Пивненко 25 — 41; Степановъ сынъ Степанъ вновь рожденной — 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степановъ Пивненко 41 — 45; Степановы сыновья Степанъ 11 — 15, Андрей 4, Иванъ 1 (новорожденные)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ Пивненко 25 — 41; Степановъ сынъ Степанъ вновь рожденной — 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степановъ Пивненко 41 — 45; Степановы сыновья Степанъ 11 — 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ Пивень явился из беговъ причисленъ по указу Харьковской казенной палаты въ 795 году — 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "328 Степана Степанова жена Марья 38; его же дочери Анна 10, Настасія 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "Степанъ Степановъ сынъ Пивненко 25 — 41 (patronymic only)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ Пивень явился из беговъ ... 25 (patronymic only; no age at the previous revision)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Марья is named only as the wife of Степанъ Степановъ in the 1816 revision (frame 1003); her patronymic and parents are not stated in any volume",
+  "FF: known only from the patronymic 'Степановъ'. In 1795 (frame 330) Степанъ Степановъ сынъ Пивень is added alone at the very end of the tale as returned from flight, with no age at the previous revision, so no parental household is given; I did not find him in the 1782 tale (only frames 513, 514 and 523 of 498-523 were read, so this is not an exhaustive check)",
+  "FM, FFF and beyond: no record in the set names the wife or father of FF Степанъ",
+  "Not used: Гаврило Степановъ сынъ Пивень (1782 frame 513 right, age 33; 1811 frame 870, household 245) shares patronymic and surname, but no record states a relationship to the root's father, and his own father is not listed either",
+  "1795 volume: only frame 330 was read; Гаврило Пивень's 1795 household was not checked"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 8.0,
+  "tokens": {
+   "input": 32,
+   "cached": 954971,
+   "cache_write": 132295,
+   "output": 14697
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

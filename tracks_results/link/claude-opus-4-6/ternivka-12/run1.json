@@ -1,0 +1,148 @@
+{
+ "task": "ternivka-12",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.30997,
+ "minutes": 3.02,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Никифора Алексеева | Елеазар Никифоров Загородний | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > умер 1827"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "сын Алексея | Никифор | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "Алексеев сын | Никифор | новорожденный > 12"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "жена (вдова) Никифора Алексеева | Домна | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "глава | Алексей Григорьев Загородний | 50 > 68"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > умер 1827"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "глава | Алексей Григорьев Заграничный | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "зять их | Алексей Григорьев Загаричный | 30 > 46"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "жена Алексея Григорьева | Марья | 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "муж Марьи Остаповой (сестры) | Алексей Григорьев | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сестра | Марья Остапова | 28"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "глава | Алексей Григорьев Загородний | 50 > 68"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "Ободовский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сестра | Марья Остапова | 28"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no record names the mother of Алексей Григорьев",
+  "FMM: no record names the wife of Остап / mother of Марья Остапова",
+  "MF: Домна's patronymic and parents are not recorded",
+  "MM: Домна's parents are not recorded",
+  "FFFF: Григорий is known only from FF's patronymic; no further records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 266,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 10584
+  },
+  "error": null,
+  "note": null
+ }
+}

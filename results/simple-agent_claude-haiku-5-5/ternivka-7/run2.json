@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-7",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0883,
+ "minutes": 1.1,
+ "people": {
+  "R": {
+   "given": "Емельянъ",
+   "patronymic": "Николаевъ",
+   "surname": "Уманскій",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not identified. Emelian (about 13 in 1834) is not in the Ternovka household lists I read in DAKO_280-2-687 frames 4-7 (families 1-9: Карпо Антонов, Кирило Иванов, Сергей Андреев, Лавр Иванов, Ефим Андреев, Иван Кондратьев, Дмитрий Милайлов, Григорий Иванов, Евгений Семенов); none has a son Emelian or a father Nikolai.",
+  "The 1834 volume is large (659 frames, many villages, sheets with two numbering systems). I sampled frames 10-14 (село Бляйгородка), 60, 200, 300, 400, 520 (other villages) and did not find a Ternovka list with Emelian. I did not exhaust the volume.",
+  "DAKO_280-2-369 (1816) and DAKO_280-2-286 (1811) and DAKO_280-2-63 (1795) were not searched for Ternovka; the root was born about 1821, so he cannot appear in 1816 or earlier as a child, and his father should be sought in the 1834 book or in earlier books for the village.",
+  "FF, FM, MF, MM and deeper ancestors: not found, because no parent of the root has been identified."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 30,
+   "cached": 377234,
+   "cache_write": 70389,
+   "output": 10181
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

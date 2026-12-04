@@ -1,0 +1,88 @@
+{
+ "task": "cherep-3",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.22302,
+ "minutes": 1.73,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "глава | Иоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его | Ефимия Антонова | 27"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григориев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "дѣти ихъ | Яким | - > 15"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: in 1802 (frame 1771) Vasily Grigoriev Gilun's listed wife Анна Иванова is only 29 — too young to be the mother of 15-year-old Яким or 19-year-old Павел; she is likely a second wife, so Яким's mother is not recorded.",
+  "FFF: only Vasily's patronymic (Григориев) survives; no record names his father.",
+  "MF and maternal line: Ефимия is given only as Антонова with no household of origin; her parents are not in these books.",
+  "No earlier revision/confession lists survive before 1802 for this family, so the Gilun line cannot be traced beyond Vasily Grigoriev."
+ ],
+ "run": {
+  "tokens": {
+   "input": 309,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 7789
+  },
+  "error": null,
+  "note": null
+ }
+}

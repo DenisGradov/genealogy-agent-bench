@@ -1,0 +1,141 @@
+{
+ "task": "ternivka-8",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.0092,
+ "minutes": 2.8,
+ "people": {
+  "R": {
+   "given": "Петръ",
+   "patronymic": "Демьяновъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Демьяна Афанасьева сыновья: Лаврентий новорожденный 10. Петръ новорожденный 2.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Демьянъ",
+   "patronymic": "Афанасьевъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "95. Афанасий Ивановъ Ремезъ 40 58. Афанасия Иванова сынъ Демьянъ 14 32. Демьяна Афанасьева сыновья: Лаврентий ... Петръ новорожденный 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "70. Афонасий Ивановъ Ремезъ 36 40. Афонасиевъ сынъ Демьянъ 10 14",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федора",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Федорья"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "quote": "Демьяна Афанасьева жена Федора 35",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Ивановъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афанасий Ивановъ Ремезъ 40 58. Афанасия Иванова сынъ Демьянъ 14 32",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "Афонасий Ивановъ Ремезъ 36 40. Афонасиевъ сынъ Демьянъ 10 14",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "quote": "Афанасия Иванова жена Авдотья 52",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "right",
+     "quote": "Афонасия Иванова жена Авдотья 34",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иванъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афанасий Ивановъ Ремезъ ... Афанасия Иванова братъ Семенъ Ивановъ Ремезъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Иван is known only from the patronymic of Афанасий and Семен Ивановы Ремезы. The village of Терновка was not found in the 1811 (DAKO_280-2-286) or 1795 (DAKO_280-2-63) volumes within the step limit: these volumes have no index, and the frames checked (1811: 1000, 1300, 1450, 1451; 1795: 1600) came from other villages, or no village could be identified.",
+  "MF/MM: the mother's maiden name and her parents are not given in the 1834 or 1816 entries.",
+  "FFM: not found, for the same reason as FFF.",
+  "FMF/FMM: Авдотья's parents are not named."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 26,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 54,
+   "cached": 1504412,
+   "cache_write": 109187,
+   "output": 8106
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

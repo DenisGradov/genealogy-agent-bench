@@ -1,0 +1,87 @@
+{
+ "task": "pushkarna-5",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.02006,
+ "minutes": 0.53,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "m | глава | Осип Федоров Котенко | 20 > 36"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "m | сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ксения",
+   "patronymic": "Степанова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "f | жена Осипа Федорова | Ксения Степанова | - > 20  [second reader: name Есина]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Потенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "m | глава | Федор Семенов Потенко | 47 > 60"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "m | (родство на предыдущем кадре; в строке не написано) | Осип Федоров Нотенко | 7 > 20  [second reader: surname Потенко]"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Марья",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "f | жена Федора Семенова | Марья Ефремова | 46 > 59"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: the mother Ксения Степанова has no father named in any record; the 1795 and 1811 lists give no parents for her.",
+  "MM: no record names her mother.",
+  "FM: the wife of Осип Федоров in the 1811 list is not named, and no other record gives her parentage.",
+  "FFF and beyond: no record gives the father of Федор Семенов Потенко; the 1816 list gives only his age at death in 1812.",
+  "FFM's parentage: no record names her parents."
+ ],
+ "run": {
+  "tokens": {
+   "input": 325,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 7108
+  },
+  "error": null,
+  "note": null
+ }
+}

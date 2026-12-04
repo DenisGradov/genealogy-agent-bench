@@ -1,0 +1,115 @@
+{
+ "task": "pushkarna-5",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4846,
+ "minutes": 2.8,
+ "people": {
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "102 Осипъ федоровъ сынъ Котенко 20 / 36; Осиповы дети: Иванъ, Герасимъ (6), Григорей (2)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "86 Осипъ Федоровъ Котенко 36 / 40; Осипа Федорова сыновья Герасимъ 6 / 10, Григорей 2 / 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "Осипъ федоровъ сынъ Котенко 7 / 20, у него жена Анна Степанова дочь ... рожденные после ревизии: Иванъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "Семеновъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федоръ Семеновъ сынъ Котенко 47; а Ена ево Марья Артемова дочь 46; у нихъ детей сыновъ: Дмитрей 13, Николай 12, Петра 9, Осипъ 7; дочь Анастасия 4",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "Осипъ федоровъ сынъ Котенко 7 (по 1782) / 20",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Артемова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "жена Федора Семенова Котенко: Марья Артемова дочь 46",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Степанова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "у него жена Анна Степанова дочь, взята в слободу Пушкарную ... (20)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "Осипа федорова жена Анна 40; Его же дочь Прасковия 14",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Fedor Semenov Kotenko is already an adult in the 1782 revision, the earliest book in the set, so his father is not named",
+  "FFM: no earlier record than 1782",
+  "MF, MM: Anna's parents are not named beyond her father's patronymic Степанов (surname only partly legible, 'Журавленко'?); the sloboda record names no further ancestors"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 26,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 54,
+   "cached": 1179182,
+   "cache_write": 94929,
+   "output": 12923
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

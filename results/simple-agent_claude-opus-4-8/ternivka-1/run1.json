@@ -1,0 +1,135 @@
+{
+ "task": "ternivka-1",
+ "system": "simple_agent/1.0 anthropic:claude-opus-4-8",
+ "cost_usd": 1.918,
+ "minutes": 8.1,
+ "people": {
+  "R": {
+   "given": "Трофимъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Григорія Васильева сыновья: ... Трофимъ новорожденный ... 7",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Васильевъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Василія Васильева братъ Григорій Васильевъ Лихочасъ 26 ум. 1822; Григорія Васильева сыновья: Иванъ, Иванъ меньшой, Нанестий, Трофимъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Василья Петрова другой сынъ Григорій 22 ... 26",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Палагея"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "Григорія Васильева жена Пелагея ... 43",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "Григорія Васильева жена Пелагея ... 25; его дочь Параскевья 5",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Петровъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Василій Петровъ Лихочасъ ... Василья Петрова сынъ Василій ... 36 ... Василья Петрова другой сынъ Григорій 22 ... 26",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафія",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "Василья Петрова жена Агафія ... 51",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "surname": "Лихочасъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Василья Петрова ... сынъ Григорій (patronymic Петровъ of Василій → father Петръ)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM (wife of Петръ / mother of Василій Петровъ): no revision earlier than 1816 could be matched to Терновка; the 1795 volume DAKO_280-2-63 is '1-я часть Черкасского повета' and Терновка was not located in it (likely in a part 2 not in the set), so the line cannot be carried past Василій Петровъ / his implied father Петръ.",
+  "MF, MM (parents of Пелагея): she is named only as Григорій's wife, with no patronymic or origin stated in 1816 or 1834.",
+  "FM's parents (parents of Агафія): she is named only as Василій Петровъ's wife, no patronymic given.",
+  "Deeper ancestry (pre-1816): the 1811 revision DAKO_280-2-286 and 1795 DAKO_280-2-63 were not successfully indexed to the Терновка Лихочас family within the step budget."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 7.0,
+  "tokens": {
+   "input": 46,
+   "cached": 1024207,
+   "cache_write": 108927,
+   "output": 28994
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": "adaptive",
+  "error": null
+ }
+}

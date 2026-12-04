@@ -1,0 +1,151 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 0.2225,
+ "minutes": 0.9,
+ "people": {
+  "R": {
+   "given": "Семенъ",
+   "patronymic": "Остаповъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Остаповъ сынъ Семенъ — вновь родился ... 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остаповъ сынъ — Семенъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Остапъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорьевы дети Остапъ 13 ... 29; Остаповъ сынъ Семенъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остапъ Григорьевъ Мартыненко 29 умеръ 1813; Остаповъ сынъ — Семенъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 49 умеръ 1803 году; Григорьевы дети Остапъ 13",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36 ... 49 ... у них детей рожденных после ревизии сыновья Остапъ 13",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евросиния",
+   "patronymic": "Тимофеева дочь",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ульяна",
+     "patronymic": "Афанасьева дочь"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "quote": "у него жена Евросиния Тимофеева дочь 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "у него жена Евросиния Тимофеева дочь ... 35 умре въ 1790 году; у него второбрачная жена Ульяна Афанасьева дочь ... 46",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 851,
+     "quote": "Остапа Григорьева мать Ульяна Афонасьева 50 (likely stepmother: Ostap b. c.1782, first wife died 1790)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "Мартыненко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Semen was born c.1805; the 1811 revision lists men only, and in 1816 Ostap's family has no wife for him (Ostap died 1813). No surviving volume names Semen's mother.",
+  "MF, MM: mother not identified.",
+  "FFF Алексей: known only from the patronymic. The 1782 list does not include him, and no earlier book is in the set.",
+  "FFM, FMF, FMM: not named in any volume of the set."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 11,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 24,
+   "cached": 117253,
+   "cache_write": 21099,
+   "output": 4673
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

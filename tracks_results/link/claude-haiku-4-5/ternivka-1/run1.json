@@ -1,0 +1,84 @@
+{
+ "task": "ternivka-1",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.11373,
+ "minutes": 0.17,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лихочай",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | глава | Василий Петров Лихочай | 40 > - | бежал 1811"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Василий Петров Лифочак | - > - | умер 1813"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Василия Петрова | Агафия | 51"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова Лиховась | Агафья Петрова | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: patronymic/surname not stated",
+  "FM: full name not fully recorded in documents"
+ ],
+ "run": {
+  "tokens": {
+   "input": 271,
+   "cached": 0,
+   "cache_write": 88085,
+   "output": 671
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "task": "cherep-4",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.03135,
+ "minutes": 0.18,
+ "people": {},
+ "missing_books": [
+  "F: no household in the transcriptions names Нестор Никитов Матохнюк (born about 1821). The 1817 list (315-1-7037) has no Матохнюк/Матухнюк household. The 1855 list (315-1-8330) has two men named Нестор Никитов: Нестор Никитов Пророк, 30 (frame 3015), and Нестор Никитов Митяшонок, 34 (frame 3027). Both carry other surnames, and nothing links either one to Матохнюк. The father Никита is known only from the root's own patronymic; no record identifies which Никита he was. The confession lists for about 1819–1850 that would show Нестор as a child are not among the transcriptions.",
+  "M: the mother is not named in any transcribed record; the lists for the years around his birth (about 1819–1835) are missing.",
+  "FF: the only Матухнюк household is Гавриил Петров Матухнюк in 1771 (frame 1763), with a son Никита aged 9. That Никита was born about 1754, which is too early to be the father of a child born about 1821, and no record links them. Grandparents and earlier generations cannot be reached without the missing lists."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 967
+  },
+  "error": null,
+  "note": null
+ }
+}

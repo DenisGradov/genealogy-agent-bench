@@ -1,0 +1,107 @@
+{
+ "task": "cherep-1",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.3254,
+ "minutes": 0.44,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | отец его | Василий Стефанов | - > 90 (household 44, head Никита Васильев Кривенчук 49)"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36; m | дети их | Никита | - > 8"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Василиев",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Стефан Василиев Кривенчук | - > 51; m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "f | жена Стефана Василиева | Ксения Федорова | 42"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "Кривенчук",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Стефан Василиев Кривенчук | - > 51"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Даниил",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Анастасия Данилова's father is known only from her patronymic; her birth family is not identified in these transcriptions.",
+  "MM: no record names Анастасия Данилова's mother.",
+  "FFM: no record names Стефан Василиев Кривенчук's mother; the 1802 list is the earliest book here.",
+  "FMF/FMM: Ксения Федорова's parents are known only from her patronymic; earlier books are needed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 331,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 2827
+  },
+  "error": null,
+  "note": null
+ }
+}

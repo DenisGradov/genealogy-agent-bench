@@ -1,0 +1,118 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0422,
+ "minutes": 0.8,
+ "people": {
+  "R": {
+   "given": "Семенъ",
+   "patronymic": "Остаповъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Остапова сынъ Семенъ 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "side": "",
+     "quote": "Остапъ Григорьевъ Мартыненко 29 ... Остапова сынъ Семенъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Остапъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорьевы дети: Остапъ 13",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "Остапъ 13 (under Григорий Алексеевъ сынъ Мартыненко, 36/49)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "side": "",
+     "quote": "Остапъ Григорьевъ Мартыненко 29, умеръ 1813",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "",
+   "patronymic": "Алексеевъ",
+   "surname": "Мартыненко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 49, умеръ 1809",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ефросинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36; Ефросинья Тимофеева дочь 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "умершая в 1790 году жена Ефросинья ... 35",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of Семен (wife of Остап Григорьевъ) is not named in any of the four volumes; the 1811 and 1816 records list only children.",
+  "FF: Григорий's father is named only as Алексеевъ; no Алексей Мартыненко household appears in the 1782 Pushkarna list (which opens with Григорий as head), so Алексей's given name and record are not found.",
+  "FMF: father of Ефросинья (Тимофеева дочь) is named only by patronymic 'Тимофеева'; no record of Timofei found in the volumes.",
+  "Other ancestors beyond these were not reachable from the set."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 9,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 20,
+   "cached": 108947,
+   "cache_write": 27644,
+   "output": 7780
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

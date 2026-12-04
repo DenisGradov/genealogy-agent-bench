@@ -1,0 +1,144 @@
+{
+ "task": "pushkarna-6",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.6608,
+ "minutes": 3.2,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Василий Якимов Кнуренко 26 ... Васильев сын Яков 3 / Матвей новорожденный",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимовы дети: Дмитрий, Василий ... Васильев сын Яков (новорожденный) 3",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко ... рожденные после ревизии сыновья Дмитрей, Василей",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "Василия Якимова жена Матрена 28; Ёе же дочь Наталия 1 мес.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Якимъ",
+   "patronymic": "Артемов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко 39 умер 1808; Якимовы дети Дмитрий, Василий",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко ... рожденные после ревизии сыновья Дмитрей, Василей",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко 26; жена его Феодосья Петрова дочь 25; Марья дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова дочь",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Домника",
+     "patronymic": "Федорова дочь"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "жена его Феодосья Петрова дочь 25; Марья дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "у него жена Феодосья Петрова дочь (умерла 1791); у него вторая жена Домника Федорова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артемъ",
+   "patronymic": "",
+   "surname": "Кнуренко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Яким Артемов сын Кнуренко 26; Федор Артемов сын Кнуренко 27; Емельян Артемов сын Кнуренко 25",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF (Артем): not listed as a head of household in the 1782 sheets seen; he appears only as a patronymic of his sons Федор, Яким, Емельян, so he is likely and not proved.",
+  "FFM, FFFM, MF, MM: the sources name no parents for the wives beyond Феодосья Петрова дочь; for Матрена (wife of Василий) no patronymic is given in the 1816 women's page.",
+  "Earlier generations: no volume before 1782 in the set."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 27,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 56,
+   "cached": 1697365,
+   "cache_write": 126936,
+   "output": 17364
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

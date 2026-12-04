@@ -1,0 +1,77 @@
+{
+ "task": "cherep-6",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.01777,
+ "minutes": 0.14,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Онуфрий's wife is not named in the available lists; the father's patronymic gives no mother",
+  "MF, MM: Евфимия's father is named only by the patronymic Лукьянов; no household of his appears in the lists",
+  "FFF and earlier: no Онуфрий Штельмах appears in the 1802 list, so the line stops here"
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 1177
+  },
+  "error": null,
+  "note": null
+ }
+}

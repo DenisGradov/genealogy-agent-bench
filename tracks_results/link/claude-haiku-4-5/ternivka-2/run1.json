@@ -1,0 +1,73 @@
+{
+ "task": "ternivka-2",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01211,
+ "minutes": 0.09,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 620,
+     "quote": "m | глава | Роман Самойлов Бугер | 81 > - | умер 1818"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 620,
+     "quote": "m | сын Романа | Алексей Романов Бугер | 38 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 620,
+     "quote": "m | от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 620,
+     "quote": "m | глава | Роман Самойлов Бугер | 81 > - | умер 1818"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 620,
+     "quote": "m | сын Романа | Алексей Романов Бугер | 38 > 56"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "Лукьянов",
+   "surname": "Бугер",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Роман Самойлов Бугера | 65 > 81"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 607
+  },
+  "error": null,
+  "note": null
+ }
+}

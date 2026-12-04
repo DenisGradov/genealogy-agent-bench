@@ -1,0 +1,115 @@
+{
+ "task": "pushkarna-2",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4584,
+ "minutes": 2.3,
+ "people": {
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Даниловъ",
+   "surname": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "373 Григорей Даниловъ сынъ Журавленко 35 ... Григорьевы дѣти: Марко, Лукьянъ, Григорей, Павелъ (10)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "312 Григорей Даниловъ Журав... Григорія Даниловa ... Его же четвертой сынъ Павелъ 10 / 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Дарья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Анна",
+     "patronymic": "Антонова дочь"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 995,
+     "quote": "312 Григорія Данилова жена Дарья 46",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "Григорей даниловъ сынъ Журавленко / у него жена анна антоновадочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьевъ",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель 42 (55); сыновья Яким ... Павел, Иванъ; отдельно: Григорей Даниловъ сынъ Журавленко",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель 42, жена Ирина Терентьева дочь 41, дети Яким 20, Павел, Иван; рядом Григорей Даниловъ сынъ Журавель 22, жена Анна Антонова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ирина",
+   "patronymic": "Терентьева дочь",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель 42 / жена его Ирина Терентьева дочь 41",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: the mother's parents are not named in any volume; only her first name Дарья (1816) or Анна Антонова дочь (1782/1795) appears as a wife, and her own family is not recorded",
+  "FFF/FFM: Данило Григорьев's parents are not shown in the 1782 revision (the earliest volume) as a household link; no earlier book in the set"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 22,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 46,
+   "cached": 1098790,
+   "cache_write": 94125,
+   "output": 11311
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

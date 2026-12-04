@@ -1,0 +1,62 @@
+{
+ "task": "cherep-2",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.06738,
+ "minutes": 0.08,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "patronymic": "Иванов",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "глава | Стефан Федоров Штокало | - > 45 ... дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Федоров",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "глава | Стефан Федоров Штокало | - > 45"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Анастасия",
+   "patronymic": "Даниилова",
+   "surname": null,
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "жена его | Анастасия Даниилова | 33"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: не найдена мать отца (жена Ивана Иванова Штокало)",
+  "MF: отец матери не определен",
+  "MM: мать матери не определена"
+ ],
+ "run": {
+  "tokens": {
+   "input": 281,
+   "cached": 0,
+   "cache_write": 51824,
+   "output": 463
+  },
+  "error": null,
+  "note": null
+ }
+}

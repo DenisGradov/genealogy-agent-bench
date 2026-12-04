@@ -1,0 +1,35 @@
+{
+ "task": "pushkarna-2",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1558,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Павел",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not identified. The revision lists checked (DAKhO_31-141-123, 1811, Pushkarna frames 846-884, all frames read) contain no household headed by a Журавель with a son Павел of about 10 years of age. Closest Pavel entries (frame 848 Павел Григорьев сын Щербак age 6; frame 858 Павел Григорьевъ сынъ Бѣлиценко age 27; frame 868 Журба household with Павел age 7) do not match the root's age or surname. Not verified: DAKhO_31-141-145 (1816, frames 849-1005; only frames 850, 900, 920, 960, 980 read) and DAKhO_31-141-57 (1795) and DAKhO_31-141-26 (1782), which were not searched in full.",
+  "FF, FM, MF, MM and all deeper ancestors: not reached, because the father was not identified. Mother: no record found in the sample read."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 40,
+   "cached": 991128,
+   "cache_write": 124570,
+   "output": 11361
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

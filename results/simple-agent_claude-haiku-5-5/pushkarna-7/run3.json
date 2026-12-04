@@ -1,0 +1,86 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0471,
+ "minutes": 0.7,
+ "people": {
+  "R": {
+   "given": "Семенъ",
+   "patronymic": "Остаповъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "left",
+     "quote": "Остаповъ сынъ Семенъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Остапъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "left",
+     "quote": "Григорьевы дети: Остапъ 13",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "Григорей Алексеевъ сынъ Мартыненко ... Остапъ 13",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорій",
+   "patronymic": "Алексеевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "left",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 49; Григорьевы дети: Остапъ 13, Савва 10, Игнатъ 8, Мартынъ 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "Григорей Алексеевъ сынъ Мартыненко; Остапъ 13, Савва 10, Игнатъ 8, Мартынъ 6",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Семен's mother is not named in any of the four revision lists checked (1811 frame 846 and 1795 frame 238 give only the household of Григорий Алексеевъ).",
+  "FM: wife of Григорий Алексеевъ Мартыненко is named in 1795 only as 'умерла в 1790' without a name; her parents are not named.",
+  "FF's father (Алексей, patronymic only in 1795 frame 238 and 1811 frame 846) is not identified: 1782 frame 498 gives Григорий Алексеевъ Мартыненко aged 36 but no household of Алексей his father was found in frames 498-501; a candidate 'Алексей Ивановъ сынъ Мартыненко' (58) on 1782 frame 501 has no stated link to Григорий, so it was not used."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 12,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 26,
+   "cached": 172680,
+   "cache_write": 31380,
+   "output": 7520
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

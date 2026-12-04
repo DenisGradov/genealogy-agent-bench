@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-11",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1402,
+ "minutes": 1.7,
+ "people": {
+  "R": {
+   "given": "Давыдъ",
+   "patronymic": "Васильевъ",
+   "surname": "Алексеенко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father (presumed Василий Алексеенко, per the patronymic only) is not located. The 1834 revision (DAKO_280-2-687) has no Терновка section that I could find. Frames 5-7 hold a village with patronymic-only heads, but no Давыдъ or Алексеенко appears there. I sampled about 35 frames across the volume (Бляйгородокъ, Григоровка, Ротмистровка, Мельниковка, Лозянки, Морозовъ estate and others) without finding the village. The 1816 volume (DAKO_280-2-369) frames 98-101 and 1811 (DAKO_280-2-286) were not searched in full.",
+  "M: not identified; no record of the root's mother was found.",
+  "FF, FM, MF, MM and deeper: not reached, because the father was not located. The root was born c.1827-1829, so he cannot appear in the 1811 or 1816 lists as a child. His father should be sought as a head of household in the 1811/1816 lists, or as a son there, after the village is identified."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 18,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 38,
+   "cached": 771410,
+   "cache_write": 107945,
+   "output": 13639
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

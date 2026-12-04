@@ -1,0 +1,90 @@
+{
+ "task": "ternivka-18",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.0115,
+ "minutes": 0.2,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Захария Авраамова | Онисим Захарьев Ярыгич | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | сын Авраама | Захарий Авраамов | 14 > 18"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "f | жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Авраам Семенов Ярынич | 40 > 44"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "f | жена Авраама Семенова | Авдотья | 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: father of Avraam Semenov Yarynich (Semen Yarynich) is not named as a household head or as a father in any transcribed volume; the brother Evstafy Semenov is only called 'brother', so the link to a father Semen is not stated and is not recorded here",
+  "Mother Anna's own parentage and patronymic are not given in any transcribed record; her line cannot be traced further",
+  "Revision lists earlier than 1816 (for example the 1795 list) for the Yarynich household are not among the transcriptions; the 1811 volume does not contain Avraam's household"
+ ],
+ "run": {
+  "tokens": {
+   "input": 307,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2744
+  },
+  "error": null,
+  "note": null
+ }
+}

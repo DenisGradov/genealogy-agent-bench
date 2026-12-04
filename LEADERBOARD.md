@@ -1,9 +1,17 @@
 # Leaderboard
 
-Scorer 1.0; task set 1.0: 31 tasks. 1 runs per task; score = mean over runs, spread = lowest–highest run.
+Scorer 1.0; task set 1.0: 31 tasks. 3 runs per task; score = mean over runs, spread = lowest–highest run.
 
 | System | Score % | Spread | False ancestors / run | Overclaims / run | $ / task | Min / task | Runs | Tasks |
 |---|---|---|---|---|---|---|---|---|
-| simple-agent_claude-opus-5-5 (incomplete) | 57.5 | 57.5–57.5 | 1.0 | 0.0 | 0.82 | 1.9 | 1 | 5/31 |
+| simple-agent_claude-fable-5-2 (incomplete) | 74.5 | 74.5–74.5 | 0.0 | 0.0 | 2.22 | 3.4 | 1 | 8/31 |
+| simple-agent_claude-opus-5-5 (incomplete) | 69.0 | 62.9–75.0 | 1.0 | 0.3 | 0.93 | 2.2 | 3 | 25/31 |
+| simple-agent_claude-sonnet-5-5 (incomplete) | 47.9 | 47.7–48.1 | 5.5 | 0.5 | 0.47 | 2.3 | 2 | 25/31 |
+| simple-agent_claude-opus-4-8 (incomplete) | 43.8 | 43.8–43.8 | 1.0 | 0.0 | 2.61 | 9.0 | 1 | 3/31 |
+| simple-agent_claude-opus-4-6 (incomplete) | 41.7 | 41.7–41.7 | 0.0 | 0.0 | 3.58 | 16.2 | 1 | 1/31 |
+| simple-agent_claude-sonnet-4-6 (incomplete) | 16.7 | 16.7–16.7 | 1.0 | 0.0 | 2.48 | 20.0 | 1 | 1/31 |
+| simple-agent_claude-haiku-5-5 (incomplete) | 8.5 | 4.9–13.9 | 3.0 | 0.0 | 0.12 | 1.5 | 3 | 25/31 |
 | baseline-questionnaire | 8.3 | 8.3–8.3 | 0.0 | 0.0 | 0.00 | 0.0 | 1 | 31/31 |
+| simple-agent_deepseek-flash (incomplete) | 8.3 | 8.3–8.3 | 0.0 | 0.0 | 0.16 | 14.4 | 1 | 1/31 |
 | baseline-empty | 0.0 | 0.0–0.0 | 0.0 | 0.0 | 0.00 | 0.0 | 1 | 31/31 |
+| simple-agent_claude-haiku-4-5 (incomplete) | 0.0 | 0.0–0.0 | 0.0 | 0.0 | 0.35 | 3.9 | 1 | 7/31 |

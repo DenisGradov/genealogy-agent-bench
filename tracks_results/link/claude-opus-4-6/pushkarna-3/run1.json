@@ -1,0 +1,95 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.24174,
+ "minutes": 2.56,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "Матвей Иванов Начовка | 32 > - | умер 1798"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "брат Осипа Матвеева | Степан Матвеев Начовка | 16 > -"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "жена Матвея Иванова | Евфросиния Федорова | 18 > - | умре в 1790 году"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "Иван Степанов Почовка | 60 > - | умер 1792"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "Матвей Иванов Ночовка | 19 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Евдокия Григорьева's father Григорий cannot be identified from available records",
+  "FFF: Иван Степанов's father Степан is known only from patronymic; no record identifies him further",
+  "FFM: no records available for Иван Степанов's mother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 280,
+   "cached": 41271,
+   "cache_write": 0,
+   "output": 8788
+  },
+  "error": null,
+  "note": null
+ }
+}

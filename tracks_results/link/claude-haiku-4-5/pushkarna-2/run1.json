@@ -1,0 +1,107 @@
+{
+ "task": "pushkarna-2",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.05668,
+ "minutes": 0.14,
+ "people": {
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Данилов",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "м | глава | Григорей Данилов Журавель | - > 22"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "м | [без пометы родства; по отчеству сын Данила Григорьева] | Григорей Данилов Журавленко | 22 > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "м | глава | Григорей Данилов Журавленко | 35 > 41"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "Антонова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "f | жена его | Анна Антонова | 22"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "f | жена Григорея Данилова | Анна Антонова | 22 > 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "м | глава | Данило Григорьев Журавель | - > 42"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "м | глава | Данило Григорьев Журавель | 42 > 55"
+    }
+   ]
+  },
+  "FM_note": {
+   "given": "Ирина",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "f | жена Данила Григорьева | Ирина Терентьева | 41"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорей",
+   "patronymic": "",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "м | [без пометы родства; по отчеству сын Данила Григорьева] | Данило Данилов Журавленко | 24 > 37"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no records found for Данило's mother",
+  "MF, MM: no records identify Павел Григорьев's mother or her lineage"
+ ],
+ "run": {
+  "tokens": {
+   "input": 279,
+   "cached": 0,
+   "cache_write": 41270,
+   "output": 962
+  },
+  "error": null,
+  "note": null
+ }
+}

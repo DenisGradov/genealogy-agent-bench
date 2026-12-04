@@ -1,0 +1,75 @@
+{
+ "task": "ternivka-1",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-4-6",
+ "cost_usd": 2.485,
+ "minutes": 20.0,
+ "people": {
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Васильев",
+   "surname": "Лихочас",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Григоридь Васильоевасыновьи: Иосиф — 3. умер 1832 / Иванне меньшой — 1 — 19 / Анастій — новорожденный — 16 / Трофимн — новорожденный — 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Нехаче",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "Григоридь Васільоева жена Нехаче — 43.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Васілій",
+   "patronymic": "",
+   "surname": "Лихочас",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Васильде Васильоева Братъ Григорій Васильоев Лихочас — 26 — умер 1822",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Васілій Лихочас identified only from the patronymic 'Васильев' on Григорій and from the 1834 revision family-2 header; the 1816 revision (DAKO_280-2-369) was not fully explored to confirm him by name and age.",
+  "FFF, FFM: Васілій's parents were not found — the 1816 revision Терновка section (around frames 596–610) was not read in detail before the step limit was reached.",
+  "MF, MM: Трофим's maternal grandparents (parents of Нехаче) are not named in any explored volume; the 1816 and earlier revisions were not examined for the maternal line.",
+  "1811 revision (DAKO_280-2-286) and 1795 revision (DAKO_280-2-63): not explored due to step limit — these could have extended the paternal line to FFF and beyond."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 60,
+  "max_steps": 60,
+  "max_usd": 4.0,
+  "tokens": {
+   "input": 64,
+   "cached": 3804888,
+   "cache_write": 129525,
+   "output": 57178
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": "adaptive",
+  "error": null
+ }
+}

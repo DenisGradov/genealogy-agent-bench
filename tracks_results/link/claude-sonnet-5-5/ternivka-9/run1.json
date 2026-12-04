@@ -1,0 +1,92 @@
+{
+ "task": "ternivka-9",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.02594,
+ "minutes": 0.2,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "f | жена Карпа Иванова | Агафья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | другой сын Ивана Лукьянова | Карп | 7 > 11"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Ивана Лукьянова | Аксинья | 49"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MM, MF: the mother's parents are not named in any record (only her first name Агафья in 1834)",
+  "FFM and beyond: Иван Лукьянов's wife in 1816 (Аксинья) has no recorded parents; Лукьян's own father is not named in the lists, and Иван first appears in the 1795 list only under a related household (Настасья Николаева)"
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1636
+  },
+  "error": null,
+  "note": null
+ }
+}

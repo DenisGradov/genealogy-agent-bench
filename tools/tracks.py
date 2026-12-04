@@ -43,7 +43,7 @@ import simple_agent as sa  # noqa: E402
 
 OUT = os.path.join(ROOT, 'tracks_results')
 STRIP_MAX = 1568
-MAX_OUT = {'read': 12000, 'link': 16000}
+MAX_OUT = {'read': 32000, 'link': 32000}
 
 READ_PROMPT = """These images are consecutive strips (top to bottom{sides}) of ONE frame of a
 handwritten {year} {kind} list from the Russian Empire. Neighbouring strips overlap a little.
@@ -75,6 +75,14 @@ father's father's mother, and so on. Answer with JSON only:
   "evidence": [{"volume": "<volume id>", "frame": <frame number>, "quote": "<the line>"}]}},
  "missing_books": ["<slot>: why it cannot be found"]}
 Write names as the transcription writes them. Leave out ancestors you cannot support."""
+
+
+class Truncated(Exception):
+    """The answer was cut off by the output limit (thinking can eat it): not a result."""
+
+    def __init__(self, usd):
+        super().__init__('output limit reached before an answer')
+        self.usd = usd
 
 
 class Budget:
@@ -127,6 +135,8 @@ def call(m, system, content, max_out):
         meter.add(u.input_tokens or 0, getattr(u, 'cache_read_input_tokens', 0) or 0,
                   getattr(u, 'cache_creation_input_tokens', 0) or 0, u.output_tokens or 0)
         text = ''.join(b.text for b in r.content if b.type == 'text')
+        if r.stop_reason == 'max_tokens' and parse_json(text) is None:
+            raise Truncated(meter.usd)
     else:
         import openai
         env = m.get('api_key_env') or sa.KEY_ENV.get(m['provider'], 'OPENAI_API_KEY')
@@ -234,12 +244,13 @@ def run_read(a, models, budget):
     for m in models:
         for it in items:
             out = os.path.join(OUT, 'read', m['name'], f"{it['volume']}_{it['frame']:04d}.json")
-            if not os.path.exists(out) or json.load(open(out, encoding='utf-8')).get('error'):
+            old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else None
+            if old is None or old.get('error') or old.get('answer') is None:
                 jobs.append((m, it, out))
 
     def one(job):
         m, it, out = job
-        worst = m.get('max_usd_call', 0.6)
+        worst = m.get('max_usd_read', 0.6)
         if not budget.take(worst):
             return 'budget'
         cost, rec = 0.0, {'volume': it['volume'], 'frame': it['frame'], 'system': m['name']}
@@ -254,6 +265,8 @@ def run_read(a, models, budget):
                        answer=parse_json(text), raw=text if parse_json(text) is None else None)
         except Exception as e:
             rec['error'] = f'{e.__class__.__name__}: {str(e)[:200]}'
+            cost = getattr(e, 'usd', 0.0)
+            rec['cost_usd'] = round(cost, 5)
         budget.give(worst, cost)
         os.makedirs(os.path.dirname(out), exist_ok=True)
         json.dump(rec, open(out, 'w', encoding='utf-8'), ensure_ascii=False)
@@ -282,7 +295,8 @@ def run_link(a, models, budget):
         for n in range(1, a.runs + 1):
             for t in tasks:
                 out = os.path.join(OUT, 'link', m['name'], t, f'run{n}.json')
-                if not os.path.exists(out) or (json.load(open(out, encoding='utf-8')).get('run') or {}).get('error'):
+                old = (json.load(open(out, encoding='utf-8')).get('run') or {}) if os.path.exists(out) else None
+                if old is None or old.get('error') or old.get('note'):
                     jobs.append((m, t, out))
     cache = {}
 
@@ -305,13 +319,13 @@ def run_link(a, models, budget):
                 err, res = 'no JSON answer', {'people': {}}
         except Exception as e:
             err, res, tokens = f'{e.__class__.__name__}: {str(e)[:200]}', {'people': {}}, {}
+            cost = getattr(e, 'usd', 0.0)
         budget.give(worst, cost)
         os.makedirs(os.path.dirname(out), exist_ok=True)
         json.dump({'task': t, 'system': m['name'] + ' (link track)', 'cost_usd': round(cost, 5),
                    'minutes': round((time.time() - t0) / 60, 2), 'people': res.get('people', {}),
                    'missing_books': res.get('missing_books', []),
-                   'run': {'tokens': tokens, 'error': err if err and err != 'no JSON answer' else None,
-                           'note': err}}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                   'run': {'tokens': tokens, 'error': err, 'note': err}}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         return err or 'ok'
     # the first task of each place goes first and alone, so the rest read the cache
     jobs.sort(key=lambda j: (j[0]['name'], re.sub(r'-\d+$', '', j[1])))
@@ -329,14 +343,13 @@ def read_scores():
         for p in glob.glob(os.path.join(d, '*.json')):
             r = json.load(open(p, encoding='utf-8'))
             it = items.get((r['volume'], r['frame']))
-            if r.get('error') or it is None:
+            if r.get('error') or it is None or r.get('answer') is None:
                 continue
             o = score_read(it, r.get('answer'))
             for k in o:
                 tot[k] += o[k]
             tot['frames'] += 1
             tot['usd'] += r.get('cost_usd') or 0
-            tot['unparsed'] += r.get('answer') is None
         if tot['frames']:
             out[os.path.basename(d)] = tot
     return out
@@ -382,7 +395,7 @@ def main(argv=None):
         for name, t in read_scores().items():
             print(f"read  {name:<34} name+age {100 * t['strict'] / t['gold']:5.1f} %  name {100 * t['name'] / t['gold']:5.1f} %  "
                   f"patronymic {100 * t['pat_ok'] / max(1, t['pat_gold']):5.1f} %  frames {t['frames']}  "
-                  f"gold {t['gold']}  unparsed {t['unparsed']}  ${t['usd']:.2f}")
+                  f"gold {t['gold']}  ${t['usd']:.2f}")
         for name, t in link_scores().items():
             print(f"link  {name:<34} score {100 * t['points'] / t['slots']:5.1f} %  wrong per 100 claims "
                   f"{100 * t['wrong'] / max(1, t['claimed']):4.1f}  runs {t['runs']}  tasks {t['tasks']}  ${t['usd']:.2f}")

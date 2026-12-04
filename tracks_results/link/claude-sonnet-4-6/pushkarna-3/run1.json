@@ -1,0 +1,86 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.33557,
+ "minutes": 5.38,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "m | брат Осипа Матвеева | Степан Матвеев Начовка | 16 > переведены Курской губернии Хотмыжского уезда в вотчину Его Сиятельства слободу Ивановку 1813 года"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "m | глава | Иван Степанов Почовка | 60 > умер 1792"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "f | жена Ивана Степанова | Евдокия Демьянова | 53 > умерла 1790"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: father of Иван Степанов Почовка — his patronymic implies a father named Степан, but none of the transcribed 1782 frames contain the Почовка/Начовка household; no earlier record is available.",
+  "FFM: mother of Иван Степанов Почовка — the line cannot be traced beyond Евдокия Демьянова with the records at hand; the 1782 Начовка household frame is not in the transcription.",
+  "MF: father of Евдокия Григорьева (mother of root person) — her patronymic points to a father Григорий, but no records about her family appear in the available transcriptions.",
+  "FMF: father of Евдокия Демьянова (wife of Иван Степанов) — her patronymic points to a father Демьян, but no records about her family exist in the available transcriptions."
+ ],
+ "run": {
+  "tokens": {
+   "input": 280,
+   "cached": 41271,
+   "cache_write": 0,
+   "output": 21490
+  },
+  "error": null,
+  "note": null
+ }
+}

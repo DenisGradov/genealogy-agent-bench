@@ -1,0 +1,104 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.1125,
+ "minutes": 0.8,
+ "people": {
+  "F": {
+   "given": "Остапъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорьевы дети Остапъ 13 ... Остаповъ сынъ Семенъ 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остапъ Григорьевъ Мартыненко 29, умеръ 1813; Остаповъ сынъ Семенъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 49 ... Григорьевы дети Остапъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "Григорий Алексеевъ сынъ Мартыненко ... у нихъ детей родившихся после ревизии Остапъ 13, Сава 10, Игнатъ 8, Мартынъ 6",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ульяна",
+   "patronymic": "Афанасьева",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 851,
+     "quote": "Остапа Григорьева мать Ульяна Афонасьева 50",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "quote": "у него второобрачная жена Ульяна Афанасьева дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "quote": "Григорей Алексеевъ сынъ Мартыненко",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Semen's mother (Ostap's wife) is not named in any volume; Ostap died 1813 and his wife is not listed in 1816",
+  "FFM and above: Grigory's parents are not named beyond the patronymic Алексеевъ; he is already a head of household in 1782"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 9,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 20,
+   "cached": 87503,
+   "cache_write": 23890,
+   "output": 4401
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

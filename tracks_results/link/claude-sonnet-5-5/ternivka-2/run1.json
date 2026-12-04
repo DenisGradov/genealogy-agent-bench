@@ -1,0 +1,89 @@
+{
+ "task": "ternivka-2",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.0288,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "сын Романа Самойлова | Алексей Романов Бугер | 38 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "другой сын Алексея Романова | Михайло Алексеев | 2 > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "глава | Роман Самойлов Бугер | 81 > 85 / сын Романа | Алексей Романов | 34 > 38"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "глава | Роман Самойлов Бугер | 65 > 81 / Романов сын | Алексей | 18 > 34"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "Бугер",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "глава | Роман Самойлов Бугер | 81 > 85"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the mother of Михайло is only described as Alexey's second wife and is never named in these lists",
+  "FFM and the further generations: no earlier records are available"
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1921
+  },
+  "error": null,
+  "note": null
+ }
+}

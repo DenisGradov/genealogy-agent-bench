@@ -1,0 +1,82 @@
+{
+ "task": "pushkarna-4",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.12933,
+ "minutes": 1.23,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "глава | Степан Степанов Пивненко | 25 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "сын Степана | Степан Степанов | вновь рожден > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "жена Степана Степанова | Марфа | 38"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "глава | Степан Степанов Пивненко | 25 > 41"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Father Степан Степанов appeared in 1795 as 'явившейся из бегов' (returned from flight), registered only in 1793; his parents are not recorded in this settlement's earlier revisions",
+  "MF: Mother Марфа is recorded without patronymic or surname; her father cannot be identified",
+  "MM: No information about mother's mother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 279,
+   "cached": 41271,
+   "cache_write": 0,
+   "output": 4292
+  },
+  "error": null,
+  "note": null
+ }
+}

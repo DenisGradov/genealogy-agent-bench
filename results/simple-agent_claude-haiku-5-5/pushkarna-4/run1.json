@@ -1,0 +1,36 @@
+{
+ "task": "pushkarna-4",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.156,
+ "minutes": 2.0,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: no record found in the Pushkarna sloboda lists that names Степан Степанов Пивненко's father. The 1811 list (DAKhO_31-141-123, frames 846-884) was read in full on the men's pages, and the 1816 list (DAKhO_31-141-145) was only partly read. Not every 1816 frame was checked, and the 1795 list (DAKhO_31-141-57, frames 238-330) was not read.",
+  "Candidate not used: 1811 DAKhO_31-141-123 frame 867, family 213, 'Кондратъ Пивнинъ ... ткачъ' (age 42), with son Степанъ (10) and Кирило (1). The son's patronymic would be Кондратовъ, not Степановъ, and no record links him to the root, so he is not entered as F.",
+  "FF, FM, MF, MM and deeper: no ancestor could be identified, because the root's parents are not established in any volume read."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 40,
+   "cached": 949584,
+   "cache_write": 124347,
+   "output": 12320
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

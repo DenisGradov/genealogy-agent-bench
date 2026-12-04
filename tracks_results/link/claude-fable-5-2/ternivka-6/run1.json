@@ -1,0 +1,114 @@
+{
+ "task": "ternivka-6",
+ "system": "claude-fable-5-2 (link track)",
+ "cost_usd": 0.11927,
+ "minutes": 0.37,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "сын Романа Николаева | Василий Романов | - > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "сын Романа Николаева | Василий Романов | 3 > 21"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "сын Николая Степанова | Роман Николаев | 34 > 52"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавронья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "жена Романа Николаева | Хавроня | 27"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "жена Романа Николаева | Хевронья | 45"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "глава | Николай Степанов Колесник | - > 60; сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "глава | Николай Степанов Ковешник | 60 > 76; сын Николая Степанова | Роман | 14 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "глава | Николай Степанов Колесник | 76 > 80; сын Николая Степанова | Роман Николаев | 30 > 34"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "жена Николая Степанова | Катерина Афанасьева | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "Колесник",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "глава | Николай Степанов Колесник | - > 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: known only from the patronymic of Николай Степанов Колесник (60 in 1795); no record before 1795 lists him. He is not Степан Андреев Колесник (45 in 1795, household 13), who is too young and has his own son Николай, 20.",
+  "FFM: no record names the mother of Николай Степанов.",
+  "MF, MM: the mother Хавронья appears only as Roman's wife, with no patronymic or maiden surname; her parents cannot be found.",
+  "FMF, FMM: Катерина Афанасьева is known only as the wife of Николай Степанов in 1795; her father would be an Афанасий by patronymic only, and no record identifies him."
+ ],
+ "run": {
+  "tokens": {
+   "input": 298,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2473
+  },
+  "error": null,
+  "note": null
+ }
+}

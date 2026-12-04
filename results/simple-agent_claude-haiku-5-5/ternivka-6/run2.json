@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-6",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0776,
+ "minutes": 1.0,
+ "people": {
+  "R": {
+   "given": "Василий",
+   "patronymic": "Романов",
+   "surname": "Колесник",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not found. The 1834 revision list of Ternovka (DAKO_280-2-687, frames 5-7) has no Роман among its households, and no household there lists Василий Романов. Frame 8 starts a different village (Бяйгород). The 1816 additional list (DAKO_280-2-369, frame 11) is a different village with -енко surnames. The 1811 and 1795 volumes were only sampled and no Ternovka list with Romanov was located.",
+  "FF, FM, MF, MM and deeper: no ancestor can be identified without the father, so none are given.",
+  "Note: the root's birth is about 1813 but he is not listed in the 1834 Ternovka households I examined, so he may be recorded in a Ternovka section I did not reach (the volumes are large and not indexed)."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 32,
+   "cached": 418299,
+   "cache_write": 59238,
+   "output": 7851
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

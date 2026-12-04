@@ -1,0 +1,73 @@
+{
+ "task": "cherep-4",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.12832,
+ "minutes": 0.91,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гаврилов",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "глава | Гавриил Петров Матухнюк | - > 46 ; дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "жена его | Евдокия Иванова | 40"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "root (Нестор): Нестор Никитович Матохнюк himself does not appear in any transcribed list; his existence is inferred from the questionnaire, so no adult record of his household survives here.",
+  "M and maternal line: no record names Нестор's mother or father's wife; mother's ancestors cannot be reached.",
+  "FFF (Петр Матухнюк): Гавриил's patronymic points to a father Петр, but no earlier book reaches that generation; the 1802 list is the earliest with this family.",
+  "FFM: wife of Петр / Гавриил's mother not recorded in any available list."
+ ],
+ "run": {
+  "tokens": {
+   "input": 324,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 3998
+  },
+  "error": null,
+  "note": null
+ }
+}

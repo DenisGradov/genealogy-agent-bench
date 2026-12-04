@@ -1,0 +1,24 @@
+{
+ "task": "ternivka-13",
+ "system": "simple_agent/1.0 anthropic:claude-opus-4-8",
+ "cost_usd": 0.0,
+ "minutes": 0.0,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "stop": "error",
+  "steps": null,
+  "max_steps": 60,
+  "max_usd": 7.0,
+  "tokens": {
+   "input": 0,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 0
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": "adaptive",
+  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgnLkkG3cPV34hD4gde4, path: /v1/messages, type: invalid_request_error)"
+ }
+}

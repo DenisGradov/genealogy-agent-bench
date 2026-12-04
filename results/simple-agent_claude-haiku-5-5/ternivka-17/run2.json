@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-17",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1402,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Максим",
+   "patronymic": "Андреев",
+   "surname": "Мельниченко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father (presumably Андрей, per patronymic) not located. The 1834 revision (DAKO_280-2-687) is the only volume that could list a man born c.1831, and I did not find the Ternovka (село Терновка, Черкасский уезд) list among the frames I checked. I checked about 45 of 659 frames (openings 3-10, 20, 30, 70, 100-116, 140, 142, 180, 200, 240, 280, 330, 400, 440, 500, 540, 580, 620, 650). They cover Guliaigorodka, Tutovka, Kovalinka (Danilov and Mikhail Danilov estates), Melnikovka, Mistechko Rotmistrovka and other owners, but no Terновka list and no Maksim Andreev. The unchecked frames may contain the list.",
+  "M: not found; no record seen naming the root's mother.",
+  "FF, FM, MF, MM and further generations: not reached, since F and M are not identified.",
+  "1795, 1811 and 1816 volumes not searched: the root was born c.1831, after these revisions, so they can at most give the grandparents if the 1834 list is found."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 22,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 46,
+   "cached": 966786,
+   "cache_write": 106122,
+   "output": 10193
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

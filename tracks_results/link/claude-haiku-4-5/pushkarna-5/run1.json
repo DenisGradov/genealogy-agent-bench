@@ -1,0 +1,81 @@
+{
+ "task": "pushkarna-5",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.00826,
+ "minutes": 0.12,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "household 102: m | глава | Осип Федоров Котенко | 20 > 36; m | сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "household 88: m | глава | Осип Федоров Потенко | 36 > 40; m | Осипа Федорова сынъ | Герасим | 6 > 10"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "household L2: m | глава | Федор Семенов Котенко | - > 47; m | у него дети сыновья | Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "household L1: m | глава | Федор Семенов Потенко | 47 > 60; m | сын Федора Семенова (по отчеству; отдельной записью) | Осип Федоров Потенко | 22 > 35"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "surname": null,
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "household L2: f | жена его | Марфа Ефремова | 46"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Ульяна",
+   "patronymic": "Демьянова",
+   "surname": null,
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "household R2: f | у него жена | Ульяна Демьянова | 57"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 280,
+   "cached": 41270,
+   "cache_write": 0,
+   "output": 770
+  },
+  "error": null,
+  "note": null
+ }
+}

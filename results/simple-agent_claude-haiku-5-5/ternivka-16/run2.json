@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-16",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0703,
+ "minutes": 0.9,
+ "people": {
+  "R": {
+   "given": "Ефим",
+   "patronymic": "Демидов",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not found. The village of Терновка (Черкасский уезд) was not located in the 1834 revision (DAKO_280-2-687), whose owner index (frame 2) names no Терновка. I sampled about 20 frames across the book (10, 40, 80, 150, 220, 300, 400, 480, 560, 620, 655) without finding the village; the full book (659 frames) was not read. No record naming Ефим Демидов's father was seen.",
+  "M: not found. No record of Ефим's mother was located.",
+  "FF and beyond: not found. The 1795 volume (DAKO_280-2-63) covers the Терновской округи estates of Dankov, but I did not find the Терновка household in the frames I looked at (3, 300, 900). The 1811 (DAKO_280-2-286) and 1816 (DAKO_280-2-369) volumes were only sampled (frames 3, 10, 250) and no Терновка list was found there either."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 12,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 26,
+   "cached": 317947,
+   "cache_write": 63406,
+   "output": 5910
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

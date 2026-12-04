@@ -1,0 +1,74 @@
+{
+ "task": "ternivka-1",
+ "system": "simple_agent/1.0 anthropic:claude-opus-4-6",
+ "cost_usd": 3.5773,
+ "minutes": 16.2,
+ "people": {
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Васильевъ",
+   "surname": "Лихочасъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Василія Васильева Братъ Григорій Васильевъ Лихочасъ — 26 — умеръ 1822. Григорія Васильева Сыновья: ... Трофимъ — новорожденный — — 7",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "Григорія Васильева жена Пелагея — 43",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "Лихочасъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Василія Васильева Братъ Григорій Васильевъ Лихочасъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Григорій's mother is not named in the 1834 revision and the family could not be located in the 1816 or earlier revisions within the available search steps",
+  "MF/MM: Пелагея's parents are not named in any volume examined",
+  "FFF/FFM: Василій's parents could not be determined; the family was not found in the 1816 revision (DAKO_280-2-369) despite extensive search of the Терновка section, and the 1795 revision (DAKO_280-2-63) could not be searched due to step limits"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 60,
+  "max_steps": 60,
+  "max_usd": 7.0,
+  "tokens": {
+   "input": 5223,
+   "cached": 3865681,
+   "cache_write": 130112,
+   "output": 32206
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": "adaptive",
+  "error": null
+ }
+}

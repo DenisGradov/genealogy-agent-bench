@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-5",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1732,
+ "minutes": 1.9,
+ "people": {
+  "R": {
+   "given": "Андрей",
+   "patronymic": "Григорьев",
+   "surname": "Зосич",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: Father not identified. Ternovka (село Терновки) in the 1834 revision DAKO_280-2-687 (frames 21-53, Cherkassy uezd) was searched family by family; no household shows a son Андрей Григорьевъ aged about 6 under a father Григорий. The only Андрей Григорьевъ found is family 105 (frame 53), aged 22 with a brother aged 12, so the age does not fit the root and he was not used.",
+  "M: Mother not identified (no record of the root's household found).",
+  "FF, FM, MF, MM and further ancestors: not reached because the father was not identified. Volumes 1795, 1811 and 1816 were not searched for a Григорий in Terновка, since the root is not yet linked to a father."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1287409,
+   "cache_write": 120466,
+   "output": 13395
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

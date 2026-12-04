@@ -1,0 +1,176 @@
+{
+ "task": "ternivka-18",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.07835,
+ "minutes": 0.41,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "сын Захария Авраамова | Онисим Захарьев Ярыгич | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Авраама | Захарий Авраамов | 14 > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Абрамов сын | Захар | вновь рожденный > 14"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Мартинова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "жена Авраама Семенова | Авдотья | 42"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "жена (Аврама?) | Авдотья Мартинова | 22"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Абрамов шурин | Степан Мартынов Цыкбаленко | 8 > - | бежал 1799 года"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "сын вдовы Арины Николаевой | Аврам | - > 21"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочь Николая Иванова, вдова | Арина Николаева | 46"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Мартин",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "жена (Аврама?) | Авдотья Мартинова | 22"
+    }
+   ]
+  },
+  "FMM": {
+   "given": "Татьяна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "мать Авдотьи Мартиновой, вдова | Татьяна Иванова | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: the mother Анна appears only in 1834 without a patronymic or maiden surname, so her father cannot be traced",
+  "MM: the mother's parents are not named in any of the transcribed books",
+  "FFMM: Настасья Лукьянова (60) is the wife of Николай Иванов in 1795, but only 14 years older than Арина (46); no record says she is Арина's mother",
+  "FFFF/FFFM: the father Семен of Авраам is known only from the patronymic; he does not appear in the 1795 list"
+ ],
+ "run": {
+  "tokens": {
+   "input": 307,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2958
+  },
+  "error": null,
+  "note": null
+ }
+}

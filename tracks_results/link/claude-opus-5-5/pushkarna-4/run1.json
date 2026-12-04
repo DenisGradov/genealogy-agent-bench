@@ -1,0 +1,73 @@
+{
+ "task": "pushkarna-4",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.23922,
+ "minutes": 0.2,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "сын Степана | Степан Степанов | вновь рожденный > 11 (глава: Степан Степанов Пивненко | 25 > 41)"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "сын Степана | Степан Степанов | 11 > 15 (глава: Степан Степанов Пивненко | 41 > 45)"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25 [second reader: surname Пивень]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "жена Степана Степанова | Марфа | 38 [second reader: name Марья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "Степан Степанов Тывен? | - > 25 [second reader: surname Пивень]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: known only from the father's patronymic. The father was added in 1793 after returning from flight and has no household in the 1782 list, so his father's own record cannot be found.",
+  "FM: the father appears without a mother in 1795, 1811 and 1816, and there is no earlier record of his family.",
+  "MF: the mother is named only as Марфа (second reader: Марья) with no patronymic or maiden surname, so her father cannot be identified.",
+  "MM: as for MF, there is no record of the mother's family."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 0,
+   "cache_write": 42459,
+   "output": 1281
+  },
+  "error": null,
+  "note": null
+ }
+}

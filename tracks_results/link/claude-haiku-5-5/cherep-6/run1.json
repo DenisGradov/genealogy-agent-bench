@@ -1,0 +1,72 @@
+{
+ "task": "cherep-6",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.00873,
+ "minutes": 0.19,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38  [second reader: name Мойсей]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: wife of Onufrii (Petr's father) is not named in any record; the 1817 list gives only the patronymic of Petr, so the wife cannot be identified.",
+  "FM and deeper: the mother of Petr's father and further generations do not appear in the transcriptions.",
+  "FF: Onufrii Shtelmakh himself does not appear as a head or member of any household in the 1802, 1817, 1855 lists, so his given name and surname are inferred only from the patronymic and are not confirmed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 2355
+  },
+  "error": null,
+  "note": null
+ }
+}

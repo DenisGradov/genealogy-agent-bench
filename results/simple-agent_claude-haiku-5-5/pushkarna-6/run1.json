@@ -1,0 +1,36 @@
+{
+ "task": "pushkarna-6",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1409,
+ "minutes": 2.0,
+ "people": {
+  "R": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Кнуренко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: the root's father is not named in any record I could find. The root (Яков Васильевъ, born about 1808) does not appear by name in the 1811 Pushkarna list (frames 846-884) or the 1816 list (frames 849-1005) that I checked. The Кнуренко households there (1811 frames 850-851, 1816 frames 868-870) are headed by Василий Семенов (d. 1798, with Никита, Тимофей, Александр 'Васильевы дети') and by brothers Иван, Никита, Тимофей, Алексей Васильевы, none of whom lists a son Яков. The patronymic 'Васильевъ' implies a father named Василий, but no record links the root to a Василий Васильевъ.",
+  "FF, FM, MF, MM and deeper: not reached, because the root's parents are not identified in the volumes. The 1795 volume (frames 238-330) and the 1782 volume (frames 498-523) were not searched for the Кнуренко line; the 1811 and 1816 lists do not name the root's parents.",
+  "M: no mother named in any volume I examined."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 40,
+   "cached": 755295,
+   "cache_write": 83260,
+   "output": 20432
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

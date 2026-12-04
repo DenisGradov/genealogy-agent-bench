@@ -1,0 +1,84 @@
+{
+ "task": "pushkarna-7",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01536,
+ "minutes": 0.4,
+ "people": {
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | глава | Остап Григорьев Мартыненко | 29 > - | умер 1813"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | сын Остапа | Семен | 6 > - | по решению Гражданской палаты переведены Ахтырского уезда в казенное слободу [Злодеевку?] 1814 года"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 49 > - | умер 1809"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 36 > 49"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ульяна",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 851,
+     "quote": "f | мать Остапа Григорьева | Ульяна Афонасьева | 50"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "f | второбрачная жена Григорея Алексеева | Ульяна Афанасьева | - > 48"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the mother of Semen (wife of Ostap Grigorev) is not recorded in the 1816 or 1811 lists; Ostap's wife is absent from the 1816 household",
+  "FFM: the mother of Grigory Alekseev Martynenko is not named in any transcribed household",
+  "FFF: Grigory's father (Alexey, implied by patronymic Алексеев) does not appear as a household head in these transcriptions",
+  "FMF: the father of Ulyana Afanasyeva is not recorded",
+  "Note: Ulyana Afanasyeva is recorded as second wife of Grigory in 1795 and her age (48 in 1795, 50 in 1816) does not fit well; Yefrosinia Tarasova (first wife, died 1790) may be the biological mother of Ostap, so the FM link is uncertain"
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 5230
+  },
+  "error": null,
+  "note": null
+ }
+}

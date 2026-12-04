@@ -1,0 +1,81 @@
+{
+ "task": "ternivka-11",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1084,
+ "minutes": 1.3,
+ "people": {
+  "R": {
+   "given": "Давыдъ",
+   "patronymic": "Васильевъ",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Василия Степанова сынъ Давыдъ (6, новорожденный)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василiй",
+   "patronymic": "Степановъ",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Степана Алексеева другой сынъ Василий (11)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Василия Степанова сынъ Давыдъ (6)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "Алексеевъ",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Степанъ Алексеевъ Алексеенко (60, умеръ 1830); Степана Алексеева другой сынъ Василий",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF's parents are not named in the 1834 record (household 100, Ternovka, frame 52); the father Алексей Алексеевъ is not stated and no 1816/1811 record was checked for him, so FFF and beyond are not found.",
+  "M (Давыд's mother) and the mother's line are not named in the 1834 record for household 100 (frame 52, the family's wife for Василий is not given); not searched further.",
+  "Maternal ancestors (MF, MM etc.) not identified in any volume reviewed."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 17,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 36,
+   "cached": 604036,
+   "cache_write": 82175,
+   "output": 10748
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

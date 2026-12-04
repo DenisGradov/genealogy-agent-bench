@@ -1,0 +1,67 @@
+{
+ "task": "cherep-4",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.1616,
+ "minutes": 2.54,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: Connection of Никита Гавриилов Матухнюк to root Нестор Никитович rests on patronymic and surname match only; no record in DAKhmO_315-1-7037 (1817) or DAKhmO_315-1-8330 (1855) names a Матухнюк/Матохнюк household in the transcribed frames to corroborate.",
+  "FFF: Гавриил's father Петр Матухнюк would have been born c. 1720–1730; the 1802 list (DAKhmO_315-1-6816) is the earliest source transcribed and contains no earlier generation of this family.",
+  "FFM: Mother of Гавриил Петров Матухнюк cannot be found; no record predating 1802 is available in the transcriptions."
+ ],
+ "run": {
+  "tokens": {
+   "input": 288,
+   "cached": 51825,
+   "cache_write": 0,
+   "output": 9679
+  },
+  "error": null,
+  "note": null
+ }
+}

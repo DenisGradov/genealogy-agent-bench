@@ -1,0 +1,105 @@
+{
+ "task": "ternivka-16",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01386,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | сын Демида Федорова | Ефим Демидов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | сын Федора Петрова | Демид | 4 > 8"
+    }
+   ]
+  },
+  "M": {
+   "given": "Лукерья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "f | жена Демида Федорова | Лукерья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "m | сын Пелагеи Семеновой | Федор Петров | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "m | брат Савелия | Федор | 20 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Федор Петров Безверхенко | 36 > 40  [second reader: surname Бездершенко]"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Пелагея",
+   "patronymic": "Семенова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "f | глава, вдова | Пелагея Семенова | 56"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "f | жена Федора Петрова | Пелагея | 38"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the father of Федор Петров Безверхенко is not named in any record; the 1795 list gives him only as son of the widow Пелагея Семенова",
+  "MF: the father of Лукерья, wife of Демид, is not recorded",
+  "MM: the mother of Лукерья is not recorded",
+  "FMF: the father of Пелагея (wife of Федор Петров) is not recorded, and her patronymic is missing",
+  "FMM: no record of the mother of Федор's wife"
+ ],
+ "run": {
+  "tokens": {
+   "input": 330,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3680
+  },
+  "error": null,
+  "note": null
+ }
+}

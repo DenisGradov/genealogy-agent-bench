@@ -1,0 +1,89 @@
+{
+ "task": "ternivka-4",
+ "system": "simple_agent/1.0 anthropic:claude-opus-4-8",
+ "cost_usd": 2.7444,
+ "minutes": 9.6,
+ "people": {
+  "R": {
+   "given": "Лев",
+   "patronymic": "Степанов",
+   "surname": "Третяк",
+   "status": "root",
+   "evidence": [
+    {
+     "volume": "task.json",
+     "frame": 0,
+     "quote": "Лев Степанов Третяк, с. Терновка, Черкасский уезд, род. ок. 1831",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Василёвъ",
+   "surname": "Третякъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Васильевъ"
+    },
+    {
+     "surname": "Третьякъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Якова василёва другой братъ Степанъ 20 — 24 (семья 6, Села Терновки)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Села Терновки (заголовок ревизской сказки 1816 г.)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "Третякъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Яковъ василёвъ третякъ 22 — 26; Якова василёва братъ Федоръ василёвъ 20 — 24; Якова василёва другой братъ Степанъ 20 — 24",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "R/F link: no 1834 (or later) revision of с. Терновка is in the set (vol DAKO_280-2-687/1834 covers other Cherkassy-uezd villages: Головятино, Прудъ, Носачев, Райгород, Плескачовка, Лозоватка, Мельниковка, Ротмистровка, Ковалиха, Шкаровка, Гуляйгородок, Калистанов — not Терновка). Hence Лев himself is not in any volume; F=Степан is inferred from his patronymic + the only Степан Третяк in Терновка (1816).",
+  "FF (Василій): no record naming Василій himself (with his own patronymic/parents) was found. The Терновка sections of the 1811 (DAKO_280-2-286) and 1795 (DAKO_280-2-63) revisions could not be located; the searched ranges of those volumes cover other villages/owners (e.g. Branicka supplement in 286 holds only Зайцевка and Лука).",
+  "M and maternal line, and FM (Степан's mother / Василій's wife): not named in any available volume."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 7.0,
+  "tokens": {
+   "input": 50,
+   "cached": 1855205,
+   "cache_write": 163923,
+   "output": 31681
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": "adaptive",
+  "error": null
+ }
+}

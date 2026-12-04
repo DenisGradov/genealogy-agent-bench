@@ -1,0 +1,114 @@
+{
+ "task": "ternivka-15",
+ "system": "claude-opus-5-5 (link track)",
+ "cost_usd": 0.04836,
+ "minutes": 0.2,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "брат Петра Иванова | Роман Иванов Ободовский | 28 > 32"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "жена Романа Иванова | Анна | 31"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иванов сын | Роман | 12 > 28"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "жена Ивана Остапова | Прасковья Дмитриева | 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "quote": "мать Петра Иванова | Прасковья | 60"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "Ободовский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Анна, wife of Роман in 1816, appears without a patronymic, and no record of her family exists in these books.",
+  "MM: the mother's family is not identifiable.",
+  "FFM: Иван Остапов is already an adult household head in 1795, the earliest list; his mother is not recorded.",
+  "Deeper generations: no revision list earlier than 1795 is available."
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1460
+  },
+  "error": null,
+  "note": null
+ }
+}

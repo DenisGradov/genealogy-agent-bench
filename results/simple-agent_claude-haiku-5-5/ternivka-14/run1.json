@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-14",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1043,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Ефимъ",
+   "patronymic": "Андреевъ",
+   "surname": "Порожній",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not identified. The 1834 revision (DAKO_280-2-687) lists a household at frame 6, family 5, with the head written as 'Ефима Андреева' and a second line 'Ефимова брата ...', but the handwriting is too doubtful to read the surname and the entry is marked as dead or departed, so I did not treat it as the root's family.",
+  "Ternovka (Терновка, Черкасский уезд) was not located. The 1834 and 1816 volumes are arranged by estate and village, and the frames I sampled (1834: 5-7, 12, 15, 20, 30, 45, 60, 100, 150, 200; 1816: 3, 20) were other villages or estates. Frames 5-7 may belong to the root's village, but no village name is legible there.",
+  "M, FF, FM, MF, FFM and further ancestors: none found. The 1795, 1811 and 1816 revisions are earlier than the root's birth (about 1821), and the root is not identified in any sampled frame of the 1834 volume."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 20,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 42,
+   "cached": 579345,
+   "cache_write": 67219,
+   "output": 13337
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

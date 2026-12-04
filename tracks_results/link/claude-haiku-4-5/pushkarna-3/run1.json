@@ -1,0 +1,72 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.00746,
+ "minutes": 0.1,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 500,
+     "quote": "m | глава | Матвей Иванов Носаченко | - > 19"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | глава | Матвей Иванов Начовка | 32 > - | умер 1798"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "Начовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфросиния",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | жена Матвея Иванова | Евфросиния Федорова | 18 > - | умре в 1790 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no revision list records found",
+  "MF: no revision list records found",
+  "MM: no revision list records found"
+ ],
+ "run": {
+  "tokens": {
+   "input": 280,
+   "cached": 41270,
+   "cache_write": 0,
+   "output": 611
+  },
+  "error": null,
+  "note": null
+ }
+}

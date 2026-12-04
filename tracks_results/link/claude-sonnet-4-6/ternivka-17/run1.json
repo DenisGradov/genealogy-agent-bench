@@ -1,0 +1,87 @@
+{
+ "task": "ternivka-17",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.30045,
+ "minutes": 4.53,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "m | сын Ильи Данилова | Андрей | новорожденный > 8"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | глава | Илья Данилов Мовчиченко | 55 > - | умер 1833"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | глава | Илья Даниилов Мельниченко | 51 > 55"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 28"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "f | жена Ильи Даниилова | Анна | 48"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: wife of Андрей Ильин appears in DAKO_280-2-687 frame 31 (age 31) but her given name is left blank in the transcription; identity cannot be established",
+  "FFF: father of Илья Данилов is known only as Данила from the patronymic 'Данилов'; Илья is already head of household at age 35 in the 1795 revision and no earlier revision list is included in the available transcriptions",
+  "FFM: mother of Илья Данилов cannot be found; would require a pre-1795 revision list not present in the available transcriptions"
+ ],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 18215
+  },
+  "error": null,
+  "note": null
+ }
+}

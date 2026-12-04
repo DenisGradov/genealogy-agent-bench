@@ -1,0 +1,131 @@
+{
+ "task": "ternivka-5",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.29973,
+ "minutes": 2.63,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефимов",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "сын Григория Ефремова | Андрей Григорьев | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "сын Ефима Павлова | Григорий Ефимов | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "сын Ефима | Григорий | новорожденный > 12"
+    }
+   ]
+  },
+  "M": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "жена Григория Ефремова | Настасья | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефим",
+   "patronymic": "Павлов",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "брат Лукьяна Павлова | Ефим | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "сын Ефима | Григорий | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "брат Лукьяна | Ефим Павлов | - > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "жена Ефима Павлова | Настасья Иванова | 25"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "жена Ефима Павлова | Анастасья | 40"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Павел",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "глава | Лукьян Павлов Зосич | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "брат Лукьяна | Ефим Павлов | - > 30"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "жена Ефима Павлова | Настасья Иванова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Настасья (wife of Григорий) has no patronymic recorded in 1834 revision, parentage unknown",
+  "FFM: no wife of Павел recorded in any available document",
+  "FFFM: Павел known only from patronymic, no further ancestors traceable"
+ ],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 10174
+  },
+  "error": null,
+  "note": null
+ }
+}

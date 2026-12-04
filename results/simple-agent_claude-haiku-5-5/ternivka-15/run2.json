@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-15",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1303,
+ "minutes": 1.7,
+ "people": {
+  "R": {
+   "given": "Данило",
+   "patronymic": "Романов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not identified. Danilo (b. c.1820) is not in the 1834 Ternovka list (DAKO_280-2-687 frames 5-7), and his father Роман is not found in the 1816 Ternovka lists (DAKO_280-2-369 frames 11, 17-28) or in the 1811 volume checked (frame 5). The surname Ободовский appears only in the Karpo Antonov household (1834, frame 5), where Timofey Karpov's son line is named, with no link to Danilo stated.",
+  "M: not identified; no record in the volumes checked names Danilo's mother.",
+  "FF, FM, MF, MM and further ancestors: no link from the root was established, so none could be traced.",
+  "Not checked: the rest of the 1816 Ternovka list after frame 28, the 1795 volume (DAKO_280-2-63), and the rest of the 1811 volume."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 40,
+   "cached": 774975,
+   "cache_write": 96691,
+   "output": 12458
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

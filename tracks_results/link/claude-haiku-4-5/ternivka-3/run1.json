@@ -1,0 +1,67 @@
+{
+ "task": "ternivka-3",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01157,
+ "minutes": 0.08,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44  [second reader: surname Третяк]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 25,
+     "quote": "f | жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 25,
+     "quote": "m | брат Якова Васильева | Федор Васильев | 24 > 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: not found in records",
+  "MF: not found in records",
+  "MM: not found in records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 268,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 498
+  },
+  "error": null,
+  "note": null
+ }
+}

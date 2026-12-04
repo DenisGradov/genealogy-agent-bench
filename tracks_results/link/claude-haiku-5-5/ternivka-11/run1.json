@@ -1,0 +1,77 @@
+{
+ "task": "ternivka-11",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.06381,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | сын Василия Степанова | Давыд Васильев Алексеенко | новорожденный > 6"
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "f | жена Василия Степанова | Фекла | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 60 > - | умер 1830"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 56 > 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the father of Степан Алексеев Алексеенко is not named in any record; the 1795 list gives only the brothers Емельян and Иван Алексеевы, and the patronymic alone does not identify a father.",
+  "FFM: the wife Екатерина (55 in 1816) is recorded as Степан's wife, but no record states she was Василий's mother, so she is left out.",
+  "MF, MM and the mother's line: Фекла's parentage is not recorded in any household in these volumes."
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 0,
+   "cache_write": 89809,
+   "output": 3011
+  },
+  "error": null,
+  "note": null
+ }
+}

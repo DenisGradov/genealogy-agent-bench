@@ -1,0 +1,70 @@
+{
+ "task": "cherep-6",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.00811,
+ "minutes": 0.08,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: not found in available records",
+  "FFM: not found in available records",
+  "FMF: not found in available records",
+  "FMM: not found in available records",
+  "MF: not found in available records",
+  "MM: not found in available records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 288,
+   "cached": 51824,
+   "cache_write": 0,
+   "output": 527
+  },
+  "error": null,
+  "note": null
+ }
+}

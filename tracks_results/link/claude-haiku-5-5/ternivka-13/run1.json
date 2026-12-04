@@ -1,0 +1,90 @@
+{
+ "task": "ternivka-13",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01506,
+ "minutes": 0.3,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Афанасьев",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "m | сын Афанасия Кузьмина | Василий Афанасьев Клименко | 3 > 21"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "m | сын Василия Афанасьева | Иван Васильев Клименко | новорожденный > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Дария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "f | жена Василия Афанасьева | Дария | 21"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Кузьмин",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "m | глава | Афанасий Кузьмин Клименко | 25 > 43"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "m | сын Кузьмы Климова | Афанасий | 21 > 25"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Кузьма",
+   "patronymic": "Климов",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "m | глава | Кузьма Климов Клименко | 56 > - | умер 1815"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "m | сын Кузьмы Климова | Афанасий | 21 > 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: wife of Kuzma Klimov Klimenko (FFF) is not named in the 1816 entry; she is not in the transcriptions as his wife",
+  "FFFF: father of Kuzma Klimov (his patronymic Klimov suggests Klim, but no revision list records Kuzma's father as a head or names him as a father)",
+  "FM and mother's line: the mother's maiden name and parents are not recorded; the wife Dariya has no surname or patronymic, so her parents cannot be traced"
+ ],
+ "run": {
+  "tokens": {
+   "input": 301,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 4167
+  },
+  "error": null,
+  "note": null
+ }
+}

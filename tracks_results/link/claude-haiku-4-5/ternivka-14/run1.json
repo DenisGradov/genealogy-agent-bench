@@ -1,0 +1,68 @@
+{
+ "task": "ternivka-14",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.0116,
+ "minutes": 0.08,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа Алексеева | Андрей Романов | 25 > 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no information in provided records",
+  "FM: no information in provided records",
+  "MF: no information in provided records",
+  "MM: no information in provided records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 265,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 505
+  },
+  "error": null,
+  "note": null
+ }
+}

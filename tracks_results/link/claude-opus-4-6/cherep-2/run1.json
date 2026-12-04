@@ -1,0 +1,114 @@
+{
+ "task": "cherep-2",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 1.12481,
+ "minutes": 9.51,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "patronymic": "Стефанов",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "глава | Стефан Федоров Штокало | - > 45"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "дѣти ихъ | Иван | - > 16"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "глава | Иоанн Стефанов Шевчило | - > 33"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "глава | Иван Иванов Шпотало | - > 39"
+    }
+   ]
+  },
+  "M": {
+   "given": "София",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "жена его | София Афанасьева | 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Федоров",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "глава | Стефан Федоров Штокало | - > 45"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Даниилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "жена его | Анастасия Даниилова | 33"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "глава | Стефан Федоров Штокало | - > 45"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: known as Афанасий only from mother's patronymic Афанасьева; no records to identify further",
+  "FMF: known as Даниил only from FM's patronymic Даниилова; no records to identify further",
+  "FFM: no records for Федор's wife",
+  "FFFF: no records beyond Федор"
+ ],
+ "run": {
+  "tokens": {
+   "input": 281,
+   "cached": 0,
+   "cache_write": 51825,
+   "output": 31980
+  },
+  "error": null,
+  "note": null
+ }
+}

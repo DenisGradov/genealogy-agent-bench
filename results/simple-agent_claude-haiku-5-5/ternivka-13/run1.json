@@ -1,0 +1,35 @@
+{
+ "task": "ternivka-13",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1926,
+ "minutes": 2.4,
+ "people": {
+  "R": {
+   "given": "Иван",
+   "patronymic": "Васильев",
+   "surname": "Клименко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: no record found linking Иван Васильев to a father. I checked the 1834 revision (DAKO_280-2-687) for the village of Терновка: the Terновки sections (about frames 44-62, headers read 'села Терновки') and the Kominsky section (frames 3-7). No household has a son Иван Васильев aged about 2 (born about 1832) under a head Васильев. Frame 49 has Василий Климов with a nephew Иван aged 3, which does not match. The 1816 (DAKO_280-2-369) and 1811 (DAKO_280-2-286) revisions were not searched for Терновка, and the 1795 volume was not opened.",
+  "F, M, and all further ancestors: not found in the volumes checked, so none are given. The 1834 frames for Терновка were only partly scanned (frames 44-62 and 3-7), and the 1816 Терновка section was not located."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 48,
+   "cached": 1227706,
+   "cache_write": 125991,
+   "output": 20959
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

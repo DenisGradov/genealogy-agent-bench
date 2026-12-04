@@ -1,0 +1,132 @@
+{
+ "task": "ternivka-2",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.36795,
+ "minutes": 3.42,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "сын Романа Самойлова | Алексей Романов Бугер | 38 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Романа | Алексей Романов | 34 > 38"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "другой сын Алексея Романова | Михайло Алексеев | 2 > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романов сын | Алексей | 18 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Алексеев сын | Михайло | вновь рожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "сын Романа Самойлова | Алексей | - > 18"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугера",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Роман Самойлов Бугера | - > 65"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Роман Самойлов Бугер | 65 > 81"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Роман Самойлов Бугер | 81 > 85"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "Роман Самойлов Бугер | 85 > - | умер 1818"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Роман Самойлов Бугера | - > 65"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "Климентий Самойлов Бугера | - > 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Михайло is 'от второй жены' Алексея Романова Бугера; the current wife Агафья appears to be the third wife; the second wife (Михайло's mother) is not named in any record",
+  "MF: mother is unknown, so her father cannot be traced",
+  "MM: mother is unknown, so her mother cannot be traced",
+  "FFM: no record names the wife of Самойло; the 1795 revision is the earliest available and Самойло is not listed",
+  "FMF: Настасья Иванова is known only as wife of Роман; her father Иван is known only from patronymic with no further records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 267,
+   "cached": 88086,
+   "cache_write": 0,
+   "output": 12903
+  },
+  "error": null,
+  "note": null
+ }
+}

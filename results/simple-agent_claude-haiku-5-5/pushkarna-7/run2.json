@@ -1,0 +1,103 @@
+{
+ "task": "pushkarna-7",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0463,
+ "minutes": 0.8,
+ "people": {
+  "R": {
+   "given": "Семенъ",
+   "patronymic": "Остаповъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остапова сынъ Семенъ, 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "Остапова сынъ Семенъ, 6",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Остапъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остапъ Григорьевъ Мартыненко, 29; сынъ Семенъ, 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "Григорьевы дети: Остапъ ... 29",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорій",
+   "patronymic": "Алексеевъ",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "Григорей Алексеевъ сынъ Мартыненко, 49; Григорьевы дети: Остапъ, Сидоръ, Игнатъ, Мартынъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "Григорій Алексеевъ сынъ Мартыненко, 36; ... Остапъ 13, Сидоръ 10, Игнатъ 8, Мартынъ 6",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ульяна",
+   "patronymic": "Афанасьевна",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 851,
+     "quote": "Остапа Григорьева мать Ульяна Афанасьевна, 50",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of Semen (Остапъ's wife) is not named in any volume of the set",
+  "FFM: mother of Григорий Алексеевъ Мартыненко is not named; his father Алексей is named only as patronymic and no record of him was found",
+  "FMM: parents of Ульяна Афанасьевна are not named (patronymic only)",
+  "Ефросинья, wife of Григорий in 1782 and 1795 (died 1790), is not a slot here: her relation to Остапъ is not stated, and she is not Григорий's mother"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 8,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 18,
+   "cached": 81673,
+   "cache_write": 29091,
+   "output": 9609
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

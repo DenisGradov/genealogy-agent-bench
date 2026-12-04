@@ -1,0 +1,181 @@
+{
+ "task": "pushkarna-5",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.1701,
+ "minutes": 3.4,
+ "people": {
+  "R": {
+   "given": "Герасим",
+   "patronymic": "Осипов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осип Федоров сын Котенко 20 ... 36; Осиповы дети ... Герасим (вновь рожденные) 6",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "88 Осип Федоров Котенко 36 ... 40; Осипа Федорова сыновья Герасим 6 ... 10, Григорий",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "102 Осип Федоров сын Котенко 20 — 36; Осиповы дети Иван 1 умер 1801, Герасим 6, Григорий 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осип Федоров Котенко 36 ... Осипа Федорова сыновья Герасим 6 ... 10",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Степанова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "88 Осипа Федорова жена Анна 40",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "Осип Федоров сын Котенко 7 — 20; у него жена Анна Степанова дочь 20, взята в слободе Пушкарной у подданного Степана ...",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федор Семенов сын Котенко 47; жена его Марья Ефремова дочь 46; у него дети сыновья Дмитрий 13, Николай 12, Петр 9, Осип 7",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Федор Семенов сын Котенко 47 — 60; у него жена Марья Ефремова дочь 46 — 57 (same household, ending frame 260 with Осип Федоров сын Котенко 7 — 20)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "жена его Марья Ефремова дочь 46; у него дети сыновья ... Осип 7",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "у него жена Марья Ефремова дочь 46 — 57",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Котенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "quote": "Федор Семенов сын Котенко 47",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ефрем",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "quote": "Марья Ефремова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "quote": "жена Анна Степанова дочь, взята в слободе Пушкарной у подданного Степана [Пуравленка?]",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: the 1795 entry names Anna's father Степан, but his surname is hard to read (maybe Пуравленко), so I did not search for his household.",
+  "FFF/FFM: Семен Котенко and his wife appear only through the patronymic. No revision list earlier than 1782 is in the set.",
+  "FMF: Ефрем is known only from 'Марья Ефремова дочь'. His family is not traced."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 34,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 70,
+   "cached": 1901469,
+   "cache_write": 112892,
+   "output": 11255
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

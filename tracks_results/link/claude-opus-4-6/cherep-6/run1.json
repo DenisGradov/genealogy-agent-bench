@@ -1,0 +1,113 @@
+{
+ "task": "cherep-6",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.27508,
+ "minutes": 2.81,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "брат его | Моисей Петров | - > 38"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукіан",
+   "patronymic": "Петров",
+   "surname": "Трепак",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "глава | Лукіан Петров Трепак | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "дѣти ихъ | Евфимия | 7"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Матрона",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "жена его | Матрона Алексеева | 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "дѣти ихъ | Евфимия | 7"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Father's father Онуфрий cannot be identified in any available record, so his wife is unknown",
+  "FFF, FFM: Онуфрий is known only from patronymic; no record identifies him or his parents",
+  "MFF, MFM: Лукіан Петров Трепак's father Петр is known only from patronymic; no earlier records trace him"
+ ],
+ "run": {
+  "tokens": {
+   "input": 288,
+   "cached": 51825,
+   "cache_write": 0,
+   "output": 9909
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "task": "pushkarna-4",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.4767,
+ "minutes": 2.1,
+ "people": {
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ пивненко 25 — 41 / Степановъ сынъ Степанъ вновь рожденный — 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степановъ пивнено 41 / Степановы сыновья: Степанъ 11 (15), Андрей, Иванъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ Пивень явился ... по приказу Харьковской казенной палаты въ 1795 году — 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "328 Степана Степановна жена Марья 38 / Ея же дочери Анна 10, Наталія 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "Пивненко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ Пивень ... 25 (отчество отца Степанъ)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "Степанъ Степановъ пивнено 41",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: the father's father Stepan is known only from the patronymic. The 1795 note says the father came by order of the Kharkov treasury chamber in 1795, so he has no entry with his own father in the Pushkarna books.",
+  "FM: no record names the father's mother.",
+  "MF, MM: the mother Maria is named only as wife (age 38 in 1816). No record gives her parents or her patronymic."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1173895,
+   "cache_write": 97071,
+   "output": 11653
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

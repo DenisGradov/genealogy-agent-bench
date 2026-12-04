@@ -1,0 +1,88 @@
+{
+ "task": "ternivka-3",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1929,
+ "minutes": 2.4,
+ "people": {
+  "R": {
+   "given": "Каленик",
+   "patronymic": "Яковлевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Его же от второй жены: ... Каленикъ (ныне 1)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третякъ, 26 лет; его же от второй жены: Семенъ 13, Яковъ 12, Каленикъ 1",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "quote": "Якова Васильева жена Федосья, 37",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ (patronymic of Яков, father Василий; not named as a separate entry)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Федосья's parents are not named in the 1834 volume (DAKO_280-2-687, frame 25)",
+  "FF surname and full record: the 1834 entry gives only the patronymic Васильевъ for Яков; no separate record of Василий in the volumes checked",
+  "MF, MM and further ancestors: the wife Федосья has no patronymic or father's name in the records checked; 1795, 1811 and 1816 volumes were not searched for Terновка households",
+  "Earlier revisions (1811, 1816 Korsun, 1795) not checked for Яков Васильевъ Третякъ"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 28,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 58,
+   "cached": 1564486,
+   "cache_write": 117893,
+   "output": 16377
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

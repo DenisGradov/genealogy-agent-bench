@@ -1,0 +1,59 @@
+{
+ "task": "pushkarna-5",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0891,
+ "minutes": 1.1,
+ "people": {
+  "R": {
+   "given": "Герасимъ",
+   "patronymic": "Осиповъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "102 Осипъ Федоровъ сынъ Котенко, 20 лет, 36; Осиповы дети: Иванъ 1, умеръ 1801; Герасимъ 6; Григорей 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "102 Осипъ Федоровъ сынъ Котенко, 20; Осиповы дети: Иванъ, Герасимъ, Григорей",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: father of Osip Fedorov Kotenko is named only as 'Федоров' (patronymic) in the 1811 list (DAKhO_31-141-123, frame 856); his given name is not stated in the set's records I read; the 1795 (DAKhO_31-141-57) and 1782 (DAKhO_31-141-26) lists for Pushkarna were only sampled, not fully searched, so the grandfather was not located.",
+  "FM, MF, MM and all maternal lines: no mother of Gerasim is named in any volume I read; the 1811 entry gives no wife for Osip, and the 1816 list (DAKhO_31-141-145) was only sampled and did not show the Kotenko household with Gerasim's mother.",
+  "Note: the 1816 revision (DAKhO_31-141-145) was only sampled; the Kotenko household of Osip (Gerasim aged about 11) was not located there, so the link rests on the 1811 record alone."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 32,
+   "cached": 430359,
+   "cache_write": 73529,
+   "output": 8654
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-2",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1741,
+ "minutes": 2.3,
+ "people": {
+  "R": {
+   "given": "Михайло",
+   "patronymic": "Алексеев",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: no record of Михайло's father (Алексей Бугер) found. The 1834 Terновка list (DAKO_280-2-687, frames 23-41; families 1-64) has no Бугер household. The 1816 Terновка supplement (DAKO_280-2-369, frames 10-11) lists only -енко surnames. The 1811 list with Бугер heads (DAKO_280-2-286, frames 4-7) is headed Федоровы дети, Степановъ and is not shown to be Терновка, and no Алексеев Бугер was found in it.",
+  "M: not found in any volume reviewed; the mother is not named in the Terновка lists examined.",
+  "FF and further ancestors: cannot be reached until the father is identified."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 27,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 56,
+   "cached": 1272889,
+   "cache_write": 111925,
+   "output": 16202
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

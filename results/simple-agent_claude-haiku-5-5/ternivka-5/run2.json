@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-5",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1492,
+ "minutes": 2.1,
+ "people": {
+  "R": {
+   "given": "Андрей",
+   "patronymic": "Григорьев",
+   "surname": "Зосич",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father would be a Григорий in the Ternovka lists; no Андрей Григорьевъ aged about 6 appears in the 1834 Ternovka households (DAKO_280-2-687 frames 5-7), so the root's household was not found there",
+  "F, M, and all further ancestors: Ternovka (Терновка) households in DAKO_280-2-369 (1816) were not located; frames 17-60 are a different estate (Branicka, местечко Городище), and the 1811 and 1795 volumes were not searched",
+  "Candidate lines checked and rejected: 1834 Ternovka family 8 (Григорий Иванов, 53, sons Петро, Прохоръ, Антонъ) and family 6 (Григорий Иванов, sons Левко, Карпо, Семенъ) have no son Андрей; 1834 family 4 Андрей is a son of a different head, age 13"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 22,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 46,
+   "cached": 895069,
+   "cache_write": 87741,
+   "output": 19849
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "task": "ternivka-14",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.01278,
+ "minutes": 0.25,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Андрея Романова | Ефимия | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Екатерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Романа Алексеева | Екатерина | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: the mother of Roman Alekseev Porozhny is not named in any of the three volumes, and his father (Aleksei) is not recorded",
+  "M's parentage: Efimia has no patronymic or surname in the records, so her parents cannot be traced",
+  "Efim himself (born c.1821) does not appear in the 1834 volume excerpts provided, so the link from Efim to Andrey Romanov is only by patronymic and by the household"
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3257
+  },
+  "error": null,
+  "note": null
+ }
+}

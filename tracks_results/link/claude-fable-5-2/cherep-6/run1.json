@@ -1,0 +1,119 @@
+{
+ "task": "cherep-6",
+ "system": "claude-fable-5-2 (link track)",
+ "cost_usd": 0.65961,
+ "minutes": 0.48,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукіан",
+   "patronymic": "Петров",
+   "surname": "Трепак",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "m | глава | Лукіан Петров Трепак | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | дѣти ихъ | Евфимия | 7"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Матрона",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | жена его | Матрона Алексеева | 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | дѣти ихъ | Евфимия | 7"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: known only from the patronymic of Петр Онуфриев Штельмах; the 1802 list has no Онуфрий with a son Петр of about 15 and no Штельмах household",
+  "FM: no record names the wife of Онуфрий",
+  "MF/MM: the link rests only on name and patronymic — Евфимия, 7, daughter of Лукіан Петров Трепак in 1802, against Евфимия Лукьянова, 25, in 1817; the ages are about 3 years apart and no record states her maiden family",
+  "MFF, MMF and deeper: only patronymics (Петров, Алексеева) on an already uncertain link; no earlier books are available"
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 3048
+  },
+  "error": null,
+  "note": null
+ }
+}

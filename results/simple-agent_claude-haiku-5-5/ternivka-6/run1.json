@@ -1,0 +1,36 @@
+{
+ "task": "ternivka-6",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.0865,
+ "minutes": 0.9,
+ "people": {
+  "R": {
+   "given": "Василий",
+   "patronymic": "Романовъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: not found. The village of Терновка was not located in any volume. DAKO_280-2-687 (1834) holds about 500 frames of village lists, and I checked about 25 of them: Гуляйгородка, Сидоровка, Ковалевка, Мельниковка, Лозоватка, Дмитриевка (местечко), Оленка and others, with no Терновка. The sample was too thin to rule the village out.",
+  "F, M and all further ancestors: not identified. The 1816 volume (DAKO_280-2-369, 722 frames, Cherkassy uezd) would show the root as a child around age 3, but I only checked a few frames and did not find the village or a family with a Василий Романовъ entry. The 1811 (DAKO_280-2-286) and 1795 (DAKO_280-2-63) volumes were not searched.",
+  "Root: no record of him was found, so no evidence is attached; the root is given only from the questionnaire."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 30,
+   "cached": 403792,
+   "cache_write": 79235,
+   "output": 6713
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

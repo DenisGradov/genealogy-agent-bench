@@ -1,0 +1,93 @@
+{
+ "task": "pushkarna-2",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.3711,
+ "minutes": 1.9,
+ "people": {
+  "R": {
+   "given": "Павелъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "Григорей Данилов сынъ Журавленно ... Григорьевы дети Марко 12, Лукьянъ 3, Григорей, Павелъ (вновь рожденные) 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "Григорiя Данилова ... Его же четвертой сынъ Павелъ 10",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Даниловъ",
+   "surname": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "373 Григорей Данилов сынъ Журавленко 35 / Григорьевы дети Марко, Лукьянъ, Григорей, Павелъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "312 Григорей Данилов Журавє[ль] 41 ... Григорiя Данилова ... четвертой сынъ Павелъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко, у него жена Анна Антонова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "Журавленко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "Григорей Данилов сынъ Журавленно (patronymic only; father himself not found in the books)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Pavel's mother is not named. Grigory's wife in 1795 was Анна Антонова дочь (frame 324 right), and in 1816 it is Дарья (frame 995). The books do not say which one bore Pavel (b. ~1801), so I left M out.",
+  "FF: Danilo appears only as a patronymic. He is not listed in 1782, 1795 or 1811, so he probably died before 1782. His wife and parents are not found.",
+  "FM and anything above: not in the set."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 20,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 42,
+   "cached": 724155,
+   "cache_write": 75518,
+   "output": 10978
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

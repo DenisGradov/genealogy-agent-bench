@@ -1,0 +1,74 @@
+{
+ "task": "pushkarna-5",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1092,
+ "minutes": 1.4,
+ "people": {
+  "R": {
+   "given": "Герасимъ",
+   "patronymic": "Осиповъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "102 Осипъ Федоровъ сынъ Котенко, 20; Осиповы дети: Иванъ 1 (умеръ 1801); Герасимъ 6; Григорей 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Осипъ",
+   "patronymic": "Федоровъ",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко, 20; Осиповы дети ... Герасимъ 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "surname": "Котенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "quote": "Осипъ Федоровъ сынъ Котенко (record 102, the patronymic Федоровъ names the father)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of Gerasim is not named in any volume checked (1811 record 102 lists only children).",
+  "FF: father of Osip is named only by patronymic Федоровъ in 1811; no volume I read states his link or patronymic; the 1782 Kotenko household at frame 504 was too hard to read to match safely.",
+  "FM, MF, MM and deeper: not reached."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 17,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 36,
+   "cached": 596112,
+   "cache_write": 77472,
+   "output": 12365
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

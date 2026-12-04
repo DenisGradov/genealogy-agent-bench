@@ -1,0 +1,88 @@
+{
+ "task": "cherep-5",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.02619,
+ "minutes": 0.26,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Иосиф Данилов Присяжнюк | - > 35 (household 111)"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Данил Васильев Присяжнюк | - > 62 (household ?4)"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "глава семьи | Даниил Васильев Присяжнюк | - > 25; сын их | Іосиф | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его | Мария Ильева | 61 (household ?4, Данил Васильев Присяжнюк)"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "глава | Василий Васильев Присяжнюк | - > 55 (household 78, same household as Даниил Васильев Присяжнюк)"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосия",
+   "patronymic": "Іоаннова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его (Василия) | Феодосия Іоаннова | 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM, FFF, FFM and deeper: no record names Мария Ильина's parents or Василий's parents in the supplied books"
+ ],
+ "run": {
+  "tokens": {
+   "input": 339,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 2016
+  },
+  "error": null,
+  "note": null
+ }
+}

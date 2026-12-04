@@ -1,0 +1,96 @@
+{
+ "task": "ternivka-12",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.5886,
+ "minutes": 3.1,
+ "people": {
+  "F": {
+   "given": "Никифоръ",
+   "patronymic": "Алексеевъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Никифора Алексеева сынъ Елеазаръ — новорожденный — 12",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьевъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексей Григорьев Заграничный 50 умер 1827 / Алексея Григорьева сынъ Никифоръ 16",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Дунька"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "right",
+     "quote": "Никифора Алексеева жена Домна 29",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексей Григорьев Заграничный",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Nikifor's wife is named only in the 1834 list (Домна, 29). Her parents are not named in any volume I reached.",
+  "FFM: Alexei Grigoriev's wife is not named. He died in 1827, before the 1834 list.",
+  "FFF's parents: I did not find Alexei Grigoriev Zagranichny's own household in the 1816 Ternovka list (DAKO_280-2-369, frames 599-621). I checked about 70% of those frames. I did not search the 1811 or 1795 lists, so Grigory has no record of his own.",
+  "MF and MFF: Eleazar's mother's father is not named in any record I found."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1431692,
+   "cache_write": 133281,
+   "output": 11216
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

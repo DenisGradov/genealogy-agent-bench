@@ -1,0 +1,90 @@
+{
+ "task": "cherep-6",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.17276,
+ "minutes": 2.39,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF and beyond: Онуфрий Штельмах (father of Петр, born c. 1787) should appear in DAKhmO_315-1-6816 (1802) when he would have been c. 35–50, but no Штельмах household is present in that volume; no earlier records are provided.",
+  "FM: Wife of Онуфрий Штельмах cannot be identified — Татияна Афанасиева (widow, age 53) shares Петра's household in 1817 but the record does not state she is his mother, so no entry is made.",
+  "MF and beyond: Лукьян (father of Евфимия Лукьянова) is known by patronymic only; no further record in the transcriptions allows his surname or parents to be established."
+ ],
+ "run": {
+  "tokens": {
+   "input": 288,
+   "cached": 51825,
+   "cache_write": 0,
+   "output": 10423
+  },
+  "error": null,
+  "note": null
+ }
+}

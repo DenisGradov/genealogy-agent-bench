@@ -1,0 +1,37 @@
+{
+ "task": "pushkarna-4",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1746,
+ "minutes": 2.1,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "likely",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not identified. I searched the 1811 Pushkarna list (frames 846-882, the full sloboda list, which uses 'Пивненко'-type surnames) and found no household headed by or listing a Степан Степанов Пивненко; the 1795 (frames 238-244) and 1816 (frames 849-860) lists were only sampled and no match was seen.",
+  "M: no evidence of the mother in any volume checked.",
+  "FF and further ancestors: cannot be reached without the father; not guessed.",
+  "Coverage gap: the 1795 Pushkarna list (frames 245-330) and most of the 1816 Pushkarna list (frames 861-1005) were not read, and the 1782 volume (frames 498-523) was not opened. The root may be recorded there, so this is not a proof that he is absent."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 22,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 46,
+   "cached": 1234903,
+   "cache_write": 137795,
+   "output": 10692
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

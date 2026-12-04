@@ -1,0 +1,91 @@
+{
+ "task": "cherep-5",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.00931,
+ "minutes": 0.12,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильевич",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1388,
+     "quote": "глава | Даниил Васильев Присяжнюк | - > 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1388,
+     "quote": "жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1388,
+     "quote": "сын их | Іосиф | - > 2"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Мария",
+   "patronymic": "Ильинична",
+   "surname": "Ильина",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1388,
+     "quote": "жена его (Даниила) | Мария Ильина | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильевич",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "глава | Василий Васильев Присяжнюк | - > 55"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "дети их | Іоанн | - > 17"
+    }
+   ]
+  },
+  "FM_father": {
+   "given": "Илия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1388,
+     "quote": "жена его (Даниила) | Мария Ильина | 20"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: Father's father's mother not found in available records",
+  "FFM patronymic: Father's father's mother patronymic unclear",
+  "MF: Mother's father not found - mother Мария Ильина's patronymic father unknown from these records",
+  "MM: Mother's mother not found in available records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 299,
+   "cached": 51824,
+   "cache_write": 0,
+   "output": 766
+  },
+  "error": null,
+  "note": null
+ }
+}

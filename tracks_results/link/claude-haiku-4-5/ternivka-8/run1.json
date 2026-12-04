@@ -1,0 +1,68 @@
+{
+ "task": "ternivka-8",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01168,
+ "minutes": 0.09,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 615,
+     "quote": "m | глава | Демьян Фомин Котик | 57 > - | умер 1813"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Демьяна Афонасьева | Лаврентий Демьянов | новорожденный > 10"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Демьянов",
+   "surname": "Ремез",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | брат Афонасия Иванова | Семен Иванов Ремез | 32 > - | умер 1826"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Демьяна Афонасьева | Федосья | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: No records found tracing further back",
+  "FMM: No records found",
+  "MF: No records found",
+  "MM: No records found"
+ ],
+ "run": {
+  "tokens": {
+   "input": 264,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 521
+  },
+  "error": null,
+  "note": null
+ }
+}

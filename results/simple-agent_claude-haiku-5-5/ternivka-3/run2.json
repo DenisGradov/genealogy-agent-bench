@@ -1,0 +1,80 @@
+{
+ "task": "ternivka-3",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.2087,
+ "minutes": 3.0,
+ "people": {
+  "R": {
+   "given": "Каленикъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Его же от второй жены сынъ Каленикъ ... новорожденный (нынѣ 1)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Тертякъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третякъ (нынѣ 44); Якова Васильева от первой жены сынъ ...; Его же от второй жены сынъ Каленикъ, новорожденный",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "quote": "Якова Васильева жена Федосья (нынѣ 37); его же дочери от второй жены: Авдотья 14, Федосья 8, Прасковья 4",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: father of Яков Васильевъ is named only by patronymic (Васильевъ) in the 1834 Терновка list (DAKO_280-2-687 frame 25); no record of his full name found in the volumes examined; not guessed.",
+  "FM and MF/FFM etc.: Федосья has no patronymic or surname in the record; her parents are not named in any volume examined.",
+  "1816 (DAKO_280-2-369) and 1811 (DAKO_280-2-286) and 1795 (DAKO_280-2-63) volumes were not searched for the Терновка household of Яков Васильевъ; only sampled."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 25,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 52,
+   "cached": 1446339,
+   "cache_write": 113999,
+   "output": 26062
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

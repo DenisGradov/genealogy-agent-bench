@@ -1,0 +1,36 @@
+{
+ "task": "pushkarna-4",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.00561,
+ "minutes": 0.05,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Тывен",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Степан Степанов's father not identified in records",
+  "FM: Степан Степанов's mother not identified in records",
+  "M: Степан Степанов Пивненко's mother not identified in records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 279,
+   "cached": 41270,
+   "cache_write": 0,
+   "output": 241
+  },
+  "error": null,
+  "note": null
+ }
+}

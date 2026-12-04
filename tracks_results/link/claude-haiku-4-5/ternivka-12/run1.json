@@ -1,0 +1,64 @@
+{
+ "task": "ternivka-12",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01175,
+ "minutes": 0.1,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 40,
+     "quote": "глава | Алексей Григорьев Заграничный | 46 > 50... м | сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 40,
+     "quote": "глава | Алексей Григорьев Заграничный | 46 > 50"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 40,
+     "quote": "жена (вдова) Никифора Алексеева | Домна | 29"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no records found for Алексей Григорьев's mother",
+  "FFF: no records found for Григорий Алексеева's father",
+  "MF: no records found for Никифор Алексеева's mother's father",
+  "MM: no records found for Никифор Алексеева's mother",
+  "earlier ancestors: records end in 1834, insufficient data for deeper genealogy"
+ ],
+ "run": {
+  "tokens": {
+   "input": 266,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 536
+  },
+  "error": null,
+  "note": null
+ }
+}

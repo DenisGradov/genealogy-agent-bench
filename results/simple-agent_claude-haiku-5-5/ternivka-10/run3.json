@@ -1,0 +1,111 @@
+{
+ "task": "ternivka-10",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.083,
+ "minutes": 1.1,
+ "people": {
+  "R": {
+   "given": "Ерімъ",
+   "patronymic": "Андреевъ",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Еремъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Андрея Матвеева сынъ Ерімъ (новорожденный), возраст 1",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеевъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвея Савельева сынъ Андрей, 24 года",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельевъ",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвей Савельевъ шевченко, 52 года, умеръ в 1832",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Окулина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Андрея Матвеева жена Окулина, 33",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Матвея Савельева жена Федора, 63",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF's parents (father of Матвей Савельевъ) are not named in DAKO_280-2-687; the 1816 volume DAKO_280-2-369 was only sampled and Терновка was not located there",
+  "FM's parents: not named in any volume checked",
+  "M's parents: not named in any volume checked (she appears only as Андрей's wife)",
+  "1811 and 1795 volumes were not searched for Терновка families"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 13,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 28,
+   "cached": 383597,
+   "cache_write": 64045,
+   "output": 9495
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

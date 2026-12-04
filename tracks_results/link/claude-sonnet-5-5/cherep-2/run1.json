@@ -1,0 +1,36 @@
+{
+ "task": "cherep-2",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.14513,
+ "minutes": 0.17,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "Шпотало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иван Иванов Шпотало | - > 39 [second reader: surname Шиткало]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: the father's own record is not in the transcriptions. The 1817 list has no Штокало or Шпотало household, so his patronymic and age are unknown. His name Иван is inferred only from the patronymic of Иван Иванов Шпотало, 39 in 1855, who matches the root's birth year of about 1816 and surname (second reader reads Шиткало). I could not confirm that this is the root.",
+  "M: the mother is not named in any available record.",
+  "FF, FM, MF, MM and further: no records link the father to his parents. The 1759 Стефан Федоров Штокало (45) with son Иван (16) is a different generation, too old to be the father of a man born about 1816."
+ ],
+ "run": {
+  "tokens": {
+   "input": 322,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 1072
+  },
+  "error": null,
+  "note": null
+ }
+}

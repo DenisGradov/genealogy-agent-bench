@@ -1,0 +1,129 @@
+{
+ "task": "pushkarna-3",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.3028,
+ "minutes": 1.7,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "22 Матвей Иванов сын Начовка 32 умер 1798 года; Матвеевы дети Осип 2, Степан (вновь рожден)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "19 Осип Матвеев Начовка 18; Осипа Матвеева брат Степан Матвеев Начовка 16",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "quote": "Матвей Иванов сын Ночовна, у него жена Ефросиния Федорова дочь ... дети рожденные после ревизии Осип",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Начовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "Иван Степанов сын Ночовна 60, умре 1792 году; жена Евдокия Демьянова дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 499,
+     "side": "right",
+     "quote": "Иван Степанов сын Ночонка 60; жена Евдокия Демьянова дочь; дочь Ирина 16",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 500,
+     "side": "left",
+     "quote": "Матвей Иванов сын Ночонка 19, жена Ефросинья Федорова дочь 18",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евдокия",
+     "patronymic": "Дементьева"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 499,
+     "side": "right",
+     "quote": "у него жена Евдокия Демьянова дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "у него жена Евдокия Демьянова дочь, умре 1790",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "Начовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 499,
+     "side": "right",
+     "quote": "Иван Степанов сын Ночонка 60",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Stepan was born after the 1795 revision and no record names his mother. In 1795 Matvey has a second wife (Григорьева дочь, from слобода Ивановская), who may be the mother, but no record states it.",
+  "MF, MM and deeper on the mother's side: no mother is named.",
+  "FFF's parents and FM's parents: Ivan was already 60 in 1782, so his father Stepan is not listed in the 1782 volume and the books go no further back."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 40,
+   "cached": 583896,
+   "cache_write": 59183,
+   "output": 9635
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

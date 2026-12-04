@@ -1,0 +1,178 @@
+{
+ "task": "ternivka-18",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 1.00814,
+ "minutes": 4.92,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "сын Захария Авраамова | Онисим Захарьев Ярыгич | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Авраама | Захарий Авраамов | 14 > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Абрамов сын | Захар | вновь рожденный > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "глава | Авраам Семенов Ярынич | 40 > 44"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Авраама | Захарий Авраамов | 14 > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "сын вдовы Арины Николаевой | Аврам | - > 21"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Мартинова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "жена Авраама Семенова | Авдотья | 42"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "жена (Аврама?) | Авдотья Мартинова | 22"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Абрамов шурин | Степан Мартынов Цыкбаленко | 8 > - | бежал 1799"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "глава | Авраам Семенов Ярынич | 40 > 44"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочь Николая Иванова, вдова | Арина Николаева | 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "сын вдовы Арины Николаевой | Аврам | - > 21"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "глава | Николай Иванов Махиборода | - > 115"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочь Николая Иванова, вдова | Арина Николаева | 46"
+    }
+   ]
+  },
+  "FFMM": {
+   "given": "Настасья",
+   "patronymic": "Лукьянова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Николая Иванова | Настасья Лукьянова | 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Анна has no patronymic or other data to identify her parents",
+  "MM: mother Анна has no patronymic or other data to identify her parents",
+  "FFFF: Семен is known only from patronymic; no records document him or his parents",
+  "FFFM: Семен's wife/mother of Авраам is Арина Николаева (placed as FFM), but Семен's own mother is unknown",
+  "FMF: Авдотья Мартинова's father Мартин known only from patronymic; not included to avoid risk",
+  "FFMFF: Николай's patronymic Иванов indicates father Иван but no record documents him directly"
+ ],
+ "run": {
+  "tokens": {
+   "input": 271,
+   "cached": 0,
+   "cache_write": 88086,
+   "output": 18250
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "task": "pushkarna-5",
+ "system": "claude-opus-4-6 (link track)",
+ "cost_usd": 0.71784,
+ "minutes": 5.3,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "глава | Осип Федоров Котенко | 20 > 36 … сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47 … у него дети сыновья | Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "Осип Федоров Нотенко | 7 > 20 [second reader: surname Потенко]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47 … у него дети сыновья | Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "глава | Федор Семенов Потенко | 47 > 60"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 894,
+     "quote": "глава | Федор Семенов Потенко | 76 > - | умеръ 1812го"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "у него жена | Марфа Ефремова | 46 (wife of Федор Семенов Котенко, whose sons include Осип)"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "жена Федора Семенова | Марья Ефремова | 46 > 59"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47 (patronymic Семенов indicates father named Семен)"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Father Осип's wife in 1795 is Ксения Степанова (age 20), but in 1816 wife is listed as Анна (age 40) — different names suggest remarriage; cannot determine which wife is Герасим's biological mother",
+  "MF: Cannot determine because M is uncertain",
+  "FFM: No records exist for Семен's wife",
+  "FMF: Марфа Ефремова's father Ефрем known only from patronymic; no records available"
+ ],
+ "run": {
+  "tokens": {
+   "input": 280,
+   "cached": 0,
+   "cache_write": 41271,
+   "output": 18340
+  },
+  "error": null,
+  "note": null
+ }
+}

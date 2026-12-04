@@ -1,0 +1,165 @@
+{
+ "task": "pushkarna-6",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.7683,
+ "minutes": 3.6,
+ "people": {
+  "R": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Васильевъ сынъ Яковъ (вновь рожденный) 3",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Васильевы сыновья Яковъ 3 / 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимовъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимовы дети Дмитрій 12, Василій 10 ... Василевъ сынъ Яковъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "277. Василій Якимовъ Кнуренко 26 / Васильевъ сынъ Яковъ 3",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ артемовъ сынъ Кнуренко ... рожденные после ревизии сыновья Дмитрей, Василей",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "277. Василія Якимова жена Матрена 28 / Ея же дочь Наталія",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Якимъ",
+   "patronymic": "Артемовъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимъ артемовъ сынъ Кнуренко 39, умер 1808 года; Якимовы дети ... Василій",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ артемовъ сынъ Кнуренко 26/39",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко 26",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "patronymic": "Петрова дочь",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Федосья",
+     "patronymic": "Перова дочь"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко 26 / жена его Федосья Петрова дочь 25 / Марья дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "у него жена Феодосья Перова дочь ... второбрачная жена Домнина Федорова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артемъ",
+   "patronymic": "",
+   "surname": "Кнуренко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко (patronymic only; Artem himself not listed)",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM, FFF's parents: Artem is not listed himself in the 1782 revision (only named by patronymic of sons Fedor and Yakim), and no earlier book is in the set",
+  "MF: Yakov's mother Matrena is named only by first name (1816, age 28); her parents are not given in any volume (the women's pages of 1811 are not in the set)",
+  "FM: Fedosia is named only as Yakim's wife in 1782/1795; her parents are not named beyond a patronymic. Her motherhood of Vasily (b.~1785) is inferred, since the second wife Domnika was taken later"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 30,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 62,
+   "cached": 2178244,
+   "cache_write": 143550,
+   "output": 19146
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

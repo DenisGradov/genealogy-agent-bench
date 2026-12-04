@@ -1,0 +1,26 @@
+{
+ "task": "ternivka-6",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-4-5",
+ "cost_usd": 0.296,
+ "minutes": 3.2,
+ "people": {},
+ "missing_books": [
+  "R: Василий Романов Колесник не найден в доступных ревизских сказках (DAKO_280-2-63 от 1795, DAKO_280-2-286 от 1811, DAKO_280-2-369 от 1816, DAKO_280-2-687 от 1834). Несмотря на детальный поиск в этих томах, конкретные записи о Василии Романове Колеснике и его предках в селе Терновка не удалось обнаружить."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 39,
+  "max_steps": 60,
+  "max_usd": 1.5,
+  "tokens": {
+   "input": 5404,
+   "cached": 1551179,
+   "cache_write": 77865,
+   "output": 7621
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

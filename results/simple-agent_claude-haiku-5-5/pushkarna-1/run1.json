@@ -1,0 +1,74 @@
+{
+ "task": "pushkarna-1",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.082,
+ "minutes": 0.8,
+ "people": {
+  "R": {
+   "given": "Гордей",
+   "patronymic": "Степановъ",
+   "surname": "Колисниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Степановы дети — Гордей ... 3",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Ивановъ",
+   "surname": "Колисниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванова сынъ Степанъ ... 14",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Колисниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Иванъ Яковлевъ сынъ Колисниковъ ... 48, умеръ 1801 года",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: wife of Stepan Ivanov not named in the 1811 revision (men only); no woman entry found for this household in the volumes examined",
+  "FM: wife of Ivan Yakovlev not named in the 1811 entry",
+  "FFF: father of Ivan Yakovlev (Яковлевъ patronymic) not found in the 1811 frames scanned (846-873); 1795 and 1782 revisions not searched",
+  "1816 revision (frames 849-1005) not searched for an independent confirmation of the Stepan-Gordei link; status rests on the single 1811 record"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 12,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 26,
+   "cached": 357126,
+   "cache_write": 77344,
+   "output": 6323
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "error": null
+ }
+}

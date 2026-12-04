@@ -1,0 +1,54 @@
+{
+ "task": "cherep-1",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.04233,
+ "minutes": 0.28,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36 | дети их | Никита | - > 8 (household 34)"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | отец его | Василий Стефанов | - > 90 (household 44, Никита Васильев Кривенчук, 49)"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: father of Vasily Stefanov (a Stefan Krivenchuk) is not named as a living head in any household; the 1817 Stefan Krivenchuk entries (frame 1383/1384, household 34) show only his sons, and the 1736 Stefan Vasilyev Krivenchuk (frame 1736, household 24) cannot be linked to them without a stated relation.",
+  "MF: father of Anastasia Danilova is not identified; the Danilov entries in the 1817 lists do not state a link to her.",
+  "The 1855 record gives the father's age as 90, which does not fit the 1817 age of 36 for the same name; the identity of the 1855 father with the 1817 Vasily Stefanov rests on name and the stated link, so the ancestor is treated with caution."
+ ],
+ "run": {
+  "tokens": {
+   "input": 331,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 3488
+  },
+  "error": null,
+  "note": null
+ }
+}

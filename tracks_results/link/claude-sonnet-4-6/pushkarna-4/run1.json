@@ -1,0 +1,62 @@
+{
+ "task": "pushkarna-4",
+ "system": "claude-sonnet-4-6 (link track)",
+ "cost_usd": 0.10751,
+ "minutes": 1.5,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | сын Степана | Степан Степанов | вновь рожден > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF/FM: F (Степан Степанов Пивненко) was aged 25 at the 1795 revision and ~12 at the 1782 revision, so his father's household should appear in the 1782 or 1795 lists; no Пивненко/Пиненко household is present in either provided transcription, and the relevant frames have not been transcribed"
+ ],
+ "run": {
+  "tokens": {
+   "input": 279,
+   "cached": 41271,
+   "cache_write": 0,
+   "output": 6286
+  },
+  "error": null,
+  "note": null
+ }
+}

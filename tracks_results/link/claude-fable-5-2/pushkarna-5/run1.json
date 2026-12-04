@@ -1,0 +1,138 @@
+{
+ "task": "pushkarna-5",
+ "system": "claude-fable-5-2 (link track)",
+ "cost_usd": 0.18833,
+ "minutes": 0.7,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "глава | Осип Федоров Котенко | 20 > 36"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осипа Федорова сынъ | Герасим | 6 > 10"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "Осипа Федорова жена | Анна | 40"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "жена Осипа Федорова | Ксения Степанова | - > 20  [second reader: name Есина]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "у него дети сыновья | Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "(родство на предыдущем кадре; в строке не написано) | Осип Федоров Нотенко | 7 > 20  [second reader: surname Потенко]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "глава | Федор Семенов Потенко | 47 > 60"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "жена его | Марфа Ефремова | 46"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "жена Федора Семенова | Марья Ефремова | 46 > 59"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Котенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ефрем",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "жена его | Марфа Ефремова | 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the father's wife is Ксения Степанова (20) in 1795 and Анна (40) in 1816; the ages fit one woman, but the names differ and the 1811 list has no women, so it is unclear whether this is one wife misread or two wives. Анна is given because she is the wife in the household where Герасим is listed.",
+  "MF: not given, because the mother's patronymic (Степанова) rests only on the uncertain identification of Анна with Ксения Степанова of 1795.",
+  "FFF: Семен is known only from the patronymic of Федор Семенов; he is not listed in 1782 and there is no earlier revision here.",
+  "FMF: Ефрем is known only from the patronymic of Марфа Ефремова; her birth family is not recorded.",
+  "FFM: no record names the wife of Семен."
+ ],
+ "run": {
+  "tokens": {
+   "input": 325,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 4431
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "task": "ternivka-6",
+ "system": "simple_agent/1.0 anthropic:claude-opus-5-5",
+ "cost_usd": 1.1079,
+ "minutes": 2.9,
+ "people": {
+  "R": {
+   "given": "Василий",
+   "patronymic": "Романовъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Романа Никонова сыновья: Василий 3 ... 21",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "романовы сыновья: василий, анисимъ новорожденные 3, 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Романъ",
+   "patronymic": "Николаевъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Романъ",
+     "patronymic": "Никоновъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Никона Степанова сынъ Романъ 34 ... 52",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "николаевъ сынъ Романъ 30 ... 34",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавронья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "quote": "Романа Никонова жена Хавронья 45",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "quote": "романа николаева жена Хавроня 27",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степановъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Никонъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "quote": "Николай Степановъ Колесникъ 76 ... 80; николаевъ сынъ Романъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "quote": "Никонъ Степановъ Колесникъ 80 умеръ 1826; Никона Степанова сынъ Романъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: the 1816 list does not name Николай/Никонъ Степановъ's wife, and I did not find his household in the 1795 Ternovka list (frames 1658–1668 checked)",
+  "FFF/FFM: I did not find the 1795 household of the older Николай Степановъ (born about 1735). Степанъ Андреевъ Колесникъ, 45 in 1795, has a son Николай aged 20 (DAKO_280-2-63 frame 1660). That son fits the younger Никонъ Степановъ Колесникъ (40 in 1811, 1834 family 25), not the root's grandfather, so I did not use him",
+  "MF/MM: the mother's maiden name and parents are not given",
+  "1811 list (DAKO_280-2-286): I did not locate Ternovka in it"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 29,
+  "max_steps": 60,
+  "max_usd": 6.0,
+  "tokens": {
+   "input": 60,
+   "cached": 1599792,
+   "cache_write": 117896,
+   "output": 9912
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

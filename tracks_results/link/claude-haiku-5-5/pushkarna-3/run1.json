@@ -1,0 +1,86 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-haiku-5-5 (link track)",
+ "cost_usd": 0.03621,
+ "minutes": 0.35,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "m | брат Осипа Матвеева | Степан Матвеев Начовка | 16 > - | переведены Курской губернии Хотмыжского уезда в вотчину Его Сиятельства слободу Ивановку 1813 года (общая помета с Осипом)"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "m | глава | Иван Степанов Почовка | 60 > - | умер 1792"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "f | жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: father of Ivan Stepanov (patronymic Степанов) is not named in any record; no 1782 or 1795 entry links him",
+  "FMF and the mother's line (MF, MM and beyond): the 1795 and 1811 lists do not name the parents of Evdokia Grigorieva, so her family cannot be traced",
+  "FFM beyond Evdokia Demyanova: her parents are not recorded",
+  "Ancestors before the 1782 revision are not in the transcriptions"
+ ],
+ "run": {
+  "tokens": {
+   "input": 324,
+   "cached": 0,
+   "cache_write": 42459,
+   "output": 3803
+  },
+  "error": null,
+  "note": null
+ }
+}

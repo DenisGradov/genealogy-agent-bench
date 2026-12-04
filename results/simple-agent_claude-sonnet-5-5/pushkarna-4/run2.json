@@ -1,0 +1,85 @@
+{
+ "task": "pushkarna-4",
+ "system": "simple_agent/1.0 anthropic:claude-sonnet-5-5",
+ "cost_usd": 0.1989,
+ "minutes": 0.9,
+ "people": {
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "394 Степанъ Степановъ сынъ Пивненко 25 / 41; Степановъ сынъ Степанъ (вновь рожденный) 11",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "328 Степанъ Степанъ Пивненко 41 / 45; Степаньевъ сыновья Степанъ 11 / 15, Андрей 4, Иванъ 1",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "328 Степана Степаньева жена Марья 38; Его же дочери Анна 10, Наталія 6",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "Пивненко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "Степанъ Степановъ сынъ Пивненко (patronymic of F)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанов Степанов сын Пивненко явился купчей ... въ 1795 году, 25",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM, MF, MM, FFM: no record names them; in 1795 (frame 330) the father Stepan Pivnenko, aged 25, is listed only as appearing by a purchase deed in 1795, so his parents are not in Pushkarna lists",
+  "FF's own parents: not found in the available volumes"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 3.0,
+  "tokens": {
+   "input": 30,
+   "cached": 309711,
+   "cache_write": 44804,
+   "output": 5583
+  },
+  "image_max_px": 1568,
+  "effort": "high",
+  "thinking": null,
+  "error": null
+ }
+}

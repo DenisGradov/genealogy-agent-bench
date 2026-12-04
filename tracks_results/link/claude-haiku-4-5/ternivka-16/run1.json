@@ -1,0 +1,98 @@
+{
+ "task": "ternivka-16",
+ "system": "claude-haiku-4-5 (link track)",
+ "cost_usd": 0.01337,
+ "minutes": 0.13,
+ "people": {
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Федор Петров Безверхенко | 36 > 40\nm | сын Федора Петрова | Демид Федоров | 4 > 8"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 614,
+     "quote": "m | сын Демида Федорова | Ефим Демидов | новорожденный > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Федор Петров Безверхенко | 36 > 40"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "f | жена Федора Петрова | Пелагея | 38"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "Петров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 612,
+     "quote": "m | глава | Сидор Петров Безверхенко | 31 > 35\nm | зять Сидора Петрова | Иван Никифоров Хлевненко | 45 > 63"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Федор Петров Безверхенко | 36 > 40"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Наталия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 614,
+     "quote": "f | жена Федора Петрова | Наталия | 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: not found in available records",
+  "FFM patronymic: not stated in records",
+  "FFFF and earlier: records do not extend back to 1795 for this line"
+ ],
+ "run": {
+  "tokens": {
+   "input": 291,
+   "cached": 88085,
+   "cache_write": 0,
+   "output": 855
+  },
+  "error": null,
+  "note": null
+ }
+}

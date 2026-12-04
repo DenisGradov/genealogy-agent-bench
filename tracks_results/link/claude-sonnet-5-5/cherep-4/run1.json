@@ -1,0 +1,22 @@
+{
+ "task": "cherep-4",
+ "system": "claude-sonnet-5-5 (link track)",
+ "cost_usd": 0.01417,
+ "minutes": 0.13,
+ "people": {},
+ "missing_books": [
+  "F: no Матохнюк (or Матухнюк) household with a Nestor born about 1821 appears in the 1855 list. The only Нестор Никитов in it is Нестор Никитов Митяшонок (34, frame 3027), but the surname does not match, so I cannot treat him as the root.",
+  "F and all further ancestors: the 1817 list has no Матохнюк household and no Никита with a son Нестор. The only earlier Матухнюк is Гавриил Петров Матухнюк in 1763, and nothing links him to the root.",
+  "All other slots: they depend on identifying the father, which the records do not allow."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 817
+  },
+  "error": null,
+  "note": null
+ }
+}

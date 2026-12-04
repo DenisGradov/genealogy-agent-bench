@@ -1,0 +1,280 @@
+{
+ "task": "pushkarna-1",
+ "system": "simple_agent/1.0 anthropic:claude-fable-5-2",
+ "cost_usd": 2.0109,
+ "minutes": 3.2,
+ "people": {
+  "R": {
+   "given": "Гордей",
+   "patronymic": "Степановъ",
+   "surname": "Колисниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "277 Иванъ Яковлевъ сынъ Колесниковъ 48 умеръ 1801 года; Ивановъ сынъ Степанъ 14 - 30; Степановы дети Гордей вновь рожденные 3, Михайло 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "227 Степанъ Ивановъ Колисниковъ 30 - 34; Степановы сыновья Гордей 3 - 7; Михаилъ 2 умеръ 1811",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Ивановъ",
+   "surname": "Колисниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "Ивановъ сынъ Степанъ 14 - 30; Степановы дети Гордей вновь рожденные 3",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "227 Степанъ Ивановъ Колисниковъ 30 - 34; Степановы сыновья Гордей 3 - 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "227 Степана Иванова мать Евдокия Родионова 80; Степана Иванова жена Христина 32; Его же дочь Евдокия 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "277 Иванъ Яковлевъ сынъ Колесниковъ 48 умеръ 1801 года; Ивановъ сынъ Степанъ 14 - 30",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35 - 48; у него жена Евдокия Захарьева дочь 34 - 47; у них дети написанные в последнюю пред симъ ревизию сыновья Андрей 4 умре, Степанъ 1 - 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Иванъ 35; жена его Евдокия Захарьева дочь 34; у них дети сыновья Иванъ 8, Андрей 4, Степанъ году",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евдокия",
+     "patronymic": "Родионова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35 - 48; у него жена Евдокия Захарьева дочь 34 - 47; у них дети ... сыновья Андрей, Степанъ 1 - 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Иванъ 35; жена его Евдокия Захарьева дочь 34; у них дети сыновья Иванъ 8, Андрей 4, Степанъ году",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "227 Степана Иванова мать Евдокия Родионова 80",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яковъ",
+   "patronymic": "Михайловъ",
+   "surname": "Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58; жена его Варвара Терентьева дочь 57; у них дети Иванъ 35; жена его Евдокия Захарьева дочь 34",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 - 71; у него жена Варвара Терентиева дочь 57 умре; Иванъ Яковлевъ сынъ Колесникъ 35 - 48 (one household, one Итого)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "quote": "276 Яковъ Михайловъ сынъ Колесниковъ 71 умеръ 1797 года; 277 Иванъ Яковлевъ сынъ Колесниковъ 48",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58; жена его Варвара Терентьева дочь 57; у них дети Иванъ 35",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 - 71; у него жена Варвара Терентиева дочь 57 умре",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 (patronymic only)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 - 71 (patronymic only)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Терентий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "у него жена Варвара Терентиева дочь 57 (patronymic only)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "жена его Варвара Терентьева дочь 57 (patronymic only)",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Захарий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Родионъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "quote": "у него жена Евдокия Захарьева дочь 34 - 47 (patronymic only)",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "quote": "жена его Евдокия Захарьева дочь 34 (patronymic only)",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова мать Евдокия Родионова 80 (conflicting patronymic)",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Христина is named only as Степан's wife in the 1816 women's page (frame 957), without patronymic or origin; her parents are not named in any volume (Степан was 14 in 1795, so she is not in the 1795 list)",
+  "FFFF (Михайло): known only from Яков's patronymic; he is not in Яков's household in 1782 and there is no earlier revision in the set; FFFM unknown",
+  "FFM Варвара Терентьева: her parents are known only from the patronymic; no earlier revision in the set",
+  "FM Евдокия: patronymic Захарьева in 1782 and 1795 but Родионова in 1816; her father is known only from the patronymic, and her birth family could not be identified in the set",
+  "MF, MM and all deeper maternal lines: not named in any volume of the set"
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 17,
+  "max_steps": 60,
+  "max_usd": 8.0,
+  "tokens": {
+   "input": 36,
+   "cached": 1042860,
+   "cache_write": 119964,
+   "output": 15059
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

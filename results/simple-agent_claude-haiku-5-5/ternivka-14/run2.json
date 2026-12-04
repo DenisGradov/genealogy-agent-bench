@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-14",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1132,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Ефимъ",
+   "patronymic": "Андреевъ",
+   "surname": "Порожній",
+   "status": "likely",
+   "evidence": [],
+   "note": "Root given in the task questionnaire only. Probable entry: 1834 revision, Komissarov's peasants of Ternovka, family 5 (frame 6, left page), first line reads roughly 'Ефима Андреева сынъ ...' and second line 'Еремина брата ... Порожній'; legibility too poor to confirm the root's own entry."
+  }
+ },
+ "missing_books": [
+  "F: father of Ефим Андреев (Андрей) is not named with certainty in any volume read: the 1834 Ternovka list (DAKO_280-2-687 frames 4-7) has an ambiguous family 5 (frame 6) with no ages and unclear surnames; I could not confirm which entry is the root or who his father is.",
+  "FF, FM, M and all further ancestors: not identified. The 1816 volume (DAKO_280-2-369) frames 9-12 hold Branicki's added peasants and lists no Порожний; the 1811, 1795 volumes were not searched.",
+  "Root's birth year (about 1821) means he cannot appear in the 1811 or 1816 lists as a child; the 1834 revision is the only volume where he should appear, and I could not read his entry clearly."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 19,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 40,
+   "cached": 580630,
+   "cache_write": 66909,
+   "output": 16933
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

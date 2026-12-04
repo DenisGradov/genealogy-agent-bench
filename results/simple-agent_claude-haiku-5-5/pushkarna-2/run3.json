@@ -1,0 +1,37 @@
+{
+ "task": "pushkarna-2",
+ "system": "simple_agent/1.0 anthropic:claude-haiku-5-5",
+ "cost_usd": 0.1415,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Павел",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": []
+  }
+ },
+ "missing_books": [
+  "F: father not identified. Sloboda Pushkarna frames searched in DAKhO_31-141-123 (1811, frames 846-874) and parts of DAKhO_31-141-145 (1816, frames 892-944); no 'Павел Григорьев' with surname Журавель found. Closest Журавель households: Федор Григорьев сын Журавль, 43 (1811, frame 868, sons Петр 8, Влас 2) - no Павел, so not linked. Not confirmed.",
+  "M: not identified (no record of the mother found).",
+  "FF and above: not reachable until F is identified.",
+  "Not checked: DAKhO_31-141-57 (1795) and the remaining 1816 frames (about 849-1005) were only sampled, not read in full."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 17,
+  "max_steps": 60,
+  "max_usd": 1.0,
+  "tokens": {
+   "input": 36,
+   "cached": 803557,
+   "cache_write": 115611,
+   "output": 11635
+  },
+  "image_max_px": 1568,
+  "effort": "medium",
+  "thinking": null,
+  "error": null
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "task": "ternivka-3",
+ "system": "simple_agent/1.0 anthropic:claude-opus-4-8",
+ "cost_usd": 3.1752,
+ "minutes": 9.4,
+ "people": {
+  "R": {
+   "given": "Каленикъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третякъ ... Его же отъ второй жены сыновья: Семенъ, Яковъ, Каленикъ — новорожденный — 1",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третякъ 26/44 ... Его же отъ второй жены сыновья: ... Каленикъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третяка 22 / 26; Якова Васильева братъ Федоръ Васильевъ 20 / 24",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "quote": "Якова Васильева жена Федосья — 37 (Каленикъ listed as a son 'отъ второй жены'; Федосья is the only wife recorded)",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "Третякъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третяка — patronymic 'Васильевъ' indicates father named Василий; Яковъ already heads the household in 1816 with no father present",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ Васильевъ Третякъ — patronymic 'Васильевъ'",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF (Василий Третякъ): rests only on the patronymic 'Васильевъ' (consistent in the 1834 and 1816 revisions); he is already dead by the 1816 revision (Яковъ heads the household), so no record directly states the Vasily->Yakov link. The 1811 (DAKO_280-2-286) and 1795 (DAKO_280-2-63) Ternovka sections could not be located within the available tool budget to confirm him.",
+  "FM (Yakov's mother / Vasily's wife): not found; her name would require the 1795 Ternovka household of Vasily Tretyak, which could not be located.",
+  "MF (Fedosya's father) and Fedosya's patronymic/surname: not stated in the 1834 revision; she is recorded only as Yakov's wife.",
+  "FFF (Vasily's father): unknown; Vasily's own patronymic was not found in the located records."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 31,
+  "max_steps": 60,
+  "max_usd": 7.0,
+  "tokens": {
+   "input": 62,
+   "cached": 2569689,
+   "cache_write": 181918,
+   "output": 30121
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": "adaptive",
+  "error": null
+ }
+}

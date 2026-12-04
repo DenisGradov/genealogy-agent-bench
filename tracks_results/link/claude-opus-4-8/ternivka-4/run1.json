@@ -1,0 +1,67 @@
+{
+ "task": "ternivka-4",
+ "system": "claude-opus-4-8 (link track)",
+ "cost_usd": 0.12966,
+ "minutes": 0.74,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42 ... сын Степана | Лев | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "двоюродный брат Якова Васильева | Степан | 20 > 24"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исак",
+   "patronymic": "",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: wife of Исак not named in any list",
+  "FFF and deeper Третяк line: the grandfather of Степан (father of Исак/Василий) is not named; 1811 and 1795 lists do not identify this branch",
+  "MF, MM and all maternal ancestors: Мария is given only as Степан's wife, without patronymic, surname or parents"
+ ],
+ "run": {
+  "tokens": {
+   "input": 297,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 3331
+  },
+  "error": null,
+  "note": null
+ }
+}

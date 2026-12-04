@@ -1,0 +1,164 @@
+{
+ "task": "cherep-5",
+ "system": "claude-fable-5-2 (link track)",
+ "cost_usd": 0.72298,
+ "minutes": 0.68,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "m | глава | Иосиф Данилов Присяжнюк | - > 35"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "m | глава | Данил Васильев Присяжнюк | - > 62"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава семьи | Даниил Васильев Присяжнюк | - > 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | сын их | Іосиф | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | сын их | Іосиф | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "f | жена его | Мария Ильева | 61"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Василиев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | глава | Василий Василиев Присяжнюк | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава | Василий Васильев Присяжнюк | - > 55"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава семьи | Даниил Васильев Присяжнюк | - > 25"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "f | жена Василия Василиева | Федора Федорова | 32"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Илия",
+   "patronymic": "Илиин",
+   "surname": "Столяр",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1751,
+     "quote": "m | глава | Илия Илиин Столяр | - > 29"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "f | дочь Илии и Марфы (дѣти ихъ) | Мария | 6"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Марфа",
+   "patronymic": "Максимова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "f | жена Илии Илиина | Марфа Максимова | 26"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "f | дочь Илии и Марфы (дѣти ихъ) | Мария | 6"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F/M: the son Іосиф is aged 2 in 1817 (born about 1815), while Иосиф Данилов Присяжнюк is 35 in 1855 (born about 1820); taken as the same person with a loosely recorded age, the father's link holds either way by patronymic and surname",
+  "FM: in 1817 the wife of Василий Васильев Присяжнюк is written Феодосия Іоаннова (46), not Федора Федорова as in 1802; this may be a second wife or a misreading, the 1802 list names Федора as mother of Даниил",
+  "FFF: father of Василий Василиев Присяжнюк is known only from the patronymic (Василий); no list before 1802 is available, and Никита Василиев Присяжнюк (1802, household 65) is probably a brother, not an ancestor",
+  "FFM, FMF, FMM: no records before 1802",
+  "MF/MM: identification of Мария Ильина with Мария, 6, daughter of Илия Илиин Столяр and Марфа in 1802 rests only on name and age; other men named Илия lived in the parish and not all households are transcribed",
+  "MFF, MFM, MMF, MMM: parents of Илия Илиин Столяр and Марфа Максимова are not stated; Мария Яковлева (47) in the same household in 1802 has no stated relation"
+ ],
+ "run": {
+  "tokens": {
+   "input": 339,
+   "cached": 0,
+   "cache_write": 53507,
+   "output": 4630
+  },
+  "error": null,
+  "note": null
+ }
+}
