@@ -1,0 +1,95 @@
+{
+ "task": "ternivka-2",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.0561,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Алексеев сын | Михайло | вновь рожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "другой сын Алексея Романова | Михайло Алексеев | 2 > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугера",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романов сын | Алексей | 18 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "сын Романа | Алексей Романов | 34 > 38"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "Бугера",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "глава | Роман Самойлов Бугера | - > 65"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Михайло is recorded as a son of Алексей Романов by his second wife (1834). The wife listed in 1816 (Агафья) is the third wife, and the second wife is never named in these lists. A confession list or metric book for about 1808–1809 would be needed.",
+  "FFF: Самойло is known only from Роман's patronymic. No list before 1795 is available to name him or his wife.",
+  "FFMF and further: Настасья Иванова's family of origin is not recorded."
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1846
+  },
+  "error": null,
+  "note": null
+ }
+}

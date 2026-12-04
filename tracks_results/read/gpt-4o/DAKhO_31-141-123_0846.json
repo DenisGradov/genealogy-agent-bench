@@ -1,0 +1,1 @@
+{"volume": "DAKhO_31-141-123", "frame": 846, "system": "gpt-4o", "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.", "cost_usd": 0.0}

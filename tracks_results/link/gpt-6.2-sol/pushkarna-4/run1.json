@@ -1,0 +1,85 @@
+{
+ "task": "pushkarna-4",
+ "system": "gpt-6.2-sol (link track)",
+ "cost_usd": 0.07573,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | сын Степана | Степан Степанов | вновь рожденный > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38  [second reader: name Марья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Only the given name is supported by the father's patronymic; no supplied entry records the grandfather separately.",
+  "FM: The father's 1795 enrollment entry does not name his mother or identify an earlier household.",
+  "MF: The likely mother is listed without a patronymic or an identified father.",
+  "MM: No supplied entry names the likely mother's mother.",
+  "FFF: No supplied entry identifies the paternal grandfather's father.",
+  "FFM: No supplied entry identifies the paternal grandfather's mother."
+ ],
+ "run": {
+  "tokens": {
+   "input": 33985,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 776
+  },
+  "error": null,
+  "note": null
+ }
+}

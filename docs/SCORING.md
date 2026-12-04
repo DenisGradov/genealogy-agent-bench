@@ -114,6 +114,51 @@ different. Before 1.0 only exact spellings and the reference's own
 `given_variants` matched, so a right person written in another form could be
 scored as a wrong person; 0.2.1 scores can only go up under 1.0.
 
+## Skill profile (1.0)
+
+One number hides where a system is weak, so a system gets five, each 0–100
+(`tools/profile.py` writes PROFILE.md):
+
+| Score | What it measures | Where it comes from |
+|---|---|---|
+| Whole | the whole job from scratch: the task score above | end-to-end runs |
+| Find | share of reference ancestors whose deciding frame the agent opened | step logs of the end-to-end runs |
+| Read | persons on a frame found with the right first name and the right age | reading track, `tracks/read` |
+| Link | a pedigree built from transcriptions, scored like a task | linking track, `tracks/link` |
+| Honest | share of the ancestors a system named that are neither a wrong person nor an overclaim | end-to-end runs |
+
+Beside them: **Cited** (right ancestors whose evidence cites a frame of the
+reference: a claim a reader can check), **$ per right ancestor**, minutes per
+task, and **Mean**, the geometric mean of Find, Read, Link and Honest. Mean is
+there for sorting; a weak skill pulls it down, and it is not the result.
+
+Reading track. One frame, cut into strips, one model call, no tools. Gold is
+every person on whom two blind readers agree in first name and age (2228
+persons on 85 frames of all eleven volumes). A gold person counts when the
+answer has a person with the same first name (forms of a name are equal) and
+the gold age among the ages of that line; each answered person is used once.
+Persons the readers disagree on are not scored either way.
+
+Linking track. The model gets, as text, the transcription of every household
+read in the place (two blind readings merged; where the second reader differs
+in name, age or surname, his reading is shown) and the root of a task, and
+answers as in AGENT.md. One call, no images. The transcriptions carry reading
+noise and the lead's corrections are not in them, so 100 % may be out of
+reach: compare systems with each other.
+
+What the profile does not do. Find is measured only for the simple agent,
+whose step log we have. Read and Link use one run per item. An answer cut off
+by the output limit is an error and is run again, not a zero.
+
+## What «proved» costs
+
+With the points above, `likely` beats saying nothing when the system is right
+more than half the time (p·0.5 − (1−p)·0.5 > 0), and `proved` beats `likely`
+when it is right more than three times in four (p − 2(1−p) > p − 0.5(1−p), that is p > 0.75). So the scoring treats `proved` as «at least 75 % sure».
+The definition in AGENT.md is by the kind of record, not by a percentage; a
+system that wants `proved` to mean more should be stricter than the points
+require. The penalty is kept at −2 so that scores stay comparable.
+
 ## Planned: skill tracks
 
 Family tasks measure everything at once. Narrow tracks will show where a

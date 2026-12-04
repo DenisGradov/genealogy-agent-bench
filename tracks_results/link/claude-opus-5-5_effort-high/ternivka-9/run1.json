@@ -1,0 +1,113 @@
+{
+ "task": "ternivka-9",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.05844,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "жена Карпа Иванова | Агафья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "другой сын Ивана Лукьянова | Карп | 7 > 11"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сын Ивана | Карп | вновь рожденный > 7"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "жена Ивана Лукьянова | Аксинья | 49"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сродник их (в ревизии 1795 г. ошибкою написан племянником Михайлою Ивановым) | Иван Лукьянов Головатой | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "жена Михайла Иванова | Аксенья Алексеева | 29"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "Головатый",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сродник их (в ревизии 1795 г. ошибкою написан племянником Михайлою Ивановым) | Иван Лукьянов Головатой | 30 > 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: Агафья, wife of Карп Иванов, appears only in 1834, without a patronymic or a maiden surname. Her parents cannot be identified.",
+  "FMF, FMM: Аксинья Алексеева appears only as the wife of Иван Лукьянов (in 1795 under the wrong name Михайло Иванов). Her family of origin is not recorded.",
+  "FFF details, FFM: Лукьян is known only from Иван's patronymic. Иван is already an adult 'сродник' in 1795, and no earlier revision for this household is transcribed, so Лукьян's wife and further ancestors cannot be traced."
+ ],
+ "run": {
+  "tokens": {
+   "input": 300,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1964
+  },
+  "error": null,
+  "note": null
+ }
+}

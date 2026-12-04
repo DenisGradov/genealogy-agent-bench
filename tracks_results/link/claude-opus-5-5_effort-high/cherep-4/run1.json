@@ -1,0 +1,38 @@
+{
+ "task": "cherep-4",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.04407,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "Митяшонок",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "m | глава | Нестор Никитов Митяшонок | - > 34"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Root: in the 1855 list the matching man is 'Нестор Никитов Митяшонок', aged 34, so born about 1821. The surname is read 'Митяшонок', not 'Матохнюк'. The same 1855 surname is read 'Митюхенко' by the second reader in household 186, and 1763 has 'Матухнюк'. This identification is the most likely one but rests on name, patronymic and age.",
+  "F: Nestor's father Никита is known only from Nestor's patronymic. No 1817 or 1855 entry names Nestor as Никита's son or shows them in one household. Никита's patronymic, age and household cannot be found.",
+  "F: Никита Гавриилов, a son of Гавриил Петров Матухнюк aged 9 in 1763 (frame 1763, household 168), would have been about 67 when Nestor was born. Nothing links him to Nestor, so he is not proposed as the father.",
+  "M: Nestor's mother is not named in any transcribed record. The 1817 list does not show a Митяшонок/Матухнюк household with a Никита and his wife, and there are no lists between 1817 and 1855 or revision lists.",
+  "FF, FM and all further ancestors: they cannot be found without the father's patronymic or a record that places him in a household."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 1603
+  },
+  "error": null,
+  "note": null
+ }
+}

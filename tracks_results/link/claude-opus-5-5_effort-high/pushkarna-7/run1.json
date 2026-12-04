@@ -1,0 +1,88 @@
+{
+ "task": "pushkarna-7",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.0548,
+ "minutes": 0.33,
+ "people": {
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Остапа (внук Григория) | Семен Остапов Мартыненко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | сын Остапа | Семен | 6 > - | по решению Гражданской палаты переведены Ахтырского уезда в казенное слободу [Злодеевку?] 1814 года"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | сын (рожденный после ревизии) | Остап | - > 13"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 36 > 49"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евфросиния",
+   "patronymic": "Тарасова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "f | жена Григорея Алексеева | Евфросиния Тарасова | 35 > - | умре в 1790 году"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "f | у него жена | Евросинья Тимофеева | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the wife of Остап Григорьев is not listed in the 1811 list (which has males only) or in the 1816 female pages, so Семен's mother cannot be found.",
+  "MF, MM and higher on the mother's side: the mother is unknown.",
+  "FM note: in 1816 Ульяна Афонасьева is called 'мать Остапа Григорьева'. But she was Григорей's second wife, married after 1790. Остап was born about 1782, while the first wife Евфросиния (Тарасова in 1795, Тимофеева in 1782) was alive. So Ульяна is his stepmother, and Евфросиния is given only as likely.",
+  "FFF, FFM: Григорей Алексеев is head of his own household already in 1782; no earlier revision list names his parents."
+ ],
+ "run": {
+  "tokens": {
+   "input": 326,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 2250
+  },
+  "error": null,
+  "note": null
+ }
+}

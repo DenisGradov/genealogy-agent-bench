@@ -1,0 +1,83 @@
+{
+ "task": "cherep-1",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00605,
+ "minutes": 0.39,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | отец его | Василий Стефанов | - > 90"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: нет записи о матери Василия.",
+  "MF: в найденных записях не указан отец Анастасии.",
+  "MM: в найденных записях не указана мать Анастасии.",
+  "FFM: в найденных записях не указана мать Стефана."
+ ],
+ "run": {
+  "tokens": {
+   "input": 43850,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 3334
+  },
+  "error": null,
+  "note": null
+ }
+}

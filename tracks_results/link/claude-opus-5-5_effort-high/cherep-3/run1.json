@@ -1,0 +1,107 @@
+{
+ "task": "cherep-3",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.06377,
+ "minutes": 0.39,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григорьев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "f | жена его | Анна Иванова | 29"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Василий's father, Григорий, is known only from the patronymic. No earlier list than 1802 survives for this family.",
+  "FFM: no record before 1802 names Василий Григорьев's mother.",
+  "MF: Ефимия Антонова's father is known only from her patronymic. Her birth household is not in these lists.",
+  "MM: no record identifies the mother of Ефимия Антонова.",
+  "FM: Анна Иванова (29 in 1802) is listed as mother of Яким (15). That makes her 14 at his birth, so she may be a stepmother; she is kept as likely only."
+ ],
+ "run": {
+  "tokens": {
+   "input": 311,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 2591
+  },
+  "error": null,
+  "note": null
+ }
+}

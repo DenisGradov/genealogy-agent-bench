@@ -1,0 +1,116 @@
+{
+ "task": "ternivka-1",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.49517,
+ "minutes": 0.38,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | брат Василия Васильева (глава двора 2) | Григорий Васильев Лихач | 26 > - | умер 1822"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Григория Васильева | Трофим Григорьев | новорожденный > 7  [second reader: name Митрофан]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | сын Василия Петрова | Григорий | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Василия Петрова | Григорий | - > 6"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Григория Васильева | Пелагея | 43"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Григория Васильева | Пелагея | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лихочай",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Василий Петров Лиховась | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | глава | Василий Петров Лихочай | 40 > - | бежал 1811  [second reader: surname Лихачев]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Василий Петров Лифочак | - > - | умер 1813  [second reader: surname Лихочай]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Василия Петрова | Агафия | 51"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: Pelageya is recorded only by her given name, as the wife of Grigory Vasiliev (1816, 1834). No patronymic or birth household is given, so her parents cannot be identified.",
+  "FFF, FFM: Vasily Petrov first appears as a household head aged 40 in 1795. No earlier revision for this place is transcribed, so his father (Petr, known only from the patronymic) and his mother cannot be documented.",
+  "FMF, FMM: Agafya Petrova is known only as Vasily Petrov's wife. Her parents' household is not identified in these books.",
+  "Note: the 1834 list records Grigory Vasiliev as dying in 1822, yet his son Trofim was aged 7 in 1834 (born about 1827). The second reader read the son's name as Mitrofan. The link from Trofim to Grigory rests on the 1834 entry calling him Grigory Vasiliev's son."
+ ],
+ "run": {
+  "tokens": {
+   "input": 307,
+   "cached": 0,
+   "cache_write": 89809,
+   "output": 2245
+  },
+  "error": null,
+  "note": null
+ }
+}

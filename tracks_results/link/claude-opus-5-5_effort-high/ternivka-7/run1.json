@@ -1,0 +1,135 @@
+{
+ "task": "ternivka-7",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.06551,
+ "minutes": 0.32,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Никона Андреева | Емельян Никонов | новорожденный > 13 [second reader: name Елисей]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Андрея Петрова | Никон Андреев | 23 > 41 [second reader: name Николай]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "сын Андрея Петрова | Николай | 19 > 23"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "сын Андрея | Николай | 3 > 19"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "сын Андрея Петрова | Николай | - > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "жена Никона Андреева | Аксинья | 38"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Николая Андреева | Ксения | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "глава | Андрей Петров Цыганский | 60 > - | бежал 1821 [second reader: surname Уманский]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "глава | Андрей Петров Уманский | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "жена Андрея Петрова | Марья Самойлова | 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Андрея Петрова | Марина | 56"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Уманский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: the mother Аксинья (Ксения) is written without a patronymic or a birth family in the 1816 and 1834 lists, so her father cannot be identified.",
+  "MM: the mother's birth family is unknown, so her mother cannot be identified.",
+  "FFM: the earliest list (1795) already shows Андрей Петров as an adult head with brothers Матвей and Василий Петровы. It names neither parent, and no earlier revision is transcribed.",
+  "FMF, FMM: Марья Самойлова appears only as Андрей Петров's wife. Her parents are not recorded in these books.",
+  "FFF beyond the given name: only the patronymic 'Петров' points to him, and no record of Петр himself is transcribed (an earlier revision before 1795 would be needed)."
+ ],
+ "run": {
+  "tokens": {
+   "input": 303,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2317
+  },
+  "error": null,
+  "note": null
+ }
+}

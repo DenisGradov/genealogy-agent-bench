@@ -1,0 +1,109 @@
+{
+ "task": "pushkarna-3",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.05899,
+ "minutes": 0.36,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "глава | Матвей Иванов Начовка | 32 > - | умер 1798"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "брат Осипа Матвеева | Степан Матвеев Начовка | 16 > - | переведены Курской губернии Хотмыжского уезда в вотчину Его Сиятельства слободу Ивановку 1813 года (общая помета с Осипом)"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "жена Матвея Иванова | Евфросиния Федорова | 18 > - | умре в 1790 году"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "глава | Иван Степанов Почовка | 60 > - | умер 1792"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "(по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "глава | Иван Степанов Почовка | 60 > - | умер 1792"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Stepan was born after the 1795 revision. In 1816 he was transferred to Ivanovka in 1813, and no women of his household are listed. No record names his mother. Евдокия Григорьева is only the father's second wife in 1795.",
+  "MF, MM: the mother's family is not recorded beyond her patronymic.",
+  "FF, FM: the 1782 household of Иван Степанов is not in the transcribed frames. The 1782 entry for Матвей Иванов (frame 500, Носаченко/Носонченко) is a separate household and does not name his father.",
+  "FFM and earlier generations: no revision list older than 1782 is available."
+ ],
+ "run": {
+  "tokens": {
+   "input": 324,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 2460
+  },
+  "error": null,
+  "note": null
+ }
+}

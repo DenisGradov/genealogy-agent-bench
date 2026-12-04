@@ -1,0 +1,131 @@
+{
+ "task": "ternivka-8",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.06471,
+ "minutes": 0.32,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "афанасиев сын | Демьян | 10 > 14"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сын Афанасия | Демьян | вновь рожденный > 10"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "жена Демьяна Афонасьева | Федосья | 35  [second reader: name Федора]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афонасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "глава | Афонасий Иванов Ремез | 40 > 58"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "брат Лаврентия | Афанасий | 20 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "брат 2-й | Афанасий Иванов | - > 20"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "жена Афанасия Иванова | Авдотья | 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "жена Афонасия Иванова | Авдотья | 52"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "брат 2-й | Афанасий Иванов | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "глава | Афанасий Иванов Ремез | 36 > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Федосья is listed only by given name, without patronymic or maiden household, so her father cannot be identified",
+  "MM: the mother's parental household is not identifiable in these books",
+  "FMF: grandmother Авдотья appears only as Afanasiy's wife, without patronymic",
+  "FMM: grandmother Авдотья's family is not identifiable",
+  "FFM: the 1795 household of the brothers Мартын/Афанасий/Семен Ивановы lists no mother, and its head is on a frame that was not transcribed",
+  "FFFF: Иван, father of Афанасий, is known only from the patronymic; no earlier book (before 1795) is available"
+ ],
+ "run": {
+  "tokens": {
+   "input": 298,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 2278
+  },
+  "error": null,
+  "note": null
+ }
+}

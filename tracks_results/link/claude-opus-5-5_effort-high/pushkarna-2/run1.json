@@ -1,0 +1,121 @@
+{
+ "task": "pushkarna-2",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.06104,
+ "minutes": 0.36,
+ "people": {
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Данилов",
+   "surname": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "глава | Григорей Данилов Журавленко | 35 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "сын Григория | Павел Григорьев | вновь рожденный > 10"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "глава | Григорей Данилов Журавель | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "четвертый сын его же | Павел Григорьев | 10 > 14"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "[без пометы родства; по отчеству сын Данила Григорьева] | Григорей Данилов Журавленко | 22 > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "глава | Григорей Данилов Журавель | - > 22"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "жена Григорея Данилова | Анна Антонова | 22 > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "жена его | Анна Антонова | 22"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "глава | Данило Григорьев Журавель | 42 > 55"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "глава | Данило Григорьев Журавель | - > 42"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "глава | Данило Григорьев Журавель | 55 > - | умер 1807"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ирина",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "жена Данила Григорьева | Ирина Терентьева | 41 > 54"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "жена его | Ирина Терентьева | 41"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: in 1816 Grigoriy's wife is Darya, aged 46. She has stepdaughters by a Yakov, the younger about 8, so she married him after about 1808. Pavel was born about 1801, so his mother is most likely the earlier wife Anna Antonova. No record names Pavel's mother.",
+  "MF: the transcriptions do not identify Anna Antonova's father Anton. Her birth household is not shown.",
+  "FFF/FFM: Danilo Grigoryev's parents are not recorded. The earliest volume is from 1782 and shows no father of his. Stepan Grigoryev's mother is in the same place but is not linked to Danilo.",
+  "MM: the mother's mother cannot be found because the mother's birth family is unknown."
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 42459,
+   "cache_write": 0,
+   "output": 2562
+  },
+  "error": null,
+  "note": null
+ }
+}

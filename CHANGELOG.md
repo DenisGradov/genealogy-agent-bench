@@ -17,6 +17,9 @@ only go up.
   money limits.
 - `tools/run_all.py`, `tools/leaderboard.py`, `tools/baselines.py`; results
   in `results/<system>/<task>/runN.json`; `LEADERBOARD.md`.
+- Skill profile: Whole, Find, Read, Link, Honest, with cost per right
+  ancestor (docs/SCORING.md, «Skill profile»); reading track on 85 frames,
+  linking track on transcriptions; `tools/tracks.py`, `tools/profile.py`.
 - Protocol: three runs per task, mean and spread; a score is always given
   with the task set version and the scorer version.
 

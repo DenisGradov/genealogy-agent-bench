@@ -33,10 +33,16 @@ Rules: [docs/SCORING.md](docs/SCORING.md).
 
 ## Results
 
-[LEADERBOARD.md](LEADERBOARD.md). Two tables are planned: **Models** (the same
-simple agent, `agents/simple_agent.py`, for every model) and **Systems** (any
-engine that hands in `result.json`). Three runs per task; mean, lowest and
-highest run, invented ancestors, cost and time.
+[PROFILE.md](PROFILE.md): five scores per system. **Whole** is the task above,
+from scratch. **Find** (the right pages), **Read** (the handwriting), **Link**
+(people across records) and **Honest** (no wrong or overclaimed ancestors) show
+what a system is good for; cost per right ancestor shows its value.
+Definitions: [docs/SCORING.md](docs/SCORING.md#skill-profile-10).
+[LEADERBOARD.md](LEADERBOARD.md): the end-to-end table with spread over runs.
+
+Two kinds of entrants: **Models** (the same simple agent,
+`agents/simple_agent.py`, for every model) and **Systems** (any engine that
+hands in `result.json`).
 
 Floors: an empty answer scores 0 %; the father's name taken from the
 patronymic without opening a book scores 8.3 %.

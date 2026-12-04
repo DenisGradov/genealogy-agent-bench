@@ -1,0 +1,82 @@
+{
+ "task": "ternivka-1",
+ "system": "gpt-5.4 (link track)",
+ "cost_usd": 0.18568,
+ "minutes": 0.17,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | брат Василия Васильева (глава двора 2) | Григорий Васильев Лихач | 26 > - | умер 1822"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Григория Васильева | Трофим Григорьев | новорожденный > 7 | [second reader: name Митрофан]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лифочак",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Василий Петров Лифочак | - > - | умер 1813  [second reader: surname Лихочай]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафия",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Василия Петрова | Агафия | 51"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | глава | Василий Петров Лихочай | 40 > - | бежал 1811  [second reader: surname Лихачев]"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: mother of Трофим Григорьев is not named in the provided revision lists; 1834 only shows that Трофим is a son of Григорий Васильев, while no wife/mother is listed with him.",
+  "FFF: no earlier revision than 1795 is provided, so the father of Василий Петров Лифочак cannot be traced further from these books.",
+  "FFM: no earlier revision than 1795 is provided, so the mother of Василий Петров Лифочак cannot be traced further from these books.",
+  "FMF: Агафия is named as wife of Василий Петров, but her father is not identified in the provided books.",
+  "FMM: Агафия is named as wife of Василий Петров, but her mother is not identified in the provided books."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70656,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 603
+  },
+  "error": null,
+  "note": null
+ }
+}

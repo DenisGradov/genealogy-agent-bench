@@ -1,0 +1,147 @@
+{
+ "task": "pushkarna-1",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.28572,
+ "minutes": 0.56,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Степана (внук Ивана) | Гордей Степанов Колесников | вновь рожден > 3"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "m | глава | Степан Иванов Кулишенко | 30 > 34  [second reader: surname Ильиченко]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "f | Степана Иванова жена | Христина | 32"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "m | Степановъ сынъ | Евдоким Степанов | 3 > 7  [second reader: name Егорий]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | сын Ивана (написанный в последнего предела ревизии) | Степан Иванов Полесник | 1 > 14"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47  [second reader: age 44]"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | [без пометы родства; по отчеству сын Якова] | Иван Яковлев Полесник | 35 > 48  [second reader: surname Колесник]"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Якова) | Варвара Терентьева | 57  [second reader: age 54]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Gordei's mother Христина appears only in 1816, without a patronymic. The 1816 household carries the misread surname Кулишенко, but its ages and its position match the 1811 Колесников household. Her parents (MF, MM) cannot be identified.",
+  "FFFF/FFFM: Яков Михайлов is already a household head aged 58 in 1782, the earliest list given. His father Михайло and his mother appear in no transcription; an earlier revision (1762/1763) would be needed.",
+  "FMF/FMM: Евдокия Захарьева appears only as Иван Яковлев's wife. Her parental family is not identifiable. The 1816 list instead gives Степан's mother as 'Евдокия Родионова 80', which conflicts with this.",
+  "FFMF/FFMM: Варвара Терентьева appears only as Яков's wife. Her family of origin is not recorded."
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 0,
+   "cache_write": 42459,
+   "output": 3606
+  },
+  "error": null,
+  "note": null
+ }
+}

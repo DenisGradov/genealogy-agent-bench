@@ -1,0 +1,92 @@
+{
+ "task": "ternivka-4",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.05168,
+ "minutes": 0.24,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42; сын Степана | Лев | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "двоюродный брат Якова Васильева | Степан | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "сын Исакия | Степан | 4 > 20"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исай",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "брат Василия Прокофьева, вдов | Исай | - > 30; сын Исая | Степан | - > 4"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "брат Василия Прокофьева | Исакий | 30 > - | отдан в милицию 1806; сын Исакия | Степан | 4 > 20"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "Притыка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "глава | Василий Прокофьев Притыка | - > 40; брат Василия Прокофьева, вдов | Исай | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Исай was already a widower in 1795 and his wife is never named in these books.",
+  "MF: the mother Мария appears only in 1834, with no patronymic and no parental household. Her father cannot be found.",
+  "MM: the mother's family is not identified in any of these records.",
+  "FFM: the wife of Прокофий is not recorded; the 1795 list is the earliest volume here.",
+  "FFF line beyond Прокофий: no revision earlier than 1795 is available."
+ ],
+ "run": {
+  "tokens": {
+   "input": 299,
+   "cached": 89809,
+   "cache_write": 0,
+   "output": 1626
+  },
+  "error": null,
+  "note": null
+ }
+}

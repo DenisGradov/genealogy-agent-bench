@@ -1,0 +1,92 @@
+{
+ "task": "cherep-6",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.04377,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38  [second reader: name Мойсей]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Онуфрий Штельмах is known only from his son's patronymic. No Штельмах household appears in the 1802 or earlier transcribed lists, so his own patronymic and record cannot be found.",
+  "FM: Петр Онуфриев's mother is not named in any transcribed record. A list from before 1817 that includes the Штельмах household would be needed.",
+  "MF: Лукьян is known only from Евфимия's patronymic. Her maiden family and surname do not appear in the transcriptions.",
+  "MM: Евфимия Лукьянова's mother is not named in any transcribed record.",
+  "Deeper generations: no records available to trace them."
+ ],
+ "run": {
+  "tokens": {
+   "input": 327,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 1588
+  },
+  "error": null,
+  "note": null
+ }
+}

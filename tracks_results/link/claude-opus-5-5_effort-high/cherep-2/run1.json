@@ -1,0 +1,105 @@
+{
+ "task": "cherep-2",
+ "system": "claude-opus-5-5_effort-high (link track)",
+ "cost_usd": 0.06299,
+ "minutes": 0.37,
+ "people": {
+  "F": {
+   "given": "Иоанн",
+   "patronymic": "Стефанов",
+   "surname": "Шевчило",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "m | глава | Иван Иванов Шпотало | - > 39  [second reader: surname Шиткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "M": {
+   "given": "София",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "f | жена его | София Афанасьева | 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Федоров",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | глава | Стефан Федоров Штокало | - > 45  [second reader: age 43]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Даниилова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "f | жена его | Анастасия Даниилова | 33"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | глава | Стефан Федоров Штокало | - > 45  [second reader: age 43]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: The root, Иван Иванов Шпотало/Шиткало, aged 39 in 1855, is tied to his father only by his patronymic and the surname variants Штокало/Шеткало/Шиткало/Шпотало. In 1817 no infant Иван is listed under Иоанн Стефанов Шевчило/Шеткало. A revision list or an 1820s–1840s confession list would be needed to prove the link.",
+  "M: София Афанасьева is known only as the wife of the probable father in 1817. No record names her as the root's mother.",
+  "FF/FM: The 1802 list proves that Иван (16) is the son of Стефан Федоров Штокало and Анастасия Даниилова. The step from that Иван to the root's father rests on matching name, approximate age and surname only.",
+  "FFM, FFF's parents: There are no books before 1802, so the wife of Федор Штокало and earlier generations cannot be found.",
+  "MF, MM: Nothing links София Афанасьева to a parental household; her father Афанасий appears only in her patronymic."
+ ],
+ "run": {
+  "tokens": {
+   "input": 322,
+   "cached": 53507,
+   "cache_write": 0,
+   "output": 2550
+  },
+  "error": null,
+  "note": null
+ }
+}
