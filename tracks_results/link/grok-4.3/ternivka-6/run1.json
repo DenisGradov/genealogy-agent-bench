@@ -1,0 +1,91 @@
+{
+ "task": "ternivka-6",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.01677,
+ "minutes": 0.19,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "сын Николая Степанова | Роман | 14 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "сын Николая Степанова | Роман Николаев | 30 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "сын Николая Степанова | Роман Николаев | 34 > 52"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавронья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "жена Романа Николаева | Хавроня | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "глава | Николай Степанов Колесник | - > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "глава | Николай Степанов Ковешник | 60 > 76"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "глава | Николай Степанов Колесник | 76 > 80"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "жена Николая Степанова | Катерина Афанасьева | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 1845,
+   "cached": 65664,
+   "cache_write": 0,
+   "output": 533
+  },
+  "error": null,
+  "note": null
+ }
+}

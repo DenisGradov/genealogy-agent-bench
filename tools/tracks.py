@@ -107,6 +107,7 @@ def call(m, system, content, max_out):
     -> (text, cost in $, usage dict)."""
     price = sa.price_of(m['model'], m.get('price'))
     meter = sa.Meter(price, 1e9)
+    max_out = min(max_out, m.get('max_out', max_out))  # some models accept less output
     if m['provider'] == 'anthropic':
         import anthropic
         env = m.get('api_key_env')
@@ -151,12 +152,18 @@ def call(m, system, content, max_out):
                 parts.append({'type': 'text', 'text': v})
         msgs = ([{'role': 'system', 'content': system}] if system else []) + [{'role': 'user', 'content': parts}]
         limit = {'max_completion_tokens' if m['provider'] == 'openai' else 'max_tokens': max_out}
-        r = client.chat.completions.create(model=m['model'], messages=msgs, **limit)
+        extra = {'extra_body': m['extra_body']} if m.get('extra_body') else {}  # e.g. OpenRouter provider pin
+        r = client.chat.completions.create(model=m['model'], messages=msgs, **limit, **extra)
         u = r.usage
         d = getattr(u, 'prompt_tokens_details', None)
         cached = (getattr(d, 'cached_tokens', 0) or 0) if d else 0
-        meter.add((u.prompt_tokens or 0) - cached, cached, 0, u.completion_tokens or 0)
+        meter.add((u.prompt_tokens or 0) - cached, cached, 0, sa.billed_output(u))
+        exact = sa.exact_cost(u)
+        if exact is not None:
+            meter.usd = exact
         text = r.choices[0].message.content or ''
+        if r.choices[0].finish_reason == 'length' and parse_json(text) is None:
+            raise Truncated(meter.usd)
     return text, meter.usd, meter.tokens
 
 

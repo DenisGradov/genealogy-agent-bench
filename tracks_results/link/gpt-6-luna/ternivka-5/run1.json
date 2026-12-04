@@ -1,0 +1,68 @@
+{
+ "task": "ternivka-5",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00826,
+ "minutes": 0.32,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефремов",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Григория Ефремова | Андрей Григорьев | новорожденный > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефрем",
+   "patronymic": "Павлов",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | сын Ефима Павлова | Григорий Ефимов | 12 > 16"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Павел",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | брат Лукьяна | Ефрем Павлов | 50 > - | умер 1833"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: мать Андрея не названа в этих household records.",
+  "MF: материнская линия не указана.",
+  "FFM: мать Ефрема Павлова не указана.",
+  "FFFF: записи дают только патроним Павлов, без сведений о Павле и его родителях."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70653,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 2394
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "task": "pushkarna-4",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.04454,
+ "minutes": 2.4,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | сын Степана | Степан Степанов | newly born > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38  [second reader: name Марья]"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no 1782 Pivnenko/Piven household is transcribed, and in 1795 the father appears only as 'явившейся из бегов... Степан Степанов Тывен? ... - > 25' (DAKhO_31-141-57, frame 330, household L2) with no parents or wife named",
+  "MF: the only recorded wife of the father is 'жена Степана Степанова | Марфа | 38' (DAKhO_31-141-145, frame 1003, household 328), with no patronymic, surname or parents",
+  "FFM: FF is supported only by the patronymic 'Степанов' of Stepan Stepanov Pivnenko; no record names his parents",
+  "FMM: same — no record names a father for the patronymic-only FF Степан",
+  "MFF: no record names a father for Марфа",
+  "MFM: no record names a mother for Марфа",
+  "MMF: no maternal grandparents of the root are recorded",
+  "MMM: no maternal grandparents of the root are recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 32083,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 10516
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "task": "ternivka-1",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.14627,
+ "minutes": 4.84,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Григория Васильева | Трофим Григорьев | новорожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | брат Василия Васильева (глава двора 2) | Григорий Васильев Лихач | 26 > - | умер 1822"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Григория Васильева | Пелагея | 43"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Григория Васильева | Пелагея | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лиховась",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Василий Петров Лиховась | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Василия Петрова | Григорий | - > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | сын Василия Петрова | Григорий | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | брат Василия Васильева (глава двора 2) | Григорий Васильев Лихач | 26 > - | умер 1822"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Василия Петрова | Агафия | 51"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Василий Петров Лиховась | - > 40"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: 1795 is the earliest list; Василий Петров is already household head and his mother is not named",
+  "FMM: mother of Агафья Петрова is not named in any list",
+  "MF: Пелагея is recorded only as wife of Григорий, without patronymic or maiden name, in 1816 and 1834",
+  "MM: no patronymic or parental household for Пелагея"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70135,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 904
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "task": "ternivka-18",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.07902,
+ "minutes": 4.37,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Захария Авраамова | Онисим Захарьев Ярыгич | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | сын Авраама | Захарий Авраамов | 14 > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | Абрамов сын | Захар | вновь рожденный > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "f | жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | глава | Авраам Семенов Ярыгич | 44 > - | умер 1820  [second reader: surname Ярычич]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Авраам Семенов Ярынич | 40 > 44  [second reader: surname Ярышко]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40  [second reader: surname Ерничев]"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "m | сын вдовы Арины Николаевой | Аврам | - > 21"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Мартинова",
+   "surname": "Цыкбаленко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | жена (Аврама?) | Авдотья Мартинова | 22"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | Абрамов шурин | Степан Мартынов Цыкбаленко | 8 > - | бежал 1799 года  [second reader: surname Цыкаленко]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "f | жена Авраама Семенова | Авдотья | 42"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Ярынич",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Авраам Семенов Ярынич | 40 > 44  [second reader: surname Ярышко]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40  [second reader: surname Ерничев]"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | дочь Николая Иванова, вдова | Арина Николаева | 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "m | сын вдовы Арины Николаевой | Аврам | - > 21"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40  [second reader: surname Ерничев]"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Мартын",
+   "patronymic": "",
+   "surname": "Цыкбаленко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | жена (Аврама?) | Авдотья Мартинова | 22"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | Абрамов шурин | Степан Мартынов Цыкбаленко | 8 > - | бежал 1799 года  [second reader: surname Цыкаленко]"
+    }
+   ]
+  },
+  "FMM": {
+   "given": "Татьяна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | мать Авдотьи Мартиновой, вдова | Татьяна Иванова | 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "m | сын Татьяны Ивановой | Степан | - > 8"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Николай Иванов Махиборода | - > 115"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | дочь Николая Иванова, вдова | Арина Николаева | 46"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | глава | Николай Иванов Махиборода | 115 > - | умер 1801 года"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40  [second reader: surname Ерничев]"
+    }
+   ]
+  },
+  "FFMFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "Махиборода",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Николай Иванов Махиборода | - > 115"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | глава | Николай Иванов Махиборода | 115 > - | умер 1801 года"
+    }
+   ]
+  },
+  "FMMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | мать Авдотьи Мартиновой, вдова | Татьяна Иванова | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: metrical marriage books (ca. 1816–1822) or confession lists are needed to identify the patronymic, maiden surname, and parents of Anna (aged 37 in 1834), wife of Zakhariy Avraamov",
+  "FFMM: pre-1795 confession or metrical records are needed to identify the mother of Arina Nikolaeva (aged 46 in 1795); Nikolay Ivanov Makhiboroda's wife in 1795, Nastasya Lukyanova (aged 60, with Nikolay aged 115 and younger children aged 10 and 12), is only 14 years older than Arina and was likely a subsequent wife",
+  "FFFF, FFFM: pre-1795 records are needed because Semen Yarynich died before the 1795 revision list",
+  "FMFF, FMFM: pre-1795 records are needed because Martyn Tsykbalenko died before the 1795 revision list",
+  "FMMM: pre-1795 records are needed to identify the mother of Tatyana Ivanova (aged 40 in 1795)",
+  "FFMFFM: pre-1795 records are needed to identify the mother of Nikolay Ivanov Makhiboroda"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2049,
+   "cached": 69428,
+   "cache_write": 0,
+   "output": 2847
+  },
+  "error": null,
+  "note": null
+ }
+}

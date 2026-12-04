@@ -1,0 +1,111 @@
+{
+ "task": "pushkarna-1",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.0818,
+ "minutes": 0.43,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | сын Ивана (написанный в последнего предела ревизии) | Степан Иванов Полесник | 1 > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47  [second reader: age 44]"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | глава | Яков Михайлов Полесник | 58 > 71  [second reader: surname Колесник]"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Якова) | Варвара Терентьева | 57  [second reader: age 54]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: female names were not recorded in the 1811 revision list, and this family's household is absent from the 1816 revision list transcriptions."
+ ],
+ "run": {
+  "tokens": {
+   "input": 34738,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1027
+  },
+  "error": null,
+  "note": null
+ }
+}

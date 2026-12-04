@@ -1,0 +1,106 @@
+{
+ "task": "ternivka-12",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.0567,
+ "minutes": 0.67,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "m | Алексеев сын | Никифор | - > 12 | вновь рожденный"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | сын Алексея | Никифор | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | сын Никифора Алексеева | Елеазар Никифоров Загородний | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "f | жена (вдова) Никифора Алексеева | Домна | 29  [second reader: name Дунька]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | муж Марьи Остаповой (сестры) | Алексей Григорьев | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "m | зять их | Алексей Григорьев Загаричный | 30 > 46  [second reader: surname Заганичный]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "m | глава | Алексей Григорьев Заграничный | 46 > 50  [second reader: surname Загороничный]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "m | глава | Алексей Григорьев Загородний | 50 > 68  [second reader: surname Загуменный]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | сестра | Марья Остапова | 28"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "f | жена Алексея Григорьева | Марья | 48"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 70812,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 957
+  },
+  "error": null,
+  "note": null
+ }
+}

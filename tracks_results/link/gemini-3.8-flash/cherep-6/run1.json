@@ -1,0 +1,58 @@
+{
+ "task": "cherep-6",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.03486,
+ "minutes": 0.73,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Not found in the records; households in the 1802 confession list are only partially preserved",
+  "MF: Cannot be identified with certainty as the patronymic alone is insufficient and most 1802 households are missing"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44267,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 442
+  },
+  "error": null,
+  "note": null
+ }
+}

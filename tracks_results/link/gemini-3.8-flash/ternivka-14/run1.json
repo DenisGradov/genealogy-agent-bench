@@ -1,0 +1,128 @@
+{
+ "task": "ternivka-14",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.0578,
+ "minutes": 0.97,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Андрея Романова | Ефим Андреев Чорочий | новорожденный > 13"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Романа Алексеева | Андрей Романов Чорочий | 29 > - | умер 1823"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "m | Романов сын | Андрей | 9 > 25"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | сын Романа Алексеева | Андрей | - > 9"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Андрея Романова | Ефимия | 27"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "f | жена Андрея Романова | Евфрасия | 45  [second reader: name Евфимья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | глава | Роман Алексеев Чорочий | 59 > - | бежал 1817  [second reader: surname Чорнинкий]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "m | зять Яковлев | Роман Алексеев Пороскуй | 39 > 55  [second reader: surname Порошей]"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | муж Катерины Яковлевой | Роман Алексеев | - > 39"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | сестра Якова Яковлева | Катерина Яковлева | 30"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | муж Катерины Яковлевой | Роман Алексеев | - > 39"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Романа Алексеева | Екатерина | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: earlier revision lists (1782 and earlier) are missing",
+  "FFM: earlier revision lists (1782 and earlier) are missing",
+  "FMF: earlier revision lists (1782 and earlier) are missing",
+  "FMM: earlier revision lists (1782 and earlier) are missing",
+  "MF: patronymic and parentage of mother Ефимия are not recorded in the revision lists",
+  "MM: parentage of mother Ефимия is not recorded in the revision lists"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70814,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1251
+  },
+  "error": null,
+  "note": null
+ }
+}

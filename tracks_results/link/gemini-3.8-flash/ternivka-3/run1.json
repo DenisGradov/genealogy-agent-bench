@@ -1,0 +1,86 @@
+{
+ "task": "ternivka-3",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.05577,
+ "minutes": 0.92,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Василия Прокофьева | Яков | - > 6"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Одония",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Василия Прокофьева | Одония Федорова | 38  [second reader: name Авдотья]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: earlier revision lists (before 1795) are missing",
+  "FFM: earlier revision lists (before 1795) are missing",
+  "MF: patronymic, maiden name and parents of mother Федосья are not recorded",
+  "MM: patronymic, maiden name and parents of mother Федосья are not recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70815,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 708
+  },
+  "error": null,
+  "note": null
+ }
+}

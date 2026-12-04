@@ -1,0 +1,151 @@
+{
+ "task": "cherep-2",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.09227,
+ "minutes": 8.81,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "patronymic": "Стефанов",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "m | глава | Иван Иванов Шпотало | - > 39  [second reader: surname Шиткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | глава | Стефан Федоров Штокало | - > 45"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "M": {
+   "given": "София",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "f | жена его | София Афанасьева | 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Федоров",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | глава | Стефан Федоров Штокало | - > 45  [second reader: age 43]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Даниилова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "f | жена его | Анастасия Даниилова | 33"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | глава | Стефан Федоров Штокало | - > 45"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Афанасий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "f | жена его | София Афанасьева | 26"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Даниил",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "f | жена его | Анастасия Даниилова | 33"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MM: София Афанасьева's mother is not named in the 1817 household or elsewhere",
+  "FFM: no woman is named as mother of Стефан Федоров Штокало; in 1802 he is already head, and Иулианна Стефанова in the same yard is not called his mother",
+  "FMM: mother of Анастасия Даниилова is not named",
+  "MFM: Афанасий is known only from his daughter's patronymic and is not found in the lists, so his wife is not named",
+  "FFFF: Федор is known only from the patronymic of Стефан; he is not himself listed, and no earlier book is transcribed"
+ ],
+ "run": {
+  "tokens": {
+   "input": 42660,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 1062
+  },
+  "error": null,
+  "note": null
+ }
+}

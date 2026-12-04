@@ -1,0 +1,98 @@
+{
+ "task": "cherep-6",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.19996,
+ "minutes": 4.64,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | глава | Конон Петров Штельмах | - > 33  [second reader: name Иванъ, surname [нрзб: Штефанишинъ?]]"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38  [second reader: name Мойсей]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Петр Онуфриев Штельмах (born c. 1787) and his parents do not appear in the transcribed frames of the 1802 confession list; earlier confession lists, revision lists (1795, 1811, 1816), and metric books are missing",
+  "FFF: ओнуфрий is known only from his son's patronymic in 1817; earlier confession lists, revision lists, and metric books are missing",
+  "FFM: Онуфрий is known only from his son's patronymic in 1817; earlier confession lists, revision lists, and metric books are missing",
+  "MM: metric books of the marriage of Петр Онуфриев Штельмах and Евфимия Лукьянова (before 1815) and revision/confession records identifying Евфимия Лукьянова's maiden family are missing",
+  "MFF: Лукьян is known only from his daughter's patronymic in 1817; marriage metric books and earlier revision/confession lists are missing",
+  "MFM: Лукьян is known only from his daughter's patronymic in 1817; marriage metric books and earlier revision/confession lists are missing"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44630,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1072
+  },
+  "error": null,
+  "note": null
+ }
+}

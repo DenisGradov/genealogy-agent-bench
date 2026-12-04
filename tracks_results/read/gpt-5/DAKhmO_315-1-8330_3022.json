@@ -1,0 +1,1 @@
+{"volume": "DAKhmO_315-1-8330", "frame": 3022, "system": "gpt-5", "cost_usd": 0.03078, "seconds": 27.6, "tokens": {"input": 3445, "cached": 0, "cache_write": 0, "output": 2647}, "answer": {"households": [{"no": "", "persons": []}]}, "raw": null}

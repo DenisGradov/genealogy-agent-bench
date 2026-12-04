@@ -1,0 +1,157 @@
+{
+ "task": "pushkarna-1",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.27399,
+ "minutes": 10.62,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Степана (внук Ивана) | Гордей Степанов Колесников | вновь рожден > 3"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | сын Ивана (написанный в последнего предела ревизии) | Степан Иванов Полесник | 1 > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | [без пометы родства; по отчеству сын Якова] | Иван Яковлев Полесник | 35 > 48  [second reader: surname Колесник]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47  [second reader: age 44]"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | глава | Яков Михайлов Полесник | 58 > 71  [second reader: surname Колесник]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Яков Михайлов Колесников | 71 > - | умер 1797"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Якова) | Варвара Терентьева | 57  [second reader: age 54]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789 году"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Яков Михайлов Колесников | 71 > - | умер 1797"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M, MF and the remaining maternal slots: neither Гордей's 1811 entry nor any supplied later household names his mother or a wife of Степан Иванов Колесников.",
+  "FMF, FMM and the earlier ancestors of Евдокия Захарьева: her parents are not named in the supplied records.",
+  "FFMF, FFMM and the earlier ancestors of Варвара Терентьева: her parents are not named in the supplied records.",
+  "FFFFF and earlier: Михайло is recoverable only from Яков's patronymic; no supplied record names Михайло's own parents or extends the line further."
+ ],
+ "run": {
+  "tokens": {
+   "input": 274,
+   "cached": 39168,
+   "cache_write": 0,
+   "output": 19511
+  },
+  "error": null,
+  "note": null
+ }
+}

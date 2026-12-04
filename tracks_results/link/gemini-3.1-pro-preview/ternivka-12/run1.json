@@ -1,0 +1,127 @@
+{
+ "task": "ternivka-12",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.15545,
+ "minutes": 0.63,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "Алексеев сын | Никифор | - > 12 | вновь рожденный"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "сын Алексея | Никифор | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "жена (вдова) Никифора Алексеева | Домна | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "муж Марьи Остаповой (сестры) | Алексей Григорьев | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "зять их | Алексей Григорьев Загаричный | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "глава | Алексей Григорьев Заграничный | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "глава | Алексей Григорьев Загородний | 50 > 68"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "Ободовская",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сестра | Марья Остапова | 28"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "жена Алексея Григорьева | Марья | 48"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Остап",
+   "surname": "Ободовский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сестра | Марья Остапова | 28"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "глава | Иван Евстафиев Ободовский | 56 > - | умер 1796"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: maiden name of Домна is not recorded in the available lists",
+  "MM: maiden name of Домна is not recorded in the available lists",
+  "FFF: parents of Алексей Григорьев are not listed in his household",
+  "FFM: parents of Алексей Григорьев are not listed in his household",
+  "FMM: wife of Остап Ободовский is not recorded in the available lists"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70812,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1152
+  },
+  "error": null,
+  "note": null
+ }
+}

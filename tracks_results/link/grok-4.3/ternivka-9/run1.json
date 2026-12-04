@@ -1,0 +1,58 @@
+{
+ "task": "ternivka-9",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.01453,
+ "minutes": 0.37,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | другой сын Ивана Лукьянова | Карп | 7 > 11"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Иван Лукьянов Головатый | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no record naming wife of Иван Лукьянов",
+  "FM: no record naming wife of Карп Иванов"
+ ],
+ "run": {
+  "tokens": {
+   "input": 304,
+   "cached": 67200,
+   "cache_write": 0,
+   "output": 284
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,13 +1,73 @@
 {
  "task": "ternivka-6",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.09426,
+ "minutes": 0.09,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "м | сын Николая Степанова | Роман | 14 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 30 > 34"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "м | глава | Николай Степанов Ковешник | 60 > 76 [second reader: surname Колесник]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Николай Степанов Колесник | 76 > 80"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "м | глава | Николай Степанов Ковешник | 60 > 76 [second reader: surname Колесник]"
+    }
+   ]
+  }
+ },
+ "missing_books": {
+  "FM": "The mother of Romain Nikolaev Kolensik was not specified by name or patronymic in the available records.",
+  "M": "Vasily Romanov Kolensik's mother is not named in the records provided.",
+  "MF": "Due to lack of maternal information for Vasily Romanov Kolensik, this ancestor cannot be determined from the available records.",
+  "MM": "Due to lack of maternal information for Vasily Romanov Kolensik, this ancestor cannot be determined from the available records."
+ },
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 381,
+   "cached": 70272,
+   "cache_write": 0,
+   "output": 547
+  },
+  "error": null,
+  "note": null
  }
 }

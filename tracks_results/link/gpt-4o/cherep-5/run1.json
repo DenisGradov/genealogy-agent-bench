@@ -1,13 +1,58 @@
 {
  "task": "cherep-5",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
+ "cost_usd": 0.05928,
+ "minutes": 0.05,
+ "people": {
+  "F": {
+   "given": "Данил",
+   "patronymic": "Ильин",
+   "surname": "Присяжнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "глава | Данил Васильев Присяжнюк | - > 62"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его | Мария Ильева | 61"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Никифоров",
+   "surname": "Присяжнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Никита Герасимов Будзик | - > 49"
+    }
+   ]
+  }
+ },
  "missing_books": [],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 974,
+   "cached": 42880,
+   "cache_write": 0,
+   "output": 325
+  },
+  "error": null,
+  "note": null
  }
 }

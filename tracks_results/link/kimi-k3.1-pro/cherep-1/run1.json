@@ -1,0 +1,115 @@
+{
+ "task": "cherep-1",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.19655,
+ "minutes": 5.4,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | глава | Никита Васильев Кривенчук | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | отец его | Василий Стефанов | - > 90"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Василиев",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Стефан Василиев Кривенчук | - > 51"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "f | жена Стефана Василиева | Ксения Федорова | 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the supplied records give only Стефан's patronymic Василиев and do not identify his father in any household.",
+  "MF: Анастасия Данилова is attested as Василий's wife, but no supplied record identifies her father or mother.",
+  "FMF: Ксения Федорова is attested as Стефан's wife and Василий's mother, but her own parents are not identified."
+ ],
+ "run": {
+  "tokens": {
+   "input": 49399,
+   "cached": 256,
+   "cache_write": 0,
+   "output": 9724
+  },
+  "error": null,
+  "note": null
+ }
+}

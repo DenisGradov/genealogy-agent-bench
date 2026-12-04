@@ -1,0 +1,157 @@
+{
+ "task": "cherep-1",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.21191,
+ "minutes": 3.5,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | глава | Никита Васильев Кривенчук | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | отец его | Василий Стефанов | - > 90"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Василиев",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Стефан Василиев Кривенчук | - > 51"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "f | жена Стефана Василиева | Ксения Федорова | 42"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Даниил",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Стефан Василиев Кривенчук | - > 51"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "f | жена Стефана Василиева | Ксения Федорова | 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MM: metric books with the marriage of Василий Стефанов Кривенчук and Анастасия Данилова (between 1802 and ca. 1808) are absent, so Анастасия Данилова's maiden surname and mother cannot be identified",
+  "FFM: confession lists, revision lists, and metric books prior to 1802 are absent, so the mother of Стефан Василиев Кривенчук (born ca. 1751) cannot be found",
+  "FMM: confession lists, revision lists, and metric books prior to 1802 (including the marriage of Стефан Василиев Кривенчук and Ксения Федорова) are absent, so Ксения Федорова's maiden surname and mother cannot be found",
+  "FFFF: records prior to 1802 are absent, so the parents of Василий (father of Стефан Василиев Кривенчук) cannot be found",
+  "FMFF: records prior to 1802 are absent, so the parents of Федор (father of Ксения Федорова) cannot be found",
+  "MFF: marriage metric books and records identifying the natal family of Анастасия Данилова are absent, so Даниил's patronymic, surname, and parents cannot be found"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44633,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1669
+  },
+  "error": null,
+  "note": null
+ }
+}

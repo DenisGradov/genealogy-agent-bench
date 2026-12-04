@@ -1,0 +1,144 @@
+{
+ "task": "cherep-1",
+ "system": "glm-5.4 (link track)",
+ "cost_usd": 0.10606,
+ "minutes": 1.43,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | глава | Никита Васильев Кривенчук | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "m | отец его | Василий Стефанов | - > 90"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "m | дети их | Никита | - > 8"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Василиев",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Стефан Василиев Кривенчук | - > 51"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "f | жена Стефана Василиева | Ксения Федорова | 42"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | сын Стефана и Ксении (дѣти ихъ) | Василий | - > 18"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "m | глава | Стефан Василиев Кривенчук | - > 51"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "f | жена Стефана Василиева | Ксения Федорова | 42"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Даниил",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "f | жена его (Василия) | Анастасия Данилова | 31"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFFF, FFFM: Василий, father of Стефан Василиев Кривенчук (b. ~1751), is known only from the patronymic; the 1802 confession list is the earliest record and names no earlier generation",
+  "FFMM: the mother of Ксения Федорова is not named in any record",
+  "MM, MFF, MFM: Анастасия Данилова first appears in 1817 only as the wife of Василий; nothing names her mother or the parents of Даниил"
+ ],
+ "run": {
+  "tokens": {
+   "input": 43548,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 10249
+  },
+  "error": null,
+  "note": null
+ }
+}

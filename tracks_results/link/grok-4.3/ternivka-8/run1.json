@@ -1,0 +1,59 @@
+{
+ "task": "ternivka-8",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08479,
+ "minutes": 0.17,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афонасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record names the wife of Демьяна Афонасьева",
+  "FM: no record names the wife of Афонасия Иванова",
+  "FFF: records stop at Афонасий Иванов"
+ ],
+ "run": {
+  "tokens": {
+   "input": 66997,
+   "cached": 512,
+   "cache_write": 0,
+   "output": 375
+  },
+  "error": null,
+  "note": null
+ }
+}

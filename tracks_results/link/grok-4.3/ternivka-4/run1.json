@@ -1,0 +1,55 @@
+{
+ "task": "ternivka-4",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.01583,
+ "minutes": 0.35,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "м | сын Степана | Лев | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "м | двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исакий",
+   "patronymic": "",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "м | двоюродный брат Якова Васильева | Степан | 20 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "м | сын Степана | Лев | новорожденный > 3"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 1460,
+   "cached": 66048,
+   "cache_write": 0,
+   "output": 320
+  },
+  "error": null,
+  "note": null
+ }
+}

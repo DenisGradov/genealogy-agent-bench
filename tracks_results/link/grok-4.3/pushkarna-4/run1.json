@@ -1,0 +1,47 @@
+{
+ "task": "pushkarna-4",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.04162,
+ "minutes": 0.28,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "m | сын Степана | Степан Степанов | вновь рожденный > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 32783,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 248
+  },
+  "error": null,
+  "note": null
+ }
+}

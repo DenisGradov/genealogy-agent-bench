@@ -1,0 +1,124 @@
+{
+ "task": "ternivka-15",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.02593,
+ "minutes": 1.57,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | глава | Роман Иванов Ободовский | 32 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "f | жена Романа Иванова | Анна | 31"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | жена Ивана Остапова | Прасковья Дмитриева | 40"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Дмитрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | жена Ивана Остапова | Прасковья Дмитриева | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: mother of Иван Остапов is not named; only his father is indicated by the patronymic Остапов.",
+  "FMM: mother of Прасковья Дмитриева is not named in the records.",
+  "MF: father of Анна is not named; she appears only as Роман’s wife without a patronymic.",
+  "MM: mother of Анна is not named in the records.",
+  "FFFF: father of Остап is not named; the records stop at Иван Остапов.",
+  "FMFF: father of Дмитрий is not named; the records only give Прасковья Дмитриева’s patronymic."
+ ],
+ "run": {
+  "tokens": {
+   "input": 429,
+   "cached": 75136,
+   "cache_write": 0,
+   "output": 21123
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "task": "ternivka-7",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.15462,
+ "minutes": 0.64,
+ "people": {
+  "F": {
+   "given": "Никон",
+   "patronymic": "Андреев",
+   "surname": "Цыганский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "сын Никона Андреева | Емельян Никонов | новорожденный > 13"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "сын Андрея Петрова | Николай | 19 > 23"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "сын Андрея Петрова | Николай | - > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "жена Никона Андреева | Аксинья | 38"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Николая Андреева | Ксения | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "глава | Андрей Петров Уманский | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "жена Андрея Петрова | Марья Самойлова | 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "жена Андрея Петрова | Марина | 56"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Уманский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "жена Андрея Петрова | Марья Самойлова | 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: maiden name is not specified in the revision lists",
+  "MM: maiden name is not specified in the revision lists",
+  "FFFF: previous revision lists are not provided",
+  "FMFF: previous revision lists are not provided"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70812,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1083
+  },
+  "error": null,
+  "note": null
+ }
+}

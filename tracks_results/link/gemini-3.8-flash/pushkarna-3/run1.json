@@ -1,0 +1,84 @@
+{
+ "task": "pushkarna-3",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.02895,
+ "minutes": 0.93,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "брат Осипа Матвеева | Степан Матвеев Начовка | 16 > - | переведены Курской губернии Хотмыжского уезда в вотчину Его Сиятельства слободу Ивановку 1813 года (общая помета с Осипом)"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "Ночовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Ночовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "глава | Иван Степанов Почовка | 60 > - | умер 1792  [second reader: surname Ночовка]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "(по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32  [second reader: surname Ночовна]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "Ночовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: no earlier revision lists or records containing the household of Stepan, father of Ivan Stepanov",
+  "MF: parents of Evdokia Grigorieva are not identified in the available records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 34739,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 773
+  },
+  "error": null,
+  "note": null
+ }
+}

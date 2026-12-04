@@ -1,0 +1,106 @@
+{
+ "task": "pushkarna-2",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.07294,
+ "minutes": 5.54,
+ "people": {
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Данилов",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "глава | Григорей Данилов Журавленко | 35 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "сын Григория | Павел Григорьев | вновь рожденный > 10"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "глава | Григорей Данилов Журавель | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "четвертый сын его же | Павел Григорьев | 10 > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "глава | Григорей Данилов Журавель | - > 22"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "глава | Данило Григорьев Журавель | - > 42"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "[без пометы родства; по отчеству сын Данила Григорьева] | Григорей Данилов Журавленко | 22 > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "глава | Данило Григорьев Журавель | 42 > 55"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ирина",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "глава | Данило Григорьев Журавель | - > 42"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "жена его | Ирина Терентьева | 41"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "жена Данила Григорьева | Ирина Терентьева | 41 > 54"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no confession list; 1811 (Pavel age 10) has no women transcribed. 1795 wife of Grigory is Анна Антонова, 1816 wife is Дарья (падчерицы recorded), so the mother at his birth is not stated",
+  "MF: mother not identified",
+  "MM: mother not identified",
+  "FFF: 1782 is the earliest revision transcribed; Данило Григорьев is already 42 and his father is not listed",
+  "FFM: mother of Данило Григорьев is not named (Евгения Исидорова is mother of Степан Григорьев only)",
+  "FMF: no man is recorded as father of Ирина Терентьева",
+  "FMM: mother of Ирина Терентьева is not in the revisions"
+ ],
+ "run": {
+  "tokens": {
+   "input": 33828,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 784
+  },
+  "error": null,
+  "note": null
+ }
+}

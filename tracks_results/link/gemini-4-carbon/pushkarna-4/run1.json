@@ -1,0 +1,86 @@
+{
+ "task": "pushkarna-4",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.15814,
+ "minutes": 0.71,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | сын Степана | Степан Степанов | вновь рожденный > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38  [second reader: name Марья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM, FFF, FFM: Степан Степанов Пивненко (F) was registered alone in 1793 upon returning from flight and does not appear in the 1782 revision list; records of his prior residence or earlier revisions/confession lists are missing.",
+  "MF, MM: The 1811 revision list omits women and the 1816 revision list gives no patronymic or maiden surname for Марфа (Марья); metric books (marriages ~1795–1800, births ~1800) and confession lists are needed to prove M and identify her parents."
+ ],
+ "run": {
+  "tokens": {
+   "input": 35039,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 899
+  },
+  "error": null,
+  "note": null
+ }
+}

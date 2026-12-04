@@ -1,0 +1,90 @@
+{
+ "task": "cherep-3",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.02832,
+ "minutes": 1.8,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григориев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "f | жена его | Анна Иванова | 29"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the 1817 household lists David as the son of Ioakim, but no wife of Ioakim is named; the 1802 record only names Ioakim as a child, so David's mother cannot be identified.",
+  "MF, MM: cannot be traced because David's mother is unknown.",
+  "FFM: no record names the wife of Grigorii; only Vasilii's patronymic Григориев appears."
+ ],
+ "run": {
+  "tokens": {
+   "input": 451,
+   "cached": 44928,
+   "cache_write": 0,
+   "output": 23263
+  },
+  "error": null,
+  "note": null
+ }
+}

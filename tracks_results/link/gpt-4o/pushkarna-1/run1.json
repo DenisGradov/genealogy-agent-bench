@@ -1,13 +1,63 @@
 {
  "task": "pushkarna-1",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.03,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.08898,
+ "minutes": 0.14,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 982,
+     "quote": "глава | Степан Иванов Пивненко | 41 > 45"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 873,
+     "quote": "глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 873,
+     "quote": "глава | Яков Михайлов Колесников | 71 > - | умер 1797"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: No evidence found for the mother in the provided transcriptions.",
+  "FM: No evidence found for the father's mother's parents in the provided transcriptions.",
+  "MF: No evidence found for the mother's father's parents in the provided transcriptions.",
+  "MM: No evidence found for the mother's mother's parents in the provided transcriptions."
+ ],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 33984,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 402
+  },
+  "error": null,
+  "note": null
  }
 }

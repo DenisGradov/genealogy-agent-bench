@@ -1,0 +1,106 @@
+{
+ "task": "ternivka-5",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.05664,
+ "minutes": 0.8,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефимов",
+   "surname": "Зосич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Григория Ефремова | Андрей Григорьев | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | сын Ефима Павлова | Григорий Ефимов | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | сын Ефима | Григорий | новорожденный > 12"
+    }
+   ]
+  },
+  "M": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "Зосич",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Григория Ефремова | Настасья | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефим",
+   "patronymic": "Павлов",
+   "surname": "Зосич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | брат Лукияна Павлова | Ефим Павлов | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | брат Лукьяна Павлова | Ефим | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | брат Лукьяна | Ефим Павлов | - > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "Зосич",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Ефима Павлова | Настасья Иванова | 25"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "f | жена Ефима Павлова | Анастасья | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: records before 1795 are missing",
+  "FFM: records before 1795 are missing",
+  "MF: records of Nastasya's birth and marriage are missing",
+  "MM: records of Nastasya's birth and marriage are missing"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70814,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 942
+  },
+  "error": null,
+  "note": null
+ }
+}

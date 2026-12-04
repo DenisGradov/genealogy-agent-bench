@@ -1,0 +1,59 @@
+{
+ "task": "ternivka-18",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08502,
+ "minutes": 0.27,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "м | сын Авраама Семенова | Захарий Авраамов | 14 > 18"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "м | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "м | глава | Авраам Семенов Ярынич | 40 > 44"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "м | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record of mother",
+  "FM: no record",
+  "MF: no record"
+ ],
+ "run": {
+  "tokens": {
+   "input": 67381,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 306
+  },
+  "error": null,
+  "note": null
+ }
+}

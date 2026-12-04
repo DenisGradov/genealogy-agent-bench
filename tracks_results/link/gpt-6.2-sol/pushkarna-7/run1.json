@@ -1,0 +1,74 @@
+{
+ "task": "pushkarna-7",
+ "system": "gpt-6.2-sol (link track)",
+ "cost_usd": 0.08105,
+ "minutes": 0.43,
+ "people": {
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Остапа (внук Григория) | Семен Остапов Мартыненко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | глава | Остап Григорьев Мартыненко | 29 > - | умер 1813"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 49 > - | умер 1809"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 36 > 49"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: The supplied revisions identify Семен as Остап’s son but do not name Семен’s mother.",
+  "FM: The 1816 revision calls Ульяна Афонасьева Остап’s mother, but the 1795 revision lists her as Григорей’s second wife and records his first wife’s death in 1790, about eight years after Остап’s recorded birth. The entries do not securely identify his biological mother.",
+  "FFM: No supplied entry names Григорей’s mother.",
+  "FFFF: Григорей’s patronymic gives his father’s given name only; no supplied entry identifies Алексей’s father.",
+  "FFFM: No supplied entry identifies Алексей’s mother."
+ ],
+ "run": {
+  "tokens": {
+   "input": 33984,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1308
+  },
+  "error": null,
+  "note": null
+ }
+}

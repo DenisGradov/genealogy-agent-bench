@@ -1,13 +1,55 @@
 {
  "task": "ternivka-10",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.0934,
+ "minutes": 0.06,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "м | сын Матвея Савельева | Андрей Матвеев | 24 > 42"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Матвей Савельев Шевченко | 52 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Матвей Савельев Шевченко | 48 > 52"
+    }
+   ]
+  }
+ },
+ "missing_books": {
+  "M": "The mother's name is not recorded in the available household frames for Efim's birth year.",
+  "FM": "The mother's lineage or additional details are not specified in the revision list entries.",
+  "MF": "The maternal grandfather or additional maternal lineage details are not listed in the reported frames.",
+  "MM": "The maternal grandmother or maternal lineage detail is not included in records."
+ },
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 1152,
+   "cached": 69504,
+   "cache_write": 0,
+   "output": 364
+  },
+  "error": null,
+  "note": null
  }
 }

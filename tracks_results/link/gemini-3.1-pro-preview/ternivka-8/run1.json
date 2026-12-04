@@ -1,0 +1,117 @@
+{
+ "task": "ternivka-8",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.1543,
+ "minutes": 0.67,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | афанасиев сын | Демьян | 10 > 14"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | сын Афанасия | Демьян | вновь рожденный > 10"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Демьяна Афонасьева | Федосья | 35  [second reader: name Федора]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58  [second reader: surname Репец]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | брат Лаврентия | Афанасий | 20 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | брат 2-й | Афанасий Иванов | - > 20"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Афонасия Иванова | Авдотья | 52"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Афанасия Иванова | Авдотья | 34"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иван",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | брат 2-й | Афанасий Иванов | - > 20"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: no records provided to find the parents of Fedosia",
+  "FMF: no records provided to find the parents of Avdotya",
+  "FFFF: no earlier records provided to find the father of Ivan"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70813,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1056
+  },
+  "error": null,
+  "note": null
+ }
+}

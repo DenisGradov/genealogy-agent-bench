@@ -1,0 +1,98 @@
+{
+ "task": "pushkarna-5",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.08422,
+ "minutes": 4.18,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "m | глава | Осип Федоров Котенко | 20 > 36"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "m | сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | глава | Федор Семенов Котенко | - > 47"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | у него дети сыновья | Осип | - > 7"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "f | жена его | Марфа Ефремова | 46"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | глава | Федор Семенов Котенко | - > 47"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ефрем",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "f | жена его | Марфа Ефремова | 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record states which wife of Осип Федорова was the mother of Герасим; in 1795 wife was Ксения Степанова, in 1816 wife was Анна",
+  "FFM: no record identifies the mother of Федор Семенов Котенко",
+  "FMM: no record identifies the mother of Марфа Ефремова"
+ ],
+ "run": {
+  "tokens": {
+   "input": 235,
+   "cached": 36224,
+   "cache_write": 0,
+   "output": 20788
+  },
+  "error": null,
+  "note": null
+ }
+}

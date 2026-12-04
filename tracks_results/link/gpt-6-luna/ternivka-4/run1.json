@@ -1,0 +1,74 @@
+{
+ "task": "ternivka-4",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00838,
+ "minutes": 0.34,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "сын Степана | Лев | новорожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "жена Степана Исакиева | Мария | 32"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "сын Степана | Лев | новорожденный > 3"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исак",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: мать Степана в имеющихся списках не названа.",
+  "MF: отец Марии не установлен.",
+  "MM: мать Марии не установлена.",
+  "FFF: отец Исака не установлен.",
+  "FFM: мать Исака не установлена."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70648,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 2635
+  },
+  "error": null,
+  "note": null
+ }
+}

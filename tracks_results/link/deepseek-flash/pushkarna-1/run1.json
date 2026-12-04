@@ -1,0 +1,132 @@
+{
+ "task": "pushkarna-1",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.04807,
+ "minutes": 2.32,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Степана (внук Ивана) | Гордей Степанов Колесников | вновь рожден > 3"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михаил",
+   "patronymic": "",
+   "surname": "Колесник",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Захарий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Терентий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record names Stepan Ivanov's wife; the 1811 revision is male-only and no later household can be securely matched",
+  "MF/MM and maternal ancestors: cannot be traced because the mother is unknown",
+  "FFFM: no record names Yakov Mikhailov's mother; earlier books are not available"
+ ],
+ "run": {
+  "tokens": {
+   "input": 36405,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 30960
+  },
+  "error": null,
+  "note": null
+ }
+}

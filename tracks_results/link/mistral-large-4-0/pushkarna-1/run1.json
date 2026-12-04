@@ -1,0 +1,154 @@
+{
+ "task": "pushkarna-1",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.06926,
+ "minutes": 4.6,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Степана (внук Ивана) | Гордей Степанов Колесников | вновь рожден > 3"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | [без пометы родства; по отчеству сын Якова] | Иван Яковлев Полесник | 35 > 48  [second reader: surname Колесник]"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | глава | Яков Михайлов Полесник | 58 > 71  [second reader: surname Колесник]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Яков Михайлов Колесников | 71 > - | умер 1797"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | сын Ивана (написанный в последнего предела ревизии) | Степан Иванов Полесник | 1 > 14  [second reader: surname Колесник]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47  [second reader: age 44]"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Якова) | Варвара Терентьева | 57  [second reader: age 54]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789 году"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no wife of Степан Иванов Колесников / mother of Гордей Степанов Колесников is named in the transcribed records; DAKhO_31-141-123 frame 873 household 277 lists Степан and his sons without a wife line.",
+  "MF, MM and all maternal-line slots: cannot be traced because M is not identified in the transcribed volumes.",
+  "FFFF, FFFM and deeper paternal-line slots: the earliest transcribed household (DAKhO_31-141-26 frame 516 household L1) begins with Яков Михайлов Колесник as глава and gives no parents for him.",
+  "FMM, FFMM and other parental slots of Евдокия Захарьева / Варвара Терентьева: only their patronymics are recorded; no parental household is transcribed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 338,
+   "cached": 31744,
+   "cache_write": 0,
+   "output": 22286
+  },
+  "error": null,
+  "note": null
+ }
+}

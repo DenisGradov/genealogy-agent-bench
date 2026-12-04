@@ -1,0 +1,47 @@
+{
+ "task": "ternivka-14",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08433,
+ "minutes": 0.32,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "м | сын Романа | Андрей Романов | 25 > 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "м | глава | Роман Алексеев Порожний | 55 > 59"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F: no 1834 record found for Andrey's household; FF: no pre-1795 record"
+ ],
+ "run": {
+  "tokens": {
+   "input": 66998,
+   "cached": 512,
+   "cache_write": 0,
+   "output": 191
+  },
+  "error": null,
+  "note": null
+ }
+}

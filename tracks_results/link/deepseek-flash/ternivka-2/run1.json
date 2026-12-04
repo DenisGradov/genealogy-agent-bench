@@ -1,0 +1,99 @@
+{
+ "task": "ternivka-2",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.02641,
+ "minutes": 1.51,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | другой сын Алексея Романова | Михайло Алексеев | 2 > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "m | Романов сын | Алексей | 18 > 34"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Роман Самойлов Бугера | - > 65"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: 1834 list says Михайло is son of Алексей Романов's second wife, but that second wife is not named in the transcriptions; the named wife Агафья belongs to a later marriage.",
+  "FFM: mother/wife of Самойло is not named in the available revisions.",
+  "FMM: mother of Настасья Иванова is not named.",
+  "MF/MM: the maternal line cannot be traced because Михайло's mother is unnamed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 435,
+   "cached": 75136,
+   "cache_write": 0,
+   "output": 21526
+  },
+  "error": null,
+  "note": null
+ }
+}

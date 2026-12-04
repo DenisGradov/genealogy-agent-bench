@@ -1,0 +1,141 @@
+{
+ "task": "pushkarna-3",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.17278,
+ "minutes": 4.18,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | глава | Матвей Иванов Начовка | 32 > - | умер 1798"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32  [second reader: surname Ночовна]"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 500,
+     "quote": "m | глава | Матвей Иванов Носаченко | - > 19  [second reader: surname Носонченко]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | жена Матвея Иванова | Евфросиния Федорова | 18 > - | умре в 1790 году"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Ночовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "m | глава | Иван Степанов Почовка | 60 > - | умер 1792  [second reader: surname Ночовка]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32  [second reader: surname Ночовна]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "f | жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "m | глава | Иван Степанов Почовка | 60 > - | умер 1792  [second reader: surname Ночовка]"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Демьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "f | жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: metric book of births for ~1796 in sloboda Pushkarnaya to confirm that Matvey Ivanov's second wife Evdokiya Grigoryeva was Stepan's mother (the 1811 revision omitted women, and by 1816 the brothers had been transferred to sloboda Ivanovka)",
+  "FF, FM: frame 499 of the 1782 revision list (DAKhO_31-141-26) and pre-1782 revision/confession lists (such as the 1763 revision) to confirm the filial link of Matvey Ivanov (already married in a separate household in 1782) to Ivan Stepanov Nochovka and Evdokiya Demyanova",
+  "MM, MF: marriage records (metric books for 1790–1793) for Matvey Ivanov's second marriage to Evdokiya Grigoryeva to identify her maiden surname, her mother, and further details on her father",
+  "FFM, FFF: pre-1763 censuses/revisions and early confession lists of sloboda Pushkarnaya to identify the mother and full name/surname of the father of Ivan Stepanov Nochovka (born c. 1722)",
+  "FMM, FMF: mid-18th-century marriage records and earlier censuses to identify the maiden surname, mother, and full details on the father of Evdokiya Demyanova (born c. 1729)"
+ ],
+ "run": {
+  "tokens": {
+   "input": 35039,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1631
+  },
+  "error": null,
+  "note": null
+ }
+}

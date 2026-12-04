@@ -1,0 +1,98 @@
+{
+ "task": "cherep-6",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.08979,
+ "minutes": 2.52,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | глава | Конон Петров Штельмах | - > 33"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no list names the mother of Петр Онуфриев Штельмах; the transcribed 1802 and 1817 households have no Онуфрий linked to him",
+  "MM: no list names the mother of Евфимия Лукьянова",
+  "FFF: Онуфрий is known only from the patronymic Онуфриев and is not a named man in these lists",
+  "FFM: mother of Онуфрий is not recorded",
+  "MFF: Лукьян is known only from the patronymic Лукьянова; no household links such a man to Евфимия",
+  "MFM: mother of Лукьян is not recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 42664,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 648
+  },
+  "error": null,
+  "note": null
+ }
+}

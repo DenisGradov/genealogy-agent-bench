@@ -1,0 +1,78 @@
+{
+ "task": "ternivka-7",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08536,
+ "minutes": 0.39,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "м | сын Андрея Петрова | Николай | - > 19"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "м | сын Андрея | Николай | 3 > 19"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "м | сын Андрея Петрова | Николай | 19 > 23"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "м | глава | Андрей Петров Уменецкой | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "м | глава | Андрей Петров Уманский | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "м | глава | Андрей Петров Уманский | 56 > 60"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "",
+   "patronymic": "Петров",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "м | глава | Андрей Петров Уменецкой | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 67379,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 444
+  },
+  "error": null,
+  "note": null
+ }
+}

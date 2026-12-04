@@ -1,13 +1,23 @@
 {
  "task": "ternivka-1",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.03,
+ "cost_usd": 0.17768,
+ "minutes": 0.15,
  "people": {},
- "missing_books": [],
+ "missing_books": [
+  "F: Трофим Григорьевича Лихочаса не найдено среди заголовков ни в одной ревизии",
+  "M: однофамильцы или могли дожидавшими из выбывших - через низ",
+  "FF: ссылка на Сергиевку, где она смотрится",
+  "FM: ссылка на Сергиевку, где она смотрится"
+ ],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 70657,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 104
+  },
+  "error": null,
+  "note": null
  }
 }

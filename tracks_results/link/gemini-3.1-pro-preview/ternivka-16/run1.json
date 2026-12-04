@@ -1,0 +1,164 @@
+{
+ "task": "ternivka-16",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.16045,
+ "minutes": 1.05,
+ "people": {
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "m | сын Федора | Демид | вновь рожденный > 4"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | сын Федора Петрова | Демид | 4 > 8"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | сын Федора Петрова | Демид Федоров | 8 > 26  [second reader: name Демьян]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Лукерья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "f | жена Демида Федорова | Лукерья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "m | сын Пелагеи Семеновой | Федор Петров | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "m | брат Савелия | Федор | 20 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Федор Петров Безверхенко | 36 > 40  [second reader: surname Бездершенко]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | глава | Федор Петров Безверхенко | 40 > 58"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "Иванова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "f | жена Федора (сына Пелагеи) | Пелагея Иванова | 18"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "f | жена Федора Петрова | Пелагея | 38"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "surname": "Безверхенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "m | сын Пелагеи Семеновой | Федор Петров | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава; сын умершей вдовы Пелагеи Семеновой | Савелий Петров Безверхенко | 25 > - | умер 1797"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Пелагея",
+   "patronymic": "Семенова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "f | глава, вдова | Пелагея Семенова | 56"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава; сын умершей вдовы Пелагеи Семеновой | Савелий Петров Безверхенко | 25 > - | умер 1797"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "f | жена Федора (сына Пелагеи) | Пелагея Иванова | 18"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Семен",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "f | глава, вдова | Пелагея Семенова | 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: maiden name and patronymic of M are not stated",
+  "MM: maiden name and patronymic of M are not stated",
+  "FFFF: patronymic of FFF is not stated",
+  "FFFM: mother of FFF is not stated",
+  "FFMM: mother of FFM is not stated",
+  "FMFF: patronymic of FMF is not stated",
+  "FMFM: mother of FMF is not stated",
+  "FFMFF: patronymic of FFMF is not stated",
+  "FFMFM: mother of FFMF is not stated"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70833,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1565
+  },
+  "error": null,
+  "note": null
+ }
+}

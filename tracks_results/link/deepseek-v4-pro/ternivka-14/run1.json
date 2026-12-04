@@ -1,0 +1,96 @@
+{
+ "task": "ternivka-14",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.05251,
+ "minutes": 1.94,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Андрея Романова | Ефим Андреев Чорочий | новорожденный > 13"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфрасия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "f | жена Андрея Романова | Евфрасия | 45  [second reader: name Евфимья]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Андрея Романова | Ефимия | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Романа Алексеева | Андрей Романов Чорочий | 29 > - | умер 1823"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | муж Катерины Яковлевой | Роман Алексеев | - > 39"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | сестра Якова Яковлева | Катерина Яковлева | 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Романа Алексеева | Екатерина | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 230,
+   "cached": 75392,
+   "cache_write": 0,
+   "output": 12345
+  },
+  "error": null,
+  "note": null
+ }
+}

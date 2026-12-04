@@ -1,0 +1,50 @@
+{
+ "task": "ternivka-16",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08492,
+ "minutes": 0.23,
+ "people": {
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 47,
+     "quote": "m | сын Федора Петрова | Демид Федоров | 8 > 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 47,
+     "quote": "m | глава | Федор Петров Безверхенко | 40 > 58"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "m | брат Савелия | Федор | 20 > 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 67398,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 257
+  },
+  "error": null,
+  "note": null
+ }
+}

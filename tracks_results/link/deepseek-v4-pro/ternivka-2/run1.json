@@ -1,0 +1,83 @@
+{
+ "task": "ternivka-2",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.06415,
+ "minutes": 2.66,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Алексеев сын | Михайло | вновь рожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романов сын | Алексей | 18 > 34"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Роман Самойлов Бугера"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: мать Михайла — вторая жена Алексея Романова Бугера; в ревизских сказках имя второй жены не названо, в 1816 и 1834 указана только текущая жена Агафья, вероятно третья жена"
+ ],
+ "run": {
+  "tokens": {
+   "input": 232,
+   "cached": 75392,
+   "cache_write": 0,
+   "output": 15285
+  },
+  "error": null,
+  "note": null
+ }
+}

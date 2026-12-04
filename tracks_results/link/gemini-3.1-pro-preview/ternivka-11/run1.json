@@ -1,0 +1,115 @@
+{
+ "task": "ternivka-11",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.15255,
+ "minutes": 0.41,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "сын Василия Степанова | Давыд Васильев Алексеенко | новорожденный > 6"
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "жена Василия Степанова | Фекла | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Степанов сын | Василий | вновь рожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "жена Степана Алексеева | Катерина Иванова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "жена Степана Алексеева | Екатерина | 55"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "глава | Степан Алексеев Алексеенко | - > 40"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "жена Степана Алексеева | Катерина Иванова | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: maiden name of Fekla is unknown",
+  "MM: maiden name of Fekla is unknown"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70809,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 911
+  },
+  "error": null,
+  "note": null
+ }
+}

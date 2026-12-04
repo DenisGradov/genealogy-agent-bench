@@ -1,0 +1,114 @@
+{
+ "task": "pushkarna-6",
+ "system": "glm-5.4 (link track)",
+ "cost_usd": 0.0729,
+ "minutes": 0.75,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Васильев сын | Яков Васильев | 3 > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "сын Василия | Яков Васильев | вновь рожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "Василия Якимова жена | Матрена | 28"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Хнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "глава | Яким Артемов Хнуренко | 39 > - | умер 1808"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "сын Якима | Василей Якимов | 10 > 26"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "рожденные после ревизии сыновья | Василей Якимов | - > 10"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "жена его | Федосия Петрова | 25"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артем",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "глава | Яким Артемов Кидренко | - > 26"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "Яким Артемов Нчуренко | 26 > 39"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: mother of Яким Артемов is not named in the 1782, 1795 or 1811 lists; in 1782 his household contains only him and his wife",
+  "FFFF and deeper on that line: Артем himself is not recorded alive in the 1782 revision, and there are no earlier books",
+  "MF: father of Матрена cannot be found — she is recorded only as the wife of Василий Якимов, without a patronymic",
+  "MM: mother of Матрена cannot be found — no record names her"
+ ],
+ "run": {
+  "tokens": {
+   "input": 231,
+   "cached": 33984,
+   "cache_write": 0,
+   "output": 5682
+  },
+  "error": null,
+  "note": null
+ }
+}

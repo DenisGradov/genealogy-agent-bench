@@ -1,0 +1,94 @@
+{
+ "task": "ternivka-4",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.1509,
+ "minutes": 0.57,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "сын Степана | Лев | новорожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исакий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "брат Василия Прокофьева, вдов | Исай | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "сын Исая | Степан | - > 4"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "брат Василия Прокофьева | Исакий | 30 > - | отдан в милицию 1806"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "сын Исакия | Степан | 4 > 20"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "брат Василия Прокофьева, вдов | Исай | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: died before 1795"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70811,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 773
+  },
+  "error": null,
+  "note": null
+ }
+}

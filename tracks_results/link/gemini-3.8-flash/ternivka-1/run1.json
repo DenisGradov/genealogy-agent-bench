@@ -1,0 +1,111 @@
+{
+ "task": "ternivka-1",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.05674,
+ "minutes": 0.45,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "сын Григория Васильева | Трофим Григорьев | новорожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "сын Василия Петрова | Григорий | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "сын Василия Петрова | Григорий | - > 6"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "жена Григория Васильева | Пелагея | 43"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "жена Григория Васильева | Пелагея | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лиховась",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "глава | Василий Петров Лиховась | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "глава | Василий Петров Лихочай | 40 > - | бежал 1811"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "глава | Василий Петров Лифочак | - > - | умер 1813"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "жена Василия Петрова | Агафья Петрова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "жена Василия Петрова | Агафия | 51"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: earlier revision lists are missing to trace the parents of Василий Петров Лиховась",
+  "FFM: earlier revision lists are missing to trace the parents of Василий Петров Лиховась",
+  "MF: maiden surname and parents of Пелагея are not recorded",
+  "MM: maiden surname and parents of Пелагея are not recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70818,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 967
+  },
+  "error": null,
+  "note": null
+ }
+}

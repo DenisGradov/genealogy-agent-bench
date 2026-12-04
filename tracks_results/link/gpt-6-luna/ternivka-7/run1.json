@@ -1,0 +1,84 @@
+{
+ "task": "ternivka-7",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00839,
+ "minutes": 0.33,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | сын Никона Андреева | Емельян Никонов | новорожденный > 13"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | сын Андрея Петрова | Николай | 19 > 23"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ксения",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "f | жена Николая Андреева | Ксения | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | сын Андрея Петрова | Николай | 19 > 23"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "f | жена Андрея Петрова | Марина | 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: в этих списках не указаны родители Ксении или связь с её родительским домом.",
+  "FFM: указана жена Андрея Петрова, но её происхождение и родители не приведены."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70653,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 2659
+  },
+  "error": null,
+  "note": null
+ }
+}

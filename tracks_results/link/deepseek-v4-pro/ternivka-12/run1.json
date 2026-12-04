@@ -1,0 +1,108 @@
+{
+ "task": "ternivka-12",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.02949,
+ "minutes": 1.05,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Никифора Алексеева | Елеазар Никифоров Загородний | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "Алексеев сын | Никифор | - > 12 | вновь рожденный"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "жена (вдова) Никифора Алексеева | Домна | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "глава | Алексей Григорьев Загородний | 50 > 68"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "глава | Алексей Григорьев Заграничный | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "зять их | Алексей Григорьев Загаричный | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "муж Марьи Остаповой (сестры) | Алексей Григорьев | - > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сестра | Марья Остапова | 28"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "дочь Алексея Григорьева и Марьи | Прасковья | 3"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "жена Алексея Григорьева | Марья | 48"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Алексей Григорьев Заграничный appears in the 1795 revision list already as a married son-in-law; his father is not named in the available revision lists."
+ ],
+ "run": {
+  "tokens": {
+   "input": 228,
+   "cached": 75392,
+   "cache_write": 0,
+   "output": 6533
+  },
+  "error": null,
+  "note": null
+ }
+}

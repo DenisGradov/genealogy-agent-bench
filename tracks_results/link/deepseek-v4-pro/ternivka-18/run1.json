@@ -1,0 +1,153 @@
+{
+ "task": "ternivka-18",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.04449,
+ "minutes": 1.55,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Захария Авраамова | Онисим Захарьев Ярыгич | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | сын Авраама | Захарий Авраамов | 14 > 18"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "f | жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Авраам Семенов Ярынич | 40 > 44"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "f | жена Авраама Семенова | Авдотья | 42"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "m | сын вдовы Арины Николаевой | Аврам | - > 21"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | дочь Николая Иванова, вдова | Арина Николаева | 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "m | сын вдовы Арины Николаевой | Аврам | - > 21"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Николай Иванов Махиборода | - > 115"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "f | дочь Николая Иванова, вдова | Арина Николаева | 46"
+    }
+   ]
+  },
+  "FFMM": {
+   "given": "Настасья",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Николая Иванова | Настасья Лукьянова | 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 233,
+   "cached": 75392,
+   "cache_write": 0,
+   "output": 10320
+  },
+  "error": null,
+  "note": null
+ }
+}

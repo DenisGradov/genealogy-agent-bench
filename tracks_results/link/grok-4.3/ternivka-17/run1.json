@@ -1,0 +1,63 @@
+{
+ "task": "ternivka-17",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.0163,
+ "minutes": 0.19,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 32,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 32,
+     "quote": "m | сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мовчиченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 32,
+     "quote": "m | глава | Илья Данилов Мовчиченко | 55 > - | умер 1833"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | глава | Илья Данилов Мельниченко | 51 > 55"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no record names wife of Илья Данилов",
+  "FM: no record names wife of Андрей Ильин"
+ ],
+ "run": {
+  "tokens": {
+   "input": 1847,
+   "cached": 65664,
+   "cache_write": 0,
+   "output": 343
+  },
+  "error": null,
+  "note": null
+ }
+}

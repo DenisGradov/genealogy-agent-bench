@@ -1,0 +1,73 @@
+{
+ "task": "ternivka-9",
+ "system": "gpt-6-luna (link track)",
+ "cost_usd": 0.00796,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | другой сын Ивана Лукьянова | Карп | 7 > 11"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Ивана Лукьянова | Аксинья | 49"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record identifies Taras’s mother.",
+  "MF: no record identifies Taras’s maternal grandfather.",
+  "FFM: Aksинья is recorded as Ivan’s wife, but no record identifies her as Karp’s mother.",
+  "Further ancestors: the transcriptions do not establish them."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70651,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1797
+  },
+  "error": null,
+  "note": null
+ }
+}

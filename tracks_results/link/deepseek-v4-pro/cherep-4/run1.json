@@ -1,0 +1,89 @@
+{
+ "task": "cherep-4",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.07413,
+ "minutes": 3.49,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гаврилов",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "m | глава | Нестор Никитов Митяшонок | - > 34"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: мать Нестора (жена Никиты Гаврилова) в доступных кадрах не названа; в 1802 г. Никита записан ребёнком, в 1855 г. у Нестора в семье матери нет.",
+  "FFM: мать Гавриила Петрова в доступных записях не упомянута."
+ ],
+ "run": {
+  "tokens": {
+   "input": 259,
+   "cached": 45184,
+   "cache_write": 0,
+   "output": 18132
+  },
+  "error": null,
+  "note": null
+ }
+}

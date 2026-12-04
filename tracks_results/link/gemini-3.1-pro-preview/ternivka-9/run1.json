@@ -1,0 +1,110 @@
+{
+ "task": "ternivka-9",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.15391,
+ "minutes": 0.6,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | другой сын Ивана Лукьянова | Карп | 7 > 11"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | сын Ивана | Карп | вновь рожденный > 7"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "f | жена Карпа Иванова | Агафья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Иван Лукьянов Головатый | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | сродник их (в ревизии 1795 г. ошибкою написан племянником Михайлою Ивановым) | Иван Лукьянов Головатой | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | племянник Настасьи Николаевой | Михайло Иванов | - > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Ивана Лукьянова | Аксинья | 49"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "f | жена Михайла Иванова | Аксенья Алексеева | 29"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the records give Ivan's patronymic (and a different wrong one in 1795), but do not list him with his parents",
+  "MF: marriage records are needed to find M's patronymic and maiden name",
+  "FMF: marriage records are needed to find FM's maiden name and parents"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70810,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1024
+  },
+  "error": null,
+  "note": null
+ }
+}

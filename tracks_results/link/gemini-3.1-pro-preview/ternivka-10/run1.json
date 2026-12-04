@@ -1,0 +1,80 @@
+{
+ "task": "ternivka-10",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.14919,
+ "minutes": 0.59,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Андрея Матвеева | Ефим Андреев | новорожденный > 1  [second reader: name Ериан]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "жена Андрея Матвеева | Акулина | 33"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "глава | Матвей Савельев Шевченко | 32 > 48"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Матвеев сын | Андрей | 4 > 20"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "patronymic": "Яковлева",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "жена Матвея Савельева | Федосья Яковлева | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: father of Matvey is not found in the records",
+  "FFM: mother of Matvey is not found in the records",
+  "FMF: father of Fedosya Yakovleva is not found",
+  "FMM: mother of Fedosya Yakovleva is not found",
+  "MF: maiden name of Akulina is unknown, her parents are not found",
+  "MM: mother of Akulina is not found"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70811,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 631
+  },
+  "error": null,
+  "note": null
+ }
+}

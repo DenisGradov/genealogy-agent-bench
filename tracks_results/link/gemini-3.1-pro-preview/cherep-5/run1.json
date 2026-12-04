@@ -1,0 +1,110 @@
+{
+ "task": "cherep-5",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.10086,
+ "minutes": 0.46,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "глава | Данил Васильев Присяжнюк | - > 62"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "глава семьи | Даниил Васильев Присяжнюк | - > 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "сын их | Іосиф | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его | Мария Ильева | 61"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его (Даниила) | Мария Ильина | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Василиев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "глава | Василий Васильев Присяжнюк | - > 55"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "глава | Василий Василиев Присяжнюк | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "жена Василия Василиева | Федора Федорова | 32"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: 1802 is the oldest book available, so parents of FF cannot be found",
+  "FMF: 1802 is the oldest book available, so parents of FM cannot be found",
+  "MF: Cannot confidently identify parents of M in the 1802 confession list"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44279,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1025
+  },
+  "error": null,
+  "note": null
+ }
+}

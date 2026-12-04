@@ -1,0 +1,120 @@
+{
+ "task": "ternivka-2",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.15421,
+ "minutes": 0.44,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "m | Романов сын | Алексей | 18 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | сын Романа | Алексей Романов | 34 > 38"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | сын Романа Самойлова | Алексей Романов Бугер | 38 > 56"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугера",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Роман Самойлов Бугера | - > 65"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "m | глава | Роман Самойлов Бугер | 65 > 81"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Роман Самойлов Бугер | 81 > 85"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | глава | Роман Самойлов Бугер | 85 > - | умер 1818"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Роман Самойлов Бугера | - > 65"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the second wife of Alexei Romanov died before the 1816 revision and her name is not recorded",
+  "FFFF: records before 1795 are not provided",
+  "FFFM: records before 1795 are not provided",
+  "FMFF: records before 1795 are not provided",
+  "FMFM: records before 1795 are not provided"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70813,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1049
+  },
+  "error": null,
+  "note": null
+ }
+}

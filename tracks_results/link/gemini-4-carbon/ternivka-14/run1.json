@@ -1,0 +1,174 @@
+{
+ "task": "ternivka-14",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.07432,
+ "minutes": 3.38,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | сын Романа Алексеева | Андрей | - > 9"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "m | Романов сын | Андрей | 9 > 25"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Романа Алексеева | Андрей Романов Чорочий | 29 > - | умер 1823"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | сын Андрея Романова | Ефим Андреев Чорочий | новорожденный > 13"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Андрея Романова | Ефимия | 27"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "f | жена Андрея Романова | Евфрасия | 45  [second reader: name Евфимья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | муж Катерины Яковлевой | Роман Алексеев | - > 39"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | сын Романа Алексеева | Андрей | - > 9"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "m | зять Яковлев | Роман Алексеев Пороскуй | 39 > 55  [second reader: surname Порошей]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "m | глава | Роман Алексеев Чорочий | 59 > - | бежал 1817  [second reader: surname Чорнинкий]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Яковлева",
+   "surname": "Шамет",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | сестра Якова Яковлева | Катерина Яковлева | 30"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | муж Катерины Яковлевой | Роман Алексеев | - > 39"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Романа Алексеева | Екатерина | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | муж Катерины Яковлевой | Роман Алексеев | - > 39"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Яков",
+   "patronymic": "",
+   "surname": "Шамет",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | глава | Яков Яковлев Шамет | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | сестра Якова Яковлева | Катерина Яковлева | 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | шурин Романа Алексеева | Яков Яковлев Шалеть | 56 > - | умер 813  [second reader: surname Шамет]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Ефимия's patronymic and maiden surname are not stated in the 1816 and 1834 revision lists; marriage metric books or confession lists before 1816 are needed",
+  "MM: Ефимия's parents are not identified in the revision lists; marriage metric books or confession lists are needed",
+  "FFM: Роман Алексеев was already 39 in the earliest available revision list (1795), with no parents listed; pre-1795 records are needed",
+  "FMM: Катерина Яковлева and her brother Яков Яковлев Шамет were already 30 and 40 in 1795, with their parents deceased or absent; pre-1795 records are needed",
+  "FFFF: Алексей is known only from Роман Алексеев's patronymic; pre-1795 records are needed",
+  "FMFF: Яков Шамет is known only from the patronymics of his children in 1795 and 1816; pre-1795 records are needed"
+ ],
+ "run": {
+  "tokens": {
+   "input": 5937,
+   "cached": 65536,
+   "cache_write": 0,
+   "output": 1873
+  },
+  "error": null,
+  "note": null
+ }
+}

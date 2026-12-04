@@ -1,0 +1,65 @@
+{
+ "task": "pushkarna-5",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.0415,
+ "minutes": 0.25,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "Осип Федоров Нотенко | 7 > 20"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "Осип Федоров Котенко | 20 > 36"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "Герасим Осипов Котенко | вновь рожден > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "Федор Семенов Котенко | - > 47"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "у него дети сыновья ... Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "Федор Семенов Потенко | 47 > 60"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 32398,
+   "cached": 512,
+   "cache_write": 0,
+   "output": 359
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "task": "ternivka-1",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.13582,
+ "minutes": 1.74,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Григория Васильева | Трофим Григорьев | новорожденный > 7 [second reader: name Митрофан]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Григория Васильева | Пелагея | 43"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лиховась",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Василий Петров Лиховась | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Василия Петрова | Григорий | - > 6"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: в доступных ревизиях Василий Петров Лиховась показан главой, его отец не назван",
+  "FFM: мать Василия Петрова Лиховася не названа в доступных ревизиях",
+  "MF: родители Пелагеи, жены Григория Васильева, не названы"
+ ],
+ "run": {
+  "tokens": {
+   "input": 75242,
+   "cached": 384,
+   "cache_write": 0,
+   "output": 9212
+  },
+  "error": null,
+  "note": null
+ }
+}

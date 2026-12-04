@@ -1,13 +1,55 @@
 {
  "task": "ternivka-5",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
+ "cost_usd": 0.09261,
+ "minutes": 0.05,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефремов",
+   "surname": "Засич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Григорий сын Ефима"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "сын Ефима Павлова Григорий"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефим",
+   "patronymic": "Павлов",
+   "surname": "Засич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "брат Лукьяна Павлова Ефим"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "брат Лукьяна Павлова Ефим Павлов"
+    }
+   ]
+  }
+ },
  "missing_books": [],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 1150,
+   "cached": 69504,
+   "cache_write": 0,
+   "output": 285
+  },
+  "error": null,
+  "note": null
  }
 }

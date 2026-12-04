@@ -1,0 +1,60 @@
+{
+ "task": "cherep-6",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.05444,
+ "minutes": 0.33,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: no record states link to Онуфрий",
+  "FM: no record states link to wife of Онуфрий",
+  "MF: no record states link to father of Евфимия",
+  "MM: no record states link to mother of Евфимия"
+ ],
+ "run": {
+  "tokens": {
+   "input": 42773,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 381
+  },
+  "error": null,
+  "note": null
+ }
+}

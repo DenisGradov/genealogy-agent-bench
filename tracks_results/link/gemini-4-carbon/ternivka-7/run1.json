@@ -1,0 +1,152 @@
+{
+ "task": "ternivka-7",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.05334,
+ "minutes": 2.18,
+ "people": {
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | сын Андрея Петрова | Никон Андреев | 23 > 41  [second reader: name Николай]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | сын Никона Андреева | Емельян Никонов | новорожденный > 13  [second reader: name Елисей]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | сын Андрея Петрова | Николай | 19 > 23"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | сын Андрея | Николай | 3 > 19"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "m | сын Андрея Петрова | Николай | - > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "f | жена Никона Андреева | Аксинья | 38"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "f | жена Николая Андреева | Ксения | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "m | глава | Андрей Петров Цыганский | 60 > - | бежал 1821  [second reader: surname Уманский]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "m | глава | Андрей Петров Уманский | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава | Андрей Петров Уманский | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "m | глава | Андрей Петров Уменецкой | - > 40  [second reader: surname Уманеной]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "f | жена Андрея Петрова | Марья Самойлова | 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "f | жена Андрея Петрова | Марина | 56"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Уманский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава | Андрей Петров Уманский | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "m | брат Андрея Петрова | Матвей Петров | - > 36"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "f | жена Андрея Петрова | Марья Самойлова | 36"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: metrical books (marriage record of Николай Андреев Уманский and Аксинья/Ксения around 1812-1816, birth record of Емельян around 1821) and confession lists are missing; the 1816 and 1834 revision lists do not give Аксинья's patronymic or maiden surname",
+  "MM: metrical books (marriage record of Николай Андреев Уманский and Аксинья/Ксения) and confession lists are missing",
+  "FFM: pre-1795 revision lists, confession lists, and metrical books are missing; Андрей Петров Уманский (age 40) is already head of household in the 1795 revision list without parents listed",
+  "FMM: pre-1795 revision lists, confession lists, and metrical books are missing; Марья Самойлова (age 36) is already married in the 1795 revision list without maiden surname or parents' household link"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2049,
+   "cached": 69423,
+   "cache_write": 0,
+   "output": 1563
+  },
+  "error": null,
+  "note": null
+ }
+}

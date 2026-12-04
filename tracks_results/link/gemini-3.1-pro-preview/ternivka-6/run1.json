@@ -1,0 +1,159 @@
+{
+ "task": "ternivka-6",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.03357,
+ "minutes": 0.73,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "сын Романа Николаева | Василий Романов"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "сын Романа Николаева | Василий Романов"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "сын Николая Степанова | Роман Николаев"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "сын Николая Степанова | Роман"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "жена Николая Степанова | Катерина Афанасьева"
+    }
+   ]
+  },
+  "M": {
+   "given": "Февронья",
+   "patronymic": "Павлова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "жена Романа Николаева | Хавроня"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "дочь Павла Михайлова и Домны | Февронья"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Павел",
+   "patronymic": "Михайлов",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "дочь Павла Михайлова и Домны | Февронья"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "зять Ивана Климова | Павел Михайлов"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Домна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "дочь Ивана Климентьева | Домна"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "дочь Павла Михайлова и Домны | Февронья"
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Иван",
+   "patronymic": "Климентьев",
+   "surname": "Куриной",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "дочь Ивана Климентьева | Домна"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "зять Ивана Климова | Павел Михайлов"
+    }
+   ]
+  },
+  "MMM": {
+   "given": "Палагея",
+   "patronymic": "Семенова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "жена Ивана Климентьева | Палагея Семенова"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: no older records to find Nikolay's father Stepan",
+  "FMF: no older records to find Katerina's father Afanasy",
+  "MFF: no older records to find Pavel's father Mikhaylo",
+  "MMFF: no older records to find Ivan's father Klimenty",
+  "MMMF: no older records to find Palageya's father Semen"
+ ],
+ "run": {
+  "tokens": {
+   "input": 2051,
+   "cached": 68759,
+   "cache_write": 0,
+   "output": 1310
+  },
+  "error": null,
+  "note": null
+ }
+}

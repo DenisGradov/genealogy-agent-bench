@@ -1,0 +1,132 @@
+{
+ "task": "cherep-4",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.20544,
+ "minutes": 5.08,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриилов",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "m | глава | Никита Гавриилов Литвиненко | - > 26  [second reader: surname Лактушенко]"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "m | глава | Нестор Никитов Митяшонок | - > 34"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3026,
+     "quote": "m | глава | Тимофей Гаврилов Митяшонок | - > 50  [second reader: age 60, surname Митюхенко]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Никитова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "f | жена | Мария Никитова | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "m | глава | Гавриил Васильев Литвиненко | - > 60  [second reader: surname Лактушенко]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "f | жена его | Евдокия Иоаннова | 51"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "f | жена | Мария Никитова | 20"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "f | жена его | Евдокия Иоаннова | 51"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F, M: Confession lists, revision lists, or metric books from 1818–1854 are missing, so no record directly lists Nestor (born ~1821) as the son of Nikita Gavriilov and Maria Nikitova before Nikita's death.",
+  "MM, MFF, MFM: Marriage metric book (~1814) for Nikita Gavriilov and Maria Nikitova is missing, so Maria Nikitova's maiden surname and mother cannot be identified.",
+  "FFF, FFM: Records prior to 1802 are missing, and the 1802 and 1817 confession lists conflict on Gavriil's patronymic (Петров in 1802 vs Васильев in 1817).",
+  "FMM: Pre-1802 marriage or confession records identifying Evdokiya Ivanova's birth family are missing."
+ ],
+ "run": {
+  "tokens": {
+   "input": 44636,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1345
+  },
+  "error": null,
+  "note": null
+ }
+}

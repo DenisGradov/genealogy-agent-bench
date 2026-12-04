@@ -1,0 +1,118 @@
+{
+ "task": "ternivka-11",
+ "system": "glm-5.4 (link track)",
+ "cost_usd": 0.13202,
+ "minutes": 1.1,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | сын Василия Степанова | Давыд Васильев Алексеенко | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | Степанов сын | Василий | новорожденный > 7"
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "f | жена Василия Степанова | Фекла | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | глава | Степан Алексеев Алексеенко | - > 40"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | жена Степана Алексеева | Катерина Иванова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Степана Алексеева | Екатерина | 55"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | глава | Степан Алексеев Алексеенко | - > 40"
+    }
+   ]
+  },
+  "FMM": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | жена Степана Алексеева | Катерина Иванова | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: Степан Алексеев born about 1755, before the earliest available revision (1795); his mother is never named and no earlier books are in the transcriptions",
+  "MF: Фекла (wife of Василий Степанов) is named only in the 1834 revision without patronymic; her father appears in no record",
+  "MM: no record names the mother of Фекла",
+  "FFFF, FFFM: Алексей, father of Степан, is known only from Степан's patronymic; no records earlier than 1795 are available",
+  "FMMF, FMMM: Иван, father of Катерина Иванова, is known only from her patronymic; no earlier records exist"
+ ],
+ "run": {
+  "tokens": {
+   "input": 239,
+   "cached": 69312,
+   "cache_write": 0,
+   "output": 7875
+  },
+  "error": null,
+  "note": null
+ }
+}

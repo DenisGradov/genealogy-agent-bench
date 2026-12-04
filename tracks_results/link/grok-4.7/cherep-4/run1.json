@@ -1,0 +1,116 @@
+{
+ "task": "cherep-4",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.02675,
+ "minutes": 17.68,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриилов",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "m | глава | Нестор Никитов Митяшонок | - > 34"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3026,
+     "quote": "m | глава | Тимофей Гаврилов Митяшонок | - > 50  [second reader: age 60, surname Митюхенко]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: 1855 household of Нестор names only his wife and children; 1817 excerpts have no Матухнюк/Митяшонок household of Никита in which a wife would be listed",
+  "MF: mother of Нестор is not identified",
+  "MM: mother of Нестор is not identified",
+  "FFM: 1802 household of Гавриил lists no mother, and no earlier book is transcribed",
+  "FMM: Евдокия is entered only as wife with a patronymic; her mother is not in the household",
+  "FFFF: Петр is known only from the patronymic and is not listed in 1802, the earliest book"
+ ],
+ "run": {
+  "tokens": {
+   "input": 42,
+   "cached": 43776,
+   "cache_write": 0,
+   "output": 797
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "task": "pushkarna-4",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.07072,
+ "minutes": 2.19,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "глава | Степан Степанов Пивненко | 25 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "сын Степана | Степан Степанов | вновь рожденный > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "жена Степана Степанова | Марфа | 38"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: named only by the patronymic Степанов; in 1795 (frame 330) Степан Степанов, 25, is a fugitive ascribed in 1793 with no father, and he is absent from the 1782 revision",
+  "FM: no mother is listed for Степан Степанов Пивненко in 1795, 1811 or 1816",
+  "MF: Марфа is recorded in 1816 without a patronymic or maiden surname, so her father cannot be identified",
+  "MM: Марфа's mother is not named"
+ ],
+ "run": {
+  "tokens": {
+   "input": 33831,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 413
+  },
+  "error": null,
+  "note": null
+ }
+}

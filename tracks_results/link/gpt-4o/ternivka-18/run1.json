@@ -1,13 +1,85 @@
 {
  "task": "ternivka-18",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.0957,
+ "minutes": 0.08,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярыгич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "м | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Захария Авраамова | Онисим Захарьев Ярыгич | новорожденный > 12"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | глава | Авраам Семенов Ярыгич | 44 > - | умер 1820"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "м | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "f | жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Ярынич",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | глава | Авраам Семенов Ярыгич | 44 > - | умер 1820"
+    }
+   ]
+  }
+ },
+ "missing_books": {
+  "M": "The mother's lineage is not clear from the records provided.",
+  "MM": "The maternal grandparents are not mentioned in the records provided.",
+  "FMF": "The father of Anya is not documented in the records provided."
+ },
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 1150,
+   "cached": 69504,
+   "cache_write": 0,
+   "output": 595
+  },
+  "error": null,
+  "note": null
  }
 }

@@ -1,0 +1,102 @@
+{
+ "task": "ternivka-15",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.01519,
+ "minutes": 0.28,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "м | брат Петра Иванова | Роман Иванов Ободовский | 28 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "м | глава | Роман Иванов Ободовский | 32 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "м | от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "f | жена Романа Иванова | Анна | 31"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "м | глава | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "м | сын Ивана и Прасковьи | Роман | - > 12"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | жена Ивана Остапова | Прасковья Дмитриева | 40"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "м | глава | Иван Остапов Ободовский | - > 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FMM: no record of Ivan's mother",
+  "FMF: no record of Praskovya's father"
+ ],
+ "run": {
+  "tokens": {
+   "input": 307,
+   "cached": 67200,
+   "cache_write": 0,
+   "output": 547
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "task": "cherep-4",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.0995,
+ "minutes": 1.19,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриилов",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "m | глава | Никита Гавриилов Литвиненко | - > 26"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "m | глава | Нестор Никитов Митяшонок | - > 34"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Никитова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "f | жена | Мария Никитова | 20"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "m | глава | Гавриил Васильев Литвиненко | - > 60  [second reader: surname Лактушенко]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "f | жена его | Евдокия Иванова | 40"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "f | жена его | Евдокия Иоаннова | 51"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Никита",
+   "patronymic": "Алексеов",
+   "surname": "Пастъчнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "m | глава | Никита Алексеов Пастъчнюк | - > 32  [second reader: surname Пасечнюк]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "f | дочь Никиты и Феодоры (дѣти ихъ) | Мария | 7"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Феодора",
+   "patronymic": "Григориева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "f | жена Никиты Алексеова | Феодора Григориева | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: 1802 is the earliest record, his parents are not listed",
+  "FMF: 1802 is the earliest record, her parents are not listed",
+  "MFF: 1802 is the earliest record, his parents are not listed",
+  "MMF: 1802 is the earliest record, her parents are not listed"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44273,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 913
+  },
+  "error": null,
+  "note": null
+ }
+}

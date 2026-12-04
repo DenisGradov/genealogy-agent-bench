@@ -1,0 +1,98 @@
+{
+ "task": "pushkarna-6",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.07917,
+ "minutes": 0.6,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "сын Василия | Яков Васильев | вновь рожденный > 3"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Васильев сын | Яков Васильев | 3 > 7"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "Василия Якимова жена | Матрена | 28"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "рожденные после ревизии сыновья | Василей Якимов | - > 10"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "сын Якима | Василей Якимов | 10 > 26"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосия",
+   "patronymic": "Петрова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "жена его | Федосия Петрова | 25"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артем",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "глава | Яким Артемов Кидренко | - > 26"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: earlier records are missing to determine his parentage and further ancestors",
+  "FMF: earlier records are missing to determine the parentage of Fedosiya Petrova",
+  "MF: records do not mention the patronymic or maiden name of Matrena to identify her parents"
+ ],
+ "run": {
+  "tokens": {
+   "input": 34736,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 808
+  },
+  "error": null,
+  "note": null
+ }
+}

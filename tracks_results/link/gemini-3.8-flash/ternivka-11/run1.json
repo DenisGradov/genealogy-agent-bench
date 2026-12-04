@@ -1,0 +1,108 @@
+{
+ "task": "ternivka-11",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.05682,
+ "minutes": 0.83,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | Степанов сын | Василий | вновь рожденный > 7"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | сын Василия Степанова | Давыд Васильев Алексеенко | новорожденный > 6"
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "f | жена Василия Степанова | Фекла | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "m | глава | Степан Алексеев Алексеенко | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "m | глава | Степан Алексеев Алексеенко | 60 > - | умер 1830"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "f | жена Степана Алексеева | Катерина Иванова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "f | жена Степана Алексеева | Екатерина | 55"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: no records earlier than the 1795 revision list to identify the father of Stepan Alekseev",
+  "FFM: no records earlier than the 1795 revision list to identify the mother of Stepan Alekseev",
+  "FMF: parents of Katerina Ivanova are not recorded",
+  "FMM: parents of Katerina Ivanova are not recorded",
+  "MF: patronymic, maiden name, and parents of Fekla are not recorded",
+  "MM: patronymic, maiden name, and parents of Fekla are not recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70809,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 989
+  },
+  "error": null,
+  "note": null
+ }
+}

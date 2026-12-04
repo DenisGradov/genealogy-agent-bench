@@ -1,0 +1,76 @@
+{
+ "task": "cherep-1",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.05464,
+ "minutes": 0.35,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Василий Стефанов Кривенчук 36 ... Никита 8"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Васильев Кривенчук 49 ... отец его Василий Стефанов 90"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Василиева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "жена его (Василия Стефанова) Евдокия Василиева 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Василиев",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефан Василиев Кривенчук 51 ... сын Стефана и Ксении ... Василий 18"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "жена Стефана Василиева Ксения Федорова 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 42770,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 462
+  },
+  "error": null,
+  "note": null
+ }
+}

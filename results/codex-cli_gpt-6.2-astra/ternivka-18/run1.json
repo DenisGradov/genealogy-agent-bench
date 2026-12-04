@@ -1,0 +1,381 @@
+{
+ "task": "ternivka-18",
+ "system": "Codex CLI, gpt-6.2-astra",
+ "cost_usd": 3.74,
+ "minutes": 10.8,
+ "people": {
+  "R": {
+   "given": "Онисимъ",
+   "patronymic": "Захарьев",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Захарія авраамова сынъ онисимъ … 12",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраама Семенова сынъ Захарій … 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ … умеръ 1820.",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Отчество приведено по анкете. В сказке отец назван по имени, а фамилия записана при главе семьи № 111."
+  },
+  "F": {
+   "given": "Захарій",
+   "patronymic": "Авраамовъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Захарія авраамова сынъ онисимъ … 12",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраама Семенова сынъ Захарій … 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ … умеръ 1820.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "аврамъ Семеновъ Ярыничъ … аврамовъ сынъ захарій",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Аврамовъ сынъ Захаръ … 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "right",
+     "quote": "Захарія авраамова жена анна … 37",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Захарія авраамова сынъ онисимъ … 12",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Названа женой Захарія в 1834 году. Прямого указания на мать Онисима в записи нет."
+  },
+  "FF": {
+   "given": "Авраамъ",
+   "patronymic": "Семеновъ",
+   "surname": "Ярыничъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ … умеръ 1820.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраама Семенова сынъ Захарій … 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "аврамъ Семеновъ Ярыничъ … аврамовъ сынъ захарій",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Внукъ николаевъ, аврамъ Семеновъ … 24 … 40",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Аврамовъ сынъ Захаръ … 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Мартинова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "аврамъ … 24. У него Жена авдотья мартинова … 22.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Аврамовъ шуринъ Степанъ Мартыновъ сынъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "right",
+     "quote": "аврама Семенова жена авдотья … 42.",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "аврамъ Семеновъ Ярыничъ … аврамовъ сынъ захарій",
+     "legibility": "hard"
+    }
+   ],
+   "note": "Записана женой Аврама до рождения Захарія и в ревизии 1816 года. Захарій указан как сын Аврама."
+  },
+  "FFF": {
+   "given": "Семенъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "quote": "Авраамъ Семеновъ Ярыничъ … умеръ 1820.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Внукъ николаевъ, аврамъ Семеновъ … 24 … 40",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя отца Авраама следует из отчества."
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочери арина вдова николаева … 46. У нея дѣти … сыны … евстафій семеновъ … аврамъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Внукъ николаевъ, аврамъ Семеновъ … 24 … 40",
+     "legibility": "clear"
+    }
+   ],
+   "note": "В семье № 64 среди детей 46-летней вдовы названы Евстафій и Аврамъ. В 1811 году Авраму показано по прошлой ревизии 24 года."
+  },
+  "FMF": {
+   "given": "Мартинъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "аврамъ … 24. У него Жена авдотья мартинова … 22.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Аврамовъ шуринъ Степанъ Мартыновъ сынъ",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя следует из отчества Авдотьи. В 1811 году сходное отчество записано у шурина Аврама."
+  },
+  "FMM": {
+   "given": "Татьяна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "У авдотьи мать татьяна иванова вдова … 40.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "аврамъ … 24. У него Жена авдотья мартинова … 22.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Ивановъ",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "64 николай ивановъ махиборода … 115",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочери арина вдова николаева … 46. У нея дѣти … сыны … евстафій семеновъ … аврамъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Внукъ николаевъ, аврамъ Семеновъ … 24 … 40",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Семья № 64 продолжается на следующем кадре. Арина названа дочерью, а в 1811 году её сын Аврамъ прямо назван внуком Николая."
+  },
+  "FFMM": {
+   "given": "Настасья",
+   "patronymic": "Лукянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "64 николай ивановъ махиборода … 115",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "У него Жена настасья лукянова … 60. У него дѣти",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочери арина вдова николаева … 46. У нея дѣти … сыны … евстафій семеновъ … аврамъ",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Записана женой Николая. Перечень потомков начинается словами «У него дѣти»."
+  },
+  "FMMF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "У авдотьи мать татьяна иванова вдова … 40.",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя следует из отчества Татьяны."
+  },
+  "FFMFF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "64 николай ивановъ махиборода … 115",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя следует из отчества Николая."
+  },
+  "FFMMF": {
+   "given": "Лукянъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "У него Жена настасья лукянова … 60. У него дѣти",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя следует из отчества Настасьи."
+  }
+ },
+ "missing_books": [
+  "MF, MM: в семье № 111 в 1834 году у Анны указаны только имя и возраст. Связать её с родителями по данным этих ревизий не удалось.",
+  "FFF, FMF, FMMF, FFMFF, FFMMF: имена этих мужчин восстанавливаются по отчествам. Сведений, позволяющих установить их собственных родителей, в прослеженных семьях нет.",
+  "FMMM, FFMFM, FFMMM: матери Татьяны, Николая и Настасьи в записях не названы. Самая ранняя из данных ревизий относится к 1795 году."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 62,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 5854082,
+   "cached_input_tokens": 5725056,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 10414,
+   "reasoning_output_tokens": 4702
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

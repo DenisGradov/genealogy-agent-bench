@@ -1,0 +1,39 @@
+{
+ "task": "cherep-3",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.05396,
+ "minutes": 0.43,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "m | сынъ ихъ | Давид | - > 2"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: no record names father of Иоаким Васильев Гилюк"
+ ],
+ "run": {
+  "tokens": {
+   "input": 42765,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 190
+  },
+  "error": null,
+  "note": null
+ }
+}

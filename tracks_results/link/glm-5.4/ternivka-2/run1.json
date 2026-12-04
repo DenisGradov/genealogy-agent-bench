@@ -1,0 +1,102 @@
+{
+ "task": "ternivka-2",
+ "system": "glm-5.4 (link track)",
+ "cost_usd": 0.14903,
+ "minutes": 1.64,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Алексеев сын | Михайло | вновь рожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "другой сын Алексея Романова | Михайло Алексеев | 2 > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романов сын | Алексей | 18 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "сын Романа Самойлова | Алексей Романов Бугер | 38 > 56"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "глава | Роман Самойлов Бугера | - > 65"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "глава | Роман Самойлов Бугер | 85 > - | умер 1818"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: recorded only as the second wife of Алексей Романов (1834: 'от второй жены сын Алексея Романова'); she is never named — the 1811 revision lists no wives, and the wife named in 1816 and 1834 (Агафья) is the third wife, mother of the children marked 'от третьей жены'",
+  "MF, MM: the mother is unnamed, so nothing can be found about her parents",
+  "FFM: the mother of Роман Самойлов is not recorded; the 1795 revision is the earliest record and gives no parents for him",
+  "FMF, FMM: nothing is recorded about the origin of Настасья Иванова; she first appears in 1795 as Роман's wife",
+  "FFFF and deeper paternal line: records begin with the 1795 revision; of Роман's father only the name implied by the patronymic Самойлов is known"
+ ],
+ "run": {
+  "tokens": {
+   "input": 244,
+   "cached": 69312,
+   "cache_write": 0,
+   "output": 11740
+  },
+  "error": null,
+  "note": null
+ }
+}

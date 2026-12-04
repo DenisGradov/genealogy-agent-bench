@@ -1,0 +1,120 @@
+{
+ "task": "pushkarna-7",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.16714,
+ "minutes": 1.68,
+ "people": {
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Остапа (внук Григория) | Семен Остапов Мартыненко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | глава | Остап Григорьев Мартыненко | 29 > - | умер 1813"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | сын Остапа | Семен | 6 > - | по решению Гражданской палаты переведены Ахтырского уезда в казенное слободу [Злодеевку?] 1814 года; ныне отыскива[ются?] ещё не были"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "m | глава | Григорей Алексеев Марченко | - > 36  [second reader: surname Мартыненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 36 > 49"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | сын (рожденный после ревизии) | Остап | - > 13"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 49 > - | умер 1809"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евросинья",
+   "patronymic": "Тимофеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "f | у него жена | Евросинья Тимофеева | 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "f | жена Григорея Алексеева | Евфросиния Тарасова | 35 > - | умре в 1790 году"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "Мартыненко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 36 > 49"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 49 > - | умер 1809"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the 1811 revision list omits women, and by the 1816 revision Ostap had died (1813) and Semen had been transferred (1814), with Ostap's wife absent from the household; parish metric books or confession lists ca. 1800-1813 are needed",
+  "FMF, FMM: FM's patronymic conflicts between the 1782 (Тимофеева) and 1795 (Тарасова) revisions, and pre-1782 marriage or confession records are unavailable",
+  "FFM, FFFF, FFFM: pre-1782 revision lists (such as the 1763 revision) or confession lists are needed to trace Григорей Алексеев Мартыненко's parents beyond his patronymic"
+ ],
+ "run": {
+  "tokens": {
+   "input": 35035,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1350
+  },
+  "error": null,
+  "note": null
+ }
+}

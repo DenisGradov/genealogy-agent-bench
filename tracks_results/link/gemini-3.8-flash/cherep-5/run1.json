@@ -1,0 +1,108 @@
+{
+ "task": "cherep-5",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.03724,
+ "minutes": 0.46,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава семьи | Даниил Васильев Присяжнюк | - > 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | сын их | Іосиф | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "m | глава | Иосиф Данилов Присяжнюк | - > 35"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильина",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | сын их | Іосиф | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "f | жена его | Мария Ильева | 61"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Василиев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | глава | Василий Василиев Присяжнюк | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "f | жена Василия Василиева | Федора Федорова | 32"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: earlier records prior to 1802 are missing to establish the father of Василий Василиев Присяжнюк",
+  "FFM: earlier records prior to 1802 are missing to identify the mother of Василий Василиев Присяжнюк",
+  "FMF: records prior to 1802 are missing to identify the father of Федора Федорова",
+  "FMM: records prior to 1802 are missing to identify the mother of Федора Федорова",
+  "MF: marriage records or cross-household references are missing to identify the father of Мария Ильина",
+  "MM: marriage records or cross-household references are missing to identify the mother of Мария Ильина"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44279,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1074
+  },
+  "error": null,
+  "note": null
+ }
+}

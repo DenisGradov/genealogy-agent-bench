@@ -1,0 +1,78 @@
+{
+ "task": "pushkarna-4",
+ "system": "glm-5.4 (link track)",
+ "cost_usd": 0.07632,
+ "minutes": 0.93,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38  [second reader: name Марья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: the father Степан Степанов Пивненко first appears in the 1795 revision list as 'явившейся из бегов' (returned from flight in 1793); no parents are recorded for him, and the 1782 revision list of this place contains no Пивненко/Пивень family",
+  "FF (full identification): known only from the patronymic 'Степанов' of the father; no record names him",
+  "MF: the mother Марфа is recorded only as the father's wife in 1816, without a patronymic; her parents are not mentioned anywhere",
+  "FFM, MFF and deeper: the family first appears in the records only in 1795, when the father returned from flight; earlier generations of this family are absent from all transcribed volumes"
+ ],
+ "run": {
+  "tokens": {
+   "input": 34218,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 6457
+  },
+  "error": null,
+  "note": null
+ }
+}

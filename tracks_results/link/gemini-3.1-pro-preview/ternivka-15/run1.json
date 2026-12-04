@@ -1,0 +1,129 @@
+{
+ "task": "ternivka-15",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.15234,
+ "minutes": 0.57,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "f | жена Романа Иванова | Анна | 31"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "m | от первой жены сын Романа Иванова | Данило Романов Ободовский | новорожденный > 14"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Остапов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "m | глава | Иван Евстафиев Ободовский | 56 > - | умер 1796"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | жена Ивана Остапова | Прасковья Дмитриева | 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | сын Ивана и Прасковьи | Роман | - > 12"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "Ободовский",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "m | глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Дмитрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "f | жена Ивана Остапова | Прасковья Дмитриева | 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: no maiden name or marriage record for Anna is available, so her parents cannot be identified",
+  "MM: no maiden name or marriage record for Anna is available, so her parents cannot be identified",
+  "FFFF: no earlier records are available to find the father of Ostap Obodovsky",
+  "FFFM: no earlier records are available to find the mother of Ostap Obodovsky",
+  "FMFF: no earlier records are available to find the father of Dmitry",
+  "FMFM: no earlier records are available to find the mother of Dmitry"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70813,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 893
+  },
+  "error": null,
+  "note": null
+ }
+}

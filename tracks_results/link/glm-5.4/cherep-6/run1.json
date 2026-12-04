@@ -1,0 +1,105 @@
+{
+ "task": "cherep-6",
+ "system": "glm-5.4 (link track)",
+ "cost_usd": 0.13435,
+ "minutes": 2.42,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38  [second reader: name Мойсей]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Татияна",
+   "patronymic": "Афанасиева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | вдова | Татияна Афанасиева | 53  [second reader: age 93]"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: Онуфрий Штельмах himself appears in no surviving excerpt (the 1802 confession list DAKhmO_315-1-6816 does not contain his household), so his father cannot be identified",
+  "FFM: no record names the mother of Онуфрий",
+  "MM: the wife of Лукьян (mother of Евфимия Лукьянова) is named in no surviving record",
+  "MFF, MFM: no record of Лукьян himself survives, so his parents are unknown",
+  "FMF, FMM: no records reach the parents of Татияна Афанасиева"
+ ],
+ "run": {
+  "tokens": {
+   "input": 43549,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 16678
+  },
+  "error": null,
+  "note": null
+ }
+}

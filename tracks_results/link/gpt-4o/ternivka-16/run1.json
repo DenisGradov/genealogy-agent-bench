@@ -1,13 +1,57 @@
 {
  "task": "ternivka-16",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.0922,
+ "minutes": 0.06,
+ "people": {
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "м | сын Федора Петрова | Демид Федоров | 8 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "f | жена Федора Петрова | Наталия | 56"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-287",
+     "frame": 601,
+     "quote": "m | глава | Федор Петров Безверхенко | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | глава | Федор Петров Безвершенко | 40 > 58"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no records for Demid's mother"
+ ],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 399,
+   "cached": 70272,
+   "cache_write": 0,
+   "output": 336
+  },
+  "error": null,
+  "note": null
  }
 }

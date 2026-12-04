@@ -1,0 +1,24 @@
+{
+ "task": "cherep-4",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.05368,
+ "minutes": 0.18,
+ "people": {},
+ "missing_books": [
+  "F: no record linking Nikita (father of Nester Nikitovich Matokhniuk b.~1821) or Nester himself to any household in the provided volumes",
+  "M: no record linking mother of Nester",
+  "FF: no record",
+  "FM: no record",
+  "MF: no record"
+ ],
+ "run": {
+  "tokens": {
+   "input": 42773,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 74
+  },
+  "error": null,
+  "note": null
+ }
+}

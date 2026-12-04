@@ -1,13 +1,52 @@
 {
  "task": "ternivka-13",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.09212,
+ "minutes": 0.06,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Корнеев",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "глава | Василий Корнеев Клименко | 37 > 55"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Корней",
+   "patronymic": "Климов",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-287",
+     "frame": 1662,
+     "quote": "глава; хлебопашец | Корний Климов Клименко | - > 50"
+    }
+   ]
+  }
+ },
+ "missing_books": {
+  "M": "Absence of detailed information to ascertain maternal lineage.",
+  "FM": "Records do not provide information about wives or mothers in this lineage.",
+  "MF": "Records do not provide information about mothers or wives in this lineage.",
+  "FMF": "Records do not provide information about mothers or wives in this lineage.",
+  "FMM": "Records do not provide information about mothers or wives in this lineage.",
+  "MM": "Absence of detailed information to ascertain maternal lineage."
+ },
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 379,
+   "cached": 70272,
+   "cache_write": 0,
+   "output": 333
+  },
+  "error": null,
+  "note": null
  }
 }

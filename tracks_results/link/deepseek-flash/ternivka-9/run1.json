@@ -1,0 +1,103 @@
+{
+ "task": "ternivka-9",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.01493,
+ "minutes": 0.88,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "жена Карпа Иванова | Агафья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сын Ивана | Карп | новорожденный > 7"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "жена Ивана Лукьянова | Аксинья | 49"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "жена Михайла Иванова | Аксенья Алексеева | 29"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "сродник их (в ревизии 1795 г. ошибкою написан племянником Михайлою Ивановым) | Иван Лукьянов Головатой | 30 > 46"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no record names the wife of Лукьян, father of Иван Лукьянов Головатый; only Иван's patronymic is recorded.",
+  "MF: no record names the father of Агафья, wife of Карп Иванов.",
+  "MM: no record names the mother of Агафья, wife of Карп Иванов."
+ ],
+ "run": {
+  "tokens": {
+   "input": 430,
+   "cached": 75136,
+   "cache_write": 0,
+   "output": 11957
+  },
+  "error": null,
+  "note": null
+ }
+}

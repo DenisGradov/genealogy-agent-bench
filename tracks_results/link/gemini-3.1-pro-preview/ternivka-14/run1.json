@@ -1,0 +1,131 @@
+{
+ "task": "ternivka-14",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.15525,
+ "minutes": 0.48,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "сын Романа Алексеева | Андрей Романов Чорочий | 29 > - | умер 1823"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "сын Романа | Андрей Романов | 25 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "Романов сын | Андрей | 9 > 25"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "сын Романа Алексеева | Андрей | - > 9"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "жена Андрея Романова | Евфрасия | 45"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "жена Андрея Романова | Ефимия | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "глава | Роман Алексеев Чорочий | 59 > - | бежал 1817"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "зять Яковлев | Роман Алексеев Пороскуй | 39 > 55"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "муж Катерины Яковлевой | Роман Алексеев | - > 39"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Яковлева",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "жена Романа Алексеева | Екатерина | 50"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "сестра Якова Яковлева | Катерина Яковлева | 30"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Яков",
+   "surname": "Шамет",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "глава | Яков Еремеев Шемет | 40 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "глава | Яков Яковлев Шамет | - > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: not recorded",
+  "MM: not recorded",
+  "FFF: not recorded",
+  "FFM: not recorded",
+  "FMM: not recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70814,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1135
+  },
+  "error": null,
+  "note": null
+ }
+}

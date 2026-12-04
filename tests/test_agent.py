@@ -114,3 +114,18 @@ def test_price_is_required():
 def test_instruction_has_the_task_text_and_tools():
     text = sa.instruction(60)
     assert 'submit' in text and 'Status of each ancestor' in text
+
+
+def test_hidden_reasoning_tokens_are_billed():
+    from types import SimpleNamespace as NS
+    # completion_tokens leaves reasoning out; total_tokens has it (Gemini, xAI)
+    u = NS(prompt_tokens=1228, completion_tokens=1, total_tokens=1282,
+           completion_tokens_details=NS(reasoning_tokens=53))
+    assert sa.billed_output(u) == 54
+    # completion_tokens already includes reasoning (OpenAI): nothing is added twice
+    u = NS(prompt_tokens=100, completion_tokens=500, total_tokens=600,
+           completion_tokens_details=NS(reasoning_tokens=400))
+    assert sa.billed_output(u) == 500
+    assert sa.billed_output(NS(prompt_tokens=10, completion_tokens=7)) == 7
+    assert sa.exact_cost(NS(cost_in_usd_ticks=10520000)) == 0.001052
+    assert sa.exact_cost(NS(prompt_tokens=1)) is None

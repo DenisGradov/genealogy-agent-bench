@@ -1,13 +1,62 @@
 {
  "task": "ternivka-2",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.09249,
+ "minutes": 0.06,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "surname": "Бугер",
+   "patronymic": "Семенов",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 621,
+     "quote": "m | глава | Алексей Матвеев Бугер | 51 > - | бежал 1813"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | сын Романа Самойлова | Алексей Романов Бугер | 38 > 56"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Семен",
+   "surname": "Бугер",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "m | глава | Алексей Матвеев Бугер | 51 > - | бежал 1813"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 57,
+     "quote": "f | сестра Ивана Алексеева | Анна | 23"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: lack of clear evidence or direct mention of her parentage"
+ ],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 385,
+   "cached": 70272,
+   "cache_write": 0,
+   "output": 369
+  },
+  "error": null,
+  "note": null
  }
 }

@@ -1,0 +1,1 @@
+{"volume": "DAKhO_31-141-57", "frame": 330, "system": "qwen4-max", "cost_usd": 0.01572, "seconds": 25.0, "tokens": {"input": 4874, "cached": 0, "cache_write": 0, "output": 2061}, "answer": {"households": [{"no": "", "persons": [{"sex": "m", "given": "Михайло", "patronymic": "Никитинъ?", "surname": "", "ages": []}]}]}, "raw": null}

@@ -1,13 +1,68 @@
 {
  "task": "cherep-3",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.0598,
+ "minutes": 0.06,
+ "people": {
+  "F": {
+   "given": "Яким",
+   "patronymic": "Иосифов",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "глава | Конон Иосифов Болюх | - > 24"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "глава | Конон Іосифов Балюк | - > 48"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Васильева",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "жена Конона Иосифова | Анастасия Василиева | 26"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его | Анастасия Василиева | 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иосиф",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Конон Иосифов Болюх"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: No mention of Iosif's mother in the available volumes.",
+  "FM, MF, MM, FFM, MMM, etc.: No information available in the provided records."
+ ],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 449,
+   "cached": 43392,
+   "cache_write": 0,
+   "output": 444
+  },
+  "error": null,
+  "note": null
  }
 }

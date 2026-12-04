@@ -1,0 +1,132 @@
+{
+ "task": "ternivka-6",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.31082,
+ "minutes": 0.3,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 30 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Романа Николаева | Василий Романов | - > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Романа Николаева | Василий Романов | 3 > 21"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавроня",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Романа Николаева | Хавроня | 27  [second reader: name Хавронья]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Романа Николаева | Хевронья | 45  [second reader: name Хавронья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Николай Степанов Колесник | - > 60"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Николай Степанов Колесник | 76 > 80"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Николая Степанова | Катерина Афанасьева | 50"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Николай Степанов Колесник | - > 60"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Николай Степанов Колесник | 76 > 80"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Афанасий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Николая Степанова | Катерина Афанасьева | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Хавроня's patronymic and marriage record are not given in the 1816 and 1834 revision lists (women were omitted in 1811); church marriage or confession books around 1805–1812 are needed.",
+  "MM: requires marriage record of Роман Николаев Колесник and Хавроня and earlier revision/confession lists.",
+  "FFM: Николай Степанов Колесник was born around 1735; records earlier than the 1795 revision list are needed.",
+  "FMM: Катерина Афанасьева was born around 1745; earlier revision or church records are needed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 71471,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1247
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "task": "cherep-2",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.07954,
+ "minutes": 3.52,
+ "people": {
+  "F": {
+   "given": "Иван",
+   "patronymic": "Стефанов",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "м | глава | Иван Иванов Шпотало | - > 39  [second reader: surname Шиткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "м | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "м | глава | Стефан Федоров Штокало | - > 45  [second reader: age 43]\nм | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "M": {
+   "given": "София",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "f | жена его | София Афанасьева | 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Федоров",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "м | глава | Стефан Федоров Штокало | - > 45  [second reader: age 43]\nм | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Даниилова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "f | жена его | Анастасия Даниилова | 33"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: София Афанасьева appears only as the wife of Иван Стефанов in 1817; her father is not named in the provided volumes.",
+  "FFF: the 1802 confession list names Стефан Федоров Штокало as head but does not name his parents; no earlier volume is provided."
+ ],
+ "run": {
+  "tokens": {
+   "input": 8316,
+   "cached": 37120,
+   "cache_write": 0,
+   "output": 16901
+  },
+  "error": null,
+  "note": null
+ }
+}

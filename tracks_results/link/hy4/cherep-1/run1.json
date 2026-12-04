@@ -1,0 +1,13 @@
+{
+ "task": "cherep-1",
+ "system": "hy4 (link track)",
+ "cost_usd": 0.05859,
+ "minutes": 6.42,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "tokens": {},
+  "error": "Truncated: output limit reached before an answer",
+  "note": "Truncated: output limit reached before an answer"
+ }
+}

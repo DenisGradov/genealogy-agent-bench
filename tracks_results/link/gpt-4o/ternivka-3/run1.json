@@ -1,13 +1,71 @@
 {
  "task": "ternivka-3",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.09345,
+ "minutes": 0.07,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 599,
+     "quote": "глава | Яков Васильев Третяк | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 25,
+     "quote": "глава | Яков Васильев Ширетенко | 26 > 44 [second reader: surname Третяк]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": null,
+   "surname": null,
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 599,
+     "quote": "жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Тихонов",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "глава | Василий Тихонов Мирошник | - > 46 [second reader: name Михайло]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 598,
+     "quote": "глава | Василий Тихонов Мирошник | 35 > 39"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: No mother's patronymic or surname specified in the available records.",
+  "FM: Continuation beyond grandparents is not viable due to lack of sufficient information."
+ ],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 381,
+   "cached": 70272,
+   "cache_write": 0,
+   "output": 466
+  },
+  "error": null,
+  "note": null
  }
 }

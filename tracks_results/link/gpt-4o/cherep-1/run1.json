@@ -1,13 +1,55 @@
 {
  "task": "cherep-1",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.03,
- "people": {},
+ "cost_usd": 0.11313,
+ "minutes": 0.16,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанов",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "м | глава семьи | Афанасий Стефанов Кривенчук | - > 32"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "м | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "м | глава семьи | Афанасий Стефанов Кривенчук | - > 32"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "м | глава семьи | Василий Стефанов Кривенчук | - > 36"
+    }
+   ]
+  }
+ },
  "missing_books": [],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 43851,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 350
+  },
+  "error": null,
+  "note": null
  }
 }

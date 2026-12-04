@@ -1,1 +1,1 @@
-{"volume": "DAKO_280-2-63", "frame": 1672, "system": "deepseek-flash", "cost_usd": 0.0393, "seconds": 143.9, "tokens": {"input": 3000, "cached": 0, "cache_write": 0, "output": 32000}, "answer": null, "raw": ""}
+{"volume": "DAKO_280-2-63", "frame": 1672, "system": "deepseek-flash", "cost_usd": 0.03847, "seconds": 129.2, "tokens": {"input": 184, "cached": 2816, "cache_write": 0, "output": 32000}, "answer": null, "raw": ""}

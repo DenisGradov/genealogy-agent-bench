@@ -1,0 +1,133 @@
+{
+ "task": "ternivka-12",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.14619,
+ "minutes": 8.1,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Никифора Алексеева | Елеазар Никифоров Загородний | новорожденный > 12"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "жена (вдова) Никифора Алексеева | Домна | 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "сын Алексея Григорьева | Никифор Алексеев Загородний | 16 > - | умер 1827"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "сын Алексея | Никифор | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "Алексеев сын | Никифор | - > 12 | вновь рожденный"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "жена Алексея Григорьева | Марья | 48"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "муж Марьи Остаповой (сестры) | Алексей Григорьев | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сестра | Марья Остапова | 28"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "глава | Алексей Григорьев Загородний | 50 > 68"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "сестра | Марья Остапова | 28"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "глава; хлебопашец | Иван Остапов Ободовский | - > 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Домна is recorded in 1834 only as Никифор's wife (widow), without a patronymic, so her father cannot be identified",
+  "MM: Домна's mother is nowhere named (no patronymic, no parental household)",
+  "FFM: Алексей's father is known only from the patronymic Григорьев; his own household and wife are absent (by 1795 Алексей already lives in his wife's household)",
+  "FMM: the mother of the Остапов siblings is not in the 1795 list; Прасковья Дмитриева there is the wife of the head Иван, not of Остап",
+  "above FFF and FMF: Григорий and Остап are known only by patronymic and are not themselves listed, so their parents cannot be traced"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70132,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 892
+  },
+  "error": null,
+  "note": null
+ }
+}

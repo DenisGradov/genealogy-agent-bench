@@ -1,0 +1,149 @@
+{
+ "task": "ternivka-1",
+ "system": "gemini-4-carbon (link track)",
+ "cost_usd": 0.31697,
+ "minutes": 2.26,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихач",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | брат Василия Васильева (глава двора 2) | Григорий Васильев Лихач | 26 > - | умер 1822"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Григория Васильева | Трофим Григорьев | новорожденный > 7  [second reader: name Митрофан]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Григория Васильева | Пелагея | 43"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Григория Васильева | Пелагея | 25"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лиховась",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Василий Петров Лиховась | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Василия Петрова | Григорий | - > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | глава | Василий Петров Лихочай | 40 > - | бежал 1811  [second reader: surname Лихачев]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "quote": "m | сын Василия Петрова | Григорий | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Василий Петров Лифочак | - > - | умер 1813  [second reader: surname Лихочай]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | другой сын Василия Петрова | Григорий Васильев | 22 > 26"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Василия Петрова | Агафия | 51"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Василий Петров Лиховась | - > 40"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Василия Петрова | Агафья Петрова | 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: patronymic and maiden surname of Pelageya (M) are omitted in the 1816 and 1834 revision lists; parish marriage records (metric books) or confession lists from ca. 1810 are needed",
+  "MM: parents of Pelageya (M) cannot be identified without marriage records (metric books) showing her maiden family",
+  "FFM: Vasilii Petrov Likhovas is already a 40-year-old household head in the earliest available revision list (1795); pre-1795 revision or confession lists are needed",
+  "FMM: Agafya Petrova is already married in the 1795 revision list; earlier marriage records or confession lists are needed to identify her mother",
+  "FFFF: known only down to FFF's given name (Petr) via patronymic in 1795; pre-1795 records are needed",
+  "FMFF: known only down to FMF's given name (Petr) via patronymic in 1795; pre-1795 records are needed"
+ ],
+ "run": {
+  "tokens": {
+   "input": 71477,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 1553
+  },
+  "error": null,
+  "note": null
+ }
+}

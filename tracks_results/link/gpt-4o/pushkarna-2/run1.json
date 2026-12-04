@@ -1,13 +1,59 @@
 {
  "task": "pushkarna-2",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.0481,
+ "minutes": 0.07,
+ "people": {
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Данилов",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 882,
+     "quote": "слава|Григорей Данилов Журавель||от|184|207|ров||1795:СД|"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 522,
+     "quote": "m | глава | Полуй|Журавель|40 | 50;"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 522,
+     "quote": "m | глава | Данило Григорьев Журавель | 42 > 55"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "m | глава | Данило Григорьев Журавель | 42 > 55"
+    }
+   ]
+  }
+ },
+ "missing_books": {
+  "M": "Mother not identifiable due to lack of specific information in transcriptions.",
+  "FM": "No evidences available for identifying the father's mother.",
+  "MF": "No evidences available for identifying the mother's father."
+ },
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 1348,
+   "cached": 32640,
+   "cache_write": 0,
+   "output": 393
+  },
+  "error": null,
+  "note": null
  }
 }

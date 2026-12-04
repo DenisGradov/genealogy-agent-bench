@@ -1,13 +1,66 @@
 {
  "task": "pushkarna-6",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.04723,
+ "minutes": 0.07,
+ "people": {
+  "F": {
+   "given": "Василей",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "глава | Василий Якимов Кнуренко | 26 > 30"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "глава | Яким Артемов Хнуренко | 39 > - | умер 1808"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "жена | Матрена | 28"
+    }
+   ]
+  }
+ },
+ "missing_books": {
+  "M": "No records hint at the mother's identity.",
+  "MF": "No records hint at the mother's father's identity.",
+  "MM": "No records hint at the mother's mother's identity.",
+  "FMF": "No records hint at the father's mother's father.",
+  "FMM": "No records hint at the father's mother's mother.",
+  "FFF": "No records hint at the father's father's father identity.",
+  "FFM": "No records hint at the father's father's mother identity."
+ },
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 448,
+   "cached": 33536,
+   "cache_write": 0,
+   "output": 419
+  },
+  "error": null,
+  "note": null
  }
 }

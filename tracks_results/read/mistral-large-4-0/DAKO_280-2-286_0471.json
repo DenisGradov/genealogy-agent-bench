@@ -1,0 +1,1 @@
+{"volume": "DAKO_280-2-286", "frame": 471, "system": "mistral-large-4-0", "cost_usd": 0.03748, "seconds": 206.7, "tokens": {"input": 5541, "cached": 0, "cache_write": 0, "output": 16000}, "answer": null, "raw": ""}

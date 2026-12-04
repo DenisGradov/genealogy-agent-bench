@@ -1,0 +1,93 @@
+{
+ "task": "ternivka-17",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.05603,
+ "minutes": 0.42,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | 8 > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "m | сын Ильи Данилова | Андрей | новорожденный > 8"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 28"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "f | жена Ильи Даниилова | Анна | 48"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "Мельниченко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: The name of Andrei Ilyin's wife is omitted (left blank) in the 1834 revision list (household 32)."
+ ],
+ "run": {
+  "tokens": {
+   "input": 70812,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 778
+  },
+  "error": null,
+  "note": null
+ }
+}

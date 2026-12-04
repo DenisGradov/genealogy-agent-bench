@@ -1,0 +1,83 @@
+{
+ "task": "pushkarna-4",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.01276,
+ "minutes": 0.79,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | сын Степана | Степан Степанов | вновь рожденный > 11"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | сын Степана | Степан Степанов | 11 > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38  [second reader: name Марья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no record names the mother of Stepan Stepanov; the 1795 entry lists Stepan Stepanov as a fugitive assigned in 1793, with no wife or parents.",
+  "MF: no record names Marfa's father; Marfa appears only as the wife of Stepan Stepanov in 1816.",
+  "MM: no record names Marfa's mother.",
+  "FFM: no record names the mother of the inferred grandfather Stepan; he is known only from the patronymic Степанов in his son's name."
+ ],
+ "run": {
+  "tokens": {
+   "input": 438,
+   "cached": 35968,
+   "cache_write": 0,
+   "output": 10348
+  },
+  "error": null,
+  "note": null
+ }
+}

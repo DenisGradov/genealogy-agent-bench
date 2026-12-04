@@ -1,0 +1,89 @@
+{
+ "task": "cherep-3",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.09835,
+ "minutes": 0.67,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григорьев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: Anna Ivanova is listed as Vasily's wife in 1802, but she was 29 and Yakim was 15 (and his brother Pavel was 19). She is certainly a stepmother. Biological mother died before 1802.",
+  "MF: Anton is not found in the 1802 or 1817 records.",
+  "MM: not found in the available records.",
+  "FFM: died before 1802.",
+  "FFFF: died before 1802."
+ ],
+ "run": {
+  "tokens": {
+   "input": 44267,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 818
+  },
+  "error": null,
+  "note": null
+ }
+}

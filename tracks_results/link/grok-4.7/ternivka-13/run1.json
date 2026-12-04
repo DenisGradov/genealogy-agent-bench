@@ -1,0 +1,147 @@
+{
+ "task": "ternivka-13",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.04841,
+ "minutes": 6.08,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Афанасьев",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "сын Василия Афанасьева | Иван Васильев Клименко | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "сын Афанасия Кузьмина | Василий Афанасьев Клименко | 3 > 21"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "сын Афанасия | Василь | новорожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Дария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "жена Василия Афанасьева | Дария | 21"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Кузьмин",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "глава | Афанасий Кузьмин Клименко | 25 > 43"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "сын Афанасия Кузьмина | Василий Афанасьев Клименко | 3 > 21"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "сын Кузьмы Климова | Афанасий | 21 > 25"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Васильева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "жена Афанасия Кузьмина | Настасья Васильева | 18"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "жена Афанасия Кузьмина | Настасья | 36"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Кузьма",
+   "patronymic": "Климов",
+   "surname": "Клименко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "глава | Кузьма Климов Клименко | 56 > - | умер 1815"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "сын Кузьмы Климова | Афанасий | 21 > 25"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "quote": "Козьмин сын | Афанасий | 5 > 21"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "брат Корния | Кузма Климентьев | - > 40"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Маланья",
+   "patronymic": "Матвеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "жена Кузмы Климентьева | Маланья Матвеева | 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "жена Кузьмы Климова | Меланья | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFFF: Кузьма's father is attested only by a patronymic, and the form conflicts — Климентьев (1795) vs Климов (1811, 1816) — so the given name cannot be fixed between Климентий and Клим; no revision names him",
+  "FFFM: no revision names Кузьма's mother",
+  "MF: Дария is recorded without patronymic or surname, so her father cannot be traced",
+  "MM: Дария's mother cannot be traced (no patronymic recorded)"
+ ],
+ "run": {
+  "tokens": {
+   "input": 4592,
+   "cached": 66688,
+   "cache_write": 0,
+   "output": 981
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -195,6 +195,26 @@ class Meter:
 
 # ---------- providers ----------
 
+def billed_output(u):
+    """Output tokens a provider bills. Some OpenAI-compatible APIs (Gemini, xAI) leave hidden
+    reasoning tokens out of completion_tokens but bill them as output: take them from
+    total_tokens or from the reasoning counter, whichever is larger."""
+    out = getattr(u, 'completion_tokens', 0) or 0
+    prompt = getattr(u, 'prompt_tokens', 0) or 0
+    total = getattr(u, 'total_tokens', 0) or 0
+    d = getattr(u, 'completion_tokens_details', None)
+    reasoning = (getattr(d, 'reasoning_tokens', 0) or 0) if d else 0
+    return max(out, total - prompt, out + reasoning if total and total - prompt > out else out)
+
+
+def exact_cost(u):
+    """Dollars as the provider itself states them, when it does (xAI: cost_in_usd_ticks)."""
+    ticks = getattr(u, 'cost_in_usd_ticks', None)
+    if ticks is None and getattr(u, 'model_extra', None):
+        ticks = u.model_extra.get('cost_in_usd_ticks')
+    return ticks / 1e10 if isinstance(ticks, (int, float)) else None
+
+
 class AnthropicProvider:
     """Messages API, manual tool loop, append-only history, automatic prompt caching.
     No fallback model on purpose: a benchmark row must be one model."""
@@ -288,7 +308,11 @@ class OpenAIProvider:
         u = r.usage
         details = getattr(u, 'prompt_tokens_details', None)
         cached = (getattr(details, 'cached_tokens', 0) or 0) if details else 0
-        meter.add((u.prompt_tokens or 0) - cached, cached, 0, u.completion_tokens or 0)
+        before = meter.usd
+        meter.add((u.prompt_tokens or 0) - cached, cached, 0, billed_output(u))
+        exact = exact_cost(u)
+        if exact is not None:
+            meter.usd = before + exact
         m = r.choices[0].message
         msg = {'role': 'assistant', 'content': m.content or ''}
         calls = []

@@ -1,0 +1,75 @@
+{
+ "task": "pushkarna-4",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.0782,
+ "minutes": 0.36,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "m | глава | Степан Степанов Пивненко | 25 > 41  [second reader: surname Пиненко]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марфа",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "f | жена Степана Степанова | Марфа | 38  [second reader: name Марья]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "surname": "Пивненко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "m | глава | Степан Степанов Пивненко | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "m | явившейся из бегов, причислен по указу Харьковской казенной палаты в 1793 году | Степан Степанов Тывен? | - > 25  [second reader: surname Пивень]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: the father was recorded as a returned runaway in 1793, his parents are not found in the 1782 revision",
+  "FM: the father was recorded as a returned runaway in 1793, his parents are not found in the 1782 revision",
+  "MF: the mother's patronymic is not recorded",
+  "MM: the mother's patronymic is not recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 34739,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 727
+  },
+  "error": null,
+  "note": null
+ }
+}

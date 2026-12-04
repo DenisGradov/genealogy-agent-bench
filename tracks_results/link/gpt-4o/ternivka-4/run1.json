@@ -1,13 +1,48 @@
 {
  "task": "ternivka-4",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.0924,
+ "minutes": 0.05,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исакий",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: not found in available records",
+  "FM: not found in available records",
+  "MF: not found in available records"
+ ],
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 1145,
+   "cached": 69504,
+   "cache_write": 0,
+   "output": 266
+  },
+  "error": null,
+  "note": null
  }
 }

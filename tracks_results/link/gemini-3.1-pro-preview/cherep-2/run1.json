@@ -1,0 +1,98 @@
+{
+ "task": "cherep-2",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.09944,
+ "minutes": 0.85,
+ "people": {
+  "F": {
+   "given": "Иоанн",
+   "patronymic": "Стефанов",
+   "surname": "Шевчило",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "m | глава | Иван Иванов Шпотало | - > 39  [second reader: surname Шиткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    }
+   ]
+  },
+  "M": {
+   "given": "София",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "f | жена его | София Афанасьева | 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Федоров",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | глава | Стефан Федоров Штокало | - > 45  [second reader: age 43]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Даниилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "f | жена его | Анастасия Даниилова | 33"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "m | дѣти ихъ | Иван | - > 16"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: no earlier records to find the father of Стефан Федоров",
+  "FFM: no earlier records to find the mother of Стефан Федоров",
+  "FMF: no earlier records to find the father of Анастасия Даниилова",
+  "FMM: no earlier records to find the mother of Анастасия Даниилова",
+  "MF: no earlier records to find the father of София Афанасьева",
+  "MM: no earlier records to find the mother of София Афанасьева"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44266,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 909
+  },
+  "error": null,
+  "note": null
+ }
+}

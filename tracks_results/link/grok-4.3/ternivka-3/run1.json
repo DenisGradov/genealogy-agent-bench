@@ -1,0 +1,37 @@
+{
+ "task": "ternivka-3",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08473,
+ "minutes": 0.21,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44  [second reader: surname Третяк] ... m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 67386,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 189
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "task": "ternivka-8",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.01196,
+ "minutes": 0.76,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Демьяна Афонасьева | Федосья | 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афонасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Афонасия Иванова | Авдотья | 52"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: mother of Афонасий Иванов Ремез is not named in the available 1816 or 1834 records; no record for Ivan Remez was found.",
+  "MF: father of Федосья, Peter's mother, is unknown; she is recorded only as Demyan's wife, without patronymic or surname.",
+  "MM: mother of Федосья is unknown for the same reason.",
+  "FMF: parents of Авдотья, wife of Афонасий and likely mother of Demyan, are not named.",
+  "FMM: parents of Авдотья are not named."
+ ],
+ "run": {
+  "tokens": {
+   "input": 431,
+   "cached": 75136,
+   "cache_write": 0,
+   "output": 9486
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,1 @@
+{"volume": "DAKhO_31-141-57", "frame": 299, "system": "gpt-6-luna", "cost_usd": 0.00234, "seconds": 27.4, "tokens": {"input": 5925, "cached": 0, "cache_write": 0, "output": 3491}, "answer": {"households": [{"no": "349", "persons": []}]}, "raw": null}

@@ -1,0 +1,80 @@
+{
+ "task": "cherep-2",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.02066,
+ "minutes": 1.37,
+ "people": {
+  "F": {
+   "given": "Иоанн",
+   "patronymic": "Стефанов",
+   "surname": "Шеткало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "m | глава | Иван Иванов Шпотало | - > 39  [second reader: surname Шиткало]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    }
+   ]
+  },
+  "M": {
+   "given": "София",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "f | жена его | София Афанасьева | 26"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "m | глава | Иоанн Стефанов Шевчило | - > 33  [second reader: surname Шеткало]"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Афанасий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "f | жена его | София Афанасьева | 26"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no record identifies the wife of Stefan (FF) or the mother of Ioann Stefanov.",
+  "MM: no record identifies the wife of Afanasy (MF) or the mother of Sofia Afanasieva.",
+  "FFF/FFM/MMF etc.: the records do not go beyond the patronymic Stefan and the patronymic Afanasy."
+ ],
+ "run": {
+  "tokens": {
+   "input": 455,
+   "cached": 44928,
+   "cache_write": 0,
+   "output": 16876
+  },
+  "error": null,
+  "note": null
+ }
+}

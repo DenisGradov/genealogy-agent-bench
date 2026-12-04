@@ -1,0 +1,86 @@
+{
+ "task": "ternivka-17",
+ "system": "deepseek-flash (link track)",
+ "cost_usd": 0.00968,
+ "minutes": 0.56,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 32,
+     "quote": "m | сын Андрея Ильина | Максим | новорожденный > 3"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 32,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | 8 > 12"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | глава | Илья Даниилов Мельниченко | 51 > 55"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 28"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "f | жена Ильи Даниилова | Анна | 48"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: 1834 household 32 names only «жена Андрея Ильина» with age 31, without a given name; earlier records do not name Andrey's wife.",
+  "FFM: no record names the wife of Данило, father of Илья; only Ilya's patronymic survives.",
+  "MF and MM: the mother of Максим is unnamed, so her parents cannot be identified.",
+  "FFFF: no record names the father of Данило; only Ilya's patronymic survives."
+ ],
+ "run": {
+  "tokens": {
+   "input": 438,
+   "cached": 75136,
+   "cache_write": 0,
+   "output": 7583
+  },
+  "error": null,
+  "note": null
+ }
+}

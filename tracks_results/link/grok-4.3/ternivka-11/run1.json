@@ -1,0 +1,60 @@
+{
+ "task": "ternivka-11",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08511,
+ "minutes": 0.29,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "м | сын Василия Степанова | Давыд Васильев Алексеенко | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "м | другой сын Степана Алексеева | Василий Степанов Алексеенко | 11 > 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "м | глава | Степан Алексеев Алексеенко | 56 > - | умер 1830"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "м | глава | Степан Алексеев Алексеенко | 56 > 60"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "м | глава | Степан Алексеев Алексеенко | 40 > 56"
+    }
+   ]
+  }
+ },
+ "missing_books": [],
+ "run": {
+  "tokens": {
+   "input": 67378,
+   "cached": 128,
+   "cache_write": 0,
+   "output": 343
+  },
+  "error": null,
+  "note": null
+ }
+}

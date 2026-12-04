@@ -1,0 +1,98 @@
+{
+ "task": "cherep-6",
+ "system": "gemini-3.1-pro-preview (link track)",
+ "cost_usd": 0.09903,
+ "minutes": 0.71,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукіан",
+   "patronymic": "Петров",
+   "surname": "Трепак",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "m | глава | Лукіан Петров Трепак | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | дѣти ихъ | Евфимия | 7"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Матрона",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | жена его | Матрона Алексеева | 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | дѣти ихъ | Евфимия | 7"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: Онуфрий is not found in the 1802 census",
+  "FM: not found in the 1802 census",
+  "MFF: father of Лукиан is not listed with him in the 1802 census",
+  "MFM: mother of Лукиан is not listed with him in the 1802 census",
+  "MMF: father of Матрона is not listed with her in the 1802 census",
+  "MMM: mother of Матрона is not listed with her in the 1802 census"
+ ],
+ "run": {
+  "tokens": {
+   "input": 44267,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 875
+  },
+  "error": null,
+  "note": null
+ }
+}

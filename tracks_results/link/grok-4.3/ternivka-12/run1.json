@@ -1,0 +1,59 @@
+{
+ "task": "ternivka-12",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.08461,
+ "minutes": 0.22,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "м | сын Никифора Алексеева | Елеазар Никифоров Загородний | новорожденный > 12"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Загородний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "м | глава | Алексей Григорьев Загородний | 50 > 68"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "м | зять их | Алексей Григорьев Загаричный | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "м | муж Марьи Остаповой (сестры) | Алексей Григорьев | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no record names the mother",
+  "FM: no record reaches this generation",
+  "MF: no record reaches this generation"
+ ],
+ "run": {
+  "tokens": {
+   "input": 66999,
+   "cached": 512,
+   "cache_write": 0,
+   "output": 304
+  },
+  "error": null,
+  "note": null
+ }
+}

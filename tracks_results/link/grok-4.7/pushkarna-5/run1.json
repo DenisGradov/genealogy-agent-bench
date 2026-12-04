@@ -1,0 +1,144 @@
+{
+ "task": "pushkarna-5",
+ "system": "grok-4.7 (link track)",
+ "cost_usd": 0.07417,
+ "minutes": 6.33,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "глава | Осип Федоров Котенко | 20 > 36"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "глава | Осип Федоров Потенко | 36 > 40"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осипа Федорова сынъ | Герасим | 6 > 10"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "у него дети сыновья | Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "Осип Федоров Нотенко | 7 > 20 [second reader: surname Потенко]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "глава | Федор Семенов Потенко | 47 > 60"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "глава | Осип Федоров Котенко | 20 > 36"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "жена его | Марфа Ефремова | 46"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "жена Федора Семенова | Марья Ефремова | 46 > 59"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "Котенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "глава | Федор Семенов Котенко | - > 47"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "глава | Федор Семенов Потенко | 47 > 60"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ефрем",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "жена его | Марфа Ефремова | 46"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "жена Федора Семенова | Марья Ефремова | 46 > 59"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: 1795 names the wife Ксения Степанова (frame 260), before Герасим was born; 1816 names the wife Анна (frame 899) in the household with him; no death or remarriage note, so which woman bore him (about 1805) is not stated",
+  "FFM: the earliest list, 1782, already has Федор Семенов aged 47 as head, and no mother is written",
+  "FMM: no mother of Марфа Ефремова is named in any list",
+  "FFFF: Семен is recovered only from the patronymic Семенов; no list names his father"
+ ],
+ "run": {
+  "tokens": {
+   "input": 33828,
+   "cached": 1152,
+   "cache_write": 0,
+   "output": 989
+  },
+  "error": null,
+  "note": null
+ }
+}

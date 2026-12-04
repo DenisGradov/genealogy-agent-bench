@@ -1,0 +1,108 @@
+{
+ "task": "ternivka-8",
+ "system": "gemini-3.8-flash (link track)",
+ "cost_usd": 0.05675,
+ "minutes": 0.94,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афанасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | сын Афанасия | Демьян | вновь рожденный > 10"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | афанасиев сын | Демьян | 10 > 14"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Демьяна Афонасьева | Федосья | 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "m | брат 2-й | Афанасий Иванов | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | брат Лаврентия | Афанасий | 20 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Афанасия Иванова | Авдотья | 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Афонасия Иванова | Авдотья | 52"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: earlier records before the 1795 revision list are missing",
+  "FFM: earlier records before the 1795 revision list are missing",
+  "FMF: maiden name and parentage of father's mother are not recorded",
+  "FMM: maiden name and parentage of father's mother are not recorded",
+  "MF: maiden name and parentage of mother are not recorded",
+  "MM: maiden name and parentage of mother are not recorded"
+ ],
+ "run": {
+  "tokens": {
+   "input": 70813,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 971
+  },
+  "error": null,
+  "note": null
+ }
+}

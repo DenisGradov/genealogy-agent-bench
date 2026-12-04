@@ -1,0 +1,20 @@
+{
+ "task": "ternivka-13",
+ "system": "grok-4.3 (link track)",
+ "cost_usd": 0.01563,
+ "minutes": 0.26,
+ "people": {},
+ "missing_books": [
+  "F: no matching record for Ivan Vasiliev Klimenko (b. ~1832) or his father Vasily Klimenko in any revision list; closest Klimenko households (e.g. 1834 hh43 Vasily Korneev b.~1779) do not contain a son Ivan of the correct age"
+ ],
+ "run": {
+  "tokens": {
+   "input": 1841,
+   "cached": 65664,
+   "cache_write": 0,
+   "output": 78
+  },
+  "error": null,
+  "note": null
+ }
+}
