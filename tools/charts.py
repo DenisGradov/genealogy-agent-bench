@@ -159,7 +159,7 @@ def chart_cost(rows, stamp):
         ax.scatter(r['usd_task'], r['whole'], s=70, color=c if solid else SURFACE, edgecolor=c, linewidth=1.5, zorder=3)
         below = maker(r['name']) == 'DeepSeek'
         left = r['usd_task'] > 2.8
-        ax.annotate(label(r['name']), (r['usd_task'], r['whole']), xytext=(-7 if left else 7, -14 if (below or left) else 6),
+        ax.annotate(label(r['name']), (r['usd_task'], r['whole']), xytext=(-7 if left else 7, 7 if base(r['name']) != r['name'] else -14 if (below or left) else 6),
                     textcoords='offset points', fontsize=8.5, ha='right' if left else 'left')
     ax.set_xscale('log')
     ax.set_xticks([0.1, 0.2, 0.5, 1, 2, 5])
