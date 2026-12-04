@@ -102,6 +102,18 @@ A v0.2 reference and result score the same in 0.2.1 except:
   pages instead of frames (an overclaim may appear or disappear);
 - references that use `deciding` (new in 0.2.1) are scored by rule 13.
 
+## First names (1.0)
+
+A first name is compared by name, not by spelling. Forms of one name are one
+name: church and folk forms (Евдокия = Авдотья = Евдотья, Иоанн = Иван,
+Стефан = Степан, Иоаким = Яким = Аким, Евстафий = Остап), the endings -ья /
+-ия and -ей / -ий (Агафья = Агафия, Василей = Василий), and the letter rules
+above. The list is in `score.py` (`_GIVEN_FORMS`) and is conservative: names
+that are merely close (Яков / Яким, Марья / Марфа, Исай / Исаак) stay
+different. Before 1.0 only exact spellings and the reference's own
+`given_variants` matched, so a right person written in another form could be
+scored as a wrong person; 0.2.1 scores can only go up under 1.0.
+
 ## Planned: skill tracks
 
 Family tasks measure everything at once. Narrow tracks will show where a

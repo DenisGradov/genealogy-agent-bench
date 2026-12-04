@@ -106,9 +106,90 @@ def detail_errors(slot, who, g, reference_people):
     return n
 
 
+# Forms of one first name (church, folk, Ukrainian and scribal spellings). Each
+# line is one name; a form belongs to one line only. Compared after norm() and
+# after the ending rules of given_key() (-ья = -ия, -ей = -ий).
+_GIVEN_FORMS = (
+    'авдотия евдокия евдотия овдотия явдоха евдоха',
+    'аксиния ксения оксиния оксения аксения',
+    'анастасия настасия настасия',
+    'агафия агафа гафия',
+    'акулина акилина кулина килина',
+    'арина ирина орина ярина',
+    'афросиния ефросиния евфросиния фросина ефросина евросиния',
+    'екатерина катерина',
+    'елена алена олена',
+    'ефимия евфимия ефимя',
+    'мария мариа',
+    'марфа марта',
+    'матрона матрена мотрона мотря',
+    'меланья мелания маланья малания',
+    'пелагея палагея пелагия палагия',
+    'прасковия параскева параскевия параска парасковия парасковея',
+    'татияна татиана татианна',
+    'улияна иулияна иулиания улиана ульяна иулианна юлиания',
+    'федосия феодосия',
+    'феодора федора',
+    'харитина харитя',
+    'авраам аврам абрам',
+    'алексий алекса олексий',
+    'афанасий афонасий опанас',
+    'василий василь',
+    'гавриил гаврило гаврила гаврил',
+    'даниил данило данила данил',
+    'дмитрий димитрий дмитро',
+    'евстафий остап остафий',
+    'емельян омельян амельян емилиан',
+    'ефим евфимий ефимий юхим',
+    'иван иоанн',
+    'илья илия',
+    'иосиф осип',
+    'кирилл кирило кирила кирил',
+    'кузьма козьма кузма',
+    'лукьян лукиян лукиан',
+    'михаил михайло михайла',
+    'никифор ничипор',
+    'николай микола',
+    'павел павло',
+    'петр петро',
+    'семен симеон семион',
+    'степан стефан',
+    'федор феодор',
+    'яким иоаким аким еким',
+    'яков иаков',
+)
+
+
+def given_key(s):
+    """One key for all forms of a first name; an unknown name is its own key."""
+    w = norm(s)
+    if w.endswith('ья'):
+        w = w[:-2] + 'ия'
+    elif w.endswith('ей'):
+        w = w[:-2] + 'ий'
+    return _GIVEN_KEY.get(w, w)
+
+
+def _build_given_keys():
+    table = {}
+    for line in _GIVEN_FORMS:
+        forms = line.split()
+        for f in forms:
+            if f.endswith('ья'):
+                f = f[:-2] + 'ия'
+            elif f.endswith('ей'):
+                f = f[:-2] + 'ий'
+            assert table.get(f, forms[0]) == forms[0], f'{f} is in two name groups'
+            table[f] = forms[0]
+    return table
+
+
+_GIVEN_KEY = _build_given_keys()
+
+
 def same_person(ref, got):
-    names = {norm(ref.get('given'))} | {norm(v) for v in ref.get('given_variants', [])}
-    return norm(got.get('given')) in names
+    names = {given_key(ref.get('given'))} | {given_key(v) for v in ref.get('given_variants', [])}
+    return given_key(got.get('given')) in names
 
 
 def status_of(p):

@@ -1,6 +1,6 @@
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from score import score, norm
+from score import score, norm, same_person
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def load(n): return json.load(open(os.path.join(ROOT, 'examples', n), encoding='utf-8'))
@@ -260,3 +260,19 @@ def test_example_without_deciding_flags_shows_the_old_problem():
     o = score(ref, load('result.json'))
     assert o['legibility']['FFF'] == 'clear' and o['overclaim_legibility'] == 0
     assert o['score'] == 45.0  # FFF is disputed, so the points do not change
+
+
+def test_forms_of_one_first_name_are_one_person():
+    for a, b in [('Авдотья', 'Евдотья'), ('Авдотья', 'Евдокія'), ('Яким', 'Іоакимъ'), ('Степан', 'Стефанъ'),
+                 ('Василий', 'Василей'), ('Григорий', 'Григорей'), ('Пелагея', 'Палагея'),
+                 ('Афросинья', 'Евфросинія'), ('Осип', 'Иосиф'), ('Данило', 'Даниилъ'), ('Иван', 'Іоаннъ'),
+                 ('Агафья', 'Агафія'), ('Остап', 'Евстафий'), ('Прасковья', 'Параскева')]:
+        assert same_person({'given': a}, {'given': b}), (a, b)
+        assert same_person({'given': b}, {'given': a}), (b, a)
+
+
+def test_different_first_names_stay_different():
+    for a, b in [('Яков', 'Яким'), ('Иван', 'Илья'), ('Марья', 'Марфа'), ('Федор', 'Федот'),
+                 ('Анна', 'Агафья'), ('Демьян', 'Данило'), ('Ефим', 'Яким'), ('Алексей', 'Александр'),
+                 ('Евдокия', 'Евфимия'), ('Исай', 'Исаак'), ('Матвей', 'Мартын'), ('Ксения', 'Устинья')]:
+        assert not same_person({'given': a}, {'given': b}), (a, b)

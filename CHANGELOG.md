@@ -2,7 +2,10 @@
 
 ## 1.0 (2026-12-04)
 
-Scoring rules are unchanged since 0.2.1: old scores stay the same.
+One scoring change since 0.2.1: forms of one first name are one name
+(docs/SCORING.md, «First names»). Found by the first real runs: a right person
+written «Евдотья» for «Авдотья» was scored as a wrong one. Old scores can
+only go up.
 
 - Task set 1.0: 31 tasks (`tasks/README.md`, `tasks/TASKSET.json`) from three
   places: Ternivka (Kiev guberniya, revision lists 1795–1834), Pushkarna
