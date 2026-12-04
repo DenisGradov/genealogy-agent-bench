@@ -1,19 +1,20 @@
 # Genealogy Agent Bench
 
 A benchmark for building family trees from scanned handwritten archive books.
-Any system can take it: a pipeline, an agent with a prompt, a person.
-It measures how much of the provable tree is found and how much is invented.
+Any system can take it: a model with tools, a pipeline, a person. It measures
+how much of the provable tree is found and how much is invented.
 
-Version 0.3 ([CHANGELOG.md](CHANGELOG.md)).
+Scorer 1.0, task set 1.0 ([CHANGELOG.md](CHANGELOG.md)). Русский: [README.ru.md](README.ru.md).
 
 ## A task
 
 Input: [AGENT.md](AGENT.md) (the instruction), `task.json` (one person: name,
-birth year, village) and a folder of page images from public-domain volumes.
-Output: `result.json`: each ancestor by place in the pedigree (`F` father,
-`FM` father's mother, ...), `proved` or `likely`, with evidence: volume,
-frame, quote. The reference was read from the frames twice, the second time
-blind; it is the record, not a model's answer.
+birth year, village) and page images of public-domain volumes: 650 to 3200
+frames per volume, the village is one of many. Output: `result.json`: each
+ancestor by place in the pedigree (`F` father, `FM` father's mother, ...),
+`proved` or `likely`, with volume, frame and quote.
+
+31 tasks, 198 ancestors, 11 volumes from three places: [tasks/README.md](tasks/README.md).
 
 ## Score
 
@@ -23,49 +24,61 @@ blind; it is the record, not a model's answer.
 | right person, `likely` where `proved` | 0.5 |
 | right person, `proved` where only `likely` | 0 (overclaim) |
 | wrong person, `proved` / `likely` | −2 / −0.5 |
+| nothing | 0 |
 
-Score = points / ancestors in the reference. A false `proved` or an overclaim
-makes the run *not clean*. Scores are split by legibility (`clear`, `hard`,
-`marginal`). Rules: [docs/SCORING.md](docs/SCORING.md).
+Score = points / ancestors in the reference, in %. Slots where two readings of
+the record disagree are `disputed`: either reading is accepted. Results are
+split by legibility of the deciding record (`clear`, `hard`, `marginal`).
+Rules: [docs/SCORING.md](docs/SCORING.md).
 
-## Tasks
+## Results
 
-| Task | Region, period | Volumes | Slots | Legibility |
-|---|---|---|---|---|
-| [ternivka-1](tasks/ternivka-1/) | Kiev guberniya, revision lists 1795–1834 | 4 (4577 pages, 4.1 GB) | 6 | 3 clear, 3 hard |
+[LEADERBOARD.md](LEADERBOARD.md). Two tables are planned: **Models** (the same
+simple agent, `agents/simple_agent.py`, for every model) and **Systems** (any
+engine that hands in `result.json`). Three runs per task; mean, lowest and
+highest run, invented ancestors, cost and time.
 
-## Run
+Floors: an empty answer scores 0 %; the father's name taken from the
+patronymic without opening a book scores 8.3 %.
 
-1. `pip install -r requirements.txt`
-2. `python tools/fetch_volumes.py tasks/ternivka-1/task.json --out run/volumes`
-3. Copy `AGENT.md` and `tasks/ternivka-1/task.json` into `run/`. Nothing else, never the reference.
-4. Run the system in `run/` with the network off; it writes `run/result.json`.
-5. `python score.py tasks/ternivka-1/reference.json run/result.json`
+## Run in five minutes
 
-Details and an example command: [docs/PROTOCOL.md](docs/PROTOCOL.md#running-a-system).
-
-## Report a result
-
-The whole score line, never the score alone, for example:
 ```
-Score 83.3 % (5.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 1, missed 1 (book in set 1, not in set 0), $ per scored ancestor 0.4, minutes 25, clean
+pip install -r requirements.txt anthropic        # or openai
+python tools/fetch_volumes.py tasks/ternivka-1/task.json --out work/volumes   # 4.1 GB, polite
+python agents/simple_agent.py tasks/ternivka-1/task.json --volumes work/volumes \
+    --out work/result.json --provider anthropic --model claude-opus-5-5 --max-usd 6
+python score.py tasks/ternivka-1/reference.json work/result.json
 ```
-plus the system (models and versions, instructions, tools), cost and time.
-One run per task; the first run counts.
+The download takes longer than five minutes; the run itself takes two.
+The agent refuses to run without `--max-usd` and without a price for the model.
+All models: `tools/run_all.py models.json --volumes DIR --max-total-usd N`.
 
-## Add a task
-
-Public-domain scans, people dead before 1930. Every ancestor needs volume,
-frame and quote, read twice (the second reading blind), with legibility graded
-and the deciding records flagged: [docs/PROTOCOL.md](docs/PROTOCOL.md#building-a-reference).
-Formats: [docs/FORMAT.md](docs/FORMAT.md).
+Your own system: give it `AGENT.md`, `task.json` and the volumes folder,
+nothing else, network off, and score its `result.json`
+([docs/PROTOCOL.md](docs/PROTOCOL.md)). Report the whole score line with the
+scorer and task set versions.
 
 ## Limitations
 
-- One public task so far. A score on one task is an anecdote.
-- Public references can be memorised by models or found on the web (ternivka-1
-  is in a published article). Runs must be offline; a private holdout set is
-  kept to check that public scores hold.
+- Three villages, eleven volumes, revision and confession lists only. No
+  parish registers yet. Tasks of one village share volumes.
+- The references were read by models: twice blind, the lead looked at the
+  deciding frames, 54 frames were read a third time. No reference was checked
+  by a professional genealogist. Where readings differ the slot is `disputed`.
+- A person is matched by first name within a pedigree slot; a namesake in the
+  right slot counts as right. Patronymic and surname errors are counted
+  separately as detail errors.
+- The answers are public, and for Ternivka a published article exists. Runs
+  must be offline. A private set of four families is kept to check that public
+  scores are not the result of fitting.
+- No human baseline yet.
+
+## Add a task
+
+Public-domain scans, people dead before 1930, two blind readings, legibility
+graded, deciding records flagged: [docs/PROTOCOL.md](docs/PROTOCOL.md#building-a-reference),
+[docs/FORMAT.md](docs/FORMAT.md).
 
 ## Related
 
@@ -74,4 +87,4 @@ surnames in handwritten parish registers.
 
 ## License
 
-MIT for code. Scans stay on Wikimedia Commons under their own tags (see each task's README).
+MIT for code. Scans stay on Wikimedia Commons under their own tags (each task's README).

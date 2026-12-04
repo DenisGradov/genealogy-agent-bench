@@ -1,0 +1,13 @@
+{
+ "task": "pushkarna-5",
+ "system": "baseline-questionnaire",
+ "deterministic": true,
+ "cost_usd": 0,
+ "minutes": 0,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "status": "likely"
+  }
+ }
+}

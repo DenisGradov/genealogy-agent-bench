@@ -5,7 +5,8 @@ Usage: python tools/leaderboard.py [--results DIR] [--out LEADERBOARD.md] [--min
 results/<system>/<task>/runN.json. Run N of a system is scored over all tasks
 it covers: points of run N / slots. The table gives the mean over runs and
 the spread (lowest to highest run). A system that misses a task or a run is
-shown with what it has and marked incomplete. With fewer than --min-tasks
+shown with what it has and marked incomplete; a result marked
+`"deterministic": true` needs one run. With fewer than --min-tasks
 tasks the table is headed as an example, not a ranking.
 """
 import argparse
@@ -35,6 +36,7 @@ def collect(results, tasks_dir):
             continue  # the run died on an API error: not a result
         o = score.score(json.load(open(ref_path, encoding='utf-8')), res)
         o['cost_usd'], o['run_minutes'] = res.get('cost_usd'), res.get('minutes')
+        o['deterministic'] = bool(res.get('deterministic'))
         out.setdefault(system, {}).setdefault(int(m.group(1)), {})[task] = o
     return out
 
@@ -53,7 +55,9 @@ def row(system, runs, all_tasks, want_runs):
             if o['run_minutes'] is not None:
                 minutes.append(o['run_minutes'])
     tasks = set().union(*[set(s) for s in runs.values()])
-    complete = len(runs) >= want_runs and all(set(s) == set(all_tasks) for s in runs.values())
+    fixed = all(o['deterministic'] for scored in runs.values() for o in scored.values())
+    complete = (len(runs) >= (1 if fixed else want_runs)
+                and all(set(s) == set(all_tasks) for s in runs.values()))
     avg = lambda xs: sum(xs) / len(xs) if xs else None  # noqa: E731
     return {'system': system, 'mean': avg(per_run), 'low': min(per_run), 'high': max(per_run),
             'runs': len(runs), 'tasks': len(tasks), 'false_per_run': false / len(runs),
@@ -61,13 +65,12 @@ def row(system, runs, all_tasks, want_runs):
             'complete': complete}
 
 
-def render(rows, tasks, versions, min_tasks, want_runs):
+def render(rows, tasks, taskset, min_tasks, want_runs):
     num = lambda x, f: '–' if x is None else format(x, f)  # noqa: E731
     head = 'Leaderboard' if len(tasks) >= min_tasks else \
         f'Example table (only {len(tasks)} tasks; not a ranking below {min_tasks})'
     lines = [f'# {head}', '',
-             f"Scorer {score.__version__}; task set: {len(tasks)} tasks "
-             f"({', '.join(f'{t} {v}' for t, v in sorted(versions.items()))}). "
+             f"Scorer {score.__version__}; task set {taskset}: {len(tasks)} tasks. "
              f'{want_runs} runs per task; score = mean over runs, spread = lowest–highest run.', '',
              '| System | Score % | Spread | False ancestors / run | Overclaims / run | $ / task | '
              'Min / task | Runs | Tasks |', '|---|---|---|---|---|---|---|---|---|']
@@ -91,7 +94,9 @@ def main(argv=None):
                 for p in glob.glob(os.path.join(a.tasks, '*', 'task.json'))}
     data = collect(a.results, a.tasks)
     rows = [row(s, runs, list(versions), a.runs) for s, runs in data.items()]
-    text = render(rows, list(versions), versions, a.min_tasks, a.runs)
+    ts = os.path.join(a.tasks, 'TASKSET.json')
+    taskset = json.load(open(ts, encoding='utf-8'))['version'] if os.path.exists(ts) else '?'
+    text = render(rows, list(versions), taskset, a.min_tasks, a.runs)
     open(a.out, 'w', encoding='utf-8').write(text)
     print(text)
     return 0

@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0 (2026-12-04)
+
+Scoring rules are unchanged since 0.2.1: old scores stay the same.
+
+- Task set 1.0: 31 tasks (`tasks/README.md`, `tasks/TASKSET.json`) from three
+  places: Ternivka (Kiev guberniya, revision lists 1795–1834), Pushkarna
+  (Sloboda Ukraine, revision lists 1782–1816), Cherepashyntsi (Podolia,
+  confession lists 1802–1855). Every reference was read twice blind; 54
+  deciding frames were read a third time blind at acceptance.
+- `agents/simple_agent.py`: one loop and four tools for every model
+  (Anthropic, OpenAI, Google, any OpenAI-compatible server), hard step and
+  money limits.
+- `tools/run_all.py`, `tools/leaderboard.py`, `tools/baselines.py`; results
+  in `results/<system>/<task>/runN.json`; `LEADERBOARD.md`.
+- Protocol: three runs per task, mean and spread; a score is always given
+  with the task set version and the scorer version.
+
 ## 0.3 (2026-12-04)
 
 A runnable benchmark. Scoring is unchanged: every 0.2.1 score stays the same.

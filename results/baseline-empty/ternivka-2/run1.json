@@ -1,0 +1,8 @@
+{
+ "task": "ternivka-2",
+ "system": "baseline-empty",
+ "deterministic": true,
+ "cost_usd": 0,
+ "minutes": 0,
+ "people": {}
+}

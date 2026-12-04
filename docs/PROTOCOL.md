@@ -8,8 +8,10 @@
    databases) are allowed and are part of the system.
 3. The reference files of the task must not be readable by the system: run it
    in a separate folder, never inside this repository.
-4. One run per task. The first run on a task set is the reported result;
-   later runs are reported as "after tuning".
+4. Three runs per task, each from scratch (no memory of earlier runs). The
+   score is the mean over the runs, reported with the lowest and highest run.
+   The first three runs on a task set are the reported result; later ones are
+   reported as "after tuning". A deterministic system may report one run.
 5. Report the system exactly: model names and versions, instructions,
    tools, cost and time. A model with better tools is a different system.
 6. Rules of a system must be general. A rule written for one benchmark

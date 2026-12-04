@@ -1,4 +1,4 @@
-"""Genealogy Agent Bench scorer, version 0.3.
+"""Genealogy Agent Bench scorer, version 1.0.
 
 Usage: python score.py reference.json result.json [--json]
 Rules: docs/SCORING.md.
@@ -6,7 +6,7 @@ Rules: docs/SCORING.md.
 import json
 import sys
 
-__version__ = '0.3'
+__version__ = '1.0'
 
 # Old letters and look-alikes. Fita is often transcribed as Greek theta or as
 # the Cyrillic barred o; all of them stand for ф in names.

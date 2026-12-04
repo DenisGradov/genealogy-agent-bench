@@ -1,0 +1,13 @@
+{
+ "task": "ternivka-12",
+ "system": "baseline-questionnaire",
+ "deterministic": true,
+ "cost_usd": 0,
+ "minutes": 0,
+ "people": {
+  "F": {
+   "given": "Никифор",
+   "status": "likely"
+  }
+ }
+}

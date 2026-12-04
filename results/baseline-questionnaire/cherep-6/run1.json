@@ -1,0 +1,13 @@
+{
+ "task": "cherep-6",
+ "system": "baseline-questionnaire",
+ "deterministic": true,
+ "cost_usd": 0,
+ "minutes": 0,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "status": "likely"
+  }
+ }
+}
