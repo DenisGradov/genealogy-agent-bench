@@ -154,7 +154,7 @@ by the output limit is an error and is run again, not a zero.
 
 With the points above, `likely` beats saying nothing when the system is right
 more than half the time (p·0.5 − (1−p)·0.5 > 0), and `proved` beats `likely`
-when it is right more than three times in four (p − 2(1−p) > p − 0.5(1−p), that is p > 0.75). So the scoring treats `proved` as «at least 75 % sure».
+when it is right more than three times in four (p − 2(1−p) > 0.5p − 0.5(1−p), that is p > 0.75). So the scoring treats `proved` as «at least 75 % sure».
 The definition in AGENT.md is by the kind of record, not by a percentage; a
 system that wants `proved` to mean more should be stricter than the points
 require. The penalty is kept at −2 so that scores stay comparable.
