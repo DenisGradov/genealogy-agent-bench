@@ -1,0 +1,158 @@
+{
+ "task": "pushkarna-5",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.07343,
+ "minutes": 4.27,
+ "people": {
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "m | глава | Осип Федоров Котенко | 20 > 36"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "m | сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "m | глава | Осип Федоров Потенко | 36 > 40"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "m | сын Осипа | Герасим | 6 > 10"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "m | (родство на предыдущем кадре; в строке не написано) | Осип Федоров Нотенко | 7 > 20  [second reader: surname Потенко]"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | у него дети сыновья | Осип | - > 7"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ксения",
+   "patronymic": "Степанова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "f | жена Осипа Федорова | Ксения Степанова | - > 20  [second reader: name Есина]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "m | сын Осипа | Герасим Осипов Котенко | вновь рожден > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | глава | Федор Семенов Котенко | - > 47"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | у него дети сыновья | Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "m | глава | Федор Семенов Потенко | 47 > 60"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "m | (родство на предыдущем кадре; в строке не написано) | Осип Федоров Нотенко | 7 > 20  [second reader: surname Потенко]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "f | жена его | Марфа Ефремова | 46"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | у него дети сыновья | Осип | - > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "f | жена Федора Семенова | Марья Ефремова | 46 > 59"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "f | жена Осипа Федорова | Ксения Степанова | - > 20  [second reader: name Есина]"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "m | глава | Федор Семенов Котенко | - > 47"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM (mother of Федор Семенов): the 1782 list makes Федор a household head and names only his wife Марфа/Марья Ефремова; the 1795 list likewise gives no parents for him, and no pre-1782 revision is present in the provided volumes.",
+  "M as proved: the 1811 female page for household 102 is not included in the transcription; 1795 names Ксения Степанова as wife of Осип, while 1816 lists wife Анна, so no provided line states which wife was Герасим's mother.",
+  "Maternal line beyond MF: only the patronymic Степанова of Ксения is recorded; no parents of Ксения are named.",
+  "Paternal line beyond FFF/FFM: only the patronymic Семенов of Федор is recorded; no separate record for a father Семен or for Федор's mother is present."
+ ],
+ "run": {
+  "tokens": {
+   "input": 338,
+   "cached": 31744,
+   "cache_write": 0,
+   "output": 24272
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

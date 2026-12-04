@@ -1,0 +1,14 @@
+{
+ "task": "ternivka-14",
+ "system": "hy4 (link track)",
+ "cost_usd": 0.07097,
+ "minutes": 5.97,
+ "people": {},
+ "missing_books": [],
+ "run": {
+  "tokens": {},
+  "error": "Truncated: output limit reached before an answer",
+  "note": "Truncated: output limit reached before an answer",
+  "max_out": 32000
+ }
+}

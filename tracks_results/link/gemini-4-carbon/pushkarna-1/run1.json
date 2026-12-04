@@ -1,18 +1,225 @@
 {
  "task": "pushkarna-1",
  "system": "gemini-4-carbon (link track)",
- "cost_usd": 0.01486,
- "minutes": 6.4,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.47247,
+ "minutes": 4.42,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | сын Ивана (написанный в последнего предела ревизии) | Степан Иванов Полесник | 1 > 14"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Степана (внук Ивана) | Гордей Степанов Колесников | вновь рожден > 3"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "m | глава | Степан Иванов Кулишенко | 30 > 34  [second reader: surname Ильиченко]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "f | Степана Иванова жена | Христина | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | [без пометы родства; по отчеству сын Якова] | Иван Яковлев Полесник | 35 > 48  [second reader: surname Колесник]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Иван Яковлев Колесников | 48 > - | умер 1801"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | сын Ивана | Степан Иванов Колесников | 14 > 30"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети сыновья (сын Ивана) | Степан | - > годъ"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47  [second reader: age 44]"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "f | Степана Иванова мать | Евдокия Родионова | 80"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "m | глава | Яков Михайлов Полесник | 58 > 71  [second reader: surname Колесник]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "m | глава | Яков Михайлов Колесников | 71 > - | умер 1797"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | у них дети (сын) | Иван | - > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Якова) | Варвара Терентьева | 57  [second reader: age 54]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Якова Михайлова | Варвара Терентьева | 57 > - | умре в 1789 году"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Захар",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Ивана) | Евдокия Захарьева | 34"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "f | жена Ивана Яковлева | Евдокия Захарьева | 34 > 47  [second reader: age 44]"
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "m | глава | Яков Михайлов Колесник | - > 58"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Терентей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "f | жена его (Якова) | Варвара Терентьева | 57  [second reader: age 54]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: 1811 revision list omits women and 1816 revision list gives no patronymic or maiden surname for Христина; parish marriage/birth registers (~1805-1809) or confession lists are needed to confirm her motherhood of Гордей and identify her parents",
+  "FMM, FMF: Евдокия Захарьева is already married by the 1782 revision; parish marriage records, confession lists, or the 1762/1763 revision list are needed to identify her maiden family and mother",
+  "FFFM, FFFF, FFMM, FFMF: Яков Михайлов Колесник (b. ~1724) and Варвара Терентьева (b. ~1725) predate the 1782 revision; earlier revision lists (1719-1763) or early confession/parish books are needed to trace their parents"
+ ],
  "run": {
   "tokens": {
-   "input": 2050,
-   "cached": 32990,
+   "input": 2049,
+   "cached": 32991,
    "cache_write": 0,
-   "output": 3
+   "output": 22884
   },
-  "error": "no JSON answer",
-  "note": "no JSON answer"
+  "error": null,
+  "note": null
  }
 }

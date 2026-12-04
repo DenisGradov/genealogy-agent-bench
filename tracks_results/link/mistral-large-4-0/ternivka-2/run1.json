@@ -1,0 +1,112 @@
+{
+ "task": "ternivka-2",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.07292,
+ "minutes": 2.17,
+ "people": {
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "m | Романов сын | Алексей | 18 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "m | Алексеев сын | Михайло | вновь рожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | другой сын Алексея Романова | Михайло Алексеев | 2 > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | сын Романа Самойлова | Алексей Романов Бугер | 38 > 56"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | от второй жены сын Алексея Романова | Михайло Алексеев Бугер | 6 > 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Роман Самойлов Бугера | - > 65"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | сын Романа Самойлова | Алексей | - > 18"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "m | глава | Роман Самойлов Бугер | 65 > 81"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Роман Самойлов Бугер | 81 > 85"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "m | глава | Роман Самойлов Бугер | 85 > - | умер 1818"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Романа Самойлова | Настасья Иванова | 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Mihailo is only called 'от второй жены сын Алексея Романова' (DAKO_280-2-687, frame 54, household 108); the second wife of Aleksei Romanov is not named in the 1811/1816/1834 lists, and Agafya is only listed as a wife, not explicitly as Mihailo's mother",
+  "MF: mother of the root is not identified, so her father cannot be found",
+  "MM: mother of the root is not identified, so her mother cannot be found",
+  "FFF: Roman Samoilov's father is not named; only the patronymic Самойлов is given, and no Samoilo household of fitting age appears in these transcriptions",
+  "FFM: Roman Samoilov's mother is not named",
+  "FMF: Nastasya Ivanova's father is not named; only the patronymic Иванова is given",
+  "FMM: Nastasya Ivanova's mother is not named"
+ ],
+ "run": {
+  "tokens": {
+   "input": 667,
+   "cached": 65536,
+   "cache_write": 0,
+   "output": 12656
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

@@ -85,6 +85,15 @@ class Truncated(Exception):
         self.usd = usd
 
 
+FULL_OUT = 32000
+
+
+def cut_off(rec):
+    """The answer did not arrive within the full output limit: final, scored as an empty answer.
+    (A cut at a smaller limit, from an early version or a model that accepts less, is an error.)"""
+    return str(rec.get('error') or '').startswith('Truncated') and (rec.get('max_out') or 0) >= FULL_OUT
+
+
 class Budget:
     def __init__(self, limit):
         self.limit, self.spent, self.held, self.lock = limit, 0.0, 0.0, threading.Lock()
@@ -246,13 +255,13 @@ def score_read(item, answer):
 def run_read(a, models, budget):
     items = json.load(open(os.path.join(ROOT, 'tracks', 'read', 'items.json'), encoding='utf-8'))['items']
     if a.limit:
-        items = items[::max(1, len(items) // a.limit)][:a.limit]
+        items = core_items(items) if a.limit == CORE_FRAMES else items[::max(1, len(items) // a.limit)][:a.limit]
     jobs = []
     for m in models:
         for it in items:
             out = os.path.join(OUT, 'read', m['name'], f"{it['volume']}_{it['frame']:04d}.json")
             old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else None
-            if old is None or old.get('error') or old.get('answer') is None:
+            if old is None or (not cut_off(old) and (old.get('error') or old.get('answer') is None)):
                 jobs.append((m, it, out))
 
     def one(job):
@@ -268,12 +277,13 @@ def run_read(a, models, budget):
                 sides=sides, year=it['year'], kind='revision' if it['kind'] == 'revision' else 'confession'))]
             t0 = time.time()
             text, cost, tokens = call(m, None, content, MAX_OUT['read'])
-            rec.update(cost_usd=round(cost, 5), seconds=round(time.time() - t0, 1), tokens=tokens,
+            rec.update(cost_usd=round(cost, 5), seconds=round(time.time() - t0, 1), tokens=tokens, max_out=MAX_OUT['read'],
                        answer=parse_json(text), raw=text if parse_json(text) is None else None)
         except Exception as e:
             rec['error'] = f'{e.__class__.__name__}: {str(e)[:200]}'
             cost = getattr(e, 'usd', 0.0)
             rec['cost_usd'] = round(cost, 5)
+            rec['max_out'] = min(MAX_OUT['read'], m.get('max_out', MAX_OUT['read']))
         budget.give(worst, cost)
         os.makedirs(os.path.dirname(out), exist_ok=True)
         json.dump(rec, open(out, 'w', encoding='utf-8'), ensure_ascii=False)
@@ -303,7 +313,7 @@ def run_link(a, models, budget):
             for t in tasks:
                 out = os.path.join(OUT, 'link', m['name'], t, f'run{n}.json')
                 old = (json.load(open(out, encoding='utf-8')).get('run') or {}) if os.path.exists(out) else None
-                if old is None or old.get('error') or old.get('note'):
+                if old is None or (not cut_off(old) and (old.get('error') or old.get('note'))):
                     jobs.append((m, t, out))
     cache = {}
 
@@ -332,7 +342,8 @@ def run_link(a, models, budget):
         json.dump({'task': t, 'system': m['name'] + ' (link track)', 'cost_usd': round(cost, 5),
                    'minutes': round((time.time() - t0) / 60, 2), 'people': res.get('people', {}),
                    'missing_books': res.get('missing_books', []),
-                   'run': {'tokens': tokens, 'error': err, 'note': err}}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                   'run': {'tokens': tokens, 'error': err, 'note': err,
+                           'max_out': min(MAX_OUT['link'], m.get('max_out', MAX_OUT['link']))}}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         return err or 'ok'
     # the first task of each place goes first and alone, so the rest read the cache
     jobs.sort(key=lambda j: (j[0]['name'], re.sub(r'-\d+$', '', j[1])))
@@ -341,18 +352,29 @@ def run_link(a, models, budget):
 
 # ---------- scores ----------
 
-def read_scores():
-    items = {(i['volume'], i['frame']): i for i in
-             json.load(open(os.path.join(ROOT, 'tracks', 'read', 'items.json'), encoding='utf-8'))['items']}
+CORE_FRAMES = 21
+
+
+def core_items(items):
+    """The frames every system is compared on: every fourth item, 21 frames over all volumes."""
+    return items[::max(1, len(items) // CORE_FRAMES)][:CORE_FRAMES]
+
+
+def read_scores(core=True):
+    """Per system. core=True: only the common frames, so that systems are compared on the same
+    pages; a system with fewer than CORE_FRAMES of them is incomplete."""
+    every = json.load(open(os.path.join(ROOT, 'tracks', 'read', 'items.json'), encoding='utf-8'))['items']
+    items = {(i['volume'], i['frame']): i for i in (core_items(every) if core else every)}
     out = {}
     for d in sorted(glob.glob(os.path.join(OUT, 'read', '*'))):
-        tot = {'gold': 0, 'name': 0, 'strict': 0, 'pat_gold': 0, 'pat_ok': 0, 'frames': 0, 'usd': 0.0, 'unparsed': 0}
+        tot = {'gold': 0, 'name': 0, 'strict': 0, 'pat_gold': 0, 'pat_ok': 0, 'frames': 0, 'usd': 0.0, 'cut_off': 0}
         for p in glob.glob(os.path.join(d, '*.json')):
             r = json.load(open(p, encoding='utf-8'))
             it = items.get((r['volume'], r['frame']))
-            if r.get('error') or it is None or r.get('answer') is None:
+            if it is None or (not cut_off(r) and (r.get('error') or r.get('answer') is None)):
                 continue
-            o = score_read(it, r.get('answer'))
+            o = score_read(it, r.get('answer'))   # a cut-off answer is an empty answer
+            tot['cut_off'] += cut_off(r)
             for k in o:
                 tot[k] += o[k]
             tot['frames'] += 1
@@ -365,13 +387,14 @@ def read_scores():
 def link_scores():
     out = {}
     for d in sorted(glob.glob(os.path.join(OUT, 'link', '*'))):
-        tot = {'slots': 0, 'points': 0.0, 'claimed': 0, 'wrong': 0, 'overclaim': 0, 'runs': 0, 'usd': 0.0, 'tasks': set()}
+        tot = {'slots': 0, 'points': 0.0, 'claimed': 0, 'wrong': 0, 'overclaim': 0, 'runs': 0, 'usd': 0.0, 'tasks': set(), 'cut_off': 0}
         for p in glob.glob(os.path.join(d, '*', 'run*.json')):
             r = json.load(open(p, encoding='utf-8'))
-            if (r.get('run') or {}).get('error'):
+            if (r.get('run') or {}).get('error') and not cut_off(r.get('run') or {}):
                 continue
             ref = json.load(open(os.path.join(ROOT, 'tasks', r['task'], 'reference.json'), encoding='utf-8'))
-            o = score.score(ref, r)
+            o = score.score(ref, r)   # a cut-off answer has no people: every slot is missed
+            tot['cut_off'] += cut_off(r.get('run') or {})
             tot['slots'] += o['slots']
             tot['points'] += o['points']
             tot['claimed'] += o['slots'] - o['missed']
@@ -399,13 +422,15 @@ def main(argv=None):
     ap.add_argument('--keys-file')
     a = ap.parse_args(argv)
     if a.track == 'score':
+        full = read_scores(core=False)
         for name, t in read_scores().items():
-            print(f"read  {name:<34} name+age {100 * t['strict'] / t['gold']:5.1f} %  name {100 * t['name'] / t['gold']:5.1f} %  "
+            t['usd'] = full[name]['usd']
+            print(f"read  {name:<34} [{full[name]['frames']:>2} frames in all: {100 * full[name]['strict'] / full[name]['gold']:5.1f} %]  common {t['frames']:>2}/21: name+age {100 * t['strict'] / t['gold']:5.1f} %  name {100 * t['name'] / t['gold']:5.1f} %  "
                   f"patronymic {100 * t['pat_ok'] / max(1, t['pat_gold']):5.1f} %  frames {t['frames']}  "
-                  f"gold {t['gold']}  ${t['usd']:.2f}")
+                  f"gold {t['gold']}  cut off {t['cut_off']}  ${t['usd']:.2f}")
         for name, t in link_scores().items():
             print(f"link  {name:<34} score {100 * t['points'] / t['slots']:5.1f} %  wrong per 100 claims "
-                  f"{100 * t['wrong'] / max(1, t['claimed']):4.1f}  runs {t['runs']}  tasks {t['tasks']}  ${t['usd']:.2f}")
+                  f"{100 * t['wrong'] / max(1, t['claimed']):4.1f}  runs {t['runs']}  tasks {t['tasks']}  cut off {t['cut_off']}  ${t['usd']:.2f}")
         return 0
     if not a.models or a.max_total_usd is None or (a.track == 'read' and not a.volumes):
         print('ERROR: models.json, --max-total-usd and (for read) --volumes are required')

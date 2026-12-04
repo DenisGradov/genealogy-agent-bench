@@ -1,18 +1,118 @@
 {
  "task": "cherep-3",
  "system": "gemini-4-carbon (link track)",
- "cost_usd": 0.17858,
- "minutes": 6.38,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.42691,
+ "minutes": 3.85,
+ "people": {
+  "F": {
+   "given": "Иоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Иоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григориев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | дѣти ихъ | Яким | - > 15"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антон",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: In the 1802 confession list (frame 1771), Василий Григориев Гилун (47) is married to Анна Иванова (29), who is too young to be the mother of his older sons Павел (19) and Яким (15 in 1802, 37 in 1817); pre-1790 confession lists or metrical books are needed to identify Василий's first wife.",
+  "MF, MM: Marriage metrical books (before 1815) or complete 1795/1802/1811 lists are needed to identify the family and maiden surname of Ефимия Антонова (born c. 1790).",
+  "FFF, FFM: 18th-century confession or revision lists (before 1802) are needed to find the household and parents of Василий Григориев Гилун (born c. 1755–1759)."
+ ],
  "run": {
   "tokens": {
-   "input": 44629,
-   "cached": 0,
+   "input": 3669,
+   "cached": 40960,
    "cache_write": 0,
-   "output": 3
+   "output": 20202
   },
-  "error": "no JSON answer",
-  "note": "no JSON answer"
+  "error": null,
+  "note": null
  }
 }

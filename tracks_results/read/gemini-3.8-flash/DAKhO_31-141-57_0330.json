@@ -1,1 +1,1 @@
-{"volume": "DAKhO_31-141-57", "frame": 330, "system": "gemini-3.8-flash", "error": "APIStatusError: Error code: 402", "cost_usd": 0.0}
+{"volume": "DAKhO_31-141-57", "frame": 330, "system": "gemini-3.8-flash", "cost_usd": 0.04115, "seconds": 88.6, "tokens": {"input": 4571, "cached": 0, "cache_write": 0, "output": 10060}, "answer": {"households": [{"no": "", "persons": [{"sex": "m", "given": "Михаило", "patronymic": "", "surname": "Пилипенко", "ages": [40]}, {"sex": "m", "given": "Иванъ", "patronymic": "", "surname": "Пилипенко", "ages": [25]}]}]}, "raw": null}

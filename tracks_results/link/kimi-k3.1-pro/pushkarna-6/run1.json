@@ -1,0 +1,150 @@
+{
+ "task": "pushkarna-6",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.2013,
+ "minutes": 6.69,
+ "people": {
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | глава | Василий Якимов Кнуренко | 26 > 30"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | Васильев сын | Яков Васильев | 3 > 7"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | сын Василия | Яков Васильев | вновь рожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "f | Василия Якимова жена | Матрена | 28"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "m | Васильев сын | Яков Васильев | 3 > 7"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Хнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | глава | Яким Артемов Хнуренко | 39 > - | умер 1808"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | сын Якима | Василей Якимов | 10 > 26"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "m | [без пометы родства] | Яким Артемов Нчуренко | 26 > 39  [second reader: surname Нуренко]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "m | рожденные после ревизии сыновья | Василей Якимов | - > 10"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "m | глава | Яким Артемов Кидренко | - > 26  [second reader: surname Кудренко]"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "f | жена его | Федосия Петрова | 25"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "f | жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "f | второбрачная жена | Домникия Федорова | - > 38"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артем",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "m | глава | Яким Артемов Хнуренко | 39 > - | умер 1808"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "m | глава | Яким Артемов Кидренко | - > 26  [second reader: surname Кудренко]"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Петр",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "f | жена | Феодосья Петрова | 25 > - | умре в 1791 году"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "f | жена его | Федосия Петрова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM and all higher maternal slots: Матрена is recorded only as Василий Якимов's wife, without a patronymic or maiden surname, so her parents cannot be identified.",
+  "FFM: Яким Артемов's mother is not named. Марена/Матрена Иванова in the adjoining records is explicitly Федор Артемов's mother-in-law and cannot be assigned here.",
+  "FMM: no supplied record names the mother of Феодосья Петрова.",
+  "FFFF, FFFM and earlier; FMFF, FMFM and earlier: Артем and Петр are known only from the patronymics Артемов and Петрова. The transcriptions contain no separate entries for them or for earlier generations."
+ ],
+ "run": {
+  "tokens": {
+   "input": 39185,
+   "cached": 256,
+   "cache_write": 0,
+   "output": 12242
+  },
+  "error": null,
+  "note": null
+ }
+}

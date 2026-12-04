@@ -53,6 +53,7 @@ def whole(results):
                       for line in open(log, encoding='utf-8') for c2 in json.loads(line)['calls']
                       if c2['name'] in ('show_page', 'zoom')}
         c['runs'] += 1
+        c.setdefault('tasks', set()).add(r['task'])
         c['usd'] += r.get('cost_usd') or 0
         c['minutes'] += r.get('minutes') or 0
         c['points'] += o['points']
@@ -99,7 +100,8 @@ def build_rows(results=None):
                'usd_right': c['usd'] / c['right'] if c and c['right'] else None,
                'usd_task': c['usd'] / c['runs'] if c else None,
                'minutes': c['minutes'] / c['runs'] if c else None,
-               'runs': c['runs'] if c else 0, 'frames': r['frames'] if r else 0, 'link_runs': li['runs'] if li else 0}
+               'runs': c['runs'] if c else 0, 'tasks': len(c['tasks']) if c else 0,
+               'frames': r['frames'] if r else 0, 'link_runs': li['runs'] if li else 0}
         four = [row[k] for k in ('find', 'read', 'link', 'honest')]
         row['mean'] = None
         if all(v is not None for v in four):

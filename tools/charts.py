@@ -26,23 +26,52 @@ import profile as prof  # noqa: E402
 import score  # noqa: E402
 
 INK, INK2, GRID, SURFACE = '#191919', '#666666', '#e6e6e6', '#ffffff'
-MAKER = {'Anthropic': '#257de0', 'OpenAI': '#f47230', 'DeepSeek': '#00b894'}
+MAKER = {'Anthropic': '#257de0', 'OpenAI': '#f47230', 'Google': '#00b894', 'DeepSeek': '#f2a600',
+         'xAI': '#ee7fac', 'Other makers': '#008a17'}
 OUT = os.path.join(ROOT, 'charts')
 MIN_RUNS = 3      # fewer end-to-end runs than this: the bar is drawn hollow
+MIN_TASKS = 25    # fewer tasks than this: hollow too, and the label says how many
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'text.color': INK,
                      'axes.edgecolor': GRID, 'axes.labelcolor': INK2, 'xtick.color': INK2,
                      'ytick.color': INK, 'axes.spines.top': False, 'axes.spines.right': False,
                      'figure.facecolor': SURFACE, 'axes.facecolor': SURFACE, 'savefig.dpi': 200})
 
 
+MAKERS = ['Anthropic', 'OpenAI', 'Google', 'DeepSeek', 'xAI', 'Other makers']   # fixed colour order
+PRETTY = {'gpt-6.2-sol': 'GPT-6.2 Sol', 'gpt-6-luna': 'GPT-6 Luna', 'gpt-5.4': 'GPT-5.4', 'gpt-5': 'GPT-5', 'gpt-4o': 'GPT-4o',
+          'gemini-4-carbon': 'Gemini 4 Carbon', 'gemini-3.8-flash': 'Gemini 3.8 Flash',
+          'gemini-3.1-pro-preview': 'Gemini 3.1 Pro', 'deepseek-flash': 'DeepSeek Flash', 'deepseek-v4-pro': 'DeepSeek V4 Pro',
+          'grok-4.7': 'Grok 4.7', 'grok-4.3': 'Grok 4.3', 'qwen4-max': 'Qwen 4 Max', 'kimi-k3.1-pro': 'Kimi K3.1 Pro',
+          'glm-5.4': 'GLM 5.4', 'mistral-large-4-0': 'Mistral Large 4', 'hy4': 'Tencent HY4', 'minimax-m4': 'MiniMax M4'}
+
+
+def base(name):
+    """The model inside a system name: codex-cli_gpt-6.2-astra -> gpt-6.2-astra."""
+    return name.split('_', 1)[1] if name.startswith(('codex-cli_', 'antigravity_', 'cursor_')) else name
+
+
 def maker(name):
-    return 'Anthropic' if name.startswith('claude') else 'OpenAI' if name.startswith(('gpt', 'o3')) else 'DeepSeek'
+    n = base(name)
+    for prefix, who in (('claude', 'Anthropic'), ('gpt', 'OpenAI'), ('o3', 'OpenAI'), ('gemini', 'Google'),
+                        ('deepseek', 'DeepSeek'), ('grok', 'xAI')):
+        if n.startswith(prefix):
+            return who
+    return 'Other makers'
 
 
 def label(name):
+    system = {'codex-cli_': 'Codex CLI', 'antigravity_': 'Antigravity', 'cursor_': 'Cursor'}
+    for prefix, product in system.items():
+        if name.startswith(prefix):
+            return f'{product} + {label(base(name))}'
+    if name in PRETTY:
+        return PRETTY[name]
     n = re.sub(r'^claude-', '', name).replace('_effort-high', ' (high effort)')
     m = re.fullmatch(r'(opus|sonnet|haiku|fable)-(\d+)-(\d+)(.*)', n)
-    return f'{m.group(1).capitalize()} {m.group(2)}.{m.group(3)}{m.group(4)}' if m else n
+    if m:
+        return f'{m.group(1).capitalize()} {m.group(2)}.{m.group(3)}{m.group(4)}'
+    m = re.fullmatch(r'gpt-(.+)', n)
+    return 'GPT-' + m.group(1).replace('-', ' ').title() if m else n
 
 
 def run_scores(name):
@@ -60,13 +89,18 @@ def run_scores(name):
     return [100 * a / b for a, b in per.values() if b]
 
 
-NEED = {'find': ('runs', MIN_RUNS), 'honest': ('runs', MIN_RUNS), 'read': ('frames', 60), 'link': ('link_runs', 31)}
+NEED = {'find': ('runs', MIN_RUNS), 'honest': ('runs', MIN_RUNS), 'read': ('frames', 21), 'link': ('link_runs', 31)}
 
 
 def enough(r, k):
     """A score is drawn only when it rests on enough items."""
     field, n = NEED[k]
     return r[field] >= n
+
+
+def full(r):
+    """Enough end-to-end runs and tasks to stand beside the others."""
+    return r['runs'] >= MIN_RUNS and r['tasks'] >= MIN_TASKS
 
 
 def footer(fig, text):
@@ -82,7 +116,7 @@ def chart_whole(rows, stamp):
     rows = sorted([r for r in rows if r['whole'] is not None], key=lambda r: r['whole'])
     fig, ax = plt.subplots(figsize=(8, 0.42 * len(rows) + 1.6))
     for i, r in enumerate(rows):
-        solid = r['runs'] >= MIN_RUNS
+        solid = full(r)
         c = MAKER[maker(r['name'])]
         ax.barh(i, r['whole'], height=0.55, color=c if solid else SURFACE, edgecolor=c, linewidth=1.2)
         rs = run_scores(r['name'])
@@ -93,16 +127,18 @@ def chart_whole(rows, stamp):
     ax.text(9.5, -0.82, "8.3: father's name taken from the patronymic, no book opened", fontsize=7.5,
             color=INK2, va='center')
     ax.set_ylim(-1.15, len(rows) - 0.4)
-    ax.set_yticks(range(len(rows)), [label(r['name']) for r in rows])
+    ax.set_yticks(range(len(rows)), [label(r['name']) + ('' if r['tasks'] >= MIN_TASKS else f" ({r['tasks']} task{'s' if r['tasks'] != 1 else ''})")
+                                     for r in rows])
     ax.set_xlim(0, 100)
     ax.set_xlabel('End-to-end score, % of the provable ancestors (wrong ancestors subtract)')
     ax.xaxis.grid(True, color=GRID, lw=0.8)
     ax.set_axisbelow(True)
     ax.tick_params(length=0)
     ax.set_title('Whole task: find the ancestors in the scanned volumes', loc='left', fontsize=12, fontweight='bold')
-    legend(ax, sorted({maker(r['name']) for r in rows}), loc='lower right')
-    footer(fig, f'{stamp}. Hollow bar: fewer than {MIN_RUNS} runs. Black line: lowest to highest run.')
-    fig.tight_layout(rect=(0, 0.035, 1, 1))
+    legend(ax, [m for m in MAKERS if m in {maker(r['name']) for r in rows}], loc='lower right')
+    footer(fig, stamp + '.\n' + f'Hollow bar: fewer than {MIN_RUNS} runs or {MIN_TASKS} tasks, not comparable yet. '
+                'Black line: lowest to highest run.')
+    fig.tight_layout(rect=(0, 0.06, 1, 1))
     fig.savefig(os.path.join(OUT, 'whole.png'))
     plt.close(fig)
 
@@ -111,7 +147,7 @@ def chart_cost(rows, stamp):
     pts = [r for r in rows if r['whole'] is not None and r.get('usd_task')]
     fig, ax = plt.subplots(figsize=(8, 5.2))
     best, front = -1, []
-    for r in sorted(pts, key=lambda r: r['usd_task']):
+    for r in sorted([p for p in pts if full(p)], key=lambda r: r['usd_task']):
         if r['whole'] > best:
             best = r['whole']
             front.append(r)
@@ -119,11 +155,12 @@ def chart_cost(rows, stamp):
             ls=(0, (4, 3)), zorder=1)
     for r in pts:
         c = MAKER[maker(r['name'])]
-        solid = r['runs'] >= MIN_RUNS
+        solid = full(r)
         ax.scatter(r['usd_task'], r['whole'], s=70, color=c if solid else SURFACE, edgecolor=c, linewidth=1.5, zorder=3)
-        below = maker(r['name']) != 'Anthropic'
-        ax.annotate(label(r['name']), (r['usd_task'], r['whole']), xytext=(7, -13 if below else 5),
-                    textcoords='offset points', fontsize=8.5)
+        below = maker(r['name']) == 'DeepSeek'
+        left = r['usd_task'] > 2.8
+        ax.annotate(label(r['name']), (r['usd_task'], r['whole']), xytext=(-7 if left else 7, -14 if (below or left) else 6),
+                    textcoords='offset points', fontsize=8.5, ha='right' if left else 'left')
     ax.set_xscale('log')
     ax.set_xticks([0.1, 0.2, 0.5, 1, 2, 5])
     ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
@@ -136,9 +173,10 @@ def chart_cost(rows, stamp):
     ax.tick_params(length=0)
     ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f'${v:g}'))
     ax.set_title('Score against cost', loc='left', fontsize=12, fontweight='bold')
-    legend(ax, sorted({maker(r['name']) for r in pts}), loc='upper left')
-    footer(fig, f'{stamp}. Dashed line: the best score at each price. Hollow point: fewer than {MIN_RUNS} runs.')
-    fig.tight_layout(rect=(0, 0.035, 1, 1))
+    legend(ax, [m for m in MAKERS if m in {maker(r['name']) for r in pts}], loc='upper left')
+    footer(fig, stamp + '.\n' + 'Dashed line: the best score at each price among complete entries. '
+                f'Hollow point: fewer than {MIN_RUNS} runs or {MIN_TASKS} tasks.')
+    fig.tight_layout(rect=(0, 0.06, 1, 1))
     fig.savefig(os.path.join(OUT, 'cost.png'))
     plt.close(fig)
 
@@ -165,8 +203,8 @@ def chart_profile(rows, stamp):
         ax.tick_params(length=0)
         ax.set_title(title, loc='left', fontsize=10.5, fontweight='bold')
     axes[0].set_yticks(range(len(rows)), [label(r['name']) for r in rows])
-    legend(axes[-1], sorted({maker(r['name']) for r in rows}), loc='lower right')
-    footer(fig, f'{stamp}. Each score 0-100. Find and Honest come from end-to-end runs; Read: 85 frames; Link: 31 tasks, one run.')
+    legend(axes[-1], [m for m in MAKERS if m in {maker(r['name']) for r in rows}], loc='lower right')
+    footer(fig, f'{stamp}. Each score 0-100. Find and Honest come from end-to-end runs; Read: the same 21 frames for every system; Link: the same 31 tasks, one run.')
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     fig.savefig(os.path.join(OUT, 'profile.png'))
     plt.close(fig)

@@ -1,1 +1,1 @@
-{"volume": "DAKO_280-2-286", "frame": 488, "system": "claude-opus-4-6", "error": "Truncated: output limit reached before an answer", "cost_usd": 0.82423}
+{"volume": "DAKO_280-2-286", "frame": 488, "system": "claude-opus-4-6", "error": "Truncated: output limit reached before an answer", "cost_usd": 0.82423, "max_out": 32000}

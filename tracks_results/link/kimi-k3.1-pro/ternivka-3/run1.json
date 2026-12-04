@@ -1,0 +1,140 @@
+{
+ "task": "ternivka-3",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.30089,
+ "minutes": 7.89,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44  [second reader: surname Третяк]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Василия Прокофьева | Яков | - > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Василий Прокофьев Тустеля | 40 > - | умер 1809  [second reader: surname Пустельга]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Одония",
+   "patronymic": "Федорова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Василия Прокофьева | Одония Федорова | 38  [second reader: name Авдотья]"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Василия Прокофьева | Яков | - > 6"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Василий Прокофьев Тустеля | 40 > - | умер 1809  [second reader: surname Пустельга]"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федор",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Василия Прокофьева | Одония Федорова | 38  [second reader: name Авдотья]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM and higher maternal slots: the 1834 record gives Kalenik's mother only as Федосья, without a patronymic, maiden family or stated parentage, so her parents cannot be identified in the supplied volumes.",
+  "FFM and generations above FFF: Прокофий is recoverable only from Василий's patronymic Прокофьев; no supplied record names his wife or his own parents.",
+  "FMM and generations above FMF: Федор is recoverable only from Одония's patronymic Федорова; no supplied record identifies his wife or parents."
+ ],
+ "run": {
+  "tokens": {
+   "input": 396,
+   "cached": 82432,
+   "cache_write": 0,
+   "output": 13523
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

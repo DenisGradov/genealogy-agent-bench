@@ -1,0 +1,121 @@
+{
+ "task": "cherep-3",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.24061,
+ "minutes": 7.62,
+ "people": {
+  "F": {
+   "given": "Іоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "глава | Іоаким Васильев Гилюк | - > 37 [second reader: age 38, surname Гилун]; сынъ ихъ | Давид | - > 2 [second reader: name Даниил]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "глава | Василий Григориев Гилун | - > 47; дѣти ихъ | Яким | - > 15"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "сынъ ихъ | Давид | - > 2 [second reader: name Даниил]; жена его | Ефимия Антонова | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григориев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "глава | Василий Григориев Гилун | - > 47; дѣти ихъ | Яким | - > 15"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "глава | Василий Григорьев Гилюк | - > 58 [second reader: surname Гилун]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "дѣти ихъ | Яким | - > 15; жена его | Анна Иванова | 29"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "глава | Василий Григориев Гилун | - > 47"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "глава | Василий Григорьев Гилюк | - > 58 [second reader: surname Гилун]"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антон",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его | Ефимия Антонова | 27"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "жена его | Анна Иванова | 29"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: Василий's mother is not named in the 1802 or 1817 households, and no earlier book is supplied.",
+  "FMM and MM: the supplied records do not name the mothers of Анна Иванова or Ефимия Антонова.",
+  "Generations above FFF, FMF and MF: these three men are supported only by their children's patronymics; the supplied books contain no identifiable records for their own parents or earlier ancestors."
+ ],
+ "run": {
+  "tokens": {
+   "input": 49644,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 14132
+  },
+  "error": null,
+  "note": null
+ }
+}

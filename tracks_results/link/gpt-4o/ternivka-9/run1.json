@@ -1,13 +1,50 @@
 {
  "task": "ternivka-9",
  "system": "gpt-4o (link track)",
- "cost_usd": 0.0,
- "minutes": 0.01,
- "people": {},
- "missing_books": [],
+ "cost_usd": 0.09253,
+ "minutes": 0.06,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "м | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    }
+   ]
+  }
+ },
+ "missing_books": {
+  "M": "Mother's information is not specified in the records.",
+  "FM": "Father's mother's information is not specified in the records.",
+  "MF": "Mother's father's information is not specified in the records."
+ },
  "run": {
-  "tokens": {},
-  "error": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000.",
-  "note": "BadRequestError: Error code: 400 - max_tokens is too large: 32000. This model supports at most 16384 completion tokens, whereas you provided 32000."
+  "tokens": {
+   "input": 1148,
+   "cached": 69504,
+   "cache_write": 0,
+   "output": 278
+  },
+  "error": null,
+  "note": null,
+  "max_out": 16000
  }
 }

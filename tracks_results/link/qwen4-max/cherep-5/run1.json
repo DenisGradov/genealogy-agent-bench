@@ -1,0 +1,178 @@
+{
+ "task": "cherep-5",
+ "system": "qwen4-max (link track)",
+ "cost_usd": 0.10148,
+ "minutes": 1.38,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава семьи | Даниил Васильев Присяжнюк | - > 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | сын их | Іосиф | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "m | глава | Данил Васильев Присяжнюк | - > 62"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "m | глава | Иосиф Данилов Присяжнюк | - > 35"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | сын их | Іосиф | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "f | жена его | Мария Ильева | 61"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | глава | Василий Василиев Присяжнюк | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава | Василий Васильев Присяжнюк | - > 55"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава семьи | Даниил Васильев Присяжнюк | - > 25"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "f | жена Василия Василиева | Федора Федорова | 32"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | сын Василия и Федоры (дѣти ихъ) | Даниил | - > 15"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Илья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "f | жена его (Даниила) | Мария Ильина | 20"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "f | жена его | Мария Ильева | 61"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "Присяжнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "m | глава | Василий Василиев Присяжнюк | - > 36"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "m | глава | Василий Васильев Присяжнюк | - > 55"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "f | жена Василия Василиева | Федора Федорова | 32"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: no revision list earlier than the 1802 confession list is available; the father of Василий Василиев Присяжнюк is known only from the patronymic, no household of his own survives in these books",
+  "FMF: father of Федора Федорова (wife of Василий Присяжнюк, 1802) known only from her patronymic; no household of an older Федор in the 1802 list can be tied to her",
+  "MF: Илья, father of Мария Ильина/Ильева, appears nowhere as a household member; only her patronymic survives (1817, 1855)",
+  "MM: no record names the mother of Мария Ильина (wife of Даниил Васильев Присяжнюк)",
+  "FFM: mother of Василий Василиев Присяжнюк is not named in any of the lists (1802 gives only his patronymic)",
+  "FMF/FFMF and further lines: the 1802 confession list (DAKhmO_315-1-6816) is the earliest book given, so the chain stops with the generation born in the mid-18th century"
+ ],
+ "run": {
+  "tokens": {
+   "input": 444,
+   "cached": 45056,
+   "cache_write": 0,
+   "output": 8635
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

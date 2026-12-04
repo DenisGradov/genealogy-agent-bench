@@ -1,0 +1,117 @@
+{
+ "task": "ternivka-3",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.09108,
+ "minutes": 3.41,
+ "people": {
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | глава | Яков Васильев Ширетенко | 26 > 44  [second reader: surname Третяк]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | от второй жены сын Якова Васильева | Каленик Яковлев | новорожденный > 1"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Якова Васильева | Федосья | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Притыка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Василия Прокофьева | Яков | - > 6"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Василий Прокофьев Тустеля | 40 > - | умер 1809  [second reader: surname Пустельга]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Василия Прокофьева | Яков | 6 > 22"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | глава | Яков Васильев Третяк | 22 > 26"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Одония",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Василия Прокофьева | Одония Федорова | 38  [second reader: name Авдотья]"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | сын Василия Прокофьева | Яков | - > 6"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: the earliest transcribed revision (1795) already lists Василий Прокофьев as household head aged 40; no earlier list or parental entry for him is provided",
+  "FFM: no transcribed record names the parents of Василий Прокофьев, so his mother cannot be found",
+  "MF: Федосья, the second wife of Яков Васильев, appears only as 'жена Якова Васильева' in the 1834 list; no record names her father",
+  "MM: likewise no transcribed record names the mother of Федосья"
+ ],
+ "run": {
+  "tokens": {
+   "input": 663,
+   "cached": 65536,
+   "cache_write": 0,
+   "output": 21307
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

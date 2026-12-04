@@ -138,6 +138,9 @@ persons on 85 frames of all eleven volumes). A gold person counts when the
 answer has a person with the same first name (forms of a name are equal) and
 the gold age among the ages of that line; each answered person is used once.
 Persons the readers disagree on are not scored either way.
+Systems are compared on the same 21 frames (every fourth item, all eleven volumes); a
+system that lacks any of them has no Read score. The other 64 frames are extra evidence
+for systems that ran them.
 
 Linking track. The model gets, as text, the transcription of every household
 read in the place (two blind readings merged; where the second reader differs
@@ -147,8 +150,10 @@ noise and the lead's corrections are not in them, so 100 % may be out of
 reach: compare systems with each other.
 
 What the profile does not do. Find is measured only for the simple agent,
-whose step log we have. Read and Link use one run per item. An answer cut off
-by the output limit is an error and is run again, not a zero.
+whose step log we have. Read and Link use one run per item. A Link score needs all 31 tasks. An answer that does
+not arrive within 32,000 output tokens (about ten times what a full answer needs) is
+counted as an empty answer and reported as «cut off»; a cut at a smaller limit is an
+error and is run again.
 
 ## What «proved» costs
 

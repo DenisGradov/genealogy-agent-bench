@@ -1,0 +1,162 @@
+{
+ "task": "cherep-6",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.26549,
+ "minutes": 8.99,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | глава | Конон Петров Штельмах | - > 33  [second reader: name Иванъ, surname [нрзб: Штефанишинъ?]]"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38  [second reader: name Мойсей]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьянова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | брат его | Моисей Петров | - > 38  [second reader: name Мойсей]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукіан",
+   "patronymic": "Петров",
+   "surname": "Трепак",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "m | глава | Лукіан Петров Трепак | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | жена его | Матрона Алексеева | 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | дѣти ихъ | Евфимия | 7"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Матрона",
+   "patronymic": "Алексеева",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "m | глава | Лукіан Петров Трепак | - > 49"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | жена его | Матрона Алексеева | 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | дѣти ихъ | Евфимия | 7"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "f | жена его | Евфимия Лукьянова | 25"
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Петр",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "m | глава | Лукіан Петров Трепак | - > 49"
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Алексей",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "f | жена его | Матрона Алексеева | 46"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM: no supplied record names the mother of Петр Онуфриев Штельмах; Татияна Афанасиева in the same 1817 household has no stated relationship to him.",
+  "FFF, FFM and later paternal generations: Онуфрий is known only from Петр's patronymic, and no earlier supplied entry identifies him or his parents.",
+  "MFM and generations above MFF: the supplied records do not name Лукіан Петров Трепак's mother or the parents of his father Петр.",
+  "MMM and generations above MMF: the supplied records do not name Матрона Алексеева's mother or the parents of her father Алексей."
+ ],
+ "run": {
+  "tokens": {
+   "input": 49654,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 16618
+  },
+  "error": null,
+  "note": null
+ }
+}

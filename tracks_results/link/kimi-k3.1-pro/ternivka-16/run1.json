@@ -1,0 +1,153 @@
+{
+ "task": "ternivka-16",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.27149,
+ "minutes": 5.68,
+ "people": {
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | сын Демида Федорова | Ефим Демидов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | сын Федора Петрова | Демид Федоров | 8 > 26  [second reader: name Демьян]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "m | сын Федора | Демид | вновь рожденный > 4"
+    }
+   ]
+  },
+  "M": {
+   "given": "Лукерья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "f | жена Демида Федорова | Лукерья | 24"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | сын Демида Федорова | Ефим Демидов | новорожденный > 2"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безверхенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | глава | Федор Петров Безверхенко | 40 > 58"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "m | сын Федора Петрова | Демид Федоров | 8 > 26  [second reader: name Демьян]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 614,
+     "quote": "m | глава | Федор Петров Безверхенко | 36 > 40  [second reader: surname Бездершенко]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "Иванова",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "f | жена Федора (сына Пелагеи) | Пелагея Иванова | 18"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 614,
+     "quote": "f | жена Федора Петрова | Пелагея | 38"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 614,
+     "quote": "m | сын Федора Петрова | Демид | 4 > 8"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "surname": "Безверхенко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "m | сын Пелагеи Семеновой | Федор Петров | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава; сын умершей вдовы Пелагеи Семеновой | Савелий Петров Безверхенко | 25 > - | умер 1797"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "m | брат Савелия | Федор | 20 > 36"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Пелагея",
+   "patronymic": "Семенова",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "m | сын Пелагеи Семеновой | Федор Петров | - > 20"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "f | глава, вдова | Пелагея Семенова | 56"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "m | глава; сын умершей вдовы Пелагеи Семеновой | Савелий Петров Безверхенко | 25 > - | умер 1797"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM and further maternal ancestry: Лукерья is recorded only by her given name as Демид Федоров's wife in 1834; no supplied record gives her parentage or identifies her in an earlier household.",
+  "FFFF, FFFM and earlier ancestors of Петр: no revision list earlier than 1795 is supplied. Петр himself is not listed; his name is inferred only from his sons' patronymic Петров.",
+  "FFMF, FFMM and earlier ancestry of Пелагея Семенова: she appears only as a widow and as the mother of her sons, without named parents or other records of her birth family.",
+  "FMF, FMM and further ancestry of Пелагея Иванова: she is identified only as Федор Петров's wife; no supplied record states her parentage."
+ ],
+ "run": {
+  "tokens": {
+   "input": 416,
+   "cached": 82432,
+   "cache_write": 0,
+   "output": 10579
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "task": "ternivka-9",
+ "system": "qwen4-max (link track)",
+ "cost_usd": 0.12258,
+ "minutes": 0.72,
+ "people": {
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Карпа Иванова | Тарас Карпов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | другой сын Ивана Лукьянова | Карп | 7 > 11"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "f | жена Карпа Иванова | Агафья | 24"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | глава | Иван Лукьянов Головатый | 50 > - | умер 1832"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "m | сын Ивана Лукьянова | Карп Иванов | 11 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Иван Лукьянов Головатый | 46 > 50  [second reader: surname Голосатый]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | другой сын Ивана Лукьянова | Карп | 7 > 11"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Ивана Лукьянова | Аксинья | 49"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "f | жена Михайла Иванова | Аксенья Алексеева | 29"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | сродник их (в ревизии 1795 г. ошибкою написан племянником Михайлою Ивановым) | Иван Лукьянов Головатой | 30 > 46"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "m | сродник их (в ревизии 1795 г. ошибкою написан племянником Михайлою Ивановым) | Иван Лукьянов Головатой | 30 > 46"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Иван Лукьянов Головатый | 46 > 50"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: mother of Иван Лукьянов Головатый is nowhere named; in 1795 (frame 1670, двор 94) he was entered by mistake as 'Михайло Иванов, племянник Настасьи Николаевой' (corrected in 1811, frame 488), so Настасия Николаева is the mother of Михайла Петрова Белянского, not of him — his own household/parents are not in these lists",
+  "FMF: FM is known only by given name and patronymic (Аксенья/Аксинья Алексеева); no record names her father Алексей or her origin",
+  "MF: wife of Карп Иванов (Агафья, 24 in 1834) is given without patronymic or surname; no marriage or earlier household record for her in these volumes",
+  "MM: mother of Агафья (wife of Карп Иванов) is not named in any of the transcribed households",
+  "FFFF and further: father of Лукьян (FFF) does not appear — Иван Лукьянов is listed only as 'сродник' in the household of Настасья Николаева, and no Лукьян Головатый household exists in 1795/1811/1816/1834"
+ ],
+ "run": {
+  "tokens": {
+   "input": 221,
+   "cached": 72448,
+   "cache_write": 0,
+   "output": 4542
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

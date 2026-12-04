@@ -8,6 +8,7 @@
  "run": {
   "tokens": {},
   "error": "Truncated: output limit reached before an answer",
-  "note": "Truncated: output limit reached before an answer"
+  "note": "Truncated: output limit reached before an answer",
+  "max_out": 32000
  }
 }

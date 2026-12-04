@@ -1,0 +1,141 @@
+{
+ "task": "cherep-3",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.09179,
+ "minutes": 5.31,
+ "people": {
+  "F": {
+   "given": "Іоаким",
+   "patronymic": "Васильев",
+   "surname": "Гилун",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Іоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | сынъ ихъ | Давид | - > 2  [second reader: name Даниил]"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григорьев",
+   "surname": "Гилун",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Іоаким Васильев Гилюк | - > 37  [second reader: age 38, surname Гилун]"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47 / m | дети их | Яким | - > 15 / m | (семья в том же дворе) | Павел Василиев | - > 19"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "m | глава | Василий Григориев Гилун | - > 47 / f | жена его | Анна Иванова | 29 / f | дети их | Параскева | 8"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | дѣти его | Параскевия | 23"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "m | глава | Василий Григорьев Гилюк | - > 58  [second reader: surname Гилун]"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антон",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "f | жена его | Ефимия Антонова | 27"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "f | жена его | Анна Иванова | 29"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no wife of FFF Григорий is named in any transcription; only the patronymic Григорьев of Василий is known",
+  "MM: no mother of M Ефимия Антонова is named; only her patronymic Антонова appears",
+  "FFFF and beyond: no patronymic, wife or household is recorded for FFF Григорий, so the paternal line stops at the patronymic",
+  "MFF/MMF and beyond: no records name the parents of MF Антон or FMF Иван"
+ ],
+ "run": {
+  "tokens": {
+   "input": 382,
+   "cached": 41472,
+   "cache_write": 0,
+   "output": 29760
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

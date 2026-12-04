@@ -1,0 +1,95 @@
+{
+ "task": "ternivka-4",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.05557,
+ "minutes": 1.97,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "m | двоюродный брат Якова Исакиева Третяка | Степан Исакиев | 24 > 42"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "m | сын Степана | Лев | новорожденный > 3"
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "f | жена Степана Исакиева | Мария | 32"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исакий",
+   "patronymic": "Прокофьев",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | брат Василия Прокофьева | Исакий | 30 > - | отдан в милицию 1806"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "m | сын Исакия | Степан | 4 > 20"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | брат Василия Прокофьева, вдов | Исай | - > 30"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Василий Прокофьев Притыка | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | брат Василия Прокофьева, вдов | Исай | - > 30"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: mother Maria's father is not named; she has no patronymic in the 1834 record",
+  "FM: Stepan's mother / Isakiy's wife is not recorded; Isakiy is listed as widowed in 1795",
+  "FFM: Prokofiy's wife is not named in the surviving records"
+ ],
+ "run": {
+  "tokens": {
+   "input": 228,
+   "cached": 75392,
+   "cache_write": 0,
+   "output": 13119
+  },
+  "error": null,
+  "note": null
+ }
+}

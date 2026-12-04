@@ -1,0 +1,106 @@
+{
+ "task": "pushkarna-3",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.22051,
+ "minutes": 7.54,
+ "people": {
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | глава | Матвей Иванов Начовка | 32 > - | умер 1798"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32  [second reader: surname Ночовна]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | жена Матвея Иванова | Евфросиния Федорова | 18 > - | умре в 1790 году"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "f | второбрачная жена Матвея Иванова | Евдокия Григорьева | - > 31"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "m | сын Матвея | Степан Матвеев Начовка | вновь рожден > 15"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Почовка",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "m | глава | Иван Степанов Почовка | 60 > - | умер 1792  [second reader: surname Ночовка]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32  [second reader: surname Ночовна]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "f | жена Ивана Степанова | Евдокия Демьянова | 53 > - | умерла 1790"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "m | (по отчеству — сын Ивана; родство в строке не написано) | Матвей Иванов Ночовка | 19 > 32  [second reader: surname Ночовна]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF: no separately identifiable father of Иван Степанов is recorded; only the patronymic Степанов survives, and no earlier revision book is supplied.",
+  "FFM: the supplied records do not name Иван Степанов's mother.",
+  "FMF and FMM: the parents of Евдокия Демьянова are not identified in the supplied households.",
+  "MF and MM: Евдокия Григорьева appears only as Матвей Иванов's second wife; no supplied record identifies her parents."
+ ],
+ "run": {
+  "tokens": {
+   "input": 39184,
+   "cached": 256,
+   "cache_write": 0,
+   "output": 14163
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -21,18 +21,18 @@ START, END = '<!-- results:start -->', '<!-- results:end -->'
 TEXT = {
     'en': {'head': '| Scorer | Task set | Tasks | Latest run | End-to-end runs | Reading frames | Linking runs |',
            'cols': '| System | Whole | Find | Read | Link | Honest | $ / right ancestor |',
-           'note': 'A dash: not measured or too few runs (fewer than 3 end-to-end runs, 60 frames, 31 linking tasks). '
+           'note': 'A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). '
                    'Every system ran at its API default effort. Full table: [PROFILE.md](PROFILE.md).',
            'charts': [('whole', 'End-to-end score per system'), ('profile', 'Skill profile'),
                       ('cost', 'Score against cost'), ('generations', 'Reading and linking by model generation')]},
     'ru': {'head': '| Счётчик | Набор задач | Задач | Последний прогон | Прогонов «целиком» | Страниц чтения | Прогонов связывания |',
            'cols': '| Система | Whole (целиком) | Find (найти) | Read (прочитать) | Link (связать) | Honest (честность) | $ за верного предка |',
-           'note': 'Прочерк: не измерено или мало прогонов (меньше 3 прогонов «целиком», 60 страниц, 31 задачи '
+           'note': 'Прочерк: не измерено или мало прогонов (меньше 3 прогонов «целиком», не все 21 общая страница, не все 31 задача '
                    'связывания). Каждая система шла с усилием API по умолчанию. Полная таблица: [PROFILE.md](PROFILE.md).',
            'charts': [('whole', 'Балл «целиком» по системам'), ('profile', 'Профиль навыков'),
                       ('cost', 'Балл и цена'), ('generations', 'Чтение и связывание по поколениям моделей')]},
 }
-NEED = {'whole': ('runs', 3), 'find': ('runs', 3), 'honest': ('runs', 3), 'read': ('frames', 60), 'link': ('link_runs', 31)}
+NEED = {'whole': ('runs', 3), 'find': ('runs', 3), 'honest': ('runs', 3), 'read': ('frames', 21), 'link': ('link_runs', 31)}
 
 
 def cell(r, k, digits=1):

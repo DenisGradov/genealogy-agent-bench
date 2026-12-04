@@ -1,0 +1,117 @@
+{
+ "task": "pushkarna-2",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.05372,
+ "minutes": 3.7,
+ "people": {
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Данилов",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "m | глава | Григорей Данилов Журавель | - > 22  [second reader: surname Ачкасев]"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "m | глава | Григорей Данилов Журавленко | 35 > 41"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "m | сын Григория | Павел Григорьев | вновь рожден > 10"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "m | глава | Григорей Данилов Журавель | 41 > 45"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "m | четвертый сын его же | Павел Григорьев | 10 > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "f | жена его | Анна Антонова | 22"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "f | жена Григорея Данилова | Анна Антонова | 22 > 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "m | глава | Данило Григорьев Журавель | - > 42  [second reader: surname Ачкасев]"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "m | [без пометы родства; по отчеству сын Данила Григорьева] | Григорей Данилов Журавленко | 22 > 35"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "m | глава | Данило Григорьев Журавель | 55 > - | умер 1807"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ирина",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "f | жена его | Ирина Терентьева | 41"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "f | жена Данила Григорьева | Ирина Терентьева | 41 > 54"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no provided record states the mother of Данило Григорьев Журавель; the only 'mother' lines (Евгения Исидорова in DAKhO_31-141-26 frame 522 L4, Ксения Фомина in DAKhO_31-141-57 frame 325 L0) are attached to Степан Григорьев, not to Данило",
+  "FFF: only the patronymic Григорьев of Данило points to a father Grigory; no full entry for that Grigory is present",
+  "MF: no provided record identifies the father or parents of Анна Антонова, the recorded wife of Григорий Данилов",
+  "MM: no provided record identifies the mother of Анна Антонова"
+ ],
+ "run": {
+  "tokens": {
+   "input": 32084,
+   "cached": 0,
+   "cache_write": 0,
+   "output": 14884
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

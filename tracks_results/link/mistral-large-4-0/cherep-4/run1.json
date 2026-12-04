@@ -1,0 +1,66 @@
+{
+ "task": "cherep-4",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.06651,
+ "minutes": 2.93,
+ "people": {
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриилович",
+   "surname": "Матухнюк",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петров",
+   "surname": "Матухнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | глава | Гавриил Петров Матухнюк | - > 46"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Никита | - > 9"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "m | дѣти ихъ | Тимофей | - > 7"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no provided line names the wife of Никита or the mother of Нестор; Нестор's own 1855 household is not present in the excerpts",
+  "FM: frame 1763 household 168 lists the children of Гавриил Петров Матухнюк but does not name his wife, so Никита's mother is unnamed",
+  "FFM and earlier: no earlier record for Гавриил Петров Матухнюк is present in the provided volumes",
+  "MF and the maternal line: no transcription connects Нестор to a mother"
+ ],
+ "run": {
+  "tokens": {
+   "input": 389,
+   "cached": 41472,
+   "cache_write": 0,
+   "output": 17717
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

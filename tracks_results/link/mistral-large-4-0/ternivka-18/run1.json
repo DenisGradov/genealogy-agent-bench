@@ -1,0 +1,193 @@
+{
+ "task": "ternivka-18",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.09735,
+ "minutes": 4.05,
+ "people": {
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Яринич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Захария Авраамова | Онisim Захарьев Ярыгич | новорожденный > 12  [second reader: surname Ярычич]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | сын Авраама | Захарий Авраамов | 18 > 36"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "f | жена Захария Авраамова | Анна | 37"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Яринич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Авраам Семенов Яринич | 40 > 44  [second reader: surname Ярышко]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | глава | Авраам Семенов Ярыгич | 44 > - | умер 1820  [second reader: surname Ярычич]; m | сын Авраама Семенова | Захарий Авраамов Ярыгич | 18 > 36"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40  [second reader: surname Ерничев]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "f | жена Авраама Семенова | Авдотья | 42"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "f | жена Авраама Семенова | Авдотья | 42"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "m | сын вдовы Арины Николаевой | Аврам | - > 21"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | дочь Николая Иванова, вдова | Арина Николаева | 46"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | внук Николаев | Абрам Семенов Ернич | 24 > 40  [second reader: surname Ерничев]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "m | глава | Авраам Семенов Яринич | 40 > 44  [second reader: surname Ярышко]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "m | глава | Авраам Семенов Ярыгич | 44 > - | умер 1820  [second reader: surname Ярычич]"
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Махиборода",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Николай Иванов Махиборода | - > 115; f | дочь Николая Иванова, вдова | Арина Николаева | 46"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | глава | Николай Иванов Махиборода | 115 > - | умер 1801; m | внук Николаев | Абрам Семенов Ернич | 24 > 40"
+    }
+   ]
+  },
+  "FFMM": {
+   "given": "Настасья",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "f | жена Николая Иванова | Настасья Лукьянова | 60; f | дочь Николая Иванова, вдова | Арина Николаева | 46"
+    }
+   ]
+  },
+  "FFMFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "m | глава | Николай Иванов Махиборода | - > 115"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "m | глава | Николай Иванов Махиборода | 115 > - | умер 1801"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: root's mother Анна is recorded only as wife of Захарий Авраамов, with no patronymic or parents",
+  "FMF, FMM: Авдотья is recorded only as wife of Авраам; the possible 1795 Авдотья Мартинова is marked 'Аврама?' and does not match by age",
+  "FFFF, FFFM: Авраам's father is known only from the patronymic Семенов; no record names Semen or his parents",
+  "FFMMF, FFMMM: Настасья Лукьянова is only a wife of Николай Иванов in the records, so her own parents are not pursued",
+  "FFMFM and beyond: Николай Иванов appears as a 115-year-old глава in 1795 with no parents; only the patronymic Иванов gives a likely father Иван"
+ ],
+ "run": {
+  "tokens": {
+   "input": 663,
+   "cached": 65536,
+   "cache_write": 0,
+   "output": 24289
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

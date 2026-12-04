@@ -1,0 +1,55 @@
+{
+ "task": "cherep-6",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.04542,
+ "minutes": 1.2,
+ "people": {
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриев",
+   "surname": "Штельмах",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр Онуфриев Штельмах | - > 30; m | сын их | Моисей | - > 2"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "m | глава | Конон Петров Штельмах | - > 33; m | брат его | Моисей Петров | - > 38"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "Штельмах",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "m | глава | Петр why Onufriev Штельмах | - > 30 (patronymic Onufriev only)"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: wife of Петр why Onufriev Штельмах is not named in 1817 household 7 or 1855 household 19; the 1802 excerpt predates the root's birth",
+  "FM: no record names Onufriev's wife; the provided 1802 volume contains no Onufriev/Штельмах household",
+  "MF, FFM and all more remote slots: no earlier revision books before 1802 are provided and no parents are named for Петр/Онуфрий beyond the patronymic"
+ ],
+ "run": {
+  "tokens": {
+   "input": 390,
+   "cached": 41472,
+   "cache_write": 0,
+   "output": 7676
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

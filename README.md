@@ -48,22 +48,37 @@ hands in `result.json`).
 
 | Scorer | Task set | Tasks | Latest run | End-to-end runs | Reading frames | Linking runs |
 |---|---|---|---|---|---|---|
-| 1.0 | 1.0 | 31 | 2026-12-04 | 157 | 573 | 355 |
+| 1.0 | 1.0 | 31 | 2026-12-04 | 163 | 478 | 794 |
 
 | System | Whole | Find | Read | Link | Honest | $ / right ancestor |
 |---|---|---|---|---|---|---|
-| claude-fable-5-2 | 74.5 | 70.6 | 89.5 | 76.8 | 100.0 | 0.46 |
-| claude-opus-5-5 | 66.9 | 65.8 | 91.6 | 67.4 | 97.9 | 0.22 |
-| claude-sonnet-5-5 | 47.9 | 65.3 | 84.7 | 58.6 | 91.0 | 0.14 |
-| claude-opus-4-8 | 43.8 | 31.2 | 77.7 | 63.6 | 90.0 | 0.87 |
-| claude-haiku-5-5 | 7.1 | 16.8 | 53.1 | 40.7 | 79.5 | 0.19 |
-| claude-haiku-4-5 | 0.0 | 0.0 | 7.2 | 15.7 | – | – |
+| codex-cli_gpt-6.2-astra | 84.0 | – | – | – | 91.3 | 0.40 |
+| claude-fable-5-2 | 74.5 | 70.6 | 88.5 | 76.8 | 100.0 | 0.46 |
+| claude-opus-5-5 | 66.9 | 65.8 | 89.7 | 67.4 | 97.9 | 0.22 |
+| claude-sonnet-5-5 | 47.9 | 65.3 | 83.0 | 58.6 | 91.0 | 0.14 |
+| claude-opus-4-8 | 43.8 | 31.2 | 74.5 | 63.6 | 90.0 | 0.87 |
+| claude-haiku-5-5 | 7.1 | 16.8 | 50.2 | 40.7 | 79.5 | 0.19 |
+| claude-haiku-4-5 | 0.0 | 0.0 | 6.1 | 15.7 | – | – |
+| gemini-4-carbon | – | – | 86.0 | 86.6 | – | – |
+| gpt-6.2-sol | – | – | 80.6 | 87.9 | – | – |
+| gemini-3.8-flash | – | – | 76.5 | 60.1 | – | – |
+| gemini-3.1-pro-preview | – | – | 69.6 | 65.7 | – | – |
+| qwen4-max | – | – | 60.7 | 71.0 | – | – |
+| kimi-k3.1-pro | – | – | 42.5 | 78.0 | – | – |
+| grok-4.3 | – | – | – | 33.1 | – | – |
+| gpt-5.4 | – | – | 32.2 | 27.5 | – | – |
+| mistral-large-4-0 | – | – | 32.0 | 66.7 | – | – |
+| deepseek-flash | – | – | 29.8 | 80.1 | – | – |
+| gpt-5 | – | – | 27.1 | 61.1 | – | – |
+| gpt-6-luna | – | – | 20.2 | 47.7 | – | – |
+| gpt-4o | – | – | 17.8 | 17.2 | – | – |
+| glm-5.4 | – | – | 6.9 | 73.5 | – | – |
+| hy4 | – | – | 5.7 | 8.6 | – | – |
 | claude-opus-4-6 | – | – | – | 73.0 | – | – |
-| gpt-5 | – | – | – | 61.1 | – | – |
 | claude-opus-5-5_effort-high | – | – | – | 72.5 | – | – |
-| gpt-5.4 | – | – | – | 27.5 | – | – |
+| deepseek-v4-pro | – | – | – | 69.4 | – | – |
 
-A dash: not measured or too few runs (fewer than 3 end-to-end runs, 60 frames, 31 linking tasks). Every system ran at its API default effort. Full table: [PROFILE.md](PROFILE.md).
+A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). Every system ran at its API default effort. Full table: [PROFILE.md](PROFILE.md).
 
 ![End-to-end score per system](charts/whole.png)
 

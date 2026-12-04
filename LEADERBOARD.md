@@ -4,6 +4,7 @@ Scorer 1.0; task set 1.0: 31 tasks. 3 runs per task; score = mean over runs, spr
 
 | System | Score % | Spread | False ancestors / run | Overclaims / run | $ / task | Min / task | Runs | Tasks |
 |---|---|---|---|---|---|---|---|---|
+| codex-cli_gpt-6.2-astra (incomplete) | 84.0 | 84.0–84.0 | 0.0 | 4.0 | 3.04 | 8.1 | 1 | 6/31 |
 | simple-agent_claude-fable-5-2 (incomplete) | 74.5 | 74.5–74.5 | 0.0 | 0.0 | 2.22 | 3.4 | 1 | 8/31 |
 | simple-agent_claude-opus-5-5 (incomplete) | 69.0 | 62.9–75.0 | 1.0 | 0.3 | 0.93 | 2.2 | 3 | 25/31 |
 | simple-agent_claude-sonnet-5-5 (incomplete) | 47.9 | 47.7–48.1 | 5.5 | 0.5 | 0.47 | 2.3 | 2 | 25/31 |

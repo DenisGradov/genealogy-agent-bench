@@ -1,18 +1,14 @@
 {
  "task": "cherep-4",
  "system": "deepseek-flash (link track)",
- "cost_usd": 0.03881,
- "minutes": 2.63,
+ "cost_usd": 0.03873,
+ "minutes": 2.51,
  "people": {},
  "missing_books": [],
  "run": {
-  "tokens": {
-   "input": 462,
-   "cached": 44928,
-   "cache_write": 0,
-   "output": 32000
-  },
-  "error": "no JSON answer",
-  "note": "no JSON answer"
+  "tokens": {},
+  "error": "Truncated: output limit reached before an answer",
+  "note": "Truncated: output limit reached before an answer",
+  "max_out": 32000
  }
 }

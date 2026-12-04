@@ -1,0 +1,107 @@
+{
+ "task": "ternivka-14",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.07915,
+ "minutes": 2.41,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "m | Романов сын | Андрей | 9 > 25"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Андрея Романова | Ефимия | 27"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Андрея Романова | Ефимия | 27"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "m | зять Яковлев | Роман Алексеев Пороскуй | 39 > 55"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "m | Романов сын | Андрей | 9 > 25"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | глава | Роман Алексеев Порожний | 55 > 59"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Екатерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "f | жена Романа Алексеева | Екатерина | 50"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "m | сын Романа | Андрей Романов | 25 > 29"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no provided record names the parents of Роман Алексеев Порожний; the patronymic Алексеев only points to a father Aleksey, and no Aleksey or his wife appears in the given frames.",
+  "MF: Ефим's mother can only be inferred as Ефимия, wife of Андрей Романов; no record names her father or mother.",
+  "FFF and deeper paternal line: the 1795 volume supplied does not contain a Роман Алексеев/Порожний household in this place, so the line cannot be followed further back from these transcriptions.",
+  "FMF: Роман is called 'зять Яковлев' in 1811, but no record states that his wife Екатерина is Yakov's daughter, so Yakov Shemet is not included as an ancestor."
+ ],
+ "run": {
+  "tokens": {
+   "input": 665,
+   "cached": 65536,
+   "cache_write": 0,
+   "output": 15625
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

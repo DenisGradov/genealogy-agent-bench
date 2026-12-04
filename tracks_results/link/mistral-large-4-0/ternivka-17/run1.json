@@ -1,0 +1,159 @@
+{
+ "task": "ternivka-17",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.08234,
+ "minutes": 2.86,
+ "people": {
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Андрея Ильина | Максим Андреев Мовчиченко | новорожденный > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30  [second reader: surname Мельниченко]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | 8 > 12"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "m | сын Ильи Данилова | Андрей | новорожденный > 8"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "m | глава | Илья Данилов Лисовниченко | 35 > 51  [second reader: surname Мельниченко]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "m | сын Ильи Данилова | Андрей | новорожденный > 8"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | глава | Илья Даниилов Мельниченко | 51 > 55"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | 8 > 12"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "m | сын Ильи Данилова | Андрей Ильин Мовчиченко | 12 > 30  [second reader: surname Мельниченко]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 28"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | сын Ильи и Анны | Павел | - > 1"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | дочь Ильи и Анны | Авдотья | 12"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "f | жена Ильи Данилова | Анна | 48"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "m | сын Ильи Даниилова | Андрей | 8 > 12"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "m | глава; хлебопашец | Илья Данилов Мельниченко | - > 35"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "m | брат Ильи Данилова | Григорий Данилов | - > 25"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "f | сестра Ильи Данилова | Катерина Данилова | 28"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Яков",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "f | жена Ильи Данилова | Анна Яковлева | 28"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: in DAKO_280-2-687 frame 31 household 32 the wife of F is listed only as 'жена Андрея Ильина' with no name, so the mother cannot be named.",
+  "FFM: no mother of FF Илья Данилов is named in the available revisions; only his patronymic Данилов is attested.",
+  "MF/MM and the deeper mother's line: cannot be traced because M is unnamed."
+ ],
+ "run": {
+  "tokens": {
+   "input": 664,
+   "cached": 65536,
+   "cache_write": 0,
+   "output": 17141
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

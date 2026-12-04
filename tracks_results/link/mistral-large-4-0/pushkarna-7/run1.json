@@ -1,0 +1,112 @@
+{
+ "task": "pushkarna-7",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.04438,
+ "minutes": 1.92,
+ "people": {
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Остапа (внук Григория) | Семен Остапов Мартыненко | вновь рожден > 6"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "m | сын Остапа | Семен | 6 > - | по решению Гражданской палаты переведены Ахтырского уезда в казенное слободу [Злодеевку?] 1814 года; ныне отыскива[ются?] ещё не были"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | сын Григория | Остап Григорьев Мартыненко | 13 > 29"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | сын (рожденный после ревизии) | Остап | - > 13"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 36 > 49"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 49 > - | умер 1809"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "m | глава | Григорей Алексеев Марченко | - > 36  [second reader: surname Мартыненко]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ульяна",
+   "patronymic": "Афанасьева",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 851,
+     "quote": "f | мать Остапа Григорьева | Ульяна Афонасьева | 50"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "f | второбрачная жена Григорея Алексеева | Ульяна Афанасьева | - > 48"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "Мартыненко",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "m | глава | Григорей Алексеев Мартыненко | 49 > - | умер 1809 (отчество Алексеев указывает на отца Алексея)"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "m | глава | Григорей Алексеев Марченко | - > 36  [second reader: surname Мартыненко]"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: no wife of Остап Григорьев (the root's mother) is named in the provided frames — 1811 frame 846 household 1 lists only males, and the 1816 female frame 851 household 1 names only Остап's mother Ульяна and the women of his brother Мартын, not Ostap's wife",
+  "MF, MM: the root's mother is not identified, so her parents cannot be traced",
+  "FFM: no mother of Григорей Алексеев is named in the provided frames (1782 frame 498 household R1 lists only Григорей, his wife and son; later frames do not name his parents)",
+  "deeper slots (FFFM, FFFM, FMMF, etc.): they depend on the unidentified mother of Григорей Алексеев or on records earlier than the provided 1782 volume"
+ ],
+ "run": {
+  "tokens": {
+   "input": 336,
+   "cached": 31744,
+   "cache_write": 0,
+   "output": 10439
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

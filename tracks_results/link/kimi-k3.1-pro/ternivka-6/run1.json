@@ -1,0 +1,123 @@
+{
+ "task": "ternivka-6",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.29147,
+ "minutes": 7.38,
+ "people": {
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 30 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Романа Николаева | Василий Романов | - > 3"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 34 > 52"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Романа Николаева | Василий Романов | 3 > 21"
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавроня",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "f | жена Романа Николаева | Хавроня | 27  [second reader: name Хавронья]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "f | жена Романа Николаева | Хевронья | 45  [second reader: name Хавронья]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Романа Николаева | Василий Романов | 3 > 21"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | глава | Николай Степанов Колесник | - > 60"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Николая Степанова | Роман | - > 14"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | глава | Николай Степанов Колесник | 76 > 80"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 30 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "m | сын Николая Степанова | Роман Николаев | 34 > 52"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "f | жена Николая Степанова | Катерина Афанасьева | 50"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "m | сын Николая Степанова | Роман | - > 14"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF and further maternal ancestors: Роман's wife is recorded only by her given name, Хавроня/Хевронья, without a patronymic, surname, or named parents.",
+  "FFF and earlier: no separate person is recorded; the only clue to Николай's father is his patronymic Степанов. No earlier revision list is supplied.",
+  "FMF and FMM: Катерина Афанасьева appears only as Николай's wife in 1795; her parents are not named, and the record does not expressly call her Роман's mother."
+ ],
+ "run": {
+  "tokens": {
+   "input": 392,
+   "cached": 82432,
+   "cache_write": 0,
+   "output": 12582
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

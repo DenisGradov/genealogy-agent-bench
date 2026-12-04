@@ -1,0 +1,125 @@
+{
+ "task": "ternivka-8",
+ "system": "mistral-large-4-0 (link track)",
+ "cost_usd": 0.09742,
+ "minutes": 4.0,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | афанасиев сын | Демьян | 10 > 14  [second reader: name Даниел]"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Демьяна Афонасьева | Федосья | 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афонасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58  [second reader: surname Репец]"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Афонасия Иванова | Демьян Афонасьев | 14 > 32"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | афанасиев сын | Демьян | 10 > 14  [second reader: name Даниел]"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Афанасия Иванова | Авдотья | 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Афонасия Иванова | Авдотья | 52"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58  [second reader: surname Репец]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Афанасий Иванов Ремез | 36 > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: no record names the mother/wife of Иван, the patronymic-only father of Афонасий Иванов; Авдотья is recorded as Афонасий's wife, not as his mother, and no Ремез household appears in the provided 1795 or 1811 transcriptions",
+  "MF: root's mother is recorded only as Федосья, wife of Демьян Афонасьев, with no patronymic, so no parental household can be assigned",
+  "MM: same as MF; several women named Федосья occur in the earlier revisions, so a name/age match would not be safe",
+  "FFFF and deeper: Иван is supported only by the patronymic Иванов of Афонасий Иванов Ремез; no further patronymic or household is given"
+ ],
+ "run": {
+  "tokens": {
+   "input": 662,
+   "cached": 65536,
+   "cache_write": 0,
+   "output": 24325
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

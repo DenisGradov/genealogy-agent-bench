@@ -1,0 +1,106 @@
+{
+ "task": "ternivka-8",
+ "system": "deepseek-v4-pro (link track)",
+ "cost_usd": 0.05544,
+ "minutes": 1.82,
+ "people": {
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | сын Демьяна Афонасьева | Петр Демьянов | новорожденный > 2"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | афанасиев сын | Демьян | 10 > 14"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Демьяна Афонасьева | Федосья | 35"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Афанасий Иванов Ремез | 36 > 40"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | афанасиев сын | Демьян | 10 > 14"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "m | глава | Афонасий Иванов Ремез | 40 > 58"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "f | жена Афанасия Иванова | Авдотья | 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "f | жена Афонасия Иванова | Авдотья | 52"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "m | глава | Афанасий Иванов Ремез | 36 > 40"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM: mother of Афанасий Иванов Ремез is not named in available records; the 1795 revision list (DAKO_280-2-63) has a gap between households 53 and 94, and later revisions only give Афанасий's patronymic."
+ ],
+ "run": {
+  "tokens": {
+   "input": 228,
+   "cached": 75392,
+   "cache_write": 0,
+   "output": 13087
+  },
+  "error": null,
+  "note": null
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "task": "ternivka-5",
+ "system": "kimi-k3.1-pro (link track)",
+ "cost_usd": 0.32422,
+ "minutes": 8.92,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефимов",
+   "surname": "Зосич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Григория Ефремова | Андрей Григорьев | новорожденный > 6"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | сын Ефима Павлова | Григорий Ефимов | 12 > 16"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | сын Ефима | Григорий | новорожденный > 12"
+    }
+   ]
+  },
+  "M": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "f | жена Григория Ефремова | Настасья | 32"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Григория Ефремова | Андрей Григорьев | новорожденный > 6"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефим",
+   "patronymic": "Павлов",
+   "surname": "Зосич",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | сын Ефрема Павлова | Григорий Ефремов | 16 > 34"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "m | брат Лукьяна | Ефрем Павлов | 50 > - | умер 1833  [second reader: name Ефим]"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | брат Лукияна Павлова | Ефим Павлов | 46 > 50"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | глава | Лукьян Павлов Зосич | 40 > 56  [second reader: surname Засич]"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "m | брат Лукьяна Павлова | Ефим | 30 > 46"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Ефима Павлова | Настасья Иванова | 25"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "f | жена Ефима Павлова | Анастасья | 40"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Павел",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | глава | Лукьян Павлов Зосич | - > 40"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "m | брат Лукьяна | Ефим Павлов | - > 30"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "m | брат Лукияна Павлова | Ефим Павлов | 46 > 50"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "f | жена Ефима Павлова | Настасья Иванова | 25"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF: Настасья is recorded only as the wife of Григорий Ефремов, without a patronymic or any stated connection to her father.",
+  "MM: The supplied lists do not name Настасья’s mother or otherwise identify her family of origin.",
+  "FFM: Павел is known only through the patronymic Павлов of his sons Лукьян and Ефим; no wife of Павел or mother of the brothers is recorded.",
+  "FMM: No mother of Настасья Иванова is named in the supplied lists.",
+  "FFFF: Павел does not appear as a separately listed person, and his own patronymic is not preserved.",
+  "FFFM: No record names Павел’s mother.",
+  "FMFF: Иван is known only from Настасья’s patronymic Иванова; no independent entry or further patronymic identifies his father.",
+  "FMFM: No record names Иван’s wife or Настасья Иванова’s mother."
+ ],
+ "run": {
+  "tokens": {
+   "input": 394,
+   "cached": 82432,
+   "cache_write": 0,
+   "output": 15857
+  },
+  "error": null,
+  "note": null,
+  "max_out": 32000
+ }
+}

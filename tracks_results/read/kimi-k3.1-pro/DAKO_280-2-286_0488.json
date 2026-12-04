@@ -1,1 +1,1 @@
-{"volume": "DAKO_280-2-286", "frame": 488, "system": "kimi-k3.1-pro", "error": "Truncated: output limit reached before an answer", "cost_usd": 0.33161}
+{"volume": "DAKO_280-2-286", "frame": 488, "system": "kimi-k3.1-pro", "error": "Truncated: output limit reached before an answer", "cost_usd": 0.33161, "max_out": 32000}
