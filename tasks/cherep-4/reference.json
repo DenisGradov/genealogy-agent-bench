@@ -1,0 +1,511 @@
+{
+ "task": "cherep-4",
+ "note": "Built from two blind readings of the pages with the family in the confession lists of 1802, 1817 and 1855 and the lead's own look at the deciding lines. 1855 (frame 3027, household 188): «Несторъ Никитовъ Матохнюкъ 34; жена его Параскевія Феодорова 22; дѣти ихъ Даниилъ 12, Симеонъ 5, Фекла 10», after «Пантелеймонъ Семеновъ Матохнюкъ 24, жена его Параскева Феодорова 22» (two different women with the same name, patronymic and age). The root was born about 1821, after the 1817 list, so no list names him the son of Никита: the father rests on the patronymic and the surname — Никита Гавриилов is the only Никита among the Матухнюки read in 1802 and 1817 (likely). 1817 (frame 1398, household 162): «Гавріилъ Васильевъ сынъ Матухнюкъ 60; жена его Евдокія Іоаннова дочь 51; дѣти ихъ Тимофей 21, Симеонъ 12, Матрона 14; Никита Гавріиловъ сынъ Матухнюкъ 26; жена Марія Никитова 20; Феодосій сынъ ихъ 2». 1802 (frame 1763, household 168): «Гаврилъ петровъ сынъ матухнюкъ 46; жена его евдокіа иванова дочь 40; дѣти ихъ Никита 9, Тимофей 7, Евфимія 8». The grandfather's patronymic differs: «петровъ» in 1802 and «Васильевъ» in 1817; both are clear on the crops and both readers agree in each list, so the conflict is in the records, not in the reading; the man is the same (wife Евдокия Иванова/Иоаннова 40→51, sons Никита and Тимофей). The reference takes Петров (the earlier list) and keeps Васильев as the alternative; FFF is disputed. The mother's maiden family: 1802 (frame 1732, household 2) «Никита Алексеевъ сынъ Пасечнюкъ 32; жена его Феодора Григорьева дочь 25; дѣти ихъ Павелъ 9, Сергій 4, Марія 7»: Мария 7 (≈1795) fits Мария Никитова 20 of 1817 (≈1797); she is the only daughter of a Никита named Мария on the 1802 pages read (not all households were read), so MF and MM are likely. Uncle Тимофей Гаврилов (7 in 1802, 21 in 1817) is in 1855 «Тимофей Гавриловъ Матохнюкъ» 60 (frame 3026, household 186). Traps: Семен Никитов, a widower 43/48, among the soldiers (frame 2996), and Нестор Никитов Пророк 30 (frame 3015) are not of this family; the son Даниил 12 is older than the wife could bear (22), probably from a first marriage. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Нестор",
+   "patronymic": "Никитович",
+   "surname": "Матохнюк",
+   "status": "proved",
+   "born": 1821,
+   "note": "34 in 1855; not yet born in 1817.",
+   "surname_variants": [
+    "Матухнюк",
+    "Матохнюкъ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ 34",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Несторъ Никитовъ Матохнюкъ 34; жена его Параскевія Феодорова 22; дѣти ихъ Даниилъ 12, Симеонъ 5, Фекла 10"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гаврилович",
+   "surname": "Матохнюк",
+   "status": "likely",
+   "born": 1793,
+   "note": "9 in 1802 (≈1793), 26 in 1817 (≈1791). Link to the root by the patronymic and surname only: the root was born after 1817 and Никита is not in 1855; he is the only Никита among the Матухнюки read.",
+   "surname_variants": [
+    "Матухнюк"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавріиловъ сынъ Матухнюкъ 26; жена Марія Никитова 20; Феодосій сынъ ихъ 2",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никита Гавріиловъ сынъ Литвиненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "638 Никита Гавріиловъ сынъ Лактушенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46 … дѣти ихъ Никита 9",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "683 Никита 9"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "683 дети их Никита"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ 34",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Несторъ Никитовъ Матохнюкъ 34"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Никитична",
+   "surname": "Матохнюк",
+   "status": "likely",
+   "born": 1797,
+   "note": "Wife of Никита in 1817 (20, ≈1797). The root was born after 1817, so she is his mother only if Никита did not remarry: likely.",
+   "given_variants": [
+    "Марья"
+   ],
+   "surname_variants": [
+    "Пасечнюк"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавріиловъ сынъ Матухнюкъ 26; жена Марія Никитова 20",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена Марія Никитова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "621 жена его Марія Никитова"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "Никита Алексеевъ сынъ Пасечнюкъ 32 … дѣти ихъ … Марія 7",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "марія"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Мария"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Никита",
+   "patronymic": "Алексеевич",
+   "surname": "Пасечнюк",
+   "status": "likely",
+   "born": 1770,
+   "note": "32 in 1802. Father of M by her patronymic, age and name: in 1802 his daughter Мария is 7 (≈1795), the wife of Никита Матухнюк in 1817 is «Марія Никитова» 20 (≈1797); she is the only Мария daughter of a Никита on the 1802 pages read. No Пасечнюк on the 1817 and 1855 pages read.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "Никита Алексеевъ сынъ Пасечнюкъ 32; жена его Феодора Григорьева дочь 25; дѣти ихъ … Марія 7",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никита Алексеовъ сынъ пастъчнюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Никита Алексеев сын Пастчнюк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена Марія Никитова 20",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена Марія Никитова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "621 жена его Марія Никитова"
+      }
+     ]
+    }
+   ]
+  },
+  "MM": {
+   "given": "Феодора",
+   "patronymic": "Григорьевна",
+   "surname": "Пасечнюк",
+   "status": "likely",
+   "born": 1777,
+   "note": "25 in 1802; «дѣти ихъ» after Никита and Феодора; she would have been 18 at the birth of Мария (7) and 16 at Павел (9).",
+   "given_variants": [
+    "Федора"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "Жена его Феодора Григорьева дочь 25; дѣти ихъ … Марія 7",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его Феодора григоріева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Феодора Григориева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавриил",
+   "patronymic": "Петрович",
+   "surname": "Матохнюк",
+   "status": "likely",
+   "born": 1756,
+   "note": "46 in 1802 (≈1756), 60 in 1817 (≈1757). Patronymic «петровъ» in 1802, «Васильевъ» in 1817; same man by wife and sons. Status likely, not proved: the record states this kinship to F directly, but F itself is only a likely ancestor of the root, and a slot cannot be surer than the link it hangs on.",
+   "given_variants": [
+    "Гаврил",
+    "Гаврило"
+   ],
+   "patronymic_variants": [
+    "Васильевич"
+   ],
+   "surname_variants": [
+    "Матухнюк"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46; жена его евдокіа иванова дочь 40; дѣти ихъ Никита 9, Тимофей 7",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "682 Гавріилъ Петровъ сынъ Матухнюкъ 46"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "682 Гавриил петров сын матухнюк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гавріилъ Васильевъ сынъ Матухнюкъ 60; жена его Евдокія Іоаннова дочь 51; дѣти ихъ Тимофей 21",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Гавріилъ Василіевъ сынъ Литвиненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "635 Гавріилъ Васильевъ сынъ Лактушенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3026,
+     "quote": "Тимофей Гавриловъ Матохнюкъ 60",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Тимофей Гавриловъ Митяшонокъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Тимофей Гавриловъ Митюхенко"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Ивановна",
+   "surname": "Матохнюк",
+   "status": "likely",
+   "born": 1762,
+   "note": "40 in 1802 (≈1762), 51 in 1817 (≈1766). In 1802 the household has a second Евдокия (Гавриилова, 14, wife of Евстафий Даниилов): the slot is the first. Status likely, not proved: the record states this kinship to F directly, but F itself is only a likely ancestor of the root, and a slot cannot be surer than the link it hangs on.",
+   "given_variants": [
+    "Авдотья"
+   ],
+   "patronymic_variants": [
+    "Иоанновна"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его евдокіа иванова дочь 40; дѣти ихъ Никита 9",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "594 Жена его Евдокія Иванова дочь 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "594 Жена его евдокия иванова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Евдокія Іоаннова дочь 51",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Евдокія Іоаннова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "619 жена его Евдокія Іоаннова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF, which differs between the lists: «петровъ» in 1802, «Васильевъ» in 1817 (both clear on the crops). Петр is taken from the earlier list; Василий is the alternative.",
+   "given_variants": [
+    "Петро"
+   ],
+   "disputed": true,
+   "alternatives": [
+    "Василий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "682 Гавріилъ Петровъ сынъ Матухнюкъ 46"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "682 Гавриил петров сын матухнюк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гавріилъ Васильевъ сынъ Матухнюкъ 60",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Гавріилъ Василіевъ сынъ Литвиненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "635 Гавріилъ Васильевъ сынъ Лактушенко"
+      }
+     ]
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of MF.",
+   "given_variants": [
+    "Алексий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "Никита Алексеевъ сынъ Пасечнюкъ 32",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никита Алексеовъ сынъ пастъчнюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Никита Алексеев сын Пастчнюк"
+      }
+     ]
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of MM.",
+   "given_variants": [
+    "Григорей"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "quote": "Жена его Феодора Григорьева дочь 25",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его Феодора григоріева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Феодора Григориева дочь"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

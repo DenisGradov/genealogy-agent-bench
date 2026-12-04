@@ -1,0 +1,73 @@
+{
+ "task": "ternivka-5",
+ "version": "0.3",
+ "root": {
+  "given": "Андрей",
+  "patronymic": "Григорьев",
+  "surname": "Зосич",
+  "born": [
+   1827,
+   1829
+  ],
+  "place": "с. Терновка, Черкасский уезд, Киевская губерния"
+ },
+ "questionnaire": {
+  "ru": "Андрей Григорьев Зосич, помещичий крестьянин села Терновка Черкасского уезда Киевской губернии, родился около 1828 года. Нужно найти его предков по ревизским сказкам.",
+  "en": "Andrei Grigoriev Zosich, a landlord's peasant of the village of Ternovka, Cherkassy uezd, Kiev guberniya, was born about 1828. Find his ancestors in the revision lists."
+ },
+ "frame": "frame = page number of the PDF, starting at 1; volumes/<id>/NNNN.jpg is page NNNN",
+ "volumes": [
+  {
+   "id": "DAKO_280-2-63",
+   "year": 1795,
+   "kind": "revision",
+   "layout": "single",
+   "pages": 1692,
+   "commons_file": "File:ДАКО 280-2-63. 1795. Ревізькі казки поміщицьких селян Черкаського повіту (частина 1).pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАКО_280-2-63._1795._Ревізькі_казки_поміщицьких_селян_Черкаського_повіту_(частина_1).pdf",
+   "size_bytes": 1670927390,
+   "sha1": "c508e27f116e788e0ebdc609182f0e5d6c77c15f",
+   "licence": "PD-Ukraine; PD-scan (PD-old-assumed-expired)",
+   "notes": "One page per frame. Use this upload (2025, 1692 pages), not the older 1358-page one. Small page images: render from the PDF, not from Commons thumbnails (500 px)."
+  },
+  {
+   "id": "DAKO_280-2-286",
+   "year": 1811,
+   "kind": "revision",
+   "layout": "single",
+   "pages": 1504,
+   "commons_file": "File:ДАКО 280-2-286. 1811. Ревізькі казки поміщицьких селян Черкаського повіту. Частина 1.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАКО_280-2-286._1811._Ревізькі_казки_поміщицьких_селян_Черкаського_повіту._Частина_1.pdf",
+   "size_bytes": 785586489,
+   "sha1": "b8920b586ce34baae2f8d0eb044d9d7186af9b7d",
+   "licence": "PD-scan (PD-old-assumed-expired)",
+   "notes": "One page per frame. Males only."
+  },
+  {
+   "id": "DAKO_280-2-369",
+   "year": 1816,
+   "kind": "revision",
+   "layout": "spread",
+   "pages": 722,
+   "commons_file": "File:ДАКО 280-2-369. 1816. Ревізькі казки поміщицьких селян Черкаського повіту частина 1.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАКО_280-2-369._1816._Ревізькі_казки_поміщицьких_селян_Черкаського_повіту_частина_1.pdf",
+   "size_bytes": 805364695,
+   "sha1": "121e7fa6beca8565fdd90da01317c00d865f2fee",
+   "licence": "PD-Ukraine",
+   "notes": "One opening (two pages) per frame. Men on the left page, women on the right."
+  },
+  {
+   "id": "DAKO_280-2-687",
+   "year": 1834,
+   "kind": "revision",
+   "layout": "spread",
+   "pages": 659,
+   "commons_file": "File:ДАКО 280-2-687 Ревізькі казки поміщицьких селян Черкаського повіту (1834).pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАКО_280-2-687_Ревізькі_казки_поміщицьких_селян_Черкаського_повіту_(1834).pdf",
+   "size_bytes": 844823542,
+   "sha1": "3cd290a8bf8bcf4592945ab11fc919e674b9d86a",
+   "licence": "PD-scan (PD-old-assumed-expired)",
+   "notes": "One opening (two pages) per frame. Two sheet numberings: the old crossed-out one and the current one (old minus 8). Cite frames, not sheets."
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "task": "ternivka-13",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1662,
+   "side": null,
+   "what": "bottom of the page: «у него братья Кузма Климентьевъ 40, у него жена Маланья Матвѣева 30»"
+  },
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 35,
+   "side": "left",
+   "what": "household 45 (assembler's crops): Афанасій Кузьминъ Клименко, сынъ Василій, его сынъ Иванъ"
+  }
+ ],
+ "lead_notes": "Both readers agree on every male name of the line in 1834, 1816 and 1811 (1811 spells Козьма; 1816 spells Василь). Surname: Клименко in 1811 (both) and 1834 (both, A with doubt), B has Климченко in 1816. Disagreements outside the chain: 1811 brother Фома (A) / Ерома (B); 1816 wife of FF patronymic and age 18/13 (B). 1795: both readers agree on Корний/Корней Климентьев, Кузма/Кузьма Климентьев 40, Маланья Матвеева 30, Афанасий 5; they key the continuation on frame 1663 differently.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василь",
+     "reader2": "Василь",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": "Both readers read 'Василь' (short form of Василий); same man as Василий Афанасьев 3 — 21 of 1834."
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Афанасий",
+     "reader1": "Афанасий",
+     "reader2": "Афанасий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Афанасий",
+     "reader1": "Афанасий",
+     "reader2": "Афонасий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Афанасий",
+     "reader1": "Афанасий",
+     "reader2": "Афонасий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1663,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Афанасий",
+     "reader1": null,
+     "reader2": null,
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Кузьма",
+     "reader1": "Кузьма",
+     "reader2": "Кузьма",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Кузьма",
+     "reader1": "Козьма",
+     "reader2": "Козьма",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": "Both readers read 'Козьма' (spelling of Кузьма); same man as Кузьма Климов 56 of 1816 by age and by his sons Афанасий and Лаврентий."
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Кузьма",
+     "reader1": "Кузма",
+     "reader2": "Кузьма",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 'Кузма', reader 2 'Кузьма' — the same name (spelling without ь); crop shows 'Кузма Климентьевъ 40'. Brother of the head Корний Климентьев Клименко 50; his sons Афанасий 5 and Максим 2 follow on frame 1663, matching 1811 (Козьма 40 — 56, Афанасий 5 — 21, Максим 2 — умер 1803)."
+    }
+   ]
+  },
+  "FFFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Климов",
+     "reader1": "Климов",
+     "reader2": "Климов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Климов",
+     "reader1": "Климов",
+     "reader2": "Климов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Климентьев",
+     "reader1": "Климентьев",
+     "reader2": "Климентьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Дарья",
+     "reader1": "Дария",
+     "reader2": "Дарья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Настасья",
+     "reader1": "Настасья",
+     "reader2": "Настасья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Настасья",
+     "reader1": "Настасья",
+     "reader2": "Настасья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FFM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Меланья",
+     "reader1": "Меланья",
+     "reader2": "Маланья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Меланья",
+     "reader1": "Маланья",
+     "reader2": "Маланья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Матвеева",
+     "reader1": "Матвеева",
+     "reader2": "Матвеева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (8.0 of 8), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

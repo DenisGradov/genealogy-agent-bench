@@ -1,0 +1,569 @@
+{
+ "task": "pushkarna-1",
+ "note": "Built from two blind readings of the households in windows of frames around the family in each revision and the assembler's own look at the deciding frames. Four generations of men are written in the records (root, father, grandfather, great-grandfather) and a fifth is known by patronymic. In 1782 the whole kin is one household of Яков Михайлов Колесник (516#L1): after Иван (35) comes «жена его Евдокия Захарьева дочь» and then «у них дети сыновья Иванъ 8, Андрей 4, Степанъ годъ», so Степан is the son of Иван and Евдокия, not of Яков; 1795 repeats it («Иванъ Яковлевъ … у него дети … сыновья Андрей, Степанъ») and 1811 says «Ивановъ сынъ Степанъ». The surname drifts: Колесник (1782, 1795) → Колесников (1811) → Колисник/Колисников (1816, written with an «И»-shaped capital К, read by the readers as Кулишенко/Ильиченко). The root is «Гордей» in 1811 (both readers) but «Егорий» in 1816 (reader 2 and the crop; reader 1 «Евдоким»); the age (3 → 7), the father Степан Иванов and the brother Михайло (died 1811) make him the same boy. The mother of the root is only the 1816 wife of Степан, Христина 32; no earlier record of Степан's wife was read, so the slot is likely. The 1816 record calls «Степана Иванова мать Евдокия Родионова», age 80 (or 60), while the 1782/1795 wife of Иван is Евдокия Захарьева (34 in 1782, 44 in 1795): the given name and the direct word «мать» agree, the patronymic and the age do not. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Гордей",
+   "patronymic": "Степанов",
+   "surname": "Колисников",
+   "status": "proved",
+   "born": 1808,
+   "note": "Born after 1795: «вновь рожден» 3 in 1811, 7 in 1816. Гордей in 1811 and, in the lead's reading, in 1816 too (the 1816 capital Г looks like Е, which made one blind reader read «Егорий»).",
+   "given_variants": [
+    "Егорий"
+   ],
+   "surname_variants": [
+    "Колисник",
+    "Колесников",
+    "Колесник"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "Степановы дети Гордей вновь рожден — 3",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степановы дети Гордей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степановы дети Гордей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "Степановы сыновья Гордѣй 3 — 7",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степановы сыновья Евдоким"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степановы сыновья Егорий"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Степановы сыновья Гордѣй 3 — 7"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колисников",
+   "status": "proved",
+   "born": 1781,
+   "note": "Ages: «годъ» in 1782, 1 → 14 in 1795, 14 → 30 in 1811, 30 → 34 in 1816 (born about 1781). Root is «Степановы дети» in 1811 and «Степановы сыновья» in 1816. In 1816 the readers read the surname Кулишенко (reader 1) / Ильиченко (reader 2); on the crop it is the same word as «Колисниковъ» of the neighbour household 228 (Семен Власов, cousin), written with an «И»-shaped К.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "surname_variants": [
+    "Колисник",
+    "Колесников",
+    "Колесник"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "Ивановъ сынъ Степанъ 14 — 30; Степановы дети Гордей вновь рожден — 3",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иванов сын Степан"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иванов сын Степан"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "quote": "Степанъ Ивановъ Колисник[овъ] 30 — 34; Степановы сыновья Егорїи 3 — 7",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанъ Ивановъ Кулишенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан Иванов Ильиченко"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1784,
+   "note": "Only «Степана Иванова жена Христина» 32 in 1816; no earlier record of Степан's wife was read (he was 14 in 1795). Age fits a mother of a boy born about 1808, and the household has no other wife, but the record does not tie her to the birth of the root.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова жена Христина 32",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степана Иванова жена Христина"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степана Иванова жена Христина"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников",
+   "status": "proved",
+   "born": 1747,
+   "note": "Ages 35 (1782), 35 → 48 (1795); in 1811 «48, умер 1801». Father of Степан by 1782 («жена его Евдокия … у них дети сыновья … Степанъ годъ»), 1795 («у него дети … сыновья Андрей, Степанъ») and 1811 («Ивановъ сынъ Степанъ»).",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "surname_variants": [
+    "Колесник"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "Иванъ 35; жена его Евдокия Захарьева дочь 34; у них дети сыновья Иванъ 8, Андрей 4, Степанъ годъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иванъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иванъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35 — 48; у него дети не писанные в последнюю пред сим ревизию сыновья Андрей, Степанъ 1 — 14",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иванъ Яковлевъ сынъ Полесникъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иванъ Яковлевъ сынъ Колесникъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ 48 умер 1801 года; Ивановъ сынъ Степанъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иван Яковлев сын Колесников"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Яковлев сын Колесников"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Захарьева",
+   "surname": "",
+   "status": "proved",
+   "born": 1748,
+   "note": "Wife of Иван in 1782 with «у них дети сыновья … Степанъ годъ» (both readers agree on Евдокия Захарьева 34) and in 1795 (34 → 44; reader 1 had 47, the crop shows 44). In 1816 «Степана Иванова мать Евдокия Родионова» 80 (or 60): the direct word «мать» and the given name agree, the patronymic (Родионова vs Захарьева) and the age (expected about 68) do not; a second wife of Иван named Евдокия cannot be fully excluded.",
+   "given_variants": [
+    "Авдотья"
+   ],
+   "patronymic_variants": [
+    "Родионова"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "жена его Евдокия Захарьева дочь 34; у них дети сыновья … Степанъ годъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Евдокия Захарьева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Евдокия Захарьева дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "у него жена Евдокия Захарьева дочь 34 — 44",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Евдокия Захарьева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Евдокия Захарьева дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "quote": "Степана Иванова мать Евдокія Родіонова 80",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степана Иванова мать Евдокія Родіонова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степана Иванова мать Евдокия Родионова"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Захарий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM, Захарьева (1782 and 1795, both readers). The 1816 record gives her as Родионова, which would make the father Родион.",
+   "given_variants": [
+    "Захар"
+   ],
+   "alternatives": [
+    {
+     "given": "Родион"
+    }
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "жена его Евдокия Захарьева дочь",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Евдокия Захарьева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Евдокия Захарьева дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "у него жена Евдокия Захарьева дочь",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Евдокия Захарьева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Евдокия Захарьева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесников",
+   "status": "proved",
+   "born": 1724,
+   "note": "Head of the 1782 household (58), «у них дети Иванъ 35»; 58 → 71 in 1795; in 1811 «71, умер 1797». In 1795 the son is not marked as his son (only by patronymic) and reader 1 read the surname «Полесник»; the crop shows «Колесникъ» with a small к.",
+   "surname_variants": [
+    "Колесник"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58; жена его Варвара Терентьева дочь 57; у них дети Иванъ 35",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яковъ Михайловъ сынъ Колесникъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яковъ Михайловъ с[ы]нъ Колесникъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 — 71",
+     "deciding": false,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яковъ Михайловъ сынъ Полесникъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яковъ Михайловъ сынъ Колесникъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "Яковъ Михайловъ сынъ Колесниковъ 71 умер 1797 года",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яков Михайлов сын Колесников"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яков Михайлов сын Колесников"
+      }
+     ]
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "proved",
+   "born": 1725,
+   "note": "Wife of Яков in 1782 (57; reader 2 had 54, the crop shows 57) with «у них дети Иванъ»; in 1795 «умре в 1789 году» (reader 2 read the year 1794).",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "жена его Варвара Терентьева дочь 57; у них дети Иванъ 35",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Варвара Терентьева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Варвара Терентьева дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "quote": "у него жена Варвара Терентьева дочь 57 умре в 1789 году",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Варвара Терентиева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Варвара Терентьева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FFF, Михайлов (1782, 1795, 1811).",
+   "given_variants": [
+    "Михаил"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "quote": "Яковъ Михайловъ сынъ Колесникъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яковъ Михайловъ сынъ Колесникъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яковъ Михайловъ с[ы]нъ Колесникъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "quote": "Яковъ Михайловъ сынъ Колесниковъ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яков Михайлов сын Колесников"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яков Михайлов сын Колесников"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

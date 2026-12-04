@@ -1,0 +1,447 @@
+{
+ "task": "ternivka-7",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at the deciding frames. The 1834 scribe writes «л» almost like «н»: reader A took the father's name «Николай» for «Никон» (and the surname for «Цыганский»); the crop shows «Николая», and 1811 and 1816 (both readers) name him Николай. The root was born after 1816, so his own name rests on the 1834 list alone (reader A «Емельян», reader B «Елисей»; the crop reads «Емельянъ»). The head Андрей Петров Уманский fled in 1821. The fourth/third son of Андрей (1811 Иван 10, 1816 Иосиф/Касьян 14, 1834 Иван 14 → 32) is outside the chain. The reference must not be visible to the system under test. 1795 (vol. 63, frame 1667, household 44): Андрей Петров «Уманской» (readers: Уменецкой / Уманеной) 40 with wife Марья Самойлова 36 and sons Тимофей 5, Савелий 2, Николай 3; brothers Матвей 36 and Василий 26 on frame 1668. Ages agree with 1811 within 0–1 year. The wife of FF is Марья Самойлова in 1795 but Марина (56) in 1816; FM follows 1795.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Емельян",
+   "patronymic": "Николаев",
+   "surname": "Уманский",
+   "status": "proved",
+   "born": 1821,
+   "note": "Only in 1834 (born after 1816). Reader 1 «Емельян», reader 2 «Елисей»; the lead read «Емельянъ» at full resolution (same letterforms as «Емельянъ» in household 8 of the same list, confirmed there by 1816).",
+   "given_variants": [
+    "Емельянъ",
+    "Емилиан"
+   ],
+   "surname_variants": [
+    "Уманскiй"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "Николая Андреева сынъ Емельянъ, новорожденный — 13",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никона Андреева сын Емельян"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николая Андреева сын Елисей"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Николая Андреева сынъ Емельянъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреев",
+   "surname": "Уманский",
+   "status": "proved",
+   "born": 1792,
+   "note": "Ages: 3 in 1795, 19 in 1811, 23 in 1816 (reader A: 23 or 25), 41 in 1834.",
+   "given_variants": [
+    "Николаи"
+   ],
+   "surname_variants": [
+    "Уманскiй"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "Андрея Петрова сынъ Николай 23 — 41; Николая Андреева сынъ Емельянъ новорожденный — 13",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрея Петрова сын Никон"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрея Петрова сын Николай"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Андрея Петрова сыновья ... Николай 19 — 23",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "николай"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "Андреевы дѣти: ... Николай 3 — 19",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 43,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "у них дѣти сыны ... Николай 3",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай 3"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петров",
+   "surname": "Уманский",
+   "status": "proved",
+   "born": 1755,
+   "note": "Ages: 40 in 1795, 56 in 1811, 60 in 1816; fled 1821. Brothers Матвей (36 in 1795) and Василий (26 in 1795).",
+   "surname_variants": [
+    "Уманскiй"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "Андрей Петровъ Уманскій 60, бежал 1821; Андрея Петрова сынъ Николай 23 — 41",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей Петров Цыганский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей Петров Уманский"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Андрей Петровъ Уманский 56 — 60; Андрея Петрова сыновья ... Николай 19 — 23",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "андрей петров уманский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей Петровъ Уманский"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "Андрей Петровъ Уманскiй 40 — 56; Андреевы дѣти ... Николай 3 — 19",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 43,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей Петров Уманский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей Петровъ Уманскiй"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "Андрей Петровъ Уманской 40; у него жена Марья Самойлова 36; у них дѣти сыны Тимофей 5, Савелий 2, Николай 3",
+     "deciding": true,
+     "legibility": "marginal",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей Петров Уменецкой 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей Петров Уманеной"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (and of his brothers Матвей and Василий Петровы, 1795 household 44). Not alive in 1795.",
+   "given_variants": [
+    "Петро"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "Андрей Петровъ Уманскiй",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 43,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей Петров Уманский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей Петровъ Уманскiй"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Андрей Петровъ Уманский",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "андрей петров уманский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей Петровъ Уманский"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "Андрей Петровъ 40",
+     "deciding": false,
+     "legibility": "marginal",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей Петров Уменецкой 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей Петров Уманеной"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Ксения",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1796,
+   "note": "Named only as the wife of F (1816: Ксения 20; 1834: Аксенья 38); the list does not say the root is her son.",
+   "given_variants": [
+    "Аксинья",
+    "Аксенья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "quote": "Николая Андреева жена Аксенья 38",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никона Андреева жена Аксинья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николая Андреева жена Аксенья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Николая Андреева жена Ксения 20",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николая андреева жена Ксения"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николая Андреева жена Ксения"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Самойлова",
+   "surname": "",
+   "status": "proved",
+   "born": 1759,
+   "note": "1795: «у него жена Марья Самойлова 36», then «у них дѣти сыны ... Николай 3» — both readers agree, crop clear. 1816 calls the wife of FF «Марина» 56 (crop clear too); the age fits the same woman (36 in 1795 → 57), so it is either a scribe's slip in one list or a second wife of the same age — the 1795 record, nearest to the birth of F and naming him as their child, decides the slot.",
+   "given_variants": [
+    "Мария"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "у него жена Марья Самойлова 36; у них дѣти сыны ... Николай 3",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Марья Самойлова 36"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Марья Самойлова"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM (1795).",
+   "given_variants": [
+    "Самуил",
+    "Самойла"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "quote": "у него жена Марья Самойлова 36",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Марья Самойлова 36"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Марья Самойлова"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

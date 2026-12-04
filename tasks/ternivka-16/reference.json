@@ -1,0 +1,551 @@
+{
+ "task": "ternivka-16",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at the deciding frames. Line: 1834 № 85 (Федор Петров, son Демид, grandson Ефим) = 1816 № 62 = 1811 № 45 (head Савелий Петров, died 1797, «сынъ умершей вдовы Пелагеи Семеновой»; his brothers Федор with sons Демид and Петр, and Сидор). Сидор Петров (1834 № 86, 1816 № 63) is the brother of FF and is not in the chain. The widow Пелагея Семенова of 1811 is probably the mother of FF too, but she appears only inside the head's line of 1811 (no women's list), so no slot is made for her. The surname is written Безверхенко by reader A in every revision; on the frames (1811 f. 485, 1834 f. 46) it looks like Безвершенко. The reference must not be visible to the system under test. 1795: the family is household № 45 on frame 1668, headed by the widow Палагея Семенова 56 with sons Савелий 25, Сидор 15, Федор 20 Петровы, a wife Палагея Иванова 18 (of Федор), daughter Степанида Петрова 22 and her husband Иван Никитин 25; no surname is written. Ages agree with the first column of 1811. FFM (the widow) is now a slot.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Ефим",
+   "patronymic": "Демидов",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "born": 1832,
+   "note": "Born after 1816 (newborn in the previous-revision column); age 2 in 1834.",
+   "given_variants": [
+    "Евфимий",
+    "Ефимий"
+   ],
+   "surname_variants": [
+    "Безверженко",
+    "Бездершенко",
+    "Безверхенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "Демида Федорова сынъ Ефимъ новорожденный — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Демида Федорова сын Ефим"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Демьяна Федорова сын Ефим"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Демид",
+   "patronymic": "Федоров",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "born": 1807,
+   "note": "Ages: born after 1795, 4 in 1811, 8 in 1816, 26 in 1834 — consistent. Reader B has Демьян in 1834 only; settled as Демид.",
+   "surname_variants": [
+    "Безверженко",
+    "Бездершенко",
+    "Безверхенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "Федора Петрова сынъ Демидъ 8 — 26; Демида Федорова сынъ Ефимъ — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федора Петрова сын Демид"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федора Петрова сын Демьян"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Федора Петрова сыновья Демидъ 4 — 8, Петръ 1 — 5",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "федора петрова сыновья демид"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федора Петрова сыновья Демидъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "Савельевы братья: Федоръ 20 — 36; Федоровы дѣти: Демидъ вновь рожденный 4",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 44,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федоровы дети: Демид"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федоровы дѣти: Демидъ"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Лукерья",
+   "patronymic": "",
+   "surname": "Безвершенко",
+   "status": "likely",
+   "born": 1810,
+   "note": "Названа только как жена (1834: «Демида Федорова жена Лукерья» 24).",
+   "given_variants": [
+    "Гликерия"
+   ],
+   "surname_variants": [
+    "Безверхенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "Демида Федорова жена Лукерья 24; его же дочери Ульяна 7, Софья 5",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Демида Федорова жена Лукерья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Демьяна Федорова жена Лукерья"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Петров",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "born": 1775,
+   "note": "Ages: 20 in 1795, 36 in 1811, 40 in 1816, 58 in 1834 — consistent (born c. 1775–76). Brother of Савелий (head 1811, d. 1797) and of Сидор (1834 № 86). 1795 (frame 1668 № 45, no surname written): son of the widow Палагея Семенова, 20.",
+   "given_variants": [
+    "Феодор"
+   ],
+   "surname_variants": [
+    "Безверженко",
+    "Бездершенко",
+    "Безверхенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Федоръ Петровъ Безверхенко 36 — 40; Федора Петрова сыновья Демидъ, Петръ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "федор петров безверхенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федоръ Петровъ Бездершенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "quote": "Савельевы братья: Федоръ 20 — 36; Федоровы дѣти: Демидъ, Петръ",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 44,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Савельевы братья: Федор"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Савельевы братья: Федоръ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "Федоръ Петровъ Безвершенко 40 — 58; Федора Петрова сынъ Демидъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор Петров Безверхенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор Петров Безверхенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "Палагея Семенова вдова 56; у нея дѣти: сыны Савелий 25, Сидоръ 15, Федоръ 20 Петровы",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор 20"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "Иванова",
+   "surname": "Безвершенко",
+   "status": "likely",
+   "born": 1777,
+   "note": "Named only as the wife of Федор Петров: 38 in 1816 (both readers Пелагея), 56 in 1834 (= 38 + 18). In 1834 the readers gave Наталия / Параска; the lead read «Палагея» at full resolution, the same woman. 1795: «у него жена Палагея Иванова 18», written right after Федор in his mother's household (whose wife is not said; Федор is the last man named before her, Савелий is 25, Сидор 15). Age 18 in 1795 agrees with 38 in 1816 (±1). Status stays likely: Демид was born after 1795.",
+   "given_variants": [
+    "Палагея",
+    "Пелагия"
+   ],
+   "surname_variants": [
+    "Безверхенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Федора Петрова жена Пелагея 38; его ж дочери Варвара 12, Софія 3",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "федора петрова жена пелагея"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федора Петрова жена Пелагея"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "Федора Петрова жена Палагея 56",
+     "deciding": false,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федора Петрова жена Наталия"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федора Петрова жена Параска"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Федора Петрова жена Палагея"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "Сыны … Федоръ Петровъ 20; у него жена Палагея Иванова 18",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Пелагея Иванова 18"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Пелагея Иванова"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (and of his brothers Савелий and Сидор Петровы). In 1811 the head Савелий Петров is called «сынъ умершей вдовы Пелагеи Семеновой», so Петр was dead before 1795 or soon after; Пелагея Семенова is probably his widow (not a slot: no line of her own). 1795: already dead — his widow Палагея Семенова heads the household, sons written «Петровы».",
+   "given_variants": [
+    "Петро"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "quote": "Федоръ Петровъ Безверхенко",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "федор петров безверхенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федоръ Петровъ Бездершенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "quote": "Федоръ Петровъ Безвершенко",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор Петров Безверхенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор Петров Безверхенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "quote": "Савелій Петровъ Безвершенко, сынъ умершей вдовы Пелагеи Семеновой 25, умеръ 1797",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 43,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Савелий Петров Безверхенко сын умершей вдовы Пелагеи Семеновой"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Савелiй Петровъ безвѣстно сынъ умершей вдовы Пелагеи Семеновой"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "сыны Савелий, Сидоръ, Федоръ Петровы",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор 20"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM in 1795.",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "у него жена Палагея Иванова 18",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Пелагея Иванова 18"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Пелагея Иванова"
+      }
+     ]
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Пелагея",
+   "patronymic": "Семенова",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "born": 1739,
+   "note": "Head of household 1795 as a widow, 56; «у нея дѣти: сыны Савелий, Сидоръ, Федоръ Петровы» (both readers, crop clear). In 1811 Савелий is called «сынъ умершей вдовы Пелагеи Семеновой» — she died between 1795 and 1811.",
+   "given_variants": [
+    "Палагея",
+    "Пелагия"
+   ],
+   "surname_variants": [
+    "Безверхенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "Палагея Семенова вдова 56; у нея дѣти: сыны Савелий, Сидоръ, Федоръ Петровы",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Пелагея Семенова вдова 56"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Пелагея Семенова вдова"
+      }
+     ]
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FFM in 1795.",
+   "given_variants": [
+    "Симеон"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "quote": "Палагея Семенова вдова 56",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Пелагея Семенова вдова 56"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Пелагея Семенова вдова"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "task": "ternivka-4",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at the deciding frames. No line of the root's own household carries a surname: in 1834 the head is written «Якова Васильева Третяка двоюродный братъ Степанъ Исакиевъ», in 1816 Степан lives in the household of Яков Васильев Третяк as his cousin, and in 1811 he is listed as a son of Исакий, brother of the head Василий Прокофьев Третякъ. The surname Третяк is therefore taken from the household of the relatives. Исакий's patronymic is not written; it follows from «Васильевъ братъ Исакий» in the household of Василий Прокофьев. The wife of FF is not known (1811 has men only; Исакий went to the militia in 1806). The reference must not be visible to the system under test. 1795 (DAKO_280-2-63, frame 1658, household 6) gives the same family: head Василий Прокофьевъ (surname read «Притыка» by both readers, «тритякъ» on the crop) 40, «у него братъ Исай вдовъ 30, у него дѣти сыны Григорий 6, Степанъ 4». FF is written Исай in 1795 and Исакий in 1811; the ages and the sons identify him. He was a widower in 1795, so the mother of F is not named anywhere.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Лев",
+   "patronymic": "Степанов",
+   "surname": "Третяк",
+   "status": "proved",
+   "born": 1831,
+   "surname_variants": [
+    "Третякъ",
+    "Третьяк"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "Степановы сыновья: Федоръ, Левъ, новорожденный — 3",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Лев"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Лев"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Степан",
+   "patronymic": "Исакиев",
+   "surname": "Третяк",
+   "status": "proved",
+   "born": 1791,
+   "note": "Ages agree: 4 in 1795, 20 in 1811, 24 in 1816, 42 in 1834. Surname only through the cousin Яков Васильев Третяк (see top note). Patronymic forms: Исакиев (1834), «Исаковы дѣти» (1811).",
+   "surname_variants": [
+    "Третякъ",
+    "Третьяк",
+    "Тритяк"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "Якова Васильева Третяка двоюродный братъ Степанъ Исакиевъ 24 — 42; Степановы сыновья: Федоръ 5, Левъ 3",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якова Исакиева Третяка двоюродный брат Степан Исакиев"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якова Васильева Третяка двоюродный брат Степан Исакиев"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "Якова Васильева двоюродный братъ Степанъ 20 — 24",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якова Васильева двоюродный брат Степан — 20 — 24"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якова Васильева двоюродный брат Степан"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "Исаковы дѣти: Григорий 6, Степанъ 4 — 20",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "у него братъ Исай вдовъ 30; у него дѣти сыны Григорий 6, Степанъ 4",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан 4"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "",
+   "surname": "Третяк",
+   "status": "likely",
+   "born": 1802,
+   "note": "Named only as the wife of Степан Исакиев in 1834; the list does not say from which wife the sons are.",
+   "given_variants": [
+    "Марья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "Степана Исакиева жена Мария 32",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степана Исакиева жена Мария"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степана Исакиева жена Мария"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Исакий",
+   "patronymic": "Прокофьев",
+   "surname": "Третяк",
+   "status": "proved",
+   "born": 1765,
+   "note": "Age 30 in 1795; «отданъ въ милицию 1806». His patronymic is inferred from «Васильевъ братъ Исакий» in the household of Василий Прокофьев Третякъ (likely; the record does not write it). In 1795 (frame 1658, household 6) he is «Исай, вдовъ, 30», brother of the head Василий Прокофьев; his wife was already dead and is not named, so there is no FM slot from 1795.",
+   "given_variants": [
+    "Исак",
+    "Исаак",
+    "Исай",
+    "Иссай"
+   ],
+   "surname_variants": [
+    "Третякъ",
+    "Тритяк",
+    "Притыка"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Василий Прокофьевъ Тритякъ 40 ... у него братъ Исай вдовъ 30; у него дѣти сыны Григорий 6, Степанъ 4",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него брат Исай вдов 30"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него братъ Исай вдовъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "Васильевъ братъ Исакий 30, отданъ въ милицию 1806; Исаковы дѣти: Григорий 6, Степанъ 4 — 20",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Васильев брат Исакий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Васильев брат Исакий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "quote": "Степанъ Исакиевъ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якова Исакиева Третяка двоюродный брат Степан Исакиев"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якова Васильева Третяка двоюродный брат Степан Исакиев"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of Василий Прокофьев, whose brother FF is; full brotherhood is assumed from «Васильевъ братъ». The 1795 list also writes «у него братъ Исай» in the household of Василий Прокофьев; Прокофий himself is not listed in 1795.",
+   "given_variants": [
+    "Прокопий",
+    "Прокоп"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Василий Прокофьевъ Третякъ; Васильевъ братъ Исакий",
+     "deciding": true,
+     "legibility": "marginal",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Прокофьев Тустеля"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Прокофьев Пустельга"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Василий Прокофьевъ Тритякъ 40; у него братъ Исай",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Прокофьев Притыка 40 (хлебопашец)"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "6 Василий Прокофьевъ Притыка"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Василий Прокофьевъ Тритякъ (crop: lower-case т written like «m», then «ритяк»/«рытак»; readers took it as «Притыка»)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

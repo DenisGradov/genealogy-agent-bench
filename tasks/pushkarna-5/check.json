@@ -1,0 +1,582 @@
+{
+ "task": "pushkarna-5",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 260,
+   "side": "left",
+   "what": "tail of the family of Федор Семенов: Осипъ Федоровъ сынъ По|тенко 7 — 20, у него жена «есина» Степанова дочь взята въ слободе Пушкарной у подданного Степана Журавленка, сынъ Иванъ 1"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 325,
+   "side": "left",
+   "what": "family of Степанъ Григорьевъ сынъ Журавленко 34 — 47: дочери Анна 9, выдана въ замужество въ оной же слободе Пушкарной за подданного Осипа Потенка"
+  },
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 898,
+   "side": null,
+   "what": "household 88: Осипъ Федоровъ [К/П]отенко 36 — 40, сыновья Герасимъ 6 — 10, Григорей 2 — 6; compared with «Крестьянъ» in the header and line 89"
+  },
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 522,
+   "side": "left",
+   "what": "family L4: Степанъ Григорьевъ сынъ Журавель 34, жена Ирина Сизонова 33, дочери Анна 9, Ульяна 7, у Степана мать Е…ения …дорова 70"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 260,
+   "side": "left",
+   "what": "Осипъ Федоровъ сынъ Потенко 7-20; жена Есина Степанова дочь, взята въ слободѣ Пушкарной у подданного Степана Журавленка, 20; сынъ Иванъ 1"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 325,
+   "side": "left",
+   "what": "Степанъ Григорьевъ сынъ Журавленко 34-47, жена Ирина Сизонова 33-46; дочь Анна 9, выдана въ оной же слободѣ за подданного Осипа Потенка"
+  },
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 898,
+   "side": null,
+   "what": "household 88: Осипъ Федоровъ Котенко 36-40; сыновья Герасимъ 6-10, Григорей 2-6"
+  },
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 522,
+   "side": "left",
+   "what": "Степанъ Григорьевъ сынъ Журавель 34, жена Ирина Сизонова 33, дочери Анна 9, Ульяна 7, у Степана мать 70"
+  }
+ ],
+ "lead_notes": "Readers agree on the names of the paternal line in all four revisions. Surname: Котенко in 1782 (504) and 1811 (856) in both readings; 1795 reader 1 «Нотенко» / «Потенко», reader 2 «Потенко», the crop shows Потенко; 1816 both «Потенко», the crop is ambiguous; reader 1 has «Хотенко» for the neighbouring household 856#97 only. Wife of F in 1795: reader 1 Ксения, reader 2 Есина; the index gives «Анна Степанова», apparently from the bride's family entry. Wife of Пантелеймон (not in the line): Сапфира / Агафья. FM Марфа (1782) / Марья (1795) agrees with the index doubts. MM patronymic: Сизонова / Сазонова (1782), Созонова / Сафронова (1795); index Сизонова. MFM: 1795 Ксения Фомина in both readings (index the same); 1782 «Евгения Исидорова / Сидорова» against the index «Ксения Федорова». Index family numbers fit the readers (1782 67 → 504 L2, elder Осип 69 → 504 L4; 1795 116 → the tail 260 L0 of the family of Федор Семенов, which the readers do not split into separate families; 1811 102 and 98; 1816 88 and 84). The 1811 household 96 of Федор Семенов is not in the read windows. Lead: in the 1816 volume the capital К is written like И (the same in «Колисниковъ» of household 227), so the 1816 surname is Котенко, not Потенко; in 1795 it is plainly «Потенко». The bride of 1795 is written «Есина Степанова дочь, взята у Степана Журавленка», while the list of her father has «Анна 9, выдана … за Осипа Потенка» and the 1816 wife is Анна 40: M kept as Анна, disputed, alternative Ксения.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Герасим",
+     "reader1": "Герасим",
+     "reader2": "Герасим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Герасим",
+     "reader1": "Герасим",
+     "reader2": "Герасим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Осип",
+     "reader1": "Осип",
+     "reader2": "Осип",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Осип",
+     "reader1": "Осип",
+     "reader2": "Осип",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": "Both readers read the surname «Потенко»; on the crop the initial is a bare double stroke (no top bar of П, no curl of К as in «Крестьянъ» on the same page). Given name and patronymic agree in both readings and the age line 36 → 40 continues 1811."
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Осип",
+     "reader1": "Осип",
+     "reader2": "Осип",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Surname: reader 1 «Нотенко», reader 2 «Потенко»; on the crop it is «По|тенко», the П the same as in «подданного» below. Given name and patronymic agree."
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Осип",
+     "reader1": "Осип",
+     "reader2": "Осип",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Ксения",
+     "reader2": "Есина",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Ксения (written Есина)», reader 2 «Есина»; on the crop the name is written «есина». It is the same marriage as the Анна of the bride's family (325 L0) and the wife Анна of 1816; the written name here is a slip of the scribe or an unusual form."
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": "Reader 2 wrote only «дочери Анна» for the daughter's line; reader 1 has the marriage note; the crop shows «Анна … выдана въ замужество въ оной же слободе Пушкарной за подданного Осипа Потенка» clearly. The head's name agrees in both readings."
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Степанова",
+     "reader1": "Степанова",
+     "reader2": "Степанова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Surname: reader 1 «Журавель», reader 2 «Ачкасевъ»; the crop reads Журавель (looped Ж). Given name and patronymic agree."
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "MM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ирина",
+     "reader1": "Ирина",
+     "reader2": "Ирина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ирина",
+     "reader1": "Ирина",
+     "reader2": "Ирина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Григорьев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Григорьев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MFM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ксения",
+     "reader1": "Ксения",
+     "reader2": "Ксения",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Ксения",
+     "reader1": "Евгения",
+     "reader2": "Евгения",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Федор",
+     "reader1": "Федор",
+     "reader2": "Федор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Федор",
+     "reader1": "Федор",
+     "reader2": "Федор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": "Surname «Потенко» in both readings (1782 and 1811 write Котенко); given name and patronymic agree."
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 894,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Федор",
+     "reader1": "Федор",
+     "reader2": "Федор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Марфа",
+     "reader1": "Марфа",
+     "reader2": "Марфа",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Марфа",
+     "reader1": "Марья",
+     "reader2": "Марья",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Ефремова",
+     "reader1": "Ефремова",
+     "reader2": "Ефремова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Ефремова",
+     "reader1": "Ефремова",
+     "reader2": "Ефремова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Семенов",
+     "reader1": "Семенов",
+     "reader2": "Семенов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Семенов",
+     "reader1": "Семенов",
+     "reader2": "Семенов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (10.0 of 10), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

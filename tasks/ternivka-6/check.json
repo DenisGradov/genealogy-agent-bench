@@ -1,0 +1,327 @@
+{
+ "task": "ternivka-6",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 24,
+   "side": "left",
+   "what": "household 3 at full resolution: Николай Степановъ Колесникъ, сынъ Романъ, Романа Николаева сыновья Василий, Онисимъ, Ефимъ"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1657,
+   "side": null,
+   "what": "household 2: Николай Степановъ Колесникъ 60, жена Катерина Афанасьева 50, у нихъ дѣти сыны Романъ 14, Степанъ 25"
+  }
+ ],
+ "lead_notes": "1834: reader 2 has Никонор / Никонорова for the head and the patronymic of Роман, reader 1 Николай; the crop shows the 1834 «л» written like «н», ending «-ай». 1811 surname: A Ковешник, B Колесник (hard); 1816 and 1834 both readers Колесник. Wife of Роман: 1834 A Хевронья / B Хавронья, 1816 A Хавроня / B Хавронья — one name. Root name: both readers Ефрем (A notes Ефрам/Ерман as possible). Root changed by the lead from the youngest son (16 in 1834, only in that list; both readers «Ефремъ», the lead reads «Ефимъ» at full resolution) to his brother Василий, whose name is the same in 1816 and 1834. 1795: both readers agree on household 1657#2 (Николай Степанов Колесник 60, жена Катерина Афанасьева 50, сыны Роман 14, Степан 25); crop confirms the order wife → «у них дети» → sons.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Хавронья",
+     "reader1": "Хевронья",
+     "reader2": "Хавронья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Хавронья",
+     "reader1": "Хавроня",
+     "reader2": "Хавронья",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Николай",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Николай",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Николай",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Никонор",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1 Николай, reader 2 Никонор. On the crop the word ends in «-ай» with a breve over й, the «л» written like «н» as in «Конесникъ» on the same line; no «-оръ». 1811 and 1816 give Николай in both readings."
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Степанов",
+     "reader1": "Степанов",
+     "reader2": "Степанов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Степанов",
+     "reader1": "Степанов",
+     "reader2": "Степанов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Степанов",
+     "reader1": "Степанов",
+     "reader2": "Степанов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Катерина",
+     "reader1": "Катерина",
+     "reader2": "Катерина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Афанасьева",
+     "reader1": "Афанасьева",
+     "reader2": "Афанасьева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

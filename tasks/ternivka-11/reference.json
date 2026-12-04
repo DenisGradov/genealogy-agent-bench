@@ -1,0 +1,416 @@
+{
+ "task": "ternivka-11",
+ "note": "Built from two blind readings of the whole village in each revision and a look at the disputed 1816 line. The father Василий is listed in 1811 (born after 1795, 7) and 1834 (11 > 29) under the same name by both readers, but both readers misread him in 1816 (Симеон / Самуил); the crop shows «Степановъ другой сынъ Василій 7 — 11». The mother is named only as the wife of Василий Степанов in 1834. The grandfather Степан Алексеев is head of the household in 1811, 1816 and 1834 (died 1830); his father Алексей is known only from the patronymic, supported by the brothers Емельян and Иван Алексеевы in the same household. The reference must not be visible to the system under test. In 1795 (DAKO_280-2-63, frame 1671, household 57) Степан Алексеев 40 heads the same family; his wife is Катерина Иванова 35, which gives FM her patronymic and the slot FMF; Василий (F) was not yet born. Алексей (FFF) is not alive in 1795.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Давыд",
+   "patronymic": "Васильев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "born": 1828,
+   "given_variants": [
+    "Давид"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "Василия Степанова сынъ Давыдъ, новорожденный — 6",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василия Степанова сын Давыд"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василия Степанова сын Давыд"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Василий",
+   "patronymic": "Степанов",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "born": 1805,
+   "note": "Ages: born after 1795, 7 in 1811, 11 in 1816, 29 in 1834 — consistent. In 1816 both blind readers misread the name (Симеон / Самуил); settled by the crop and by 1811 and 1834.",
+   "given_variants": [
+    "Василій"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "Степана Алексеева другой сынъ Василий 11 — 29; Василия Степанова сынъ Давыдъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степана Алексеева другой сын Василий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степана Алексеева другой сын Василий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "Степановъ другой сынъ Василій 7 — 11",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанов другой сын Симеон"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степановъ другой сынъ самуилъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Степановы дѣти: ... Василій, вновь рожденный — 7",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василій"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василiй"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1805,
+   "note": "Named only as the wife of Василий Степанов (1834, 29); the record does not say whose mother she is.",
+   "given_variants": [
+    "Фёкла",
+    "Фекла"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "Василия Степанова жена Фекла 29; его же дочери Анна 7, Авдотья 2, Катерина 1",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 26,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василия Степанова жена Фекла"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василия Степанова жена Фекла"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "Алексеев",
+   "surname": "Алексеенко",
+   "status": "proved",
+   "born": 1755,
+   "note": "Ages: 40 in 1795, 40 > 56 in 1811, 60 in 1816; died 1830. The 1795 household (1671#57) has the same brothers Емельян 25 and Иван 12, son Павел 4, sister Федосья with husband Василий Николаев 36 and son Яков 10, exactly as in 1811 489#57.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "surname_variants": [
+    "Алексѣенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "Степанъ Алексеевъ Алексеенко 60, умеръ 1830; Степана Алексеева другой сынъ Василий 11 — 29",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "Степанъ Алексеевъ Алексеенко 56 — 60; Степановъ другой сынъ Василій 7 — 11",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан алексеев алексеенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ алексеевъ алексеенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Степанъ Алексѣевъ Алексѣенко 40 — 56; Степановы дѣти: Павелъ 4 — 20, Василій вновь рожденный — 7",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "57. Степанъ Алексѣевъ Алексѣенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Алексеевъ Алексеенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "Степанъ Алексеевъ Алексеенко 40; у него жена Катерина Иванова 35; у нихъ сынъ Павелъ 4; у него братъ Емельянъ Алексеевъ 25, Иванъ Алексеевъ 12",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Екатерина",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "born": 1761,
+   "note": "Named as the wife of Степан Алексеев: in 1795 «Катерина Иванова 35», in 1816 «Екатерина 55» (ages agree, born about 1760). F was born after 1795, so no record says she is his mother; status likely. Not in the 1834 list.",
+   "given_variants": [
+    "Катерина"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "Степана Алексеева жена Екатерина 55",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степана Алексеева жена Екатерина"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степана алексеева жена Катерина"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "у него жена Катерина Иванова 35",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Катерина Иванова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Катерина Иванова"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF and of his brothers Емельян and Иван Алексеевы in the same household.",
+   "given_variants": [
+    "Алексий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Степанъ Алексѣевъ Алексѣенко",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "57. Степанъ Алексѣевъ Алексѣенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Алексеевъ Алексеенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "quote": "Степанъ Алексеевъ Алексеенко",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "Степанъ Алексеевъ Алексеенко; у него братъ Емельянъ Алексеевъ, Иванъ Алексеевъ; у нихъ сестра Федосья Алексеева",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан Алексеев Алексеенко"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM in 1795.",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "у него жена Катерина Иванова 35",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Катерина Иванова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Катерина Иванова"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

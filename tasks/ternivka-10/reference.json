@@ -1,0 +1,473 @@
+{
+ "task": "ternivka-10",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at frames 50 (1834) and 617 (1816). The root was born after 1816 and appears only once, in 1834 (household 97, «Андрея Матвеева сынъ ...», new-born > 1); reader 1 has Ефимъ, reader 2 «Ериан(ъ)» (marginal). On the crop the word compares well with «Трофимъ» on the same page (same ф with descender and «имъ»), so Ефим is the preferred reading, but no second record exists, so the root's name stays disputed. Father Андрей and grandfather Матвей Савельев Шевченко are in the same household in 1811 (no. 55), 1816 (no. 73) and 1834 (no. 97) with ages that agree exactly. The mother is named only as the wife of Андрей in 1834. The grandmother, wife of Матвей, is 45 in 1816 and 63 in 1834; both readers read Ефросия in 1816, and Федосья / Федора in 1834; the crops of both lines look like Ѳедосія / Федосья, so the slot carries Федосья, disputed. The reference must not be visible to the system under test. 1795 (DAKO_280-2-63, frame 1670, household written 55, key 1670#95): Матвей Савельевъ «Шоцир» 32, wife Ѳедосья Яковлева 25, «у них дети» son Андрей 4, brother Мартын Савельев 25, sister Анна Савельева 50; Савелий is not in it. The 1795 record names Федосья directly as the mother of Андрей, so FM is proved and FMF (Яков) is added from her patronymic.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Ефим",
+   "patronymic": "Андреев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "born": 1833,
+   "note": "Only record: 1834. Reader 1 Ефим, reader 2 «Ериан(ъ)» (marginal at 2400 px). The lead read «Ефимъ» at full resolution: one descender (ф), then и-м-ъ; the same word as «Ефимъ» in households 7 and 85 of this list.",
+   "given_variants": [
+    "Евфимий",
+    "Ефимий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Андрея Матвеева сынъ Ефимъ, новорожденный — 1",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрея Матвеева сын Ефим"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрея Матвеева сын Ериан"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Андрея Матвеева сынъ Ефимъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвеев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "born": 1791,
+   "note": "Ages: 4 in 1795, 20 in 1811, 24 in 1816, 42 in 1834.",
+   "given_variants": [
+    "Андрий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Матвея Савельева сынъ Андрей 24 — 42; Андрея Матвеева сынъ Ефимъ — 1",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвея Савельева сын Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвея Савельева сын Андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "Матвеевъ сынъ Андрей 20 — 24",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "матвеев сын андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "матвеевъ сынъ андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Матвѣевъ сынъ Андрей 4 — 20",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвѣевъ сынъ Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвеевъ сынъ Андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "Матвей Савельевъ Шоцир 32; у него жена Ѳедосья Яковлева 25; у них дети: сынъ Андрей 4",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Сын андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Сын Андрей"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельев",
+   "surname": "Шевченко",
+   "status": "proved",
+   "born": 1763,
+   "note": "Ages: 32 in 1795, 48 in 1811, 52 in 1816; died 1832. Brother Мартын Савельев (25 in 1795) died 1817. In 1795 (household written 55, read by both readers as 95) the head is «Матвей Савельевъ» with the nickname read Шоцир / Шохир (marginal), not Шевченко; same people and ages, so the same family. His sister Анна Савельева 50 lives with him.",
+   "surname_variants": [
+    "Шохир",
+    "Шоцир"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Матвей Савельевъ Шевченко 52, умеръ 1832; Матвея Савельева сынъ Андрей 24 — 42",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Савельев Шевченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Савельев Шевченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "Матвей Савельевъ Шевченко 48 — 52; Матвеевъ сынъ Андрей 20 — 24",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "матвей савельев Шевченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "матвей савельевъ Шевченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Матвѣй Савельевъ Шевченко 32 — 48; Матвѣевъ сынъ Андрей 4 — 20",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "55 Матвѣй Савельевъ Шевченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Савельевъ Шевченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "Матвей Савельевъ Шоцир 32; у него жена Ѳедосья Яковлева 25; у них дети: сынъ Андрей 4; у него братъ Мартынъ Савельевъ 25",
+     "deciding": true,
+     "legibility": "marginal",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Савельев Шохир"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Савельев Шоцир"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF, of his brother Мартын and of his sister Анна Савельева. Not alive in the 1795 household (head is Матвей).",
+   "given_variants": [
+    "Савел",
+    "Савелей"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "quote": "Матвѣй Савельевъ Шевченко",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "55 Матвѣй Савельевъ Шевченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Савельевъ Шевченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Матвей Савельевъ Шевченко",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Савельев Шевченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Савельев Шевченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "Матвей Савельевъ Шоцир 32",
+     "deciding": false,
+     "legibility": "marginal",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Савельев Шохир"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Савельев Шоцир"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "patronymic": "",
+   "surname": "Шевченко",
+   "status": "likely",
+   "born": 1801,
+   "note": "Named only as the wife of Андрей Матвеев in 1834 (33); not in the 1816 list (Андрей then unmarried or without a listed wife).",
+   "given_variants": [
+    "Акилина"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Андрея Матвеева жена Акулина 33",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрея Матвеева жена Акулина"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрея Матвеева жена Акулина"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосья",
+   "patronymic": "Яковлева",
+   "surname": "Шевченко",
+   "status": "proved",
+   "born": 1771,
+   "note": "Named only as the wife of Матвей Савельев: 45 in 1816, 63 in 1834 (ages agree). 1816: both readers «Ефросия»; 1834: reader 1 Федосья, reader 2 Федора. The lead read both crops at full resolution: 1816 «Ѳедосія» (д with a loop below the line, which the readers took for р), 1834 «Ѳедосья». 1795: «у него жена Ѳедосья Яковлева 25; у них дети: сынъ Андрей 4» — both readers Федосья Яковлева; she is named as the mother of F directly. Ages 25 (1795), 45 (1816), 63 (1834): born about 1770–1771.",
+   "given_variants": [
+    "Феодосия",
+    "Федосия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "у него жена Ѳедосья Яковлева 25; у них дети: сынъ Андрей 4",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Федосья Яковлева"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Федосья Яковлева"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Матвея Савельева жена Ѳедосья 63",
+     "deciding": false,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвея Савельева жена Федосья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвея Савельева жена Федора"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Матвея Савельева жена Ѳедосья 63"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "quote": "Матвея Савельева жена Ѳедосія 45",
+     "deciding": false,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "матвея савельева жена Ефросия"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "матвея савельева жена ефросия"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Матвея Савельева жена Ѳедосія 45"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Яков",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Father of FM, known only from her patronymic in 1795.",
+   "given_variants": [
+    "Иаков"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "у него жена Ѳедосья Яковлева 25",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Федосья Яковлева"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Федосья Яковлева"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

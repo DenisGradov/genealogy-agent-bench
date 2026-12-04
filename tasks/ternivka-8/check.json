@@ -1,0 +1,282 @@
+{
+ "task": "ternivka-8",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 49,
+   "side": "right",
+   "what": "«Демьяна Афонасьева жена Ѳедосья», «Афонасія Иванова жена Авдотья»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1670,
+   "side": null,
+   "what": "top of the page: «братья 1й Лаврентій Ивановъ 30 … 2й Афонасій Ивановъ 20, 3й Семенъ Ивановъ 18»"
+  },
+  {
+   "volume": "DAKO_280-2-286",
+   "frame": 488,
+   "side": null,
+   "what": "household 53 (assembler's crop): surname Ремезъ"
+  }
+ ],
+ "lead_notes": "Readers agree on the male line in 1834 except the surname (A Ремез / B Репец) and the other son (Дениско / Данило). 1816: B read the son as «Даниел»; crop, 1811 and 1834 give Демьян. 1811: surname read «Рогез» / «Решез»; crop reads «ремезъ». Wife of F 1834: A Федосья / B Федора. 1795: both readers key the continuation as 1670#; they agree on Афанасий Иванов 20 and Семен Иванов 18; the first brother is Мартын (A) / Мавринтий (B), crop and 1811 give Лаврентий; head of 1669#53 Касиян 38 (A) / Еким 35 (B), 1811 Яким 35.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Петр",
+     "reader1": "Петр",
+     "reader2": "Петр",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Демьян",
+     "reader1": "Демьян",
+     "reader2": "Демьян",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Демьян",
+     "reader1": "Демьян",
+     "reader2": "Даниел",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "A Демьян, B Даниел; crop reads «афонасiевъ сынъ демьянъ»; 1811 and 1834 both readers Демьян"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Демьян",
+     "reader1": "Демьян",
+     "reader2": "Демьян",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Афонасий",
+     "reader1": "Афонасий",
+     "reader2": "Афанасий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Афонасий",
+     "reader1": "Афанасий",
+     "reader2": "Афонасий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Афонасий",
+     "reader1": "Афанасий",
+     "reader2": "Афонасий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Афонасий",
+     "reader1": "Афанасий",
+     "reader2": "Афанасий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванов",
+     "reader1": "Иванов",
+     "reader2": "Иванов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Иванов",
+     "reader1": "Иванов",
+     "reader2": "Иванов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Иванов",
+     "reader1": "Иванов",
+     "reader2": "Иванов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Федосья",
+     "reader1": "Федосья",
+     "reader2": "Федора",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1 Федосья, reader 2 Федора; assembler and lead both read «Ѳедосья» on the full-resolution crop"
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Авдотья",
+     "reader1": "Авдотья",
+     "reader2": "Авдотья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Авдотья",
+     "reader1": "Авдотья",
+     "reader2": "Авдотья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (5.0 of 5), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

@@ -1,0 +1,300 @@
+{
+ "task": "cherep-1",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1383,
+   "what": "household 34 at the foot of the page: Симеон Григорьев сын Друк/Федорук 61 …; Иоанн Стефанов сын Кривенчук 34; Афанасий Стефанов сын Кривенчук 32; Василий Стефанов сын Кривенчук 36, жена его Анастасия Данилова доч 31, дети их Никита 8"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1384,
+   "what": "top of the page: Агафия, Евфросиния; Стефанъ Іоанновъ сынъ Кривенчукъ 74"
+  },
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3003,
+   "what": "household 44: Никита Василиевъ Кривенчукъ 49; сынъ его Климентий 16; Отецъ его Василий Стефановъ 90 (in the women's column)"
+  },
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3003,
+   "side": null,
+   "what": "household 44 at full resolution: Никита Василіевъ Кривенчукъ 49, сынъ его Климентій 16, Отецъ его Василій Стефановъ 90 (age in the women's column)"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1383,
+   "side": null,
+   "what": "bottom of the page: Василій Стефановъ сынъ Кривенчукъ 36, жена его Анастасія Данилова дочь 31, дѣти ихъ Никита 8"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1384,
+   "side": null,
+   "what": "top of the page: Стефанъ Іоанновъ сынъ Кривенчукъ 74"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1736,
+   "side": null,
+   "what": "household 24: Стефанъ Василіевъ сынъ Кривенчукъ 51"
+  }
+ ],
+ "lead_notes": "Household keys: 1855 3003#44 (A and B agree), 1817 1383#34 + 1384#34 (agree), 1802 1736#24 (agree). Readers agree on every given name of the chain. Disagreements: 1817 old man «Евстафий» (A) / «Стефан» (B) — crop shows Стефанъ; head of the 1817 group Друк (A) / Федорук (B), not in the chain; patronymic spellings Данилова/Даниилова, Василиев/Васильев. Matches the «Корені» index (1855 household 44, 1817 act 34, 1802 household 24); the index takes the 1817 «Стефан Иоаннов» 74 as FF (likely) — kept here as non-deciding evidence and as the alternative for FFF.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Никита",
+     "reader1": "Никита",
+     "reader2": "Никита",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Никита",
+     "reader1": "Никита",
+     "reader2": "Никита",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василій",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Анастасия",
+     "reader1": "Анастасия",
+     "reader2": "Анастасия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Стефан",
+     "reader1": "Стефан",
+     "reader2": "Стефан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Стефан",
+     "reader1": "Евстафий",
+     "reader2": "Стефан",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Евстафий Іоаннов», reader 2 «Стефан Иоаннов»; the lead's crop shows «Стефанъ Іоанновъ сынъ Кривенчукъ» 74. No kinship word: identity with FF rests on name, surname and place in the group."
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Ксения",
+     "reader1": "Ксения",
+     "reader2": "Ксения",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Василиев",
+     "reader1": "Василиев",
+     "reader2": "Васильев",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Василиев», reader 2 «Васильев»: two spellings of one patronymic."
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Иоаннов",
+     "reader1": "Іоаннов",
+     "reader2": "Иоаннов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Both readers «Іоаннов/Иоаннов»; the crop confirms. This is the conflicting patronymic, not support for Василий."
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Федорова",
+     "reader1": "Федорова",
+     "reader2": "Федорова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Данилова",
+     "reader1": "Данилова",
+     "reader2": "Даниилова",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Данилова», reader 2 «Даниилова»: two spellings of one patronymic (Данило/Даниил)."
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (7.0 of 7), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

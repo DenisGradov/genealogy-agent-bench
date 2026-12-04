@@ -1,0 +1,297 @@
+{
+ "task": "cherep-3",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3033,
+   "side": null,
+   "what": "Иванъ Ивановъ Бевзюкъ 64; Якимъ Васильевъ Галунъ вдовъ 67; Давидъ Якимовъ Галунъ 39; жена его … Иванова 36; 229 Филиппъ Павловъ Галунъ 30; жена его Евдокія Якимова 35"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1404,
+   "side": null,
+   "what": "213: Іоакимъ Васильевъ сынъ Гилунъ 37 (or 38); жена его Ефимія Антонова 27; Давидъ сынъ ихъ 2; Василій Григорьевъ сынъ Гилунъ 58; дѣти его Параскевія 23, Марія 13; Павелъ Васильевъ сынъ Гилунъ вдовъ 34; Петръ сынъ его 9"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1771,
+   "side": null,
+   "what": "219: Василій Григорьевъ сынъ Гилунъ 47; жена его Анна Иванова дочь 29 (clear); дѣти ихъ Якимъ 15, Пелагія 11, Параскева 8, Елена 4; Павелъ Васильевъ сынъ 19; жена его Екатерина Иванова 16"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1404,
+   "side": null,
+   "what": "household 213: Іоакимъ Васильевъ сынъ Гилунъ 37, жена его Ефимія Антонова 27, Давидъ сынъ ихъ 2; Василій Григорьевъ сынъ Гилунъ 58"
+  },
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3033,
+   "side": null,
+   "what": "Якимъ Васильевъ Галунъ вдовъ 67; Давидъ Якимовъ Галунъ 39, жена его Марія Иванова 36"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1771,
+   "side": null,
+   "what": "household 219: Василій Григоріевъ сынъ Гилунъ 47, жена его Анна Иванова дочь 29, дѣти ихъ Якимъ 15; Павелъ Василіевъ сынъ 19"
+  }
+ ],
+ "lead_notes": "Readers agree on Иоаким/Яким, Ефимия Антонова, Василий Григорьев in 1817 and on the whole 1802 household. Disagreements settled on crops: 1817 root «Давидъ» (A) / «Даніилъ» (B) → Давидъ; 1855 «Яковъ … Яковлевъ» (A) / «Якимъ … Якимовъ» (B) → Якимъ/Якимовъ; the 1855 lines have different household keys in the two readings (A 3033#?2, B 3033#?6), so the 1855 evidence carries only the lead's reading. Surname: readers 1817 Гилюкъ (A) / Гилунъ (B), 1855 Гнатюкъ (A) / Гицукъ (B); crops show Гилунъ (1802, 1817) and Галунъ/Гилунъ (1855). Index «Корені» agrees on the chain; it reads the 1855 wife of Давид as «Агафия Иванова 36», both readers «Марія Иванова» (not a slot). The index FM Анна Ивановна is rejected by age (see note).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3033,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Давид",
+     "reader1": null,
+     "reader2": null,
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Давид",
+     "reader1": "Давид",
+     "reader2": "Даниил",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader A «Давидъ сынъ ихъ» (doubt Давидъ/Даніилъ), reader B «Даніилъ сынъ ихъ». The lead's crop shows «Давидъ сынъ ихъ» 2; confirmed by 1855 «Давидъ Якимовъ» 39 (born ≈1816) next to «Якимъ Васильевъ»."
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Яким",
+     "reader1": "Иоаким",
+     "reader2": "Иоаким",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Яким",
+     "reader1": "Яким",
+     "reader2": "Яким",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3033,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Яким",
+     "reader1": null,
+     "reader2": null,
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Евфимия",
+     "reader1": "Ефимия",
+     "reader2": "Ефимия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Антонова",
+     "reader1": "Антонова",
+     "reader2": "Антонова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Григориев",
+     "reader1": "Григориев",
+     "reader2": "Григориев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Григориев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванова",
+     "reader1": "Иванова",
+     "reader2": "Иванова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (7.0 of 7), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

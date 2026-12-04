@@ -1,0 +1,237 @@
+{
+ "task": "cherep-2",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3022,
+   "side": null,
+   "what": "yards 156-157 at 3x: Иванъ Ивановъ Штокало 39, жена Анна Миронова, дѣти Іосифъ 1, Анна, Софія; Филиппъ Ивановъ Штокало 30; Сила Ивановъ Штокало 30"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1396,
+   "side": null,
+   "what": "yard 147 at 3x: Іоаннъ Стефановъ сынъ Штокало; жена его Софія Афанасіева; Параскевія и Марія Стефановы; then Іоаннъ Тимофеевъ сынъ Тимчишинъ"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1759,
+   "side": null,
+   "what": "yard 139 at 3x: Стефанъ Федоровъ сынъ Штокало 43, жена Анастасія Даніилова дочь 33, дѣти ихъ Иванъ 16"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1396,
+   "side": null,
+   "what": "household 147: Іоаннъ Стефановъ сынъ Штокало 33, жена его Софія Афанасіева дочь 26, Параскева Стефанова дочь 16, Марія Стефанова дочь 10"
+  },
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3022,
+   "side": null,
+   "what": "Иванъ Ивановъ Штокало 39, жена его Анна Миронова 28, дѣти ихъ Іосифъ 1, Анна 11, Софія 9; Филиппъ Ивановъ Штокало 30; Сила Ивановъ Штокало 30"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1759,
+   "side": null,
+   "what": "household 139: Стефанъ Федоровъ сынъ Штокало 43, жена его Анастасія Даніилова дочь 33, дѣти ихъ Иванъ 16"
+  }
+ ],
+ "lead_notes": "Given names and patronymics on every chain record agree in both readings; the surname was misread by both readers in 1817 (Шевчило/Шеткало) and 1855 (Шпотало/Шиткало) and settled on the lead's crops as Штокало, as in 1802. Against the index: the root's child is Іосифъ 1 (index «Иоанн 1»); the root sits between yard numbers 156 and 157. The root is confirmed absent from his father's 1817 entry; the 1817 boy Иоанн 15 in the same yard is a son of Тимчишин. No other Иван Штокало in the read pages.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Given name and patronymic agree (Иван Иванов). Surname: reader 1 «Шпотало», reader 2 «Шиткало»; the lead's crop reads «Штокало» (cursive т looks like ш/п), the same as in the 1802 list where both readers have Штокало."
+    }
+   ]
+  },
+  "F": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иоанн",
+     "reader2": "Иоанн",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Given name and patronymic agree (Іоаннъ Стефановъ). Surname: reader 1 «Шевчило» (doubt Шемчило), reader 2 «Шеткало» (hard); the lead's crop reads «сынъ Штокало», confirmed by the 1802 entry of his father (Штокало in both readings)."
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "София",
+     "reader1": "София",
+     "reader2": "София",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Афанасьева",
+     "reader1": "Афанасьева",
+     "reader2": "Афанасиева",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Афанасьева», reader 2 «Афанасиева»: spellings of one patronymic (the record has «Афанасіева»), the patronymic-stem check splits them; the lead's crop reads «Софія Афанасіева дочь»."
+    }
+   ]
+  },
+  "FF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Стефан",
+     "reader1": "Стефан",
+     "reader2": "Стефан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Анастасия",
+     "reader1": "Анастасия",
+     "reader2": "Анастасия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Федоров",
+     "reader1": "Федоров",
+     "reader2": "Федоров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Даниилова",
+     "reader1": "Даниилова",
+     "reader2": "Даниилова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (7.0 of 7), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

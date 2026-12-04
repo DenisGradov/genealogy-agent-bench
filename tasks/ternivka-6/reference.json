@@ -1,0 +1,461 @@
+{
+ "task": "ternivka-6",
+ "note": "Built from two blind readings of the whole village in each revision (no names given to the readers) and crops of the deciding lines. The root was born after the 1811 revision and appears in 1816 (newborn, 3) and 1834 (21). The 1834 clerk writes «л» like «н» (Никонай, Конесникъ), so one reader took the grandfather for «Никоноръ»; 1811 and 1816 give Николай in both readings. Trap: the 1816 list has a namesake, Николай Степанов Колесник 36 — 40 (household 602#21, son of Степан Андреев of 1811 household 475#13); the grandfather is the other one, 76 — 80, with son Роман. The mother is named only as the wife of Роман. The wife of Николай Степанов is named only in 1795 (frame 1657, household 2): «у него жена Катерина Афанасьева 50, у них дети сыны Роман 14, Степан 25», so FM is proved; she is gone by 1811/1816 (the 1816 «своячницы» Катерина and Орина Павловы are other women).",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Василий",
+   "patronymic": "Романов",
+   "surname": "Колесник",
+   "status": "proved",
+   "born": 1813,
+   "surname_variants": [
+    "Колесникъ",
+    "Ковешник",
+    "Конесник"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "Романа Николаева сыновья: Василий 3 — 21",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романа Николаева сыновья: Василий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романа Никонорова сыновья Василий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Романовы сыновья: Василий, новорожденный — 3",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романовы сыновья: Василий — новорожденные — 3"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романовы сыновья: Василий — новорожденные"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Роман",
+   "patronymic": "Николаев",
+   "surname": "Колесник",
+   "status": "proved",
+   "born": 1781,
+   "note": "Ages: 14 in 1795, 30 in 1811, 34 in 1816, 52 in 1834.",
+   "surname_variants": [
+    "Колесникъ",
+    "Ковешник",
+    "Конесник"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "Николая Степанова сынъ Романъ 34 — 52; Романа Николаева сыновья ... Ефремъ новорожденной — 16",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николая Степанова сынъ Романъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Никонора Степанова сын Роман"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Николаевъ сынъ Романъ 30 — 34",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у Николаев сын Роман — 30 — 34"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николаев сын Роман"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Николаевы дѣти: Романъ 14 — 30",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николаевы дети: Роман"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николаевы дети: Роман"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "Николай Степановъ Колесникъ 60; у него жена Катерина Афанасьева 50; у нихъ дѣти сыны Романъ 14, Степанъ 25",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Сыны Роман 14"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "сыны Роман"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Хавронья",
+   "patronymic": "",
+   "surname": "Колесник",
+   "status": "likely",
+   "born": 1789,
+   "note": "Named only as the wife of Роман Николаев: 27 in 1816, 45 in 1834; the record does not say the root is her son.",
+   "given_variants": [
+    "Хевронья",
+    "Хавроня",
+    "Февронья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "Романа Николаева жена Хевронья 45",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романа Николаева жена Хевронья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романа Никонорова жена Хавронья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Романа Николаева жена Хавронья 27",
+     "deciding": false,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романа Николаева жена Хавроня — 27"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романа Николаева жена Хавронья"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Николай",
+   "patronymic": "Степанов",
+   "surname": "Колесник",
+   "status": "proved",
+   "born": 1735,
+   "note": "Ages: 60 in 1795, 76 in 1811, 80 in 1816; died 1826. Not the namesake Николай Степанов Колесник 40 of 1816 household 602#21.",
+   "surname_variants": [
+    "Колесникъ",
+    "Ковешник",
+    "Конесник"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "Николай Степановъ Колесникъ 60; у него жена Катерина Афанасьева 50; у нихъ дѣти сыны Романъ 14, Степанъ 25",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Степанов Колесник — 60 (хлебопашец)"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "2 Николай Степановъ Колесникъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Николай Степановъ Колесникъ 76 — 80; Николаевъ сынъ Романъ 30 — 34",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Степанов Колесник — 76 — 80"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай Степанов Колесник"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Николай Степановъ Колесникъ 60 — 76; Николаевы дѣти: Романъ 14 — 30",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Степанов Ковешник"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай Степанов Колесник"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "quote": "Николай Степановъ Колесникъ 80, умеръ 1826; Николая Степанова сынъ Романъ 34 — 52",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Степановъ Колесникъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Никонор Степанов Колесник"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "quote": "Николай Степановъ Колесникъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Степанов Колесник — 76 — 80"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай Степанов Колесник"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Николай Степановъ Колесникъ",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Степанов Ковешник"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай Степанов Колесник"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "Николай Степановъ Колесникъ 60",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Степанов Колесник — 60 (хлебопашец)"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "2 Николай Степановъ Колесникъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "Афанасьева",
+   "surname": "Колесник",
+   "status": "proved",
+   "born": 1745,
+   "note": "Only in 1795: wife of Николай Степанов, 50; «у них дети» follows her, and Роман 14 is among the sons. Not in the household in 1816.",
+   "given_variants": [
+    "Екатерина"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "у него жена Катерина Афанасьева 50; у нихъ дѣти ... сыны Романъ 14, Степанъ 25",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Катерина Афанасьева — 50"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Катерина Афанасьева"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Афанасий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM in 1795.",
+   "given_variants": [
+    "Афонасий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "quote": "у него жена Катерина Афанасьева 50",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Катерина Афанасьева — 50"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Катерина Афанасьева"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

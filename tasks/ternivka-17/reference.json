@@ -1,0 +1,412 @@
+{
+ "task": "ternivka-17",
+ "note": "Built from two blind readings of the whole village in each revision. The root was born after the 1816 revision, so he appears only in 1834. The household number did not carry over between revisions (no previous number given); the family is matched by names and ages: Илья Данилов 35 (1795) - 51 (1811) - 55 (1816), died 1833; Андрей newborn after 1795 - 8 (1811) - 12 (1816) - 30 (1834). Surname: Мельниченко in 1816 (both readers), 1811 (reader 2) and 1834 (reader 2); reader 1 has Мовчиченко in 1834 and Лисовниченко in 1811. In 1834 the son aged 21 in 1816 (died 1816) is Павел of the 1816 list; both readers misread him (Исаак / Исай). The household of Василий Григорьев (1834 #33) is the line of Илья's brother Григорий Данилов. 1795 (DAKO_280-2-63, frames 1661-1662, household 17): Илья Данилов Мельниченко 35, wife Анна Яковлева 28, son Павел 1, daughters; brother Григорий Данилов 25 with wife Марья Трофимова; sister Катерина Данилова with husband Тимофей Яковлев. Both readers and the lead's crop agree on the surname Мельниченко. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Максим",
+   "patronymic": "Андреев",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "born": 1831,
+   "surname_variants": [
+    "Мовчиченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "Андрея Ильина сыновья: Антонъ новорожденный — 6; Максимъ новорожденный — 3",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Максим"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Максим"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильин",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "born": 1803,
+   "surname_variants": [
+    "Мовчиченко",
+    "Лисовниченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "Ильи Данилова сыновья: … Андрей 12 — 30; Андрея Ильина сыновья: Антонъ, Максимъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "Ильи Данилова сыновья Павелъ 17 — 21; Андрей 8 — 12",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "Ильины дети: Павелъ 1 — 17; Андрей новорожденный — 8",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрей"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Афросинья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1803,
+   "note": "Named only as the wife of Андрей Ильин in 1834 (31), a line written in later in small hand; the list does not say whose sons Антон and Максим are by another wife.",
+   "given_variants": [
+    "Евфросинья",
+    "Ефросинья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "Андрея Ильина жена Афросинья 31",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрея Ильина жена: Аф[нрзб]"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрея Ивина жена Афросинья"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Данилов",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "born": 1760,
+   "note": "Ages: 35 in 1795, 51 in 1811, 51 -> 55 in 1816, 55 (last revision) in 1834; died 1833. 1795: head of household 17 with wife Анна Яковлева 28, son Павел 1, brother Григорий Данилов 25 and sister Катерина Данилова; their father Данило is not in the household.",
+   "patronymic_variants": [
+    "Даниилов"
+   ],
+   "surname_variants": [
+    "Мовчиченко",
+    "Лисовниченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "Илья Даниловъ Мельниченко 51 — 55; Ильи Данилова сыновья Павелъ, Андрей 8 — 12",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илья Даниилов Мельниченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Илья Даниловъ Мельниченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "Илья Даниловъ Мельниченко 35 — 51; Ильины дети: Павелъ, Андрей; братъ Ильи Григорий 25 — 41",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илья Данилов Лисовниченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Илья Данилов Мельниченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "Илья Даниловъ Мельниченко 55, умеръ 1833; Ильи Данилова сыновья: … Андрей 12 — 30",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илья Данилов Мовчиченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Данилов Мельниченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "Илья Даниловъ Мельниченко 35 хлѣбопашецъ; у него жена Анна Яковлева 28; у нихъ дѣти сынъ Павелъ 1",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илья Даниловъ Мельниченко — 35 Хлѣбопашецъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Илья Даниловъ Мельниченко — 35 хлѣбопашецъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "likely",
+   "born": 1768,
+   "note": "Wife of Илья Данилов: «у него жена Анна Яковлева 28» in 1795 and «Ильи Данилова жена Анна 48» in 1816 (28 + 21 = 49, fits). Андрей was born after 1795, so no list says he is her son; named only as the wife, status likely.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "quote": "Ильи Данилова жена Анна 48",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Ильи Даниилова жена Анна"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Ильи Данилова жена Анна"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "у него жена Анна Яковлева 28",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Анна Яковлева — 28"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Анна Яковлева — 28"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (and of his brother Григорий Данилов and sister Катерина Данилова, 1795/1816). Not in the 1795 household, probably dead by then.",
+   "given_variants": [
+    "Даниил",
+    "Данила"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "quote": "Илья Даниловъ Мельниченко",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илья Данилов Лисовниченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Илья Данилов Мельниченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "quote": "Илья Даниловъ Мельниченко",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илья Данилов Мовчиченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Данилов Мельниченко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "Илья Даниловъ Мельниченко 35",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илья Даниловъ Мельниченко — 35 Хлѣбопашецъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Илья Даниловъ Мельниченко — 35 хлѣбопашецъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Яков",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM in 1795 (Анна Яковлева).",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "quote": "у него жена Анна Яковлева 28",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Анна Яковлева — 28"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Анна Яковлева — 28"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "task": "ternivka-18",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 55,
+   "side": "left",
+   "what": "«Авраамъ Семеновъ Ярыничъ, Авраама Семенова сынъ Захарій»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1673,
+   "side": null,
+   "what": "«дочери Прасковья, Арина вдова Николаевы 46; у нея дѣти Андрей 10, сыны Евстафій Семеновы 20, Аврамъ 24; у него жена Авдотья Мартинова 22; у Авдотьи мать Татьяна Иванова вдова 40»"
+  }
+ ],
+ "lead_notes": "Both readers agree on every given name of the line (Онисим, Захарий, Авраам) in 1834 and 1816; 1811 has the forms Абрам/Аврам and Захар. Only the surname differs: Ярыгич / Ярычич (1834), Ярынич / Ярышко (1816), Ернич / Ерничев (1811). 1795: both readers agree on Арина Николаева 46, Аврам and Авдотья Мартинова 22; Аврам's age 21/24 (24 written over 21; 1811 gives 24); Евстафий's patronymic Саенковы / Семенов unclear.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Онисим",
+     "reader1": "Онисим",
+     "reader2": "Онисим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Захарий",
+     "reader1": "Захарий",
+     "reader2": "Захарий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Захарий",
+     "reader1": "Захарий",
+     "reader2": "Захарий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Захарий",
+     "reader1": "Захар",
+     "reader2": "Захар",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Авраам",
+     "reader1": "Авраам",
+     "reader2": "Авраам",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Авраам",
+     "reader1": "Авраам",
+     "reader2": "Авраам",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Авраам",
+     "reader1": "Абрам",
+     "reader2": "Аврам",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Авраам",
+     "reader1": "Аврам",
+     "reader2": "Аврам",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "age: reader 1 21 (or 2), reader 2 21/24; on the crop 24 written over 21; the 1811 list gives 24 for 1795"
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Авдотья",
+     "reader1": "Авдотья",
+     "reader2": "Авдотья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Авдотья",
+     "reader1": "Авдотья",
+     "reader2": "Авдотья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Семенов",
+     "reader1": "Семенов",
+     "reader2": "Семенов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Семенов",
+     "reader1": "Семенов",
+     "reader2": "Семенов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Мартинова",
+     "reader1": "Мартинова",
+     "reader2": "Мартинова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Арина",
+     "reader1": "Арина",
+     "reader2": "Арина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFMF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Николаева",
+     "reader1": "Николаева",
+     "reader2": "Николаева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Николай",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Абрам",
+     "reader2": "Аврам",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FMM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Татьяна",
+     "reader1": "Татьяна",
+     "reader2": "Татьяна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванова",
+     "reader1": "Иванова",
+     "reader2": "Иванова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (10.0 of 10), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

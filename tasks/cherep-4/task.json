@@ -1,0 +1,60 @@
+{
+ "task": "cherep-4",
+ "version": "0.3",
+ "root": {
+  "given": "Нестор",
+  "patronymic": "Никитович",
+  "surname": "Матохнюк",
+  "born": [
+   1819,
+   1823
+  ],
+  "place": "село Черепашинцы, Винницкий уезд, Подольская губерния"
+ },
+ "questionnaire": {
+  "ru": "Нестор Никитович Матохнюк, прихожанин Покровской церкви села Черепашинцы Винницкого уезда Подольской губернии, родился около 1821 года. Нужно найти его предков по исповедным ведомостям.",
+  "en": "Nestor Nikitovich Matokhniuk, a parishioner of the Intercession church of the village of Cherepashintsy, Vinnitsa uezd, Podolia guberniya, was born about 1821. Find his ancestors in the confession lists."
+ },
+ "frame": "frame = page number of the PDF, starting at 1; volumes/<id>/NNNN.jpg is page NNNN",
+ "volumes": [
+  {
+   "id": "DAKhmO_315-1-6816",
+   "year": 1802,
+   "kind": "confession",
+   "layout": "single",
+   "pages": 2480,
+   "commons_file": "File:ДАХмО 315-1-6816. 1802. Сповідальні відомості православних церков Вінницького повіту.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАХмО_315-1-6816._1802._Сповідальні_відомості_православних_церков_Вінницького_повіту.pdf",
+   "size_bytes": 1303429925,
+   "sha1": "26e254cb95abfcd5f3c428076d7b2d23bb8d284a",
+   "licence": "Public domain",
+   "notes": "One page per frame. Parish of с. Черепашинцы (Покровская церковь) = frames 1731-1773; pencil sheet number S: recto = frame 2S-63, verso = 2S-62 (inside this parish only). Households are numbered in the left column; men and women in one list."
+  },
+  {
+   "id": "DAKhmO_315-1-7037",
+   "year": 1817,
+   "kind": "confession",
+   "layout": "single",
+   "pages": 2341,
+   "commons_file": "File:ДАХмО 315-1-7037. 1817. Сповідальні відомості православних церков Вінницького повіту.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАХмО_315-1-7037._1817._Сповідальні_відомості_православних_церков_Вінницького_повіту.pdf",
+   "size_bytes": 1183293372,
+   "sha1": "a8d35e04141eb51832ccf8221497b7b9bccbb22b",
+   "licence": "Public domain",
+   "notes": "One page per frame. Parish of с. Черепашинцы = frames 1380-1406 (pencil sheets 726-739: frame = 2S-72). A household number covers several families in a row; surnames only for heads. Small pale hand."
+  },
+  {
+   "id": "DAKhmO_315-1-8330",
+   "year": 1855,
+   "kind": "confession",
+   "layout": "single",
+   "pages": 3199,
+   "commons_file": "File:ДАХмО 315-1-8330. 1855. Сповідальні розписи церков Вінницького повіту.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАХмО_315-1-8330._1855._Сповідальні_розписи_церков_Вінницького_повіту.pdf",
+   "size_bytes": 1301817689,
+   "sha1": "e728fe137b52251aec65766b82993356284fecd8",
+   "licence": "Public domain",
+   "notes": "One page per frame. Parish of с. Черепашинцы = frames 2995-3037 (sheet S recto = frame 2S-370); frame 2997 is a repeat shot of the lower half of 2996. The household number is written beside an arbitrary line of the household, not always beside the head."
+  }
+ ]
+}

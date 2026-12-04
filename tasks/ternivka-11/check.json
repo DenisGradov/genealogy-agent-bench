@@ -1,0 +1,303 @@
+{
+ "task": "ternivka-11",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-369",
+   "frame": 617,
+   "side": "left",
+   "what": "line «Степановъ другой сынъ Василій 7 — 11» at full resolution"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1671,
+   "side": null,
+   "what": "household 57: Степанъ Алексѣевъ Алексеенко 40, жена Катерина Иванова 35, сынъ Павелъ 4, братъ Амельянъ"
+  },
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 52,
+   "side": "left",
+   "what": "head Степанъ Алексѣевъ Алексеенко and son Василий (assembler's crops)"
+  }
+ ],
+ "lead_notes": "Both readers agree on R, F (1811, 1834), FF and M. In 1816 the father's name differs (A Симеон, B Самуил); a crop shows Василій, matching 1811 and 1834 by name and age. Minor: 1834 brother of FF is Емельян (A) / Елисей (B), 1816 and 1811 have Емельян; daughter of FF in 1816 Акилина 12 (A) / Аксина 16 (B). Neither is on the chain.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Давыд",
+     "reader1": "Давыд",
+     "reader2": "Давыд",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Симеон",
+     "reader2": "Самуил",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader A: Симеон, reader B: Самуил; the crop shows «васили(й)» with a breve over the last letter; age 7 > 11 matches Василий of 1811 (вновь рожденный > 7) and 1834 (11 > 29), where both readers agree"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Фекла",
+     "reader1": "Фекла",
+     "reader2": "Фекла",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Екатерина",
+     "reader1": "Екатерина",
+     "reader2": "Катерина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Екатерина",
+     "reader1": "Катерина",
+     "reader2": "Катерина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 489,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванов",
+     "reader1": "Иванова",
+     "reader2": "Иванова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

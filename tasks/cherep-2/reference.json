@@ -1,0 +1,299 @@
+{
+ "task": "cherep-2",
+ "note": "Built from two blind readings of the pages with the needed families (not the whole parish) in the confession lists of 1802, 1817 and 1855, and the lead's own crops of the three deciding households. The root (39 in 1855) is not listed under his father in 1817: Иоанн Стефанов Штокало 33 has only his wife София Афанасиева 26 and his sisters Параскевия 16 and Мария 10 Стефановы; the boys «дети их Иоанн 15, Андрей 4» in the same yard follow Иоанн Тимофеев Тимчишин and his wife Иулиания and are his children. So the link root -> father rests on the patronymic and on the surname: the only Штокало family in the read pages of every list. The link father -> grandparents is stated («дети их Иван» under Стефан Федоров Штокало and Анастасия Даниилова, 1802), and the sister Параскева (10 in 1802, Параскевия Стефанова 16 in 1817 in his household) ties the 1802 and 1817 entries. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Иван",
+   "patronymic": "Иванович",
+   "surname": "Штокало",
+   "status": "proved",
+   "born": 1816,
+   "note": "1855: 39 years, wife Анна Миронова 28, children Иосиф 1, Анна 11, София 9. Next to him Филипп Иванов Штокало 30 and Сила Иванов Штокало 30 (reader 1 «Семен»), probably brothers. The yard number 156 stands at Кирил Петров Московка two lines above, 157 at Филипп Иванов: the readers key this family as «?6».",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иванъ Ивановъ Штокало 39; жена его Анна Миронова; дѣти ихъ Іосифъ 1, Анна, Софія",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "[№ 627] Иванъ Ивановъ Шпотало"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иванъ Ивановъ Шиткало"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Иван",
+   "patronymic": "Стефанович",
+   "surname": "Штокало",
+   "status": "likely",
+   "born": 1784,
+   "note": "Link to the root only by the patronymic and the surname: the root (born about 1816) is not listed under him in 1817, and he is absent from the read 1855 pages. He is the only Иван/Иоанн Штокало in the read pages of 1802 and 1817; the other Иоанн Стефанов of 1817 (Кривенчук 34, yard 34; Яблоцкий 36, yard 75) have other surnames. Ages: 16 in 1802, 33 in 1817 (+17, usual for these lists). The same family: his sister Параскева 10 in 1802 is Параскевия Стефанова 16 in his household in 1817.",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "patronymic_variants": [
+    "Степанович"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ Штокало 33; жена его Софія Афанасіева дочь 26; Параскевія Стефанова дочь 16; Марія Стефанова дочь 10",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Іоаннъ Стефановъ сынъ Шевчило"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "570 Іоаннъ Стефановъ сынъ Шеткало"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ Федоровъ сынъ Штокало 43; жена его Анастасія Даніилова дочь 33; дѣти ихъ Иванъ 16",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "578 Иванъ 16"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "578 дети их Иван"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "София",
+   "patronymic": "Афанасьевна",
+   "surname": "Штокало",
+   "status": "likely",
+   "born": 1791,
+   "note": "Wife of the father in 1817 (26; would have been about 25 at the root's birth). Not listed with the root anywhere, and absent from the read 1855 pages, so the slot is likely: a second wife cannot be excluded.",
+   "given_variants": [
+    "Софья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ Штокало 33; жена его Софія Афанасіева дочь 26",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Софія Афанасіева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "553 жена его Софія Афанасіева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Афанасий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of M. No girl София in a family of an Афанасий in the read 1802 pages (only Афанасий 20, son of Стефан Кривенчук, yard 24, too young); her parents' yard is probably on an unread page.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "жена его Софія Афанасіева дочь",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Софія Афанасіева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "553 жена его Софія Афанасіева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Федорович",
+   "surname": "Штокало",
+   "status": "likely",
+   "born": 1759,
+   "note": "1802: 43 (reader 2; reader 1 45, doubts 15/45; the lead's crop shows 43). Same yard: Иулианна Стефанова 48 and Савва Марков 16, collateral kin, not ancestors. Status likely, not proved: the record states this kinship to F directly, but F itself is only a likely ancestor of the root, and a slot cannot be surer than the link it hangs on.",
+   "given_variants": [
+    "Степан"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ Федоровъ сынъ Штокало 43; жена его Анастасія Даніилова дочь 33; дѣти ихъ Иванъ 16",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "577 Стефанъ Федоровъ сынъ Штокало 45"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "577 Стефан федоров сын штокало"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Даниловна",
+   "surname": "Штокало",
+   "status": "likely",
+   "born": 1769,
+   "note": "33 in 1802, the son Иван 16: she was about 17 at his birth, possible; no sign of a second marriage in the entry. Status likely, not proved: the record states this kinship to F directly, but F itself is only a likely ancestor of the root, and a slot cannot be surer than the link it hangs on.",
+   "given_variants": [
+    "Настасья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Жена его Анастасія Даніилова дочь 33; дѣти ихъ Иванъ 16",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "498 Жена его Анастасія Даніилова дочь 33"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "498 Жена его анастасия даниилова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Феодор"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ Федоровъ сынъ Штокало",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "577 Стефанъ Федоровъ сынъ Штокало 45"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "577 Стефан федоров сын штокало"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "given_variants": [
+    "Даниил",
+    "Данила"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Жена его Анастасія Даніилова дочь",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "498 Жена его Анастасія Даніилова дочь 33"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "498 Жена его анастасия даниилова дочь"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

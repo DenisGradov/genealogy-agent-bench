@@ -1,0 +1,207 @@
+{
+ "task": "pushkarna-4",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 330,
+   "side": "left",
+   "what": "the last entry of the list at full resolution: Степанъ Степановъ сынъ Пивень, явившийся изъ бѣговъ, причисленъ въ 1793 году, 25; no wife, no children"
+  },
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 1003,
+   "side": null,
+   "what": "household 328, women: Степана Степанова жена Марья 38, его же дочери Анна 10, Настасія 6"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 330,
+   "side": "left",
+   "what": "last entry of the list at full resolution: Степанъ Степановъ сынъ Пивень явившийся изъ бѣговъ, причисленъ по указу Харьковской казенной палаты въ 793 году, 25"
+  },
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 1002,
+   "side": null,
+   "what": "household 328 at full resolution: Степанъ Степановъ Пивненко 41; Степановы сыновья Степанъ 11-15, Андрей, Иванъ"
+  },
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 1003,
+   "side": null,
+   "what": "household 328, women: Степана Степанова жена Марья 38 (Марья rather than Марфа)"
+  }
+ ],
+ "lead_notes": "Both readers agree on the given names and patronymics of the line in 1811 and 1816 (884#394, 1002#328). In 1795 (330#L2) the surname was read «Тывенъ?» by reader 1 and «Пивень» by reader 2, the remark «изъ бѣговъ» by reader 1 and «кобзарь» by reader 2; the lead's crop reads «Пивень явившийся изъ бѣговъ … въ 1793 году». In 1811 reader 2 has the surname «Пиненко», reader 1 «Пивненко». Wife in 1816: Марфа (reader 1) / Марья (reader 2, and the lead's crop). Matches the «Корені» index (1795 family 471, 1811 household 394, 1816 family 328); the index gives the wife as Марфа. The index mentions Гаврило Степанов Пивень (1782 family 194, 1795 family 299) as a possible brother; those households are outside the read windows and the index itself does not state kinship, so he is not used.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Reader 1 read the surname «Тывенъ?», reader 2 «Пивень»; on the full-resolution crop the word is «Пивень», and 1811/1816 give Пивненко with matching age (25 → 41). The given name and patronymic agree in both readings."
+    }
+   ]
+  },
+  "FF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Степанов",
+     "reader1": "Степанов",
+     "reader2": "Степанов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Степанов",
+     "reader1": "Степанов",
+     "reader2": "Степанов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Степанов",
+     "reader1": "Степанов",
+     "reader2": "Степанов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Марья",
+     "reader1": "Марфа",
+     "reader2": "Марья",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Марфа», reader 2 «Марья»; at full resolution the lead reads «Марья»; kept as disputed with the alternative Марфа."
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (3.0 of 3), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

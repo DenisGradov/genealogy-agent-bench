@@ -1,0 +1,459 @@
+{
+ "task": "ternivka-15",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at the deciding frames. The village has several Ободовский households (1834 № 55, 56, 57, 58, 59, 60); the root's line is 1834 № 56 = 1816 № 38 (Петр Иванов with brothers Роман and Прокофий) = 1811 № 25 (Иван Евстафиев with sons Петр, Роман, Прокофий, Федор and his brothers Леонтий, Василий, Иван). The 1834 list calls the root a son of Роман Иванов «отъ первой жены»; the wife Марья (52) of 1834 is a later wife. The first wife is not named in 1834; slot M is the wife Анна (31) of 1816, identified because the daughter Марина, «отъ первой жены» in 1834 (20), is her newborn daughter in 1816 (2). Slot M therefore rests on inference and is likely. The reference must not be visible to the system under test. 1795: the family is household № 25 on frame 1664 (Иванъ Остаповъ Ободовский 56 with wife Прасковья Дмитриева 40, sons Петр 18, Роман 12, Федор 10, Прокофий 6 and four brothers); all ages agree with the first column of 1811.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Данило",
+   "patronymic": "Романов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "born": 1820,
+   "note": "Born after the 1816 revision (newborn in the 1834 column of the previous revision); age 14 in 1834.",
+   "given_variants": [
+    "Даниил",
+    "Данила"
+   ],
+   "surname_variants": [
+    "Ободовской"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "Романа Иванова отъ первой жены сыновья: Иванъ 5 — 23, Данило новорожденный — 14",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Данило"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Данило"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Роман",
+   "patronymic": "Иванов",
+   "surname": "Ободовский",
+   "status": "proved",
+   "born": 1783,
+   "note": "Ages: 12 in 1795, 28 in 1811, 32 in 1816, 50 in 1834 — consistent. In 1811 his newborn son Иван (1) is listed; this Иван is 5 → 23 in 1834 but is missing from both readings of 1816 № 38.",
+   "surname_variants": [
+    "Ободовской"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "Романъ Ивановъ Ободовский 32 — 50; Романа Иванова отъ первой жены сыновья: Иванъ, Данило",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романъ Ивановъ Ободовский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Роман Иванов Ободовский"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "Петра Иванова братъ Романъ Ивановъ Ободовский 28 — 32",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Петра иванова братъ романъ ивановъ ободовский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Петра Иванова братъ Романъ Ивановъ Ободовский — 28 — 32"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иванъ Евстафіевъ Ободовскій 56; Ивановы дѣти: Петръ 18 — 34, Романъ 12 — 28",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 40,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Роман"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Роман"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "Иванъ Остаповъ Ободовский 56; у него жена Прасковья Дмитриева 40; у нихъ дѣти: Петръ 18, сыны Романъ 12, Федоръ 10, Прокофий 6",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Сыны Романъ — 12"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Сыны Романъ — 12"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "Ободовская",
+   "status": "likely",
+   "born": 1785,
+   "note": "Названа только как жена (1816: «Романа Иванова жена Анна» 31). The 1834 record says the root is a son of the first wife and does not name her; Анна is taken as that first wife because her newborn daughter Марина (2 in 1816) is «отъ первой жены дочь» Марина 20 in 1834, and the 1834 wife Марья 52 cannot be Анна (31 in 1816 would give 49). Анна was presumably dead by 1834.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "Романа Иванова жена Анна 31; его дочери Марья 9, Марина новорожд. 2",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "романа иванова жена анна"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романа Иванова жена Анна — 31"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "quote": "Романа Иванова отъ первой жены дочери: Марина 20, Устинья 16, Улита 8",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романа Иванова отъ первой жены дочери: Марина"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романа Иванова от первой жены дочери: Марина"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Евстафиев",
+   "surname": "Ободовский",
+   "status": "proved",
+   "born": 1739,
+   "note": "Age 56 in 1795; died 1796 (1811 list). His name in 1811 is underlined/struck through as deceased (reader B noted it); the patronymic is legible on the frame. 1795: «Иванъ Остаповъ Ободовский» 56 (Остап = Евстафий); age 56 in 1795 agrees with the first column of 1811.",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "surname_variants": [
+    "Ободовской"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иванъ Евстафіевъ Ободовскій 56, умеръ 1796; Ивановы дѣти: Петръ, Романъ, Прокофій, Федоръ",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 40,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "25 Иван Евстафиев Ободовский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Евстафиев Ободовский"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "quote": "Петръ Ивановъ Ободовский 34 — 38 (brother of Роман Иванов)",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Петръ ивановъ Ободовский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Петръ Ивановъ Ободовский — 34 — 38"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "Иванъ Остаповъ Ободовский 56, хлѣбопашецъ; у него жена Прасковья Дмитриева 40; у нихъ дѣти … Романъ 12",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иванъ Остаповъ Ободовскiй — 56 Хлѣбопашецъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иванъ Остаповъ Ободовский — 56 хлѣбопашецъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "Дмитриева",
+   "surname": "Ободовская",
+   "status": "proved",
+   "born": 1755,
+   "note": "Wife of FF in 1795: «у него жена Прасковья Дмитриева 40», followed by «у нихъ дѣти» with Роман 12 among them (both readers; crop clear). The same woman is «Петра Иванова мать Прасковья 60» in 1816 (40 + 21 ≈ 60).",
+   "given_variants": [
+    "Параскева"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "у него жена Прасковья Дмитриева 40; у нихъ дѣти: Петръ, Романъ, Федоръ, Прокофий",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Прасковья Дмитриева — 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Прасковья Дмитриева — 40"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "quote": "Петра Иванова мать Прасковья 60",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "петра иванова мать прасковья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Петра Иванова мать Прасковья — 60"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Евстафий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF. Supported by the patronymics of FF's brothers: Леонтий Остафиев (1816 № 39, 61 — the «Ивановъ братъ Леонтій» 45 → 61 of 1811) and Василий Евстафиев (1816 № 42, 41 → 45 — the unmarked Василий 25 → 41 of 1811 № 25). In 1795 FF and his brothers Василий, Леонтий, Иван, Василий are all written «Остаповъ» (folk form of Евстафий); the 1811 list has «Евстафіевъ», 1816 «Остафиевъ»/«Евстафиевъ». Not alive in 1795 (not in the household).",
+   "given_variants": [
+    "Остап",
+    "Остафий",
+    "Евстафей"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иванъ Евстафіевъ Ободовскій",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 40,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "25 Иван Евстафиев Ободовский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Евстафиев Ободовский"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "Василий Евстафиевъ Ободовский 41 — 45",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "василий Евстафиевъ ободовский"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Евстафиевъ Ободовский — 41 — 45"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "Иванъ Остаповъ Ободовский 56",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иванъ Остаповъ Ободовскiй — 56 Хлѣбопашецъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иванъ Остаповъ Ободовский — 56 хлѣбопашецъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "2й Леонтий Остаповъ 45 (brother of Иван)",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "2й Леонтiй Остаповъ — 45"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "2й Леонтий Остаповъ — 45"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Дмитрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM in 1795.",
+   "given_variants": [
+    "Димитрий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "у него жена Прасковья Дмитриева 40",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Прасковья Дмитриева — 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Прасковья Дмитриева — 40"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

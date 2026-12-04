@@ -1,0 +1,327 @@
+{
+ "task": "ternivka-15",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1664,
+   "side": null,
+   "what": "household 25: Иванъ Остаповъ Ободовскій 56, жена Прасковья Дмитріева 40, у нихъ дѣти сыны Петръ 18, Романъ 12, Федоръ 10, Прокофій 6"
+  },
+  {
+   "volume": "DAKO_280-2-286",
+   "frame": 480,
+   "side": null,
+   "what": "head of household 25 (assembler's crop): Иванъ Евстафіевъ Ободовскій"
+  }
+ ],
+ "lead_notes": "Both readers agree on every male name and age of this line in 1811, 1816 and 1834, and on the women Анна and Прасковья in 1816. Disagreement only off the chain: Прокофий's exit in 1816 (A бежал 1815, B отдан 1813). Assembler looked at 1811 frame 480 head line: «Иванъ Евстафіевъ Ободовскій 56», underlined as deceased. 1795 (frame 1664 № 25): both readers agree on every name of the chain; head patronymic read «Остаповъ» by both and on the assembler crop (= Евстафиев of 1811). Ages of the sons stand slightly above their names; matched in order 18, 12, 10, 6 by both readers.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Данило",
+     "reader1": "Данило",
+     "reader2": "Данило",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Марина",
+     "reader2": "Марина",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Иванов",
+     "reader1": "Иванов",
+     "reader2": "Иванов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Прасковья",
+     "reader1": "Прасковья",
+     "reader2": "Прасковья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Прасковья",
+     "reader1": "Прасковья",
+     "reader2": "Прасковья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Евстафиев",
+     "reader1": "Евстафиев",
+     "reader2": "Евстафиев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Евстафиев",
+     "reader1": "Евстафиев",
+     "reader2": "Евстафиев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Остапов",
+     "reader1": "Остапов",
+     "reader2": "Остапов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Остапов",
+     "reader1": "Остапов",
+     "reader2": "Остапов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Дмитриева",
+     "reader1": "Дмитриева",
+     "reader2": "Дмитриева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

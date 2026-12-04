@@ -1,0 +1,399 @@
+{
+ "task": "cherep-1",
+ "note": "Built from two blind readings of the pages with the family in the confession lists of 1802, 1817 and 1855 and the lead's own look at the deciding places. The chain is direct: in 1855 the root (49) lives with «Отецъ его Василий Стефановъ»; in 1817 «дети их Никита» 8 follows Василий Стефанов сын Кривенчук 36 and his wife Анастасия Данилова 31 (household 34, which starts at the foot of frame 1383 and runs on to the top of frame 1384, where the daughters Агафия 5 and Евфросиния 2 stand); in 1802 Василий 18 is among «дети их» of Стефан Василиев сын Кривенчук 51 and Ксения Федорова 42 (household 24), with his brothers Афанасий 20 and Иван 16, who appear again in 1817 in the same group as Афанасий Стефанов 32 and Иоанн Стефанов 34. Traps: the age of the father in 1855 is 90 (written in the women's column), while 1802 and 1817 give about 1781–1784: a clerical inflation of 16–19 years, not another man. At the top of frame 1384, closing group 34 without a kinship word, stands an old man «Стефанъ Іоанновъ сынъ Кривенчукъ» 74 (reader 1 read «Евстафий»; the crop shows «Стефанъ»): probably the grandfather, but the patronymic Иоаннов contradicts «Стефан Василиев» of 1802, so the father of FF is disputed (Василий in 1802, Иоанн in 1817). The widow Кривенчучка София with her son Демид Марков (1855, frame 3004) is another branch. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Никита",
+   "patronymic": "Васильевич",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "born": 1806,
+   "note": "49 in 1855 (about 1806); «дети их Никита» 8 in 1817 (about 1809).",
+   "patronymic_variants": [
+    "Васильев",
+    "Василиев"
+   ],
+   "surname_variants": [
+    "Кривенчукъ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Василиевъ Кривенчукъ 49; сынъ его Климентий 16; Отецъ его Василий Стефановъ 90",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никита Васильевъ Кривенчукъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Никита Василіевъ Кривенчукъ — 49"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефанов сын Кривенчук 36; жена его Анастасия Данилова доч 31; дети их Никита 8",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "дети их Никита"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "дети их Никита"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Василий",
+   "patronymic": "Стефанович",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "born": 1783,
+   "note": "Ages: 18 in 1802 (about 1784), 36 in 1817 (about 1781), 90 in 1855 (about 1765, written in the women's column; an inflation of 16–19 years). Named «Отецъ его» of the root in 1855; the root is «дети их» under him in 1817.",
+   "patronymic_variants": [
+    "Стефанов",
+    "Степанович"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Отецъ его Василий Стефановъ 90",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Отецъ его Василий Стефановъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Отецъ его Василій Стефановъ — 90"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василий Стефанов сын Кривенчук 36; жена его Анастасия Данилова доч 31; дети их Никита 8",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Стефанов сын Кривенчук"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Стефанов сын Кривенчук"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василиевъ сынъ Кривенчукъ 51 … дѣти ихъ Афанасий 20, Василий 18, Иванъ 16, Максимъ 7",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "василій"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасия",
+   "patronymic": "Даниловна",
+   "surname": "",
+   "status": "proved",
+   "born": 1786,
+   "note": "Wife of Василий Стефанов in 1817, 31 (about 1786); «дети их Никита» 8 follows. Not in the 1855 household of her son. Her own family is not found in the pages read.",
+   "given_variants": [
+    "Настасья"
+   ],
+   "patronymic_variants": [
+    "Данилова",
+    "Даниилова"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Данилова дочь 31; дети их Никита 8",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Анастасия Данилова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Анастасия Даниилова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефан",
+   "patronymic": "Васильевич",
+   "surname": "Кривенчук",
+   "status": "proved",
+   "born": 1751,
+   "note": "Head of household 24 in 1802, 51 (about 1751); his son Василий 18 is among «дети их». The old man «Стефанъ Іоанновъ сынъ Кривенчукъ» 74 at the top of frame 1384 (1817, closing group 34, no kinship word) is probably the same man: 51 → 74 is +23 in 15 years, and the patronymic differs (Иоаннов against Василиев).",
+   "given_variants": [
+    "Степан"
+   ],
+   "patronymic_variants": [
+    "Василиев",
+    "Иоаннов"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василиевъ сынъ Кривенчукъ 51; жена его Ксения Федорова дочь 42; дѣти ихъ … Василий 18",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Стефанъ василіевъ сынъ кривенчукъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Стефан Васильев сын Кривенчук"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Іоанновъ сынъ Кривенчукъ 74",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Евстафий Іоаннов сын Кривенчук"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Стефан Иоаннов сын Кривенчук"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксения",
+   "patronymic": "Федоровна",
+   "surname": "",
+   "status": "proved",
+   "born": 1760,
+   "note": "Wife of Стефан Василиев in 1802, 42 (about 1760); Василий 18 among «дети их» (born when she was about 24). Not in the pages of 1817 read.",
+   "given_variants": [
+    "Аксинья",
+    "Ксениа"
+   ],
+   "patronymic_variants": [
+    "Федорова"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Жена его Ксенія Федорова дочь 42; дѣти ихъ … Василий 18",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его ксенія федорова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Ксения Федорова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF: «Стефан Василиев» in 1802 (both readers). The 1817 line «Стефанъ Іоанновъ» 74, probably the same man, gives Иоанн instead.",
+   "disputed": true,
+   "alternatives": [
+    {
+     "given": "Иоанн"
+    }
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ Василиевъ сынъ Кривенчукъ 51",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Стефанъ василіевъ сынъ кривенчукъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Стефан Васильев сын Кривенчук"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Іоанновъ сынъ Кривенчукъ 74",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Евстафий Іоаннов сын Кривенчук"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Стефан Иоаннов сын Кривенчук"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "given_variants": [
+    "Феодор"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Жена его Ксенія Федорова дочь 42",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его ксенія федорова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Ксения Федорова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of M.",
+   "given_variants": [
+    "Даниил",
+    "Данила"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасия Данилова дочь 31",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Анастасия Данилова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Анастасия Даниилова дочь"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

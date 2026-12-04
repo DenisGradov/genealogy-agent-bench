@@ -1,0 +1,303 @@
+{
+ "task": "ternivka-5",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 25,
+   "side": "left",
+   "what": "household 7 at full resolution: Лукьянъ Павловъ …, братъ Ефимъ Павловъ, сынъ Григорий, Григорья Ефимова сынъ Андрей"
+  },
+  {
+   "volume": "DAKO_280-2-369",
+   "frame": 599,
+   "side": "left",
+   "what": "«Лукіянъ Павловъ Зосичъ, Лукіяновъ братъ Ефимъ Павловъ»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1658,
+   "side": null,
+   "what": "household 5: Лукьянъ Павловъ Зосичъ 40, братъ Ефимъ Павловъ 30, жена Настасья Иванова 25"
+  }
+ ],
+ "lead_notes": "Readers disagree on the surname in every book: 1811 A Зосич / B Засич, 1816 A Засич / B Зозуль(?), 1834 A Досол / B Досов. Crops of 1811 and 1816 show «Зосичъ», so Зосич is taken. FF given name: 1834 A Ефрем / B Ефим, 1811 and 1816 Ефим in both readings. FM: A Анастасья / B Анастасия, spelling only. 1795: both readers agree on every name of household 1658#5 (Лукьян Павлов Зосич 40, Ефим Павлов 30, Настасья Иванова 25); only the wife of Лукьян is «Одония»(A) / «Авдотья»(B), outside the chain.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Григорий",
+     "reader1": "Григорий",
+     "reader2": "Григорий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Григорий",
+     "reader1": "Григорий",
+     "reader2": "Григорий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Григорий",
+     "reader1": "Григорий",
+     "reader2": "Григорий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Настасья",
+     "reader1": "Настасья",
+     "reader2": "Настасья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ефим",
+     "reader1": "Ефим",
+     "reader2": "Ефим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Ефим",
+     "reader1": "Ефим",
+     "reader2": "Ефим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Ефим",
+     "reader1": "Ефрем",
+     "reader2": "Ефим",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1 Ефрем, reader 2 Ефим (hard). On the crop the word is short, Е-ф-?-м-ъ, written by the same hand as «Ефремъ» on frame 24; not decidable from 1834 alone. 1811 and 1816 (both readers) give Ефим with the same brother, son and ages, so the slot rests on them."
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Ефим",
+     "reader1": "Ефим",
+     "reader2": "Ефим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Анастасия",
+     "reader1": "Анастасья",
+     "reader2": "Анастасия",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1 Анастасья, reader 2 Анастасия: spelling only; crop shows «анастасья»."
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Анастасия",
+     "reader1": "Настасья",
+     "reader2": "Настасья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Павлов",
+     "reader1": "Павлов",
+     "reader2": "Павлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Павлов",
+     "reader1": "Павлов",
+     "reader2": "Павлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "marginal",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Павлов",
+     "reader1": "Павлов",
+     "reader2": "Павлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванова",
+     "reader1": "Иванова",
+     "reader2": "Иванова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

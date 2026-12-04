@@ -1,0 +1,421 @@
+{
+ "task": "ternivka-2",
+ "note": "Built from two blind readings of the whole village in each revision (no names given to the readers) and the lead's own look at the deciding frames. The mother of the root is not a slot: the 1834 list says he is the son of the second wife of Алексей Романов, and no list names her; the wife Агафья of 1816 and 1834 is the third wife. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Михайло",
+   "patronymic": "Алексеев",
+   "surname": "Бугер",
+   "status": "proved",
+   "born": 1810,
+   "given_variants": [
+    "Михаил",
+    "Михайла"
+   ],
+   "surname_variants": [
+    "Бугера",
+    "Бугеръ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "Алексея Романова отъ второй жены сынъ Михайло 6 — 24",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Алексея Романова от второй жены Сын Михайло"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексея Романова от второй жены сынъ Михайло"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Алексея Романова отъ другой жены сынъ Михайло 2 — 6",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "алексея романова другой сын михайло"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "алексея романова от другой жены сынъ михайло"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Алексѣевъ сынъ Михайла, вновь рожденный, 2",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Алексѣевъ сынъ Михайла"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексеевъ сынъ Михайла"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романов",
+   "surname": "Бугер",
+   "status": "proved",
+   "born": 1777,
+   "surname_variants": [
+    "Бугера",
+    "Бугеръ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "Романа Самойлова сынъ Алексей 38 — 56; Алексея Романова отъ второй жены сынъ Михайло 6 — 24",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романа Самойлова Сын Алексей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романа Самойлова сынъ Алексей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Романовъ сынъ Алексей 34 — 38; Алексея Романова отъ другой жены сынъ Михайло 2 — 6",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "романов сын алексей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "романовъ сынъ алексей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романовъ сынъ Алексѣй 18 — 34; Алексѣевъ сынъ Михайла, вновь рожденный, 2",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романовъ сынъ Алексѣй"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романовъ сынъ Алексей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Романъ Самойловъ Бугера 65; у него жена Настасья Иванова 50; у нихъ сынъ Алексей 18",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У них Сын Алексей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У них сын Алексей"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Самойлов",
+   "surname": "Бугер",
+   "status": "proved",
+   "born": 1730,
+   "note": "Ages: 65 in 1795, 81 in 1811, 85 in 1816; died 1818.",
+   "surname_variants": [
+    "Бугера",
+    "Бугеръ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "Романъ Самойловъ Бугеръ 85, умеръ 1818; Романа Самойлова сынъ Алексей 38 — 56",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Роман Самойлов Бугер"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романъ Самойловъ Бугеръ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Романъ Самойловъ Бугеръ 81 — 85; Романовъ сынъ Алексей 34 — 38",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "роман самойлов бугер"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "романъ самойловъ бугеръ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романъ Самойловъ Бугеръ 65 — 81; Романовъ сынъ Алексѣй 18 — 34",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "62. Романъ Самойловъ Бугеръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романъ Самойловъ Бугеръ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Романъ Самойловъ Бугера 65 … у нихъ сынъ Алексей 18",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Роман Самойлов Бугера"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Роман Самойлов Бугера"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Самуил",
+    "Самойла"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романъ Самойловъ Бугеръ",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "62. Романъ Самойловъ Бугеръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романъ Самойловъ Бугеръ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "quote": "Романъ Самойловъ Бугеръ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Роман Самойлов Бугер"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романъ Самойловъ Бугеръ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Романъ Самойловъ Бугера",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Роман Самойлов Бугера"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Роман Самойлов Бугера"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "born": 1745,
+   "note": "Only in 1795: «у него жена Настасья Иванова 50; у нихъ сынъ Алексей 18». Not in 1816 (women are listed from 1816 on; she is not there).",
+   "given_variants": [
+    "Анастасия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "у него жена Настасья Иванова 50; у нихъ сынъ Алексей 18",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Настасья Иванова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Настасья Иванова"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "у него жена Настасья Иванова",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Настасья Иванова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Настасья Иванова"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

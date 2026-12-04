@@ -1,0 +1,409 @@
+{
+ "task": "pushkarna-7",
+ "note": "Built from two blind readings of the households in windows of frames around the family in each revision and the lead's own look at the deciding frames. The trap is the stepmother. In 1816 the women's page writes «Остапа Григорьева мать Ульяна Афонасьева» 50, but in 1795 Ульяна Афанасьева (48) is «второбрачная жена» of Григорей Алексеев, taken from the sloboda of Злодеевка, while his first wife Ефросиния Тимофеева (35 in 1782) «умре въ 1790 году». Остап (13 in 1795, born about 1782, after the 1782 revision) and his brothers Савва 10, Игнат 8, Мартын 6 were all born before 1790, so his mother is Ефросиния, not Ульяна; Ульяна is not an ancestor and is not a slot. Ефросиния is only likely: in 1795 «у нихъ дѣти» stands after both wives, and Остап is not yet born in 1782, so motherhood rests on the dates. Ульяна's ages (48 in 1795, 50 in 1816) do not agree with each other either. The mother of the root is not a slot: the wife of Остап is not named in any of the four lists (women of 1811 are not listed; in 1816 Остап is dead, 1813, and no widow of his is recorded). In 1816 the root and his uncle Савва are marked «по решенiю гражданской палаты переведены Ахтырского уезда въ казенное село Злодеевку 1814 года», so the root has no age for 1816. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Семен",
+   "patronymic": "Остапов",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "born": 1805,
+   "note": "«вновь рожден» 6 in 1811; in 1816 transferred to the state village of Злодеевка (1814), no 1816 age.",
+   "given_variants": [
+    "Симеон",
+    "Семенъ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "Остапов сын Семен вновь рожден — 6",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Остапов сын Семен"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Остапов сын Семен"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остаповъ сынъ Семенъ 6 — по решенiю гражданской палаты переведены Ахтырского уезда въ казенное село Злодеевку 1814 года",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Остапов сын Семен"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Остаповъ сынъ Семенъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Остап",
+   "patronymic": "Григорьев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "born": 1782,
+   "note": "Ages: 13 in 1795 (born after the 1782 revision), 13 — 29 in 1811; died 1813 (1816 list).",
+   "given_variants": [
+    "Евстафий",
+    "Остапъ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "Григорьевы дети Остап 13 — 29 … Остапов сын Семен вновь рожден — 6",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорьевы дети Остап"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорьевы дети Остап"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "quote": "Остапъ Григорьевъ Мартыненко 29, умер 1813; Остаповъ сынъ Семенъ 6",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Остап Григорьев Мартыненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Остапъ Григорьевъ Мартыненко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "у нихъ дѣти рожденные после ревизiи сыновья Остапъ — 13",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у них дети рожденные после ревизии сыновья Остап"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Остап"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Григорей",
+   "patronymic": "Алексеев",
+   "surname": "Мартыненко",
+   "status": "proved",
+   "born": 1746,
+   "note": "Ages: 36 in 1782, 36 — 49 in 1795; died 1809 (1811 list; reader 1 allows 1803).",
+   "given_variants": [
+    "Григорий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36 — 49 … у нихъ дѣти рожденные после ревизiи сыновья Остапъ 13",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "Григорей Алексеев сын Мартыненко 49, умер 1809; Григорьевы дети Остап 13 — 29",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36; у него жена Ефросиния Тимофеева дочь 35",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Марченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ефросиния",
+   "patronymic": "Тимофеева",
+   "surname": "",
+   "status": "likely",
+   "born": 1747,
+   "note": "First wife of Григорей Алексеев: 35 in 1782, «умре въ 1790 году» (1795). Остап was born about 1782, after the 1782 revision, and before her death; the 1795 phrase «у нихъ дѣти» follows both wives, so motherhood rests on the dates (likely). Not the «мать» Ульяна of 1816, who is the second wife.",
+   "given_variants": [
+    "Евфросиния",
+    "Евросинья",
+    "Ефросинья",
+    "Афросинья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "у него жена Ефросиния Тимофеева дочь 35 — умре въ 1790 году; у него второбрачная жена Ульяна Афанасиева дочь … 48; у нихъ дѣти рожденные после ревизiи сыновья Остапъ 13",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Евфросиния Тарасова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Ефросиния Тимофеева дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "у него жена Ефросиния Тимофеева дочь 35",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Евросинья Тимофеева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Ефросиния Тимофеева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Тимофей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "given_variants": [
+    "Тимофий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "у него жена Ефросиния Тимофеева дочь",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Евросинья Тимофеева дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Ефросиния Тимофеева дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "у него жена Ефросиния Тимо-феева дочь",
+     "deciding": false,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Евфросиния Тарасова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Ефросиния Тимофеева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Алексий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Марченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "quote": "Григорей Алексеевъ сынъ Мартыненко 36 — 49",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "quote": "Григорей Алексеев сын Мартыненко 49, умер 1809",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Алексеев сын Мартыненко"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

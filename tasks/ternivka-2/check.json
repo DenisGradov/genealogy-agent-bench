@@ -1,0 +1,318 @@
+{
+ "task": "ternivka-2",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 54,
+   "side": "left",
+   "what": "household 108 at full resolution: Романъ Самойловъ Бугеръ, сынъ Алексей, отъ второй жены сынъ Михайло"
+  },
+  {
+   "volume": "DAKO_280-2-369",
+   "frame": 620,
+   "side": "left",
+   "what": "household 84 at full resolution: the same three men"
+  },
+  {
+   "volume": "DAKO_280-2-286",
+   "frame": 491,
+   "side": null,
+   "what": "household 62 at full resolution: Романъ Самойловъ Бугеръ 65/81, Алексѣй 18/34, Михайла 2"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1672,
+   "side": null,
+   "what": "household 62 at full resolution: Романъ Самойловъ Бугера 65, жена Настасья Иванова 50, сынъ Алексей 18"
+  }
+ ],
+ "lead_notes": "Both blind readers agree on every name of this line in all four revisions. Wording of the 1816 line of the root differs (reader 1: «другой сынъ», reader 2: «отъ другой жены сынъ»); it does not change a slot. Outside check: I. Petrova's 2020 article (see README) gives the same 1795 household.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Михайло",
+     "reader1": "Михайло",
+     "reader2": "Михайло",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Михайло",
+     "reader1": "Михайло",
+     "reader2": "Михайло",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Михайло",
+     "reader1": "Михайло",
+     "reader2": "Михайла",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Самойлов",
+     "reader1": "Самойлов",
+     "reader2": "Самойлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Самойлов",
+     "reader1": "Самойлов",
+     "reader2": "Самойлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Самойлов",
+     "reader1": "Самойлов",
+     "reader2": "Самойлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Настасья",
+     "reader1": "Настасья",
+     "reader2": "Настасья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванова",
+     "reader1": "Иванова",
+     "reader2": "Иванова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (5.0 of 5), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

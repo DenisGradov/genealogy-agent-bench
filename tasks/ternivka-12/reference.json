@@ -1,0 +1,459 @@
+{
+ "task": "ternivka-12",
+ "note": "Built from two blind readings of the whole village in each revision and a look at the deciding lines. The surname is written differently in every list and read differently by each reader (1811 Загаричный / Заганичный, 1816 Заграничный / Загороничный — on the page «загро-ничный» split over two lines, 1834 Загородний / Загуменный — on the crop closer to «Загуничный» / «Загряничный»); the form Заграничный is the one that fits most readings. The grandfather Алексей Григорьев is in 1811 a son-in-law («зять ихъ», 30 in 1795) in the household of Иван Евстафиев Ободовский; from 1816 he heads his own household. The father Никифор died in 1827; the root (born about 1822) is listed as his son. The widow Домна has two illegitimate sons born after his death (Прокофий 3, Филипп 1) — not on the line. The mother is named only as the wife (widow) of Никифор. The reference must not be visible to the system under test. In 1795 (DAKO_280-2-63, frame 1664, household 25) Алексей Григорьев 30 is listed as the husband of Марья Остапова 28, sister of the head Иван Остапов Ободовский (in 1811 «Евстафиев»); this gives FM her patronymic and the slot FMF (Остап = Евстафий). Никифор (F) was not yet born.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Елеазар",
+   "patronymic": "Никифоров",
+   "surname": "Заграничный",
+   "status": "proved",
+   "born": 1822,
+   "given_variants": [
+    "Елеазаръ",
+    "Лазарь"
+   ],
+   "surname_variants": [
+    "Загроничный",
+    "Загороничный",
+    "Загаричный",
+    "Заганичный",
+    "Загуничный",
+    "Загородний",
+    "Загуменный"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "Никифора Алексеева сынъ Елеазаръ, новорожденный — 12",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никифора Алексеева сынъ Елеазаръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Никифора Алексеева сын Елеазар"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Никифор",
+   "patronymic": "Алексеев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "born": 1799,
+   "note": "Ages: born after 1795, 12 in 1811, 16 in 1816; died 1827.",
+   "given_variants": [
+    "Ничипор"
+   ],
+   "surname_variants": [
+    "Загроничный",
+    "Загороничный",
+    "Загаричный",
+    "Заганичный",
+    "Загуничный",
+    "Загородний",
+    "Загуменный"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "Алексея Григорьева сынъ Никифоръ 16, умеръ 1827; Никифора Алексеева сынъ Елеазаръ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Алексея Григорьева сынъ Никифоръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексея Григорьева сын Никифор"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "Алексеевъ сынъ Никифоръ 12 — 16",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "алексеевъ сынъ Никифоръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексеевъ сынъ Никифоръ — 12 — 16"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "Алексеевъ сынъ Никифоръ, вновь рожденный — 12",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Алексеев сын Никифор — вновь рожденный"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексеев сын Никифор"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Домна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1805,
+   "note": "Named only as the wife (widow) of Никифор Алексеев (1834, 29); the record does not say whose mother she is. Her two sons listed as illegitimate were born after Никифор's death.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "Никифора Алексеева жена Домна 29",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Никифора Алексеева жена Домна"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Никифора Алексеева жена Дунька"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьев",
+   "surname": "Заграничный",
+   "status": "proved",
+   "born": 1765,
+   "note": "Ages: 30 in 1795, 46 in 1811, 50 in 1816, 68 in 1834 (alive). In 1795 and 1811 he lives as a son-in-law in the household of Иван Остапов (Евстафиев) Ободовский, husband of Иван's sister Марья Остапова; no surname is given him in 1795.",
+   "given_variants": [
+    "Алексий"
+   ],
+   "surname_variants": [
+    "Загроничный",
+    "Загороничный",
+    "Загаричный",
+    "Заганичный",
+    "Загуничный",
+    "Загородний",
+    "Загуменный"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "Алексей Григорьевъ Загуничный (?) 50 — 68; Алексея Григорьева сынъ Никифоръ 16, умеръ 1827",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Алексей Григорьевъ Загородний"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексей Григорьев Загуменный"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "Алексей Григорьевъ Загро-ничный 46 — 50; Алексеевъ сынъ Никифоръ 12 — 16",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "алексей Григорьевъ заграничный"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексей Григорьевъ Загороничный — 46 — 50"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "quote": "Зять ихъ Алексей Григорьевъ Загаричный 30 — 46; Алексеевъ сынъ Никифоръ, вновь рожденный — 12",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Зять их Алексей Григорьев Загаричный"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Зять их Алексей Григорьев Заганичный"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "у нея (сестры Марьи Остаповой) мужъ Алексей Григорьевъ 30; у нихъ дочь Прасковья 3",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У нея мужъ Алексей Григорьевъ — 30"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У нея мужъ Алексей Григорьевъ — 30"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "Остапова",
+   "surname": "",
+   "status": "likely",
+   "born": 1768,
+   "note": "In 1795 «у него сестра Марья Остапова 28; у нея мужъ Алексей Григорьевъ 30» — sister of the head Иван Остапов Ободовский; in 1816 «Алексея Григорьева жена Марья 48» (ages agree, born about 1767). F was born after 1795, so no record says she is his mother; status likely. Not in the 1834 list.",
+   "given_variants": [
+    "Мария"
+   ],
+   "surname_variants": [
+    "Ободовская"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "Алексея Григорьева жена Марья 48",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "алексея Григорьева жена Марья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексея Григорьева жена Марья — 48"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "у него сестра Марья Остапова 28; у нея мужъ Алексей Григорьевъ 30; у нихъ дочь Прасковья 3",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него сестра Марья Остапова — 28"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него сестра Марья Остапова — 28"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "quote": "Алексей Григорьевъ Загро-ничный",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "алексей Григорьевъ заграничный"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексей Григорьевъ Загороничный — 46 — 50"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "quote": "Алексей Григорьевъ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Алексей Григорьевъ Загородний"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Алексей Григорьев Загуменный"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "у нея мужъ Алексей Григорьевъ 30",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У нея мужъ Алексей Григорьевъ — 30"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У нея мужъ Алексей Григорьевъ — 30"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Остап",
+   "patronymic": "",
+   "surname": "Ободовский",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM (Марья Остапова) and of her brothers Иван, Василий, Леонтий, Иван, Василий Остаповы; in 1811 the head is written «Иванъ Евстафиевъ Ободовский» (Остап = Евстафий).",
+   "given_variants": [
+    "Евстафий",
+    "Остафий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "у него сестра Марья Остапова 28",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него сестра Марья Остапова — 28"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него сестра Марья Остапова — 28"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "quote": "Иванъ Остаповъ Ободовский 56",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иванъ Остаповъ Ободовскiй — 56 Хлѣбопашецъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иванъ Остаповъ Ободовский — 56 хлѣбопашецъ"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

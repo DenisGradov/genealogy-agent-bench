@@ -1,0 +1,375 @@
+{
+ "task": "ternivka-16",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 46,
+   "side": "right",
+   "what": "«Федора Петрова жена Палагея 56»"
+  },
+  {
+   "volume": "DAKO_280-2-286",
+   "frame": 485,
+   "side": null,
+   "what": "«45. Савелій Петровъ Безвершенко»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1668,
+   "side": null,
+   "what": "household 45: Палагея Семенова вдова 56, у нея дѣти сыны Савелій 25, Сидоръ 15, Федоръ 20 Петровы; у него жена Палагея Иванова 18"
+  }
+ ],
+ "lead_notes": "Readers disagree on the son's name in 1834 (A Демид, B Демьян; settled Демид by crop and by 1811/1816), on the 1834 name of Федор's wife (Наталия / Параска; 1816 Пелагея), and on the surname (A Безверхенко everywhere; B Безверхенко/Безвершенко 1834, Бездершенко 1816, none in 1811). Assembler's crops of 1834 f. 46 and 1811 f. 485 read «Безвершенко». Surname: the lead read «Безвершенко» on the 1811 head line (frame 485) at full resolution; reader 1 has Безверхенко throughout, so both forms are accepted. 1795 (frame 1668 № 45): both readers agree on all names and ages; both note that whose wife Палагея Иванова 18 is is not said explicitly (written after Федор).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ефим",
+     "reader1": "Ефим",
+     "reader2": "Ефим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Демид",
+     "reader1": "Демид",
+     "reader2": "Демьян",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "A read Демид, B Демьян (both in the son's line and in «Демида Федорова сынъ Ефимъ»); the crop shows «Демидъ» / «Демида» (no ь, ending -идъ), the women's page has «Демида Федорова жена Лукерья»; both readers have Демид in 1816 № 62 and 1811 № 45"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Демид",
+     "reader1": "Демид",
+     "reader2": "Демид",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Демид",
+     "reader1": "Демид",
+     "reader2": "Демид",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Лукерья",
+     "reader1": "Лукерья",
+     "reader2": "Лукерья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Федор",
+     "reader1": "Федор",
+     "reader2": "Федор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 486,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Федор",
+     "reader1": "Федор",
+     "reader2": "Федор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Федор",
+     "reader1": "Федор",
+     "reader2": "Федор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Федор",
+     "reader1": "Федор",
+     "reader2": "Федор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Пелагея",
+     "reader1": "Пелагея",
+     "reader2": "Пелагея",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Пелагея",
+     "reader1": "Наталия",
+     "reader2": "Параска",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1 Наталия, reader 2 Параска; lead reads «Палагея» at full resolution; age 56 = 38 + 18"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Пелагея",
+     "reader1": "Пелагея",
+     "reader2": "Пелагея",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванова",
+     "reader1": "Иванова",
+     "reader2": "Иванова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Пелагея",
+     "reader1": "Пелагея",
+     "reader2": "Пелагея",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1668,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Семенова",
+     "reader1": "Семенова",
+     "reader2": "Семенова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (8.0 of 8), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

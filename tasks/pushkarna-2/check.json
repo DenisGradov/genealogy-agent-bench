@@ -1,0 +1,318 @@
+{
+ "task": "pushkarna-2",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 522,
+   "side": "left",
+   "what": "families L1–L4 at full resolution: Данило Григорьевъ, Данило Даниловъ, Григорей Даниловъ (22, жена Анна Антонова 22), Степанъ Григорьевъ; surname Журавель (looped Ж), not «Ачкасевъ»"
+  },
+  {
+   "volume": "DAKhO_31-141-123",
+   "frame": 882,
+   "side": "right",
+   "what": "households 371–375: Григорей Данилов сын Журавленко 35 — 41 (41 clear), Павел вновь рожденный — 10"
+  },
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 522,
+   "side": "left",
+   "what": "Данило Григорьевъ сынъ Журавель 42 …; Григорей Даниловъ сынъ Журавель 22, жена его Анна Антонова дочь 22"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 324,
+   "side": "right",
+   "what": "Григорей Даниловъ сынъ Журавленко 22-35; у него жена Анна Антонова дочь 22-35; рожденные после ревизии сыновья Марко 12, Лукьянъ 3"
+  }
+ ],
+ "lead_notes": "Both readers agree on all given names and patronymics of the line in all four revisions. 1782 (522 L1–L4): reader 2 read the surname «Ачкасевъ», reader 1 «Журавель»; my crop reads Журавель. 1795: both readers split the family of Данило Григорьев into 324#L1 and its tail 324#R0 the same way. 1811: the age 41 of F is clearly written (index note: «за арифметикою 35+16=51»). 1816 (995#312): the stepdaughters are «Василия Яковлева дочери» in both readings; the index has «Василия Якимова». Index family numbers match (1782 293, 1795 449, 1811 373, 1816 312); in 1795 the readers see Григорей inside the family of Данило Григорьев (index 449 is presumably that block). The index leaves FF only by patronymic; here FF is named as Данило Григорьев Журавель (likely) from the joint family of 1795. Not used: Ирина Терентьева, wife of Данило Григорьев (41 in 1782), as a possible grandmother — no record ties her to F.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Павел",
+     "reader1": "Павел",
+     "reader2": "Павел",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Павел",
+     "reader1": "Павел",
+     "reader2": "Павел",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Григорей",
+     "reader1": "Григорей",
+     "reader2": "Григорей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Григорей",
+     "reader1": "Григорей",
+     "reader2": "Григорей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Григорей",
+     "reader1": "Григорей",
+     "reader2": "Григорей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Григорей",
+     "reader1": "Григорей",
+     "reader2": "Григорей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Reader 1 read the surname «Журавель», reader 2 «Ачкасевъ» (for all four heads of 522 L1–L4). On the full-resolution crop the word starts with the looped capital Ж of this hand followed by «урав…ль»; the same names and ages (Григорей Даниловъ 22, wife Анна Антонова 22) recur in 1795 as Журавленко. Given name and patronymic agree in both readings."
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Антонова",
+     "reader1": "Антонова",
+     "reader2": "Антонова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Антонова",
+     "reader1": "Антонова",
+     "reader2": "Антонова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Данило",
+     "reader1": "Данило",
+     "reader2": "Данило",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Данилов",
+     "reader1": "Данилов",
+     "reader2": "Данилов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Данило",
+     "reader1": "Данило",
+     "reader2": "Данило",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Данило",
+     "reader1": "Данило",
+     "reader2": "Данило",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Surname: reader 1 «Журавель», reader 2 «Ачкасевъ»; on the crop it is «Журавель» (see F). Given name and patronymic agree."
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Григорьев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Григорьев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (5.0 of 5), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

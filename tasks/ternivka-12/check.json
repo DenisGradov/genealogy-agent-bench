@@ -1,0 +1,318 @@
+{
+ "task": "ternivka-12",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 40,
+   "side": "left",
+   "what": "surname of the head, full resolution: Загр…ничный"
+  },
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 40,
+   "side": "right",
+   "what": "Никифора Алексѣева жена Домна (assembler's crop)"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1664,
+   "side": null,
+   "what": "«у него сестра Марья Остапова 28, у нея мужъ Алексей Григорьевъ 30, у нихъ дочь Прасковья 3»"
+  }
+ ],
+ "lead_notes": "Both readers agree on every male given name of the line and on Марья. They differ on the wife of Никифор in 1834 (Домна / Дунька; a crop shows Домна) and on the surname in all three lists (no two readings coincide; the 1816 page has «загро-ничный» split over two lines).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Елеазар",
+     "reader1": "Елеазар",
+     "reader2": "Елеазар",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Никифор",
+     "reader1": "Никифор",
+     "reader2": "Никифор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Никифор",
+     "reader1": "Никифор",
+     "reader2": "Никифор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Никифор",
+     "reader1": "Никифор",
+     "reader2": "Никифор",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Домна",
+     "reader1": "Домна",
+     "reader2": "Дунька",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader A: Домна, reader B: Дунька; the crop clearly shows «Домна» (Д-о-м-н-а, no ь or к); no other list names her, so only this line"
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 481,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Алексей",
+     "reader1": "Алексей",
+     "reader2": "Алексей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Марья",
+     "reader1": "Марья",
+     "reader2": "Марья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Марья",
+     "reader1": "Марья",
+     "reader2": "Марья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Григорьев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Григорьев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Григорьев",
+     "reader1": "Григорьев",
+     "reader2": "Григорьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Остапов",
+     "reader1": "Остапова",
+     "reader2": "Остапова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1664,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Остапов",
+     "reader1": "Остапов",
+     "reader2": "Остапов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

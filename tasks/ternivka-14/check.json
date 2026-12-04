@@ -1,0 +1,327 @@
+{
+ "task": "ternivka-14",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 53,
+   "side": "left",
+   "what": "head of household 103: Романъ Алексѣевъ Порожній"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1671,
+   "side": null,
+   "what": "household 59: Яковъ Яковлевъ Шаметъ 40 … Катерина Яковлева 30, у нея мужъ Романъ Алексѣевъ 39, у нихъ сынъ Андрей 9"
+  }
+ ],
+ "lead_notes": "Both readers agree on all male names of the line (Ефим, Андрей, Роман Алексеев) in every list. The surname differs in every list and between readers (see note); Порожний is the only form both readers share (1816). The wife of Андрей differs between readers in both 1816 and 1834; settled as Евфимия from the crops. Outside the chain: 1811 second son Елисей (A) / Емельян (B); 1816 the mother of the illegitimate Сергей Федосья (A) / Ефросинья? (B), in 1834 Федора. 1795: both readers agree on Роман Алексеев 39, сын Андрей 9, Катерина Яковлева 30 (B doubts Роман's patronymic); widow sister Агафья (A) / Марфа (B).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ефим",
+     "reader1": "Ефим",
+     "reader2": "Ефим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "marginal",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Роман",
+     "reader1": "Роман",
+     "reader2": "Роман",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Евфимия",
+     "reader1": "Евфрасия",
+     "reader2": "Евфимья",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 'Евфрасия', reader 2 'Евфимья' (written like 'Евфаамья'). On the crop the word is Евф-?-мья with no р or с; in 1816 reader 1 reads 'Ефимия' and the crop shows 'Афимия'; ages 27 → 45 agree."
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Евфимия",
+     "reader1": "Ефимия",
+     "reader2": "",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 'Ефимия', reader 2 left the name open (Архипида / Агрипина / Афимия); the crop reads 'Афимия'."
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Екатерина",
+     "reader1": "Катерина",
+     "reader2": "Катерина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Екатерина",
+     "reader1": "Екатерина",
+     "reader2": "Катерина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Яковлева",
+     "reader1": "Яковлева",
+     "reader2": "Яковлева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

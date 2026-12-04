@@ -1,0 +1,390 @@
+{
+ "task": "cherep-5",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1387,
+   "side": null,
+   "what": "household 78 at full resolution: Василий Васильевъ сынъ Присяжнюкъ 55, жена его Феодосія Іоаннова дочь 46, дѣти ихъ Іоаннъ 17, Терентій? 1?; Даніилъ Васильевъ сынъ Присяжнюкъ 25, жена его Марія Иліина дочь 20, Іосифъ сынъ ихъ 2"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1391,
+   "side": null,
+   "what": "household 110 at full resolution: Илія Иліинъ сынъ Столяръ 47; жена его Марѳа Максимова? 38; дѣти ихъ Ксенія 17, Татіяна? 9; Марія Михайлова дочь вдова 57"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1387,
+   "side": null,
+   "what": "household 78: Василій Васильевъ сынъ Присяжнюкъ 55, жена Феодосія Іоаннова 46; Даніилъ Васильевъ сынъ Присяжнюкъ 25, жена его Марія Ильина дочь 20, Іосифъ сынъ ихъ 2"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1391,
+   "side": null,
+   "what": "household 110: Илія Иліинъ сынъ Столяръ 47, жена его Марѳа Максимова 38, дѣти ихъ Ксенія 17, Татіяна 9"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1744,
+   "side": null,
+   "what": "household 66: Василій Василіевъ сынъ Присяжнюкъ 36, жена его Федора Федорова дочь 32, дѣти ихъ Даніилъ 15"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1752,
+   "side": null,
+   "what": "top of page, household 107 continued: жена его Марѳа Максимова дочь 26"
+  }
+ ],
+ "lead_notes": "1855, 1817 (household 78) and 1802 (household 66): both readers agree on every name of the paternal line. 1855: the households around the root have no visible numbers; A and B give different keys and A reads the brother Максим where B and the index have Михаил; the root's wife is Марія Данилова 32 in both readings (index: Марфа). 1817 household 78: the third male is Иеремия (A) / Андроник (B) / Терентий (index), not on the line. 1817 household 110 (Столяр) is the hardest place: A «Илія Михайловъ … Столяръ», B «Василій Іоанновъ … Стодолъ»; the lead's crop shows «Илія Иліинъ сынъ Столяръ» 47 as in the index, and 1802 confirms; it is used only as a supporting record. The index's ages differ from the readers: root 1817 «4?» (readers and crop: 2), Ксения 1817 17 (readers 13/12; crop 17). Namesakes checked in the pages read: Іосиф Данилов 13 in 1817 household 29 (frame 1383, in the Стовп household) is another Иосиф Даниилович; Василий 5, son of Никита Василиев Присяжнюк (1802 household 65), is not FF; other Столяр families of 1817 (frame 1380) do not fit. Lead at full resolution: 1817 household 110 reads «Илія Иліинъ сынъ Столяръ 47, жена его Марѳа Максимова 38, дѣти ихъ Ксенія 17, Татіяна 9» (both blind readers misread the head).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иосиф",
+     "reader1": "Иосиф",
+     "reader2": "Иосиф",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иосиф",
+     "reader1": "Іосиф",
+     "reader2": "Иосиф",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Даниил",
+     "reader1": "Даниил",
+     "reader2": "Даниил",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Даниил",
+     "reader1": "Даниил",
+     "reader2": "Даниил",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Даниил",
+     "reader1": null,
+     "reader2": null,
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Мария",
+     "reader1": "Мария",
+     "reader2": "Мария",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Мария",
+     "reader1": "Мария",
+     "reader2": "Мария",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Федора",
+     "reader1": "Федора",
+     "reader2": "Федора",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Василиев",
+     "reader1": "Василиев",
+     "reader2": "Васильев",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader A «Василіевъ», reader B «Васильевъ»: spellings of the same patronymic; both readers agree, 1817 has «Васильев» in both readings."
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Васильев",
+     "reader1": "Васильев",
+     "reader2": "Васильев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Федорова",
+     "reader1": "Федорова",
+     "reader2": "Федорова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1751,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Илия",
+     "reader1": "Илия",
+     "reader2": "Илия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1391,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Илия",
+     "reader1": "Илия",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader A «Илія Михайловъ сынъ Столяръ» 47, reader B «Василій Іоанновъ сынъ Стодолъ» 47 (same position, the third man of household 110). The lead's crop at full resolution shows «Илія Иліинъ сынъ Столяръ» 47, wife 38, daughters Ксенія 17 and a second girl 9; it is confirmed by 1802 (Илія Иліинъ Столяр 29 with wife Марфа Максимова and daughter Ксенія 4)."
+    }
+   ]
+  },
+  "MM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Марфа",
+     "reader1": "Марфа",
+     "reader2": "Марфа",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1751,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Илиин",
+     "reader1": "Илиин",
+     "reader2": "Илиин",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Максимова",
+     "reader1": "Максимова",
+     "reader2": "Максимова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (10.0 of 10), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

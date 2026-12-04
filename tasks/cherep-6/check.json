@@ -1,0 +1,180 @@
+{
+ "task": "cherep-6",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 2999,
+   "what": "household 19: Кононъ Петровъ Штельмахъ 33; жена его Евфимия Авдеева 29; сыновья ихъ Андрей, Даниилъ, Никита, Петръ; братъ его Мойсей Петровъ 38; жена его Мария Никифорова 23; дочери ихъ Агриппина 3, Татиана 1; Сестра его Марина/Мирона 30"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1380,
+   "what": "household 7: Петръ Онуфриевъ сынъ Штельмахъ 30; жена его Евфимия Лукьянова доч 25; Моисей сынъ ихъ 2; Татияна Афанасиева доч вдова 53/93; Левъ Афанасиевъ сынъ вдов 43; Петръ сынъ его 14"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1755,
+   "what": "household 119: Лукіанъ Петровъ сынъ Трепакъ 49; Жена его Матрона Алексеева дочь 46; дѣти ихъ Павелъ 16, Григорій 13, Максимъ 4, Евфросиния 12, Евфимия 7; Лукіанъ Григорьевъ сынъ 48; Жена его Анастасия Федорова 43; дѣти ихъ Герасимъ 15, Иосифъ 8, Дария 12; Феодосій Лукіановъ сынъ 22; Жена его Мария Иванова 17/18"
+  },
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 2999,
+   "side": null,
+   "what": "household 19: Кононъ Петровъ Штельмахъ 33, жена его Евфимія Авдіева 29, sons; the brother's line starts below"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1380,
+   "side": null,
+   "what": "household 7: Петръ Онуфріевъ сынъ Штельмахъ 30, жена его Евфимія Лукіянова дочь 25, Моисей сынъ ихъ 2"
+  }
+ ],
+ "lead_notes": "Household keys: 1855 2999#19 (A and B agree on the number), 1817 1380#7 (agree), 1802 1755#119 (agree). Disagreements: head of the 1855 household Конон Штельмах (A) / Иван Штефанишин? (B) — crop shows Кононъ Петровъ Штельмахъ; Моисей/Мойсей; M's patronymic Лукьянова (A) / Лукинова (B) — crop shows Лукьянова; age of the 1817 widow Татияна 53 (A) / 93 (B), not in the chain. Matches the «Корені» index for 1855 and 1817. The index keeps the Трепак family of 1802 as a hypothesis only, citing two Лукианы in household 119; on the page the two Лукианы head separate families and Евфимия 7 stands under the first, and no other Евфимия Лукиановна is in the pages read, but the lead kept only MF by patronymic and left the Трепак family out of the scored slots. The 1817 Трепак household was not among the pages read.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Моисей",
+     "reader1": "Моисей",
+     "reader2": "Мойсей",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Моисей», reader 2 «Мойсей»: two spellings of one name. The surname rests on the head of the household: reader 1 «Кононъ Петровъ Штельмахъ», reader 2 «Иванъ Петровъ [нрзб: Штефанишинъ?]»; the lead's crop shows «Кононъ Петровъ Штельмахъ»."
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Моисей",
+     "reader1": "Моисей",
+     "reader2": "Моисей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Петр",
+     "reader1": "Петр",
+     "reader2": "Петр",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петровъ",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Евфимия",
+     "reader1": "Евфимия",
+     "reader2": "Евфимия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Онуфриев",
+     "reader1": "Онуфриев",
+     "reader2": "Онуфриев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Лукьянова",
+     "reader1": "Лукьянова",
+     "reader2": "Лукинова",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Лукьянова», reader 2 «Лукинова»; the lead's crop at full resolution shows «Лукіянова дочь»."
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (4.0 of 4), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

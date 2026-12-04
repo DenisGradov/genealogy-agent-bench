@@ -1,0 +1,371 @@
+{
+ "task": "cherep-3",
+ "note": "Built from two blind readings of the pages with the family in the confession lists of 1802, 1817 and 1855 and the lead's own look at the deciding lines. 1855 (frame 3033): «Якимъ Васильевъ Галунъ вдовъ 67; Давидъ Якимовъ Галунъ 39» written next to each other without a relation word; household number 228 stands above, 229 at Филипп Павлов. 1817 (frame 1404, household 213): «Іоакимъ Васильевъ сынъ Гилунъ 37; жена его Ефимія Антонова 27; Давидъ сынъ ихъ 2; Василій Григорьевъ сынъ Гилунъ 58 … Павелъ Васильевъ сынъ Гилунъ вдовъ 34, Петръ сынъ его 9». 1802 (frame 1771, household 219): «Василій Григорьевъ сынъ Гилунъ 47; жена его Анна Иванова дочь 29; дѣти ихъ Якимъ 15, Пелагія 11, Параскева 8, Елена 4; Павелъ Васильевъ сынъ 19, жена его Екатерина Иванова 16». The surname is written Гилунъ in 1802 and 1817 and Галунъ (or Гилунъ, the second letter is unclear) in 1855. The grandmother is not a slot: Анна Иванова (29 in 1802, the crop shows 29 clearly) would have been 14 at the birth of Яким (15) and 10 at the birth of Павел (19); by the 1817 age of Иоаким (37) she would have been 7; so «дѣти ихъ» covers stepchildren and she is a second wife; the first wife is not named in any list read. Ages of Яким jump: 15 (1802, ≈1787), 37 (1817, ≈1780), 67 (1855, ≈1788). Cousin of the root Филипп Павлов Галун 30 lives next door in 1855; his wife Евдокия Якимова 35 has the root's patronymic but is not his sister by any record. The reference must not be visible to the system under test. Lead: the grandmother is kept as a likely slot (the 1802 entry says «дѣти ихъ»), with the age doubt stated in her note.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Давид",
+   "patronymic": "Якимович",
+   "surname": "Галун",
+   "status": "proved",
+   "born": 1816,
+   "note": "39 in 1855 (≈1816), 2 in 1817 (≈1815).",
+   "given_variants": [
+    "Давыд"
+   ],
+   "surname_variants": [
+    "Гилун",
+    "Галунъ",
+    "Гилунъ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3033,
+     "quote": "Давидъ Якимовъ Галунъ 39",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Якимъ Васильевъ Галунъ вдовъ 67; Давидъ Якимовъ Галунъ 39"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Гилунъ 37; жена его Ефимія Антонова 27; Давидъ сынъ ихъ 2",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Давидъ сынъ ихъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "837 Даніилъ сынъ ихъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Яким",
+   "patronymic": "Васильевич",
+   "surname": "Галун",
+   "status": "proved",
+   "born": 1787,
+   "note": "Ages 15 (1802, ≈1787), 37 (1817, ≈1780; reader B 38), 67 (1855, ≈1788): the 1817 age is 7–8 years off, the name, patronymic, surname and the household (father Василий Григорьев) agree. Widower in 1855.",
+   "given_variants": [
+    "Иоаким",
+    "Аким"
+   ],
+   "surname_variants": [
+    "Гилун"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Гилунъ 37; жена его Ефимія Антонова 27; Давидъ сынъ ихъ 2",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Іоакимъ Василіевъ сынъ Гилюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "836 Іоакимъ Васильевъ сынъ Гилунъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Гилунъ 47 … дѣти ихъ Якимъ 15",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "872 Якимъ 15"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "872 дети их Яким"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3033,
+     "quote": "Якимъ Васильевъ Галунъ вдовъ 67",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Якимъ Васильевъ Галунъ вдовъ 67; Давидъ Якимовъ Галунъ 39"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Антоновна",
+   "surname": "Галун",
+   "status": "proved",
+   "born": 1790,
+   "note": "27 in 1817; «сынъ ихъ» after husband and wife; dead by 1855 (Яким a widower).",
+   "given_variants": [
+    "Ефимия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Ефимія Антонова 27; Давидъ сынъ ихъ 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Ефимія Антонова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "812 жена его Ефимія Антонова"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антон",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of M; her maiden family is not on the pages read.",
+   "given_variants": [
+    "Антоний"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "жена его Ефимія Антонова 27",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Ефимія Антонова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "812 жена его Ефимія Антонова"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Григорьевич",
+   "surname": "Галун",
+   "status": "proved",
+   "born": 1755,
+   "note": "47 in 1802 (≈1755), 58 in 1817 (≈1759). His wife of 1802 Анна Иванова (29) is too young to be the mother of Яким (15) and Павел (19): FM is not a slot.",
+   "surname_variants": [
+    "Гилун"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Гилунъ 47; жена его Анна Иванова дочь 29; дѣти ихъ Якимъ 15",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "871 Василій Григоріевъ сынъ Гилунъ 47"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "871 Василий григориев сын гилун"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василій Григорьевъ сынъ Гилунъ 58",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василій Григорьевъ сынъ Гилюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "838 Василій Григорьевъ сынъ Гилунъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Григорей"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григорьевъ сынъ Гилунъ 47",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "871 Василій Григоріевъ сынъ Гилунъ 47"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "871 Василий григориев сын гилун"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василій Григорьевъ сынъ Гилунъ 58",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василій Григорьевъ сынъ Гилюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "838 Василій Григорьевъ сынъ Гилунъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Ивановна",
+   "surname": "",
+   "status": "likely",
+   "born": 1773,
+   "note": "1802: «Василій Григоріевъ сынъ Гилунъ 47, жена его Анна Иванова дочь 29, дѣти ихъ Якимъ 15 …». The entry calls Яким their child, and the elder son Павелъ Василіевъ 19 is written apart, not among «дѣти ихъ»; but by the written ages she would have borne Яким at 14, so she may be a second wife and his stepmother. Ages in these lists are rough. Kept as likely.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Жена его Анна Иванова дочь 29; дѣти ихъ Якимъ 15",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "763 Жена его Анна Иванова дочь 29"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "763 Жена его анна иванова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Жена его Анна Иванова дочь",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "763 Жена его Анна Иванова дочь 29"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "763 Жена его анна иванова дочь"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

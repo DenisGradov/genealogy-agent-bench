@@ -1,0 +1,282 @@
+{
+ "task": "pushkarna-6",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 520,
+   "side": "left",
+   "what": "Федоръ Артемовъ сынъ Кнуренко 27 …; Якимъ Артемовъ сынъ Кнуренко 26, жена его Феодосия Петрова дочь 25, у них дочь Марья"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 314,
+   "side": "left",
+   "what": "Якимъ Артемовъ сынъ Кнуренко 26-39; жена Федосья Петрова дочь 25, умре въ 791 году; второбрачная жена Домникия Федорова дочь 38"
+  }
+ ],
+ "lead_notes": "Both readers agree on all given names and patronymics of the chain in every revision (520#L2, 314#L0, 878#332, 980#277, 981#277). They disagree only on the surname: 1782 Кидренко / Кудренко, 1795 Нчуренко / Нуренко (and for Федор on 313#R1 Щуренко / Шуренко), 1811 Хнуренко (both; reader 2 notes Кнуренко possible), 1816 Кнуренко (both, hard). In 1795 reader 1 has daughter Марья 13, reader 2 Марфа (1782: Марья 20 недель in both readings; the index has Марфа in 1782). In 1795 the index gives Яким's family as 405 with Матрена/Марина Иванова, the теща of Федор, inside it; on the scan Федор and Яким are one record across frames 313 → 314 (both readers mark Яким's part as L0, a continuation). Index numbers 1811 332 and 1816 277 match.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василей",
+     "reader2": "Василей",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": "Both readers read «Василей», the 1811 spelling of Василий (the checker has no Василей = Василий pair); same man as «Василий Якимовъ» 26 — 30 of 1816."
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Матрена",
+     "reader1": "Матрена",
+     "reader2": "Матрена",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Яким",
+     "reader1": "Яким",
+     "reader2": "Яким",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Яким",
+     "reader1": "Яким",
+     "reader2": "Яким",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Яким",
+     "reader1": "Яким",
+     "reader2": "Яким",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Феодосия",
+     "reader1": "Феодосья",
+     "reader2": "Феодосия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Феодосия",
+     "reader1": "Федосия",
+     "reader2": "Феодосия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Петрова",
+     "reader1": "Петрова",
+     "reader2": "Петрова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Петрова",
+     "reader1": "Петрова",
+     "reader2": "Петрова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Артемов",
+     "reader1": "Артемов",
+     "reader2": "Артемов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Артемов",
+     "reader1": "Артемов",
+     "reader2": "Артемов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

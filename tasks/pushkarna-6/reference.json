@@ -1,0 +1,413 @@
+{
+ "task": "pushkarna-6",
+ "note": "Built from two blind readings of the households in windows of frames around the family in each revision and the assembler's own look at the deciding frames. The grandfather Яким Артемов had two wives: Феодосия Петрова (25 in 1782, «умре в 1791 году») and «второбрачная жена» Домникия Федорова (38 in 1795, taken in the same sloboda from the subject Кравченко). The father Василий is 10 in 1795, born about 1785, during the first marriage, so the grandmother is Феодосия (likely: the 1795 record lists the sons born after 1782 under Яким and both wives, and does not say which wife bore them); Домникия is the stepmother and not a slot. In 1795 Яким is written in one record with his brother Федор Артемов (313#R1 → 314#L0, the теща of Федор closes the record), without a kinship word. The surname is read very differently: Кидренко/Кудренко (1782), Щуренко/Шуренко for Федор and Нчуренко/Нуренко for Яким (1795), Хнуренко (1811), Кнуренко (1816); the person is the same by name, patronymic, age (26 → 39) and the wife Феодосия Петрова in both revisions. The mother of the root is only the 1816 wife of Василий, Матрена 28; in 1816 the household also has a cousin of the root of the same age, Иван Дмитриев («Василия Якимова племянник»), whose father Дмитрий was taken as a ratnik in 1807. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "born": 1808,
+   "note": "Born after 1795: «вновь рожденный» 3 in 1811, 7 in 1816.",
+   "given_variants": [
+    "Иаков"
+   ],
+   "surname_variants": [
+    "Хнуренко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "Васильевъ сынъ Яковъ вновь рожденный — 3",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Васильев сын Яков вновь рожденный — 3"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "васильев сын яков [вновь рожденные] — 3"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Васильевы сыновья Яковъ 3 — 7",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Васильевы сыновья Яковъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Васильевы сыновья Яковъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Василий",
+   "patronymic": "Якимов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "born": 1785,
+   "note": "Ages: 10 in 1795 (born after 1782), 10 → 26 in 1811, 26 → 30 in 1816 (the 1816 figure looks like «20», 30 by sense). Root is «Васильевъ сынъ» in 1811 and «Васильевы сыновья» in 1816.",
+   "given_variants": [
+    "Василей"
+   ],
+   "surname_variants": [
+    "Хнуренко",
+    "Нуренко",
+    "Кудренко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "Якимовы дети … Василей 10 — 26; Васильевъ сынъ Яковъ вновь рожденный — 3",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василей 10 — 26"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "василей 10 — 26"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Василий Якимовъ Кнуренко 26 — 30; Васильевы сыновья Яковъ 3 — 7",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Якимовъ Кнуренко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Якимовъ Кнуренко"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1788,
+   "note": "Only «Василия Якимова жена Матрена» 28 in 1816; no earlier record of Василий's wife (he was 10 in 1795). Age fits a mother of a boy born about 1808, but the record does not tie her to the birth of the root.",
+   "given_variants": [
+    "Матрона"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "Василия Якимова жена Матрена 28",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василия Якимова жена Матрена"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василія Якимова жена Матрена"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Яким",
+   "patronymic": "Артемов",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "born": 1756,
+   "note": "Ages 26 (1782), 26 → 39 (1795), «39, умер 1808» (1811). Father of Василий: 1795 «рожденные после ревизии сыновья Дмитрей 12, Василей 10» in his record; 1811 «Якимовы дети … Василей 10 — 26». Surname read Кидренко/Кудренко (1782), Нчуренко/Нуренко (1795), Хнуренко (1811); identity across revisions by name, patronymic, age and wife Феодосия Петрова.",
+   "given_variants": [
+    "Аким",
+    "Иоаким"
+   ],
+   "surname_variants": [
+    "Хнуренко",
+    "Нуренко",
+    "Нчуренко",
+    "Кудренко",
+    "Кидренко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "Якимъ Артемовъ сынъ Хнуренко 39 умер 1808 года; Якимовы дети Дмитрий …, Василей 10 — 26",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яким Артемов сын Хнуренко 39 умер 1808 года"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яким артемов сын Хнуренко 39 умер 1808 года"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "Якимъ Артемовъ сынъ Нуренко 26 — 39; рожденные после ревизии сыновья Дмитрей 12, Василей 10",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якимъ Артемовъ сынъ Нчуренко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якимъ Артемовъ сынъ Нуренко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "Якимъ Артемовъ сынъ Кудренко 26; жена его Федосия Петрова дочь 25",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якимъ Артемовъ сынъ Кидренко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якимъ Артемовъ с[ы]нъ Кудренко"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосия",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "born": 1757,
+   "note": "First wife of Яким: 25 in 1782, «умре в 1791 году» in 1795. Василий, 10 in 1795, was born about 1785, during this marriage; the second wife Домникия Федорова («второбрачная жена», 38 in 1795) was married after 1791 and is a stepmother. The 1795 record does not say which wife bore the sons, so likely, not proved.",
+   "given_variants": [
+    "Федосья",
+    "Федосия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "у него жена Феодосья Петрова дочь 25 умре в 1791 году; у него второбрачная жена Домникия Федорова дочь 38",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Феодосья Петрова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Феодосия Петрова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "жена его Федосия Петрова дочь 25",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Федосия Петрова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Ѳедосия Петрова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM, Петрова (1782 and 1795, both readers).",
+   "given_variants": [
+    "Петро"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "жена его Федосия Петрова дочь",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Федосия Петрова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Ѳедосия Петрова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "quote": "у него жена Феодосья Петрова дочь",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Феодосья Петрова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Феодосия Петрова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артем",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF, Артемов (1782, 1795, 1811). In 1782 Федор Артемов (27) and Емельян Артемов (25) with the same surname are written next to him, probably brothers; not stated.",
+   "given_variants": [
+    "Артемий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "quote": "Якимъ Артемовъ сынъ Кудренко",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якимъ Артемовъ сынъ Кидренко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якимъ Артемовъ с[ы]нъ Кудренко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "quote": "Якимъ Артемовъ сынъ Хнуренко",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яким Артемов сын Хнуренко 39 умер 1808 года"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яким артемов сын Хнуренко 39 умер 1808 года"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

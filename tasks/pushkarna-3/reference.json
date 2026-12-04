@@ -1,0 +1,374 @@
+{
+ "task": "pushkarna-3",
+ "note": "Built from two blind readings of the households in windows of frames around the family in each revision and the lead's own look at the deciding frames. The surname changes form: Ночовченко (1782), Ночовка (1795), Начовка (1811, 1816); the readers also read it «Носаченко/Носонченко» (1782), «Почовка», «Ночовна» (1795). The root is born after the 1795 revision («вновь рожден», 15 in 1811) and before the death of his father in 1798; in 1816 he and his brother Осип are marked as transferred in 1813 to the count's sloboda Ивановка, Хотмыжск uezd, Kursk guberniya (not yet sent), with no age of 1816, and no women are listed in the household. The mother is the second wife of the father: in 1795 Матвей Иванов has «жена Евфросиния Федорова», 18 in 1782, «умре в 1790 году» — she is NOT the mother — and «второбрачная жена Евдокия Григорьева дочь, взята Хотмыжской округи в слободе Ивановской у подданного Григория Хмеленка», 31. The root is born after this record, the father died in 1798 and there is no later wife, so Евдокия Григорьева is the mother (likely); the transfer of her sons to Ивановка, her home sloboda, agrees. The grandfather: Матвей is «Иванов сын»; in 1795 he, Петр Иванов and Влас Иванов are listed in one household headed by Иван Степанов Ночовка (60 in 1782, died 1792), with one «Итого» for the whole household (frames 242 right and 243 left); the record does not write «его сын», so Иван Степанов as the grandfather is likely, and his father Степан is known only from the patronymic. Иван Степанов's wife Евдокия Демьянова (53 in 1782 by the 1795 list, died 1790) is not made a slot: no record ties her to Матвей as mother. In 1782 Матвей is a separate family (frame 500, first on the left page); the frame before it with the families of Иван Степанов, Петр and Влас was not read. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Степан",
+   "patronymic": "Матвеев",
+   "surname": "Начовка",
+   "status": "proved",
+   "born": 1796,
+   "note": "«вновь рожден» (after the 1795 revision), 15 in 1811; the 1816 list gives 16 in the column of 1811 ages and no 1816 age: transferred in 1813 to the sloboda Ивановка, Хотмыжск uezd, Kursk guberniya, not yet sent. Father died 1798, so born 1795–1798.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "surname_variants": [
+    "Ночовка",
+    "Ночовченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "Матвей Иванов сын Начовка 32, умер 1798; Матвеевы дети Осип 2 — 18, Степан вновь рожден — 15",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "Осипа Матвеева братъ Степанъ Матвеевъ Начовка 16; переведены Курской губернии Хотмыжского уезда в вотчину Его Сиятельства слободу Ивановку 1813 года",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 26,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осипа Матвеева брат Степан Матвеев Начовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осипа Матвеева братъ Степанъ Матвеевъ Начовка"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Иванов",
+   "surname": "Начовка",
+   "status": "proved",
+   "born": 1763,
+   "note": "Ages: 19 in 1782, 19 — 32 in 1795, 32 in 1811 with «умер 1798» (consistent, born about 1763). Surname Ночовченко (1782) → Ночовка (1795) → Начовка (1811).",
+   "given_variants": [
+    "Матфей"
+   ],
+   "surname_variants": [
+    "Ночовка",
+    "Ночовченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "Матвей Иванов сын Начовка 32, умер 1798; Матвеевы дети Осип 2 — 18, Степан вновь рожден — 15",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Иванов сын Начовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Иванов сын Начовка"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "Осипъ Матвеевъ Начовка; Осипа Матвеева братъ Степанъ Матвеевъ Начовка",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 26,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осипа Матвеева брат Степан Матвеев Начовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осипа Матвеева братъ Степанъ Матвеевъ Начовка"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "Матвей Ивановъ сынъ Ночовка 19 — 32; у него жена Евфросиния Федорова дочь 18, умре в 1790 году; у него второбрачная жена Евдокия Григорьева дочь 31; у них дети рожденные после ревизии сын Осип 2",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Иванов сын Ночовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Иванов сын Ночовна"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 500,
+     "quote": "Матвей Иванов сын Ночовченко 19; у него жена Евфросиния Федорова дочь 18",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 26,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Иванов сын Носаченко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Иванов сын Носонченко"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Евдокия",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "born": 1764,
+   "note": "Second wife of the father («второбрачная жена»), 31 in 1795, taken from the sloboda Ивановская, Хотмыжск okrug, from the subject Григорий Хмеленко. The first wife Евфросиния Федорова died in 1790 and is not the mother. The root was born after the 1795 record and before the father's death in 1798; no later wife is recorded and in 1816 no women are listed in the household, so the mother is inferred from dates (likely).",
+   "given_variants": [
+    "Авдотья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "у него второбрачная жена Евдокия Григорьева дочь взята Хотмыжской округи в слободе Ивановской у подданного Григория Хмеленка 31",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него второбрачная жена Евдокия Григорьева дочь взята Хотмыжской округи в слободе Ивановской у подданного Григория Хмеленка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него второбрачная жена Евдокия Григорьева дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "Матвей Иванов сын Начовка 32, умер 1798; Степан вновь рожден — 15",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Иванов сын Начовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Иванов сын Начовка"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "Хмеленко",
+   "status": "likely",
+   "note": "Named in the record of his daughter: «взята … у подданного Григория Хмеленка»; her patronymic Григорьева agrees. Lived in the sloboda Ивановская, Хотмыжск okrug (Kursk guberniya).",
+   "given_variants": [
+    "Григорей"
+   ],
+   "surname_variants": [
+    "Хмеленок"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "Евдокия Григорьева дочь взята Хотмыжской округи в слободе Ивановской у подданного Григория Хмеленка",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него второбрачная жена Евдокия Григорьева дочь взята Хотмыжской округи в слободе Ивановской у подданного Григория Хмеленка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него второбрачная жена Евдокия Григорьева дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Степанов",
+   "surname": "Ночовка",
+   "status": "likely",
+   "born": 1722,
+   "note": "F is «Иванов сын» in every list. In 1795 the household headed by Иван Степанов Ночовка (60 in 1782, died 1792) runs from frame 242 right onto frame 243 left with one «Итого»; it holds Петр Иванов, Влас Иванов and Матвей Иванов, each with the same surname, but the record does not write «его сын», so the identification is likely, not proved. In 1811 the three brothers' households (19, 21, 22) stand side by side. The 1782 families of Иван Степанов, Петр and Влас are on a frame outside the read windows.",
+   "surname_variants": [
+    "Начовка",
+    "Ночовченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "quote": "Матвей Ивановъ сынъ Ночовка 19 — 32",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Иванов сын Ночовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Иванов сын Ночовна"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "Иван Степанов сын Ночовка 60, умер 1792; Петр Иванов сын Ночовка 35 — 48",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иван Степанов сын Почовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Степанов сын Ночовка"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "quote": "Матвей Иванов сын Начовка",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Матвей Иванов сын Начовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Матвей Иванов сын Начовка"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of Иван Степанов, who is himself FF only as likely.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "quote": "Иван Степанов сын Ночовка 60",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иван Степанов сын Почовка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Степанов сын Ночовка"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

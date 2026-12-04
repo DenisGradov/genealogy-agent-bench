@@ -1,0 +1,807 @@
+{
+ "task": "pushkarna-5",
+ "note": "Built from two blind readings of the households in windows of frames around the family in each revision and the lead's own look at the deciding frames. Trap: two men named Осип Федоров Котенко live in the sloboda. The elder (22 in 1782, own household with wife Евфимья Алексеева and sons Иван, Алексей; 35 in 1795; sent to a settlement for a crime in 1809) is not the father. The father is the younger one: «у него дети сыновья … Осип 7» of Федор Семенов in 1782, 20 in 1795, 36 in 1811 with «Осиповы дети … Герасим вновь рожден 6», 40 in 1816 with «Осипа Федорова сыновья Герасимъ 10». In 1795 both Осипы are listed inside the one family of Федор Семенов, which runs over the left and right pages of frame 259 and ends on the left page of frame 260. The surname is written Котенко (1782, 1811) and Потенко (1795, clear on the crop; 1816 read so by both readers, the initial letter is a bare double stroke). The mother: the 1795 entry of the younger Осип reads «у него жена Есина Степанова дочь взята в слободе Пушкарной у подданного Степана Журавленка», 20, while the entry of Степан Григорьев Журавленко in the same list has «дочери Анна 9, выдана в замужество въ оной же слободе Пушкарной за подданного Осипа Потенка», and in 1816 the wife of Осип Федоров is Анна 40. The name in the groom's entry is therefore a slip or a misreading; the mother is Анна Степанова, likely (the root is born after 1795 and no record names her as his mother). Her father Степан Григорьев Журавель is named directly in both entries of the marriage. The paternal grandmother is Марфа Ефремова in 1782 and Марья Ефремова in 1795 (same age line 46 → 59). The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Герасим",
+   "patronymic": "Осипов",
+   "surname": "Котенко",
+   "status": "proved",
+   "born": 1805,
+   "note": "Born after 1795: «вновь рожден» 6 in 1811, 10 in 1816.",
+   "surname_variants": [
+    "Потенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "Осиповы дети … Герасим вновь рожден — 6",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Герасим"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Герасим"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осипа Федорова сыновья Герасимъ 6 — 10",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осипа Федорова сыновья Герасимъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осипа Федорова сыновья Герасим"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Осип",
+   "patronymic": "Федоров",
+   "surname": "Котенко",
+   "status": "proved",
+   "born": 1775,
+   "note": "The younger Осип Федоров: 7 in 1782, 20 in 1795, 36 in 1811, 40 in 1816 (born about 1775). Not the elder namesake (22 in 1782, 35 in 1795, wife Евфимья Алексеева, sent to a settlement 1809; 1811 household 98, 1816 his sons household 84).",
+   "given_variants": [
+    "Иосиф"
+   ],
+   "surname_variants": [
+    "Потенко",
+    "Нотенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 856,
+     "quote": "Осип Федоров сын Котенко 20 — 36; Осиповы дети Иван 1 умер 1801, Герасим вновь рожден — 6, Григорей — 2",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 18,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осип Федоров сын Котенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осип Федоров сын Котенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 898,
+     "quote": "Осипъ Федоровъ Потенко 36 — 40; Осипа Федорова сыновья Герасимъ 6 — 10, Григорей 2 — 6",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осипъ Федоровъ Потенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осип Федоров Потенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "Осипъ Федоровъ сынъ Потенко 7 — 20; у него жена … взята въ слободе Пушкарной у подданного Степана Журавленка; у них сынъ рожденный после ревизии Иванъ 1",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осип Федоров сын Нотенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осип Федоров сын Потенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "Федор Семенов сын Котенко 47; у него дети сыновья … Осип 7",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осип"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осип"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Степанова",
+   "surname": "",
+   "status": "likely",
+   "born": 1775,
+   "note": "Wife of F: 1795 «у него жена Есина Степанова дочь, взята … у подданного Степана Журавленка» 20 (the name as written in the groom's entry; reader 1 took it for Ксения); the bride's family entry of 1795 has «дочери Анна 9, выдана въ замужество … за подданного Осипа Потенка»; 1816 «Осипа Федорова жена Анна» 40. Ages fit: 9 in 1782, 20 in 1795, 40 in 1816 (born 1773–1776). The root is born after 1795 and is not written as her son, so likely.",
+   "disputed": true,
+   "alternatives": [
+    {
+     "given": "Ксения"
+    }
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 899,
+     "quote": "Осипа Федорова жена Анна 40",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Осипа Федорова жена Анна"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Осипа Федорова жена Анна"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "quote": "дочери Анна 9, выдана въ замужество въ оной же слободе Пушкарной за подданного Осипа Потенка",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "дочери Анна во оную же слободу Пушкарной [за] подданного Осипа Потенка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "дочери Анна"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "у него жена Есина Степанова дочь взята въ слободе Пушкарной у подданного Степана Журавленка 20",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Ксения Степанова дочь взята в слободе Пушкарной у подданного Степана Журавленка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Есина Степанова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "Степанъ Григорьевъ сынъ Журавель 34 … дочери Анна 9",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Анна"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "дочери Анна"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Степан",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "likely",
+   "born": 1748,
+   "note": "Named in both entries of the marriage in 1795: the groom's («взята … у подданного Степана Журавленка») and his own («дочери Анна … выдана … за подданного Осипа Потенка»). Ages: 34 in 1782, 47 in 1795, 63 in 1811, died 1814 (1816 list). Status likely, not proved: the record states this kinship to the wife of F directly, but she is the mother of the root only as the wife (slot M is likely), and a slot cannot be surer than the link it hangs on.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "surname_variants": [
+    "Журавленко",
+    "Журавль"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "quote": "Степанъ Григорьевъ сынъ Журавленко 34 — 47 … дочери Анна, выдана въ замужество въ оной же слободе Пушкарной за подданного Осипа Потенка",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Григорьев сын Журавленко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан Григорьев сын Журавленко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 260,
+     "quote": "у него жена … Степанова дочь взята въ слободе Пушкарной у подданного Степана Журавленка",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Ксения Степанова дочь взята в слободе Пушкарной у подданного Степана Журавленка"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Есина Степанова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "Степанъ Григорьевъ сынъ Журавель 34 … дочери Анна 9",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанъ Григорьевъ сынъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Григорьевъ с[ы]нъ Ачкасевъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "Степан Григорьев сын Журавель 47 — 63",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Григорьев сын Журавель 47 — 63"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан григорьев сын журавель 47 — 63"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "Степанъ Григорьевъ Журавель 63 умеръ 1814",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанъ Григорьевъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Григорьевъ Журавль"
+      }
+     ]
+    }
+   ]
+  },
+  "MM": {
+   "given": "Ирина",
+   "patronymic": "Сизонова",
+   "surname": "",
+   "status": "likely",
+   "born": 1749,
+   "note": "Wife of MF in 1782 (33) and 1795 (46) with the daughter Анна in the same record. The patronymic is read differently: 1782 Сизонова / Сазонова, 1795 Созонова / Сафронова. Status likely, not proved: the record states this kinship to the wife of F directly, but she is the mother of the root only as the wife (slot M is likely), and a slot cannot be surer than the link it hangs on.",
+   "patronymic_variants": [
+    "Сазонова",
+    "Созонова",
+    "Сафронова"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "жена его Ирина Сизонова дочь 33; … дочери Анна 9",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Ирина Сизонова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Ирина Сазонова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "quote": "у него жена Ирина Созонова дочь 33 — 46; … дочери Анна 9, выдана въ замужество",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Ирина Созонова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Ирина Сафронова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Григорей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of MF.",
+   "given_variants": [
+    "Григорий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "quote": "Степанъ Григорьевъ сынъ Журавленко",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Григорьев сын Журавленко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан Григорьев сын Журавленко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "Степан Григорьев сын Журавель",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Григорьев сын Журавель 47 — 63"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан григорьев сын журавель 47 — 63"
+      }
+     ]
+    }
+   ]
+  },
+  "MFM": {
+   "given": "Ксения",
+   "patronymic": "Фомина",
+   "surname": "",
+   "status": "likely",
+   "born": 1712,
+   "note": "«у Степана мать»: 1795 «Ксения Фомина дочь» (both readers). In 1782 the same line «у Степана мать … 70» is read «Евгения Исидорова» / «Евгения Сидорова»; the index has «Ксения Федорова»; the first name on the crop is unclear (Е…ения). Status likely, not proved: the record states this kinship to the wife of F directly, but she is the mother of the root only as the wife (slot M is likely), and a slot cannot be surer than the link it hangs on.",
+   "given_variants": [
+    "Аксинья"
+   ],
+   "patronymic_variants": [
+    "Федорова",
+    "Исидорова"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "quote": "у Степана мать Ксения Фомина дочь",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у Степана мать Ксения Фомина дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у Степана мать Ксения Фомина дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "у Степана мать Е…ения …дорова дочь 70",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Евгения Исидорова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Евгения Сидорова дочь, у Степана мать"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федор",
+   "patronymic": "Семенов",
+   "surname": "Котенко",
+   "status": "proved",
+   "born": 1735,
+   "note": "1782: «у него дети сыновья … Осип 7». Ages: 47 in 1782, 60 in 1795, 76 in 1811 (as given in 1816), died 1812. His 1811 household (index 96) is outside the read windows. Not to be confused with Федор Семенов Мартыненко (58 in 1782).",
+   "given_variants": [
+    "Феодор"
+   ],
+   "surname_variants": [
+    "Потенко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "Федор Семенов сын Котенко 47; у него дети сыновья Дмитрей 13, Николай 12, Петр 9, Осип 7",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор Семенов сын Котенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор Семенов сын Котенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "Федор Семенов сын Потенко 47 — 60 (the family continues on 259 right and 260 left with Осип Федоров 7 — 20)",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор Семенов сын Потенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор Семенов сын Потенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 894,
+     "quote": "Федоръ Семеновъ Потенко 76 умеръ 1812го",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федоръ Семеновъ Потенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор Семенов Потенко"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марфа",
+   "patronymic": "Ефремова",
+   "surname": "",
+   "status": "likely",
+   "born": 1736,
+   "note": "Wife of FF: 1782 «жена его Марфа Ефремова дочь» 46 (sons written «у него дети»), 1795 «у него жена Марья Ефремова дочь» 59. The given name differs between the revisions (both readers agree in each); the age line 46 → 59 is the same woman. Taken from 1782, the record nearer the birth of F.",
+   "given_variants": [
+    "Марья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "Федор Семенов сын Котенко 47; у него дети сыновья … Осип 7; жена его Марфа Ефремова дочь 46",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Марфа Ефремова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Марфа Ефремова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "у него жена Марья Ефремова дочь 59",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Марья Ефремова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Марья Ефремова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Ефрем",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "given_variants": [
+    "Евфрем",
+    "Ефрим"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "жена его Марфа Ефремова дочь",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Марфа Ефремова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Марфа Ефремова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "у него жена Марья Ефремова дочь",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Марья Ефремова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Марья Ефремова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Симеон",
+    "Семион"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 504,
+     "quote": "Федор Семенов сын Котенко",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 25,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор Семенов сын Котенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор Семенов сын Котенко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 259,
+     "quote": "Федор Семенов сын Потенко",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 17,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Федор Семенов сын Потенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Федор Семенов сын Потенко"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

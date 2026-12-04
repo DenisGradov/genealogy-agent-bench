@@ -1,0 +1,309 @@
+{
+ "task": "pushkarna-7",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 238,
+   "side": "right",
+   "what": "family 1 at full resolution: Григорей Алексеевъ сынъ Мартыненко 36/49; жена Ефросиния Тимофеева дочь 35, умре въ 1790 году; второбрачная жена Ульяна Афанасиева дочь 48, взята изъ слободы Злодеевки; у нихъ дѣти сыновья Остапъ 13, Савва 10, Игнатъ 8, Мартынъ 6"
+  },
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 498,
+   "side": "right",
+   "what": "family 1 at full resolution: Григорей Алексеевъ сынъ Мартыненко 36; у него жена Ефросиния Тимофеева дочь 35; сынъ Андрей 9"
+  },
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 498,
+   "side": "right",
+   "what": "first family of the list at full resolution: Григорей Алексѣевъ сынъ Мартыненко 36, у него жена Ефросинья Тимофѣева дочь 35"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 238,
+   "side": "right",
+   "what": "first family at full resolution: Григорей Алексѣевъ сынъ Мартыненко 36-49; жена Ефросинья Тимофѣева дочь 35, умре въ 790 году; второбрачная жена Ульяна Афанасьева дочь 48"
+  },
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 851,
+   "side": null,
+   "what": "household 1, women: Остапа Григорьева мать Ульяна Афонасьева 50"
+  }
+ ],
+ "lead_notes": "Readers agree on all given names of the male line in 1795, 1811 and 1816. Disagreements: 1782 surname Марченко (reader 1) / Мартыненко (reader 2) — the crop shows Мартыненко; 1795 patronymic of Ефросиния Тарасова (reader 1) / Тимофеева (reader 2) — the crop shows Тимо-феева, and 1782 has Тимофеева in both readings; spelling of Ефросиния (Евросинья / Евфросиния / Ефросиния). Year of death of Григорей 1809 (reader 2) / 1809 or 1803 (reader 1). The 1816 transfer remark: «слободу Злодеевку?» (reader 1) / «село Злодеевку» (reader 2). Matches the «Корені» index (1782 family 1, 1795 family 1, 1811 household 1, 1816 family 1). The index proposes Алексей Семенов Мартыненко (1782 family 42) as a candidate for FFF; that household is outside the read windows and no record names him the father of Григорей, so FFF stays a patronymic-only slot.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Семен",
+     "reader1": "Семен",
+     "reader2": "Семен",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Семен",
+     "reader1": "Семен",
+     "reader2": "Семен",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Остап",
+     "reader1": "Остап",
+     "reader2": "Остап",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 850,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Остап",
+     "reader1": "Остап",
+     "reader2": "Остап",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Остап",
+     "reader1": "Остап",
+     "reader2": "Остап",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Григорей",
+     "reader1": "Григорей",
+     "reader2": "Григорий",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Григорей», reader 2 normalised the same line to «Григорий» (its own line text has «Григорей»): one name, no disagreement in the reading; confirmed on the lead's crop."
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Григорей",
+     "reader1": "Григорей",
+     "reader2": "Григорей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Григорей",
+     "reader1": "Григорей",
+     "reader2": "Григорей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ефросиния",
+     "reader1": "Евфросиния",
+     "reader2": "Ефросиния",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Евфросиния Тарасова», reader 2 «Ефросиния Тимофеева» (patronymic marked hard). The lead's full-resolution crop shows «Ефросиния Тимо-феева дочь», 35, «умре въ 1790 году»; Евфросиния/Ефросиния is the same name. The 1782 list (498#R1) has «Тимофеева» in both readings."
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ефросиния",
+     "reader1": "Евросинья",
+     "reader2": "Ефросиния",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Евросинья Тимофеева», reader 2 «Ефросиния Тимофеева»: spellings of one name; the lead's crop reads «Ефросиния Тимофеева дочь» 35."
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Тимофеева",
+     "reader1": "Тимофеева",
+     "reader2": "Тимофеева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Тимофеева",
+     "reader1": "Тарасова",
+     "reader2": "Тимофеева",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Тарасова», reader 2 «Тимофеева» (hard); the lead's crop shows «Тимо-феева» with a line break; 1782 confirms Тимофеева."
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 498,
+     "side": "right",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 238,
+     "side": "right",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 846,
+     "side": "right",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеев",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (5.0 of 5), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

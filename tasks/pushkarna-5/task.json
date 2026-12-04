@@ -1,0 +1,73 @@
+{
+ "task": "pushkarna-5",
+ "version": "0.3",
+ "root": {
+  "given": "Герасим",
+  "patronymic": "Осипов",
+  "surname": "Котенко",
+  "born": [
+   1804,
+   1806
+  ],
+  "place": "слобода Пушкарная, Ахтырский уезд, Слободско-Украинская губерния"
+ },
+ "questionnaire": {
+  "ru": "Герасим Осипов Котенко, житель слободы Пушкарной Ахтырского уезда Слободско-Украинской губернии, родился около 1805 года. Нужно найти его предков по ревизским сказкам.",
+  "en": "Gerasim Osipov Kotenko, an inhabitant of the sloboda of Pushkarnaya, Akhtyrka uezd, Sloboda Ukraine guberniya, was born about 1805. Find his ancestors in the revision lists."
+ },
+ "frame": "frame = page number of the PDF, starting at 1; volumes/<id>/NNNN.jpg is page NNNN",
+ "volumes": [
+  {
+   "id": "DAKhO_31-141-26",
+   "year": 1782,
+   "kind": "revision",
+   "layout": "spread",
+   "pages": 919,
+   "commons_file": "File:ДАХО 31-141-26. 1782. Ревізькі казки черкас Миропільського повіту.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАХО_31-141-26._1782._Ревізькі_казки_черкас_Миропільського_повіту.pdf",
+   "size_bytes": 630675416,
+   "sha1": "ba95f0b262b62710a8c8d15780c0beeefc25054e",
+   "licence": "Public domain",
+   "notes": "One opening (two pages) per frame. Sloboda Pushkarna = frames 498-523 (tale no. 102). Men and women together, family by family; families are not numbered in the manuscript."
+  },
+  {
+   "id": "DAKhO_31-141-57",
+   "year": 1795,
+   "kind": "revision",
+   "layout": "spread",
+   "pages": 735,
+   "commons_file": "File:ДАХО 31-141-57. 1795. Ревізькі казки слобідських селян Ахтирського повіту. Книга 3.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАХО_31-141-57._1795._Ревізькі_казки_слобідських_селян_Ахтирського_повіту._Книга_3.pdf",
+   "size_bytes": 550101206,
+   "sha1": "4d2d22b82167306a903f556b71e6da3c965305db",
+   "licence": "Public domain",
+   "notes": "One opening per frame. Sloboda Pushkarna = frames 238-330 (tale no. 426); archive sheet = frame + 43. Men and women in one entry; families are not numbered, they are separated by an «Итого» line. A clip covers the right margin on some frames."
+  },
+  {
+   "id": "DAKhO_31-141-123",
+   "year": 1811,
+   "kind": "revision",
+   "layout": "spread",
+   "pages": 1102,
+   "commons_file": "File:ДАХО 31-141-123. 1811. Ревізькі казки різних станів Охтирського повіту Харківської губернії. Книга 2.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАХО_31-141-123._1811._Ревізькі_казки_різних_станів_Охтирського_повіту_Харківської_губернії._Книга_2.pdf",
+   "size_bytes": 807261111,
+   "sha1": "2d9df2a1a78a1ad58279df32fe5e93391e6aee7f",
+   "licence": "Public domain",
+   "notes": "One opening per frame, men only on both pages. Sloboda Pushkarna = frames 846-884; archive sheet = frame + 165."
+  },
+  {
+   "id": "DAKhO_31-141-145",
+   "year": 1816,
+   "kind": "revision",
+   "layout": "single",
+   "pages": 1067,
+   "commons_file": "File:ДАХО 31-141-145. 1816. Ревізькі казки поміщицьких селян Охтирського повіту.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАХО_31-141-145._1816._Ревізькі_казки_поміщицьких_селян_Охтирського_повіту.pdf",
+   "size_bytes": 630214086,
+   "sha1": "866786f5ac65fabfe0645b9e8029216b9e1a9683",
+   "licence": "Public domain",
+   "notes": "One page per frame: men on the even frame, the women of the same households on the next odd frame. Sloboda Pushkarna = frames 849-1005. Some frames carry a microfilm strip «PAGES DO NOT CONTAIN GENEALOGICAL INFO» (blank versos)."
+  }
+ ]
+}

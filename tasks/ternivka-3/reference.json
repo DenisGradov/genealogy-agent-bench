@@ -1,0 +1,419 @@
+{
+ "task": "ternivka-3",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at the deciding frames. The 1834 list says the root is a son of the second wife of Яков Васильев. The wife of 1816, Анна 23 (born c. 1793), was the wife when the first-wife son Емельян was newborn, so she is the first wife. The wife of 1834, Федосья 37 (born c. 1797), is a different woman, the only wife listed in 1834, and all children «от второй жены» (Авдотья 14 down to the root, 1) live with her; the list names only two wives. So Федосья is taken as the mother (slot M, likely): she is called only «жена», never «вторая жена» in so many words. The 1811 list has men only, so the wife of FF is not known. The reference must not be visible to the system under test. 1795 (DAKO_280-2-63, frame 1658, household 6) gives the same family: Василий Прокофьевъ (surname read «Притыка» by both readers, «тритякъ» on the crop) 40, wife Ѡдотья Федорова 38 (slot FM, mother of F; slot FMF from her patronymic), sons Иван 16, Яков 6, Федор 4, Матвей/Максим 2, brother Исай вдов 30 with sons Григорий 6, Степан 4. The father of FF, Прокофий, is not listed in 1795.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Каленик",
+   "patronymic": "Яковлев",
+   "surname": "Третяк",
+   "status": "proved",
+   "born": 1833,
+   "given_variants": [
+    "Калиник",
+    "Калленик",
+    "Каленикъ"
+   ],
+   "surname_variants": [
+    "Третякъ",
+    "Третьяк"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Его же отъ второй жены сыновья: Семенъ, Яковъ, Каленикъ, новорожденный — 1",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Каленикъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Каленик"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Яков",
+   "patronymic": "Васильев",
+   "surname": "Третяк",
+   "status": "proved",
+   "born": 1790,
+   "note": "Ages agree: 6 in 1795, 22 in 1811, 26 in 1816, 44 in 1834. Surname of the 1834 head line: reader A «Ширетенко», reader B «Третяк»; on the crop the capital Т has a large flourish and the word reads «Третякъ»; 1816 (both readers) and 1811 (lead's look) give Третякъ.",
+   "surname_variants": [
+    "Третякъ",
+    "Третьяк",
+    "Ширетенко",
+    "Тритяк"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Яковъ Васильевъ Третякъ 26 — 44; Его же отъ второй жены сыновья ... Каленикъ 1",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яковъ Васильевъ Ширетенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яков Васильев Третяк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "Яковъ Васильевъ Третякъ 22 — 26; Якова Васильева сынъ Емельянъ новорожденный",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яков Васильев Третяк — 22 — 26"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яков Васильев Третяк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "Васильевы дѣти: Иванъ 16, Яковъ 6 — 22, Федоръ 4 — 20, Матвей 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яков"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яков"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "у него жена Ѡдотья Федорова 38; у них дѣти сыны Иванъ 16, Яковъ 6",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яков 6"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яковъ"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "Третяк",
+   "status": "likely",
+   "born": 1797,
+   "note": "Named only as the wife of Яков Васильев in 1834 («жена Федосья 37»). The root is «от второй жены»; Федосья is taken as that second wife by elimination: the 1816 wife Анна 23 is a different woman (mother-time of the first-wife son Емельян), and Федосья is the only wife in 1834 with all second-wife children in the house. Not stated in words.",
+   "given_variants": [
+    "Феодосья",
+    "Федосия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Якова Васильева жена Федосья 37; Его же отъ второй жены дочери: Авдотья 14, Федосья 8, Прасковья 4",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якова Васильева жена Федосья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якова Васильева жена Федосья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "Якова Васильева жена Анна 23 (first wife, not the mother of the root)",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Якова Васильева жена Анна — 23"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Якова Васильева жена Анна"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прокофьев",
+   "surname": "Третяк",
+   "status": "proved",
+   "born": 1755,
+   "note": "Age 40 in 1795, died 1809. The 1811 readers read the surname as «Тустеля» (A) and «Пустельга» (B); on the crop the lower-case т is written like «m» and the word reads «третякъ», as the lead also sees. The patronymic reads Прокофьевъ (A also offered Прокопьев). In 1795 (frame 1658, household 6) he is 40, with wife Ѡдотья Федорова 38; readers read the surname «Притыка», the crop gives «тритякъ».",
+   "surname_variants": [
+    "Третякъ",
+    "Тустеля",
+    "Пустельга",
+    "Тритяк",
+    "Притыка"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Василий Прокофьевъ Тритякъ 40; у него жена Ѡдотья Федорова 38; у них дѣти сыны Иванъ 16, Яковъ 6, Федоръ 4, Матвей 2",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Прокофьев Притыка 40 (хлебопашец)"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "6 Василий Прокофьевъ Притыка"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Василий Прокофьевъ Тритякъ (crop: lower-case т written like «m», then «ритяк»/«рытак»; readers took it as «Притыка»)"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Василий Прокофьевъ Третякъ 40, умеръ 1809",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Прокофьев Тустеля"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Прокофьев Пустельга"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "Васильевы дѣти: ... Яковъ 6 — 22",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яков"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яков"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Яковъ Васильевъ Третякъ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Яковъ Васильевъ Ширетенко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Яков Васильев Третяк"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прокофий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Прокопий",
+    "Прокоп"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Василий Прокофьевъ Третякъ",
+     "deciding": true,
+     "legibility": "marginal",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Прокофьев Тустеля"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Прокофьев Пустельга"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Федорова",
+   "surname": "Третяк",
+   "status": "proved",
+   "born": 1757,
+   "note": "1795: «у него жена Ѡдотья Федорова 38», followed by «у них дѣти» with Яков 6 among the sons. Not in 1811 (men only) and not in the 1816 household (husband died 1809). Reader A read the name «Одония» (and suggested Авдотья), B «Овдотья»; the crop shows «Ѡдотья». Kept likely, not proved: the name rests on one record with a reader disagreement and no other revision names her. Lead: at full resolution the line reads «у него жена Ѡдотья Федорова 38; у нихъ дѣти сыны Иванъ 16, Яковъ 6 …», so the kinship is stated directly; the name is the vernacular form of Авдотья (reader 1 «Одония», reader 2 «Авдотья»).",
+   "given_variants": [
+    "Овдотья",
+    "Ѡдотья",
+    "Евдокия",
+    "Одотья",
+    "Одония"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "у него жена Ѡдотья Федорова 38; у них дѣти сыны Иванъ, Яковъ, Федоръ, Матвей",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Одония Федорова 38"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Овдотья Федорова"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "у него жена Ѡдотья Федорова 38"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM.",
+   "given_variants": [
+    "Феодор"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "у него жена Ѡдотья Федорова 38",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Одония Федорова 38"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Овдотья Федорова"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

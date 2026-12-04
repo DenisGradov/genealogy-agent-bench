@@ -1,0 +1,228 @@
+{
+ "task": "cherep-6",
+ "note": "Built from two blind readings of the pages with the family in the confession lists of 1802, 1817 and 1855 and the lead's own look at the deciding places. A short chain: by these three books the paternal line does not go past the second generation. In 1855 the root is «братъ его Мойсей Петровъ» 38 in the household of Кононъ Петровъ Штельмахъ 33 (household 19, frame 2999); in 1817 «Моисей сын их» 2 follows Петр Онуфриев сын Штельмах 30 and his wife Евфимия Лукьянова доч 25 (household 7, frame 1380). Neither the surname Штельмах nor a Петр Онуфриевич (born about 1787) nor the widower Лев Афанасиев of the same 1817 household is found in the 1802 pages read, and the index of 1802 has none either: the family came later or was written under another name. So the father of Петр is known only from his patronymic (Онуфрий), and his mother is not a slot: the widow «Татияна Афанасиева доч вдова» 53/93 of the 1817 household has no kinship word to Петр and shares her patronymic with Лев Афанасиев, so she is more likely Лев's sister or kin than Петр's mother. The mother's father is likewise known only from her patronymic (Лукьян). A candidate family exists in 1802 (household 119, frame 1755: Лукіанъ Петровъ сынъ Трепакъ 49, wife Матрона Алексеева 46, «дѣти ихъ … Евфимия» 7; name, patronymic and age fit), but no record says that the wife of Петр Штельмах was born a Трепак and the Трепак household of 1817 was not read, so this family is left out of the reference: an answer that names it is neither rewarded nor required. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Моисей",
+   "patronymic": "Петрович",
+   "surname": "Штельмах",
+   "status": "proved",
+   "born": 1817,
+   "note": "38 in 1855 (about 1817), «брат его» of the head Конон Петров Штельмах 33, with his wife Мария Никифорова 23 and daughters Агриппина 3, Татиана 1; «Моисей сын их» 2 in 1817 (about 1815).",
+   "given_variants": [
+    "Мойсей"
+   ],
+   "patronymic_variants": [
+    "Петров"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "Кононъ Петровъ Штельмахъ 33 … братъ его Мойсей Петровъ 38; жена его Мария Никифорова 23",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "братъ его Моисей Петровъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "братъ его Мойсей Петровъ — 38"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфриевъ сынъ Штельмахъ 30; жена его Евфимия Лукьянова доч 25; Моисей сынъ ихъ 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Моисей сын их"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Моисей сын их"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Петр",
+   "patronymic": "Онуфриевич",
+   "surname": "Штельмах",
+   "status": "proved",
+   "born": 1787,
+   "note": "30 in 1817 (about 1787), head of household 7; «Моисей сын их» 2. Not in the 1855 list (the root and his brother Конон are «Петров»). Not found in the 1802 pages read. Not the other Петр 14 of the same 1817 household, who is «сын его» of Лев Афанасиев.",
+   "patronymic_variants": [
+    "Онуфриев"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфриевъ сынъ Штельмахъ 30; жена его Евфимия Лукьянова доч 25; Моисей сынъ ихъ 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Петр Онуфриев сын Штельмах"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Петр Онуфриев сын Штельмах"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "братъ его Мойсей Петровъ 38",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "братъ его Моисей Петровъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "братъ его Мойсей Петровъ — 38"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "Лукьяновна",
+   "surname": "",
+   "status": "proved",
+   "born": 1793,
+   "note": "Wife of Петр Онуфриев in 1817, 25 (about 1792); «Моисей сын их» 2 follows. Not in the 1855 household (the Евфимия Авдеева 29 there is the wife of Конон). Probably the Евфимия 7 of 1802 household 119 (Трепак), see the note of MF (not scored).",
+   "given_variants": [
+    "Ефимия",
+    "Евфимья"
+   ],
+   "patronymic_variants": [
+    "Лукьянова",
+    "Лукиянова",
+    "Лукианова"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его Евфимия Лукьянова доч 25; Моисей сынъ ихъ 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Евфимия Лукьянова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Евфимия Лукинова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of F; no Онуфрий Штельмах and no Петр Онуфриев is in the 1802 pages read.",
+   "given_variants": [
+    "Онофрий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфриевъ сынъ Штельмахъ 30",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Петр Онуфриев сын Штельмах"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Петр Онуфриев сын Штельмах"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of M. A candidate (not scored): Лукіанъ Петровъ сынъ Трепакъ 49 of 1802 household 119 (frame 1755), who has a daughter Евфимия 7; no record names the marriage, so his surname, patronymic and wife are not part of the reference.",
+   "given_variants": [
+    "Лукиан",
+    "Лукіан",
+    "Лука"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "жена его Евфимия Лукьянова доч 25",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Евфимия Лукьянова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Евфимия Лукинова дочь"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

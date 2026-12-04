@@ -1,0 +1,532 @@
+{
+ "task": "ternivka-13",
+ "note": "Built from two blind readings of the whole village in each revision (no names given to the readers). Four generations by direct records: Иван (1834) son of Василий Афанасьев, son of Афанасий Кузьмин, son of Кузьма Климов (alive in 1811 at 56, listed dead 1815 in the 1816 list); Клим is known only from the patronymic. The mothers are named only as wives of the fathers in the same household. The reference must not be visible to the system under test. 1795: household 20 (frames 1662–1663) of Корний Климентьев Клименко 50 with brothers Кузма Климентьев 40 (wife Маланья Матвеева 30, sons Афанасий 5, Максим 2) and Фома Климентьев 30.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Иван",
+   "patronymic": "Васильев",
+   "surname": "Клименко",
+   "status": "proved",
+   "born": 1832,
+   "given_variants": [
+    "Иоанн"
+   ],
+   "surname_variants": [
+    "Клеменко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "Василия Афанасьева сынъ Иванъ, новорожденный — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василия Афанасьева сын Иван"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василия Афанасьева сын Иван"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Василий",
+   "patronymic": "Афанасьев",
+   "surname": "Клименко",
+   "status": "proved",
+   "born": 1813,
+   "note": "Born after the 1811 revision: 'новорожденный' 3 in 1816, 21 in 1834.",
+   "given_variants": [
+    "Василь"
+   ],
+   "surname_variants": [
+    "Клеменко",
+    "Климченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "Афанасия Кузьмина сынъ Василий 3 — 21; Василия Афанасьева сынъ Иванъ новорожденный — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афанасия Кузьмина сын Василий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афанасия Кузьмина сын Василий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "Афанасиевъ сынъ Василь новорожденный — 3",
+     "deciding": false,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афанасиев сын Василь новорожденный"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афонасиевъ сынъ Василь новорожденней — 3"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасий",
+   "patronymic": "Кузьмин",
+   "surname": "Клименко",
+   "status": "proved",
+   "born": 1790,
+   "note": "Ages: 5 in 1795, 21 in 1811, 25 in 1816, 43 in 1834. The 1795 line is the first line of frame 1663 (continuation of household 20 from frame 1662); the readers key it differently (A 1663#20, B 1663#), so it carries no household key, only the lead's reading.",
+   "given_variants": [
+    "Афонасий"
+   ],
+   "surname_variants": [
+    "Клеменко",
+    "Климченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "Афанасий Кузьминъ Клименко 25 — 43; Афанасия Кузьмина сынъ Василий 3 — 21",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афанасий Кузьмин Клименко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афанасий Кузьмин Клименко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "Кузьмы Климова сынъ Афанасий 21 — 25; Афанасиевъ сынъ Василь новорожденный — 3",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Кузьмы Климова сын Афанасий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Кузьмы Климова сынъ Афонасий — 21 — 25"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "quote": "Корнеевы братья: Козьма 40 — 56; Козьмины дѣти: Афанасий 5 — 21",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 40,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Козьмины дети: Афанасий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Козьмины дети: Афонасий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1663,
+     "quote": "(у Кузмы Климентьева) у него дѣти сыны Афанасiй 5, Максимъ 2",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 28,
+     "readings": [
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "У него дѣти сыны Афанасiй 5, Максимъ 2; дочь Прасковья 8"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Кузьма",
+   "patronymic": "Климов",
+   "surname": "Клименко",
+   "status": "proved",
+   "born": 1755,
+   "note": "Ages: 40 in 1795, 56 in 1811; in the 1816 list '56, умер 1815' (year written '815'). In 1795 and 1811 he lives in the household of his elder brother Корний (Климентьев 1795 / Климов 1811) Клименко, who died 1809.",
+   "given_variants": [
+    "Козьма",
+    "Кузма"
+   ],
+   "surname_variants": [
+    "Климченко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "Кузьма Климовъ Клименко 56, умеръ 815; Кузьмы Климова сынъ Афанасий 21 — 25",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Кузьма Климов Клименко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Кузьма Климовъ Климченко — 56 умеръ 815"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "quote": "Корнеевы братья: Козьма 40 — 56; Козьмины дѣти: Афанасий 5 — 21",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 40,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Корнеевы братья: Козьма"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Корнеевы братья: Козьма"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "у него братъ Кузма Климентьевъ 40; у него жена Маланья Матвеева 30; (кадр 1663) у него дѣти сыны Афанасiй 5, Максимъ 2",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него братья Кузма Климентьевъ — 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него братъ Кузьма Климентьевъ — 40"
+      }
+     ]
+    }
+   ]
+  },
+  "FFFF": {
+   "given": "Клим",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FFF and his brothers Корний, Фома: 'Климентьев' in 1795, 'Климов' in 1811 and 1816.",
+   "given_variants": [
+    "Климент",
+    "Климентий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "Кузьма Климовъ Клименко",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Кузьма Климов Клименко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Кузьма Климовъ Климченко — 56 умеръ 815"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 478,
+     "quote": "Корний Климовъ Клименко; Корнеевы братья: Козьма",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 40,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Корний Климов Клименко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Корней Климов Клименко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "у него братъ Кузма Климентьевъ 40",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него братья Кузма Климентьевъ — 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него братъ Кузьма Климентьевъ — 40"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Дарья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1813,
+   "note": "Named only as the wife of F (1834, age 21); not in 1816 (married later).",
+   "given_variants": [
+    "Дария"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "Василия Афанасьева жена Дарья 21",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василия Афанасьева жена Дария"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василия Афанасьева жена Дарья"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1798,
+   "note": "Named only as the wife of FF (1816 age 18, 1834 age 36). Reader 1 reads her patronymic in 1816 as 'Васильева', reader 2 could not read it (and reads the age 18/13). With age 18 in 1816 she would have been about 15 at the birth of Василий (c. 1813); an earlier wife is not excluded.",
+   "given_variants": [
+    "Анастасия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 35,
+     "quote": "Афанасия Кузьмина жена Настасья 36",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афанасия Кузьмина жена Настасья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афанасия Кузьмина жена Настасья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "Афанасия Кузьмина жена Настасья Васильева 18",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 14,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афанасия Кузьмина жена Настасья Васильева"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афонасия Кузьмина жена Настасья [нрзб]ева — 18"
+      }
+     ]
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Меланья",
+   "patronymic": "Матвеева",
+   "surname": "",
+   "status": "likely",
+   "born": 1765,
+   "note": "Named only as the wife of FFF: 1795 'у него жена Маланья Матвеева 30' (the children follow as 'у него дѣти', not 'у них'), 1816 Меланья 50. Ages agree (30 → 50).",
+   "given_variants": [
+    "Маланья",
+    "Мелания"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 606,
+     "quote": "Кузьмы Климова жена Меланья 50",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 14,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Кузьмы Климова жена Меланья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Кузьмы Климова жена Маланья — 50"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "у него братъ Кузма Климентьевъ 40; у него жена Маланья Матвеева 30",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Маланья Матвеева — 30"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Маланья Матвеева — 30"
+      }
+     ]
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Матвей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FFM in 1795.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1662,
+     "quote": "у него жена Маланья Матвеева 30",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 39,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Маланья Матвеева — 30"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Маланья Матвеева — 30"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

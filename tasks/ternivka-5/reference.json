@@ -1,0 +1,430 @@
+{
+ "task": "ternivka-5",
+ "note": "Built from two blind readings of the whole village in each revision (no names given to the readers) and crops of the deciding lines. The root was born after the 1816 revision and appears only in 1834. The grandfather is Ефим Павлов in 1811 and 1816 (both readers, clear), but the 1834 clerk writes his name in a form one reader took for «Ефремъ»; identity rests on the same brother Лукьян, the same sons Григорий, Дорофей, Максим and consistent ages (30 in 1795, 46 in 1811, 50 in 1816, died 1833). The surname is written Зосичъ in 1811 and 1816; the 1834 form was read «Досолъ»/«Досовъ» and is not settled. The mother and the father's mother are named only as wives. Анастасия (40 in 1816), wife of Ефим, is no longer in the 1834 household. The 1834 form of the surname differs from the earlier books, so a surname search alone will not link 1834 to 1816. 1795 (frame 1658, household 5): Лукьян Павлов Зосич 40 with brother Ефим Павлов 30 and «у него жена Настасья Иванова 25»; Павел, father of the brothers, is not in the household. The wife of Ефим is 25 in 1795 but 40 in 1816 (expected 46): same name and husband, so taken as one woman, with the age gap noted. Both 1795 readers give the surname Зосич.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Андрей",
+   "patronymic": "Григорьев",
+   "surname": "Зосич",
+   "status": "proved",
+   "born": 1828,
+   "surname_variants": [
+    "Засич",
+    "Зосичъ",
+    "Досол",
+    "Досов"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Григория Ефимова (Ефремова) сынъ Андрей, новорожденный — 6",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григория Ефремова сынъ Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григория Ефимова сын Андрей"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Ефимов",
+   "surname": "Зосич",
+   "status": "proved",
+   "born": 1799,
+   "note": "Ages: born after 1795 (новорожденный in 1811), 12 in 1811, 16 in 1816, 34 in 1834.",
+   "patronymic_variants": [
+    "Ефремов"
+   ],
+   "surname_variants": [
+    "Засич",
+    "Зосичъ",
+    "Досол",
+    "Досов"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Ефима (Ефрема) Павлова сынъ Григорий 16 — 34; Григория Ефимова сынъ Андрей новорожденный — 6",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Ефрема Павлова сынъ Григорий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Ефима Павлова сын Григорий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "Ефима Павлова сыновья Григорий 12 — 16",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Ефима Павлова сыновья Григорий — 12 — 16"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Ефима Павлова сыновья Григорий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Ефимовъ сынъ Григорий, вновь рожденный — 12",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Ефимов сын Григорий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Ефимов сын Григорий"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "Зосич",
+   "status": "likely",
+   "born": 1802,
+   "note": "Named only as the wife of Григорий Ефимов in 1834 (32); the record does not say the root is her son.",
+   "given_variants": [
+    "Анастасия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Григория Ефимова жена Настасья 32",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григория Ефремова жена Настасья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григория Ефимова жена Настасья"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефим",
+   "patronymic": "Павлов",
+   "surname": "Зосич",
+   "status": "proved",
+   "born": 1765,
+   "note": "Ages: 30 in 1795, 46 in 1811, 50 in 1816; died 1833. Ефим in 1811 and 1816 (both readers); in 1834 reader 1 has Ефрем, reader 2 Ефим. Brother of the head Лукьян Павлов.",
+   "given_variants": [
+    "Ефрем"
+   ],
+   "surname_variants": [
+    "Засич",
+    "Зосичъ",
+    "Зосичь",
+    "Досол",
+    "Досов"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "Лукиянов братъ Ефимъ Павловъ 46 — 50; Ефима Павлова сыновья Григорий 12 — 16",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Лукиянов брат Ефим Павлов — 46 — 50"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Лукиянов брат Ефим Павлов"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Лукьяновъ братъ Ефимъ 30 — 46; Ефимовъ сынъ Григорий вновь рожденный — 12",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Лукьянов брат Ефим"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Лукьянов брат Ефим"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Лукьяна братъ Ефимъ (Ефремъ) Павловъ 50, умеръ 1833",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Лукьяна братъ Ефремъ Павловъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Лукьяна брат Ефим Павлов"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Лукьянъ Павловъ Зосичъ 40; у него братъ Ефимъ Павловъ 30",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него брат Ефим Павлов 30"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него братъ Ефимъ Павловъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасия",
+   "patronymic": "Иванова",
+   "surname": "Зосич",
+   "status": "likely",
+   "born": 1776,
+   "note": "Named only as a wife: «у него жена Настасья Иванова 25» (wife of Ефим Павлов) in 1795 and «Ефима Павлова жена Анастасья 40» in 1816; not in the 1834 household. Age gap: 25 in 1795 implies 46 in 1816, the list has 40 (6 years); same name and husband, taken as one woman. Григорий was born after 1795, so no list names her his mother.",
+   "given_variants": [
+    "Анастасья",
+    "Настасья"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "Ефима Павлова жена Анастасья 40",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Ефима Павлова жена Анастасья — 40"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Ефима Павлова жена Анастасия"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "у него (Ефима Павлова) жена Настасья Иванова 25",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Настасья Иванова 25"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Настасья Иванова"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Павел",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (and of his brother Лукьян).",
+   "given_variants": [
+    "Павло"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "quote": "Лукиянов братъ Ефимъ Павловъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Лукиянов брат Ефим Павлов — 46 — 50"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Лукиянов брат Ефим Павлов"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "quote": "Лукьянъ Павловъ Досолъ(?)",
+     "deciding": false,
+     "side": "left",
+     "legibility": "marginal",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Лукьянъ Павловъ Досолъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Лукьян Павлов Досов"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "у него братъ Ефимъ Павловъ 30",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него брат Ефим Павлов 30"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него братъ Ефимъ Павловъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM in 1795.",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "у него жена Настасья Иванова 25",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 30,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него жена Настасья Иванова 25"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Настасья Иванова"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

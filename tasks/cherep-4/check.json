@@ -1,0 +1,390 @@
+{
+ "task": "cherep-4",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3027,
+   "side": null,
+   "what": "188: Пантелеймонъ Семеновъ Матохнюкъ 24; жена его Параскева Феодорова 22; дочери ихъ Параскева 5, Евдокія 3, Іустина 1; Несторъ Никитовъ Матохнюкъ 34; жена его Параскевія Феодорова 22; дѣти ихъ Даниилъ 12, Симеонъ 5, Фекла 10"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1398,
+   "side": null,
+   "what": "162: Гавріилъ Васильевъ сынъ Матухнюкъ 60; жена его Евдокія Іоаннова дочь 51; дѣти ихъ Тимофей 21, Симеонъ 12, Матрона 14; Никита Гавріиловъ сынъ Матухнюкъ 26; жена Марія Ни-к?това 20"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1763,
+   "side": null,
+   "what": "168: Гаврилъ петровъ сынъ матухнюкъ 46; жена его евдокіа иванова дочь 40; дѣти ихъ Никита 9"
+  },
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3026,
+   "side": null,
+   "what": "186: Тимофей Гавриловъ Матохнюкъ 60 (first digit cut off at the crop edge, most like 6); жена его Меланія Пантелеимонова 56"
+  },
+  {
+   "volume": "DAKhmO_315-1-8330",
+   "frame": 3027,
+   "side": null,
+   "what": "Несторъ Никитовъ Матохнюкъ 34, жена его Параскева Феодорова 22, дѣти ихъ Филиппъ 12"
+  },
+  {
+   "volume": "DAKhmO_315-1-7037",
+   "frame": 1398,
+   "side": null,
+   "what": "household 162: Гавріилъ Васильевъ сынъ Матухнюкъ 60, жена Евдокія Іоаннова 51, дѣти ихъ Тимофей 21, Симеонъ 12; Никита Гавріиловъ сынъ Матухнюкъ 26, жена Марія Никитова 20, Феодосій сынъ ихъ 2"
+  },
+  {
+   "volume": "DAKhmO_315-1-6816",
+   "frame": 1763,
+   "side": null,
+   "what": "household 168: Гаврилъ Петровъ сынъ Матухнюкъ 46, жена его Евдокія Иванова дочь 40"
+  }
+ ],
+ "lead_notes": "Readers agree on all given names and patronymics of the chain; they disagree on the surname everywhere (1817 Литвиненко/Лактушенко, 1855 Митяшонокъ/Митюхенко); crops show Матухнюкъ (1802, 1817) and Матохнюкъ (1855). The 1855 root line has different household keys in the two readings (A 3027#?3, B 3027#?5), so it carries only the lead's reading. FF patronymic: 1802 Петров, 1817 Васильев, both clear; kept Петров, Васильев as variant, FFF disputed. 1817 «Марія Никитова»: both readers Никитова with doubts (Никонова / Никифорова); crop most like Никитова. Index «Корені» agrees with the readers on the chain; it gives the cousin of household 188 as Каленник Семенов, readers have Никифор (A) / Пантелеймон (B) Семенов, crop Пантелеймонъ (not a slot).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Нестор",
+     "reader1": null,
+     "reader2": null,
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Никита",
+     "reader1": "Никита",
+     "reader2": "Никита",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Никита",
+     "reader1": "Никита",
+     "reader2": "Никита",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Никитов",
+     "reader1": null,
+     "reader2": null,
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Мария",
+     "reader1": "Мария",
+     "reader2": "Мария",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Мария",
+     "reader1": "Мария",
+     "reader2": "Мария",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Никита",
+     "reader1": "Никита",
+     "reader2": "Никита",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Никитова",
+     "reader1": "Никитова",
+     "reader2": "Никитова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Both readers «Никитова» (A doubt Никонова, B doubt Никифорова); the lead's crop shows «Ни-к?това», most like Никитова."
+    }
+   ]
+  },
+  "MM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Феодора",
+     "reader1": "Феодора",
+     "reader2": "Феодора",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Гавриил",
+     "reader1": "Гавриил",
+     "reader2": "Гавриил",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Гавриил",
+     "reader1": "Гавриил",
+     "reader2": "Гавриил",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3026,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Гаврилов",
+     "reader1": "Гаврилов",
+     "reader2": "Гаврилов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Евдокия",
+     "reader1": "Евдокия",
+     "reader2": "Евдокия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Евдокия",
+     "reader1": "Евдокия",
+     "reader2": "Евдокия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Васильев",
+     "reader1": "Васильев",
+     "reader2": "Васильев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "MFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Алексеев",
+     "reader1": "Алексеов",
+     "reader2": "Алексеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1732,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Григориева",
+     "reader1": "Григориева",
+     "reader2": "Григориева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (9.0 of 9), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

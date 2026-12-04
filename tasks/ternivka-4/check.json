@@ -1,0 +1,231 @@
+{
+ "task": "ternivka-4",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 26,
+   "side": "left",
+   "what": "heading of household 9: «Якова Васильева Третяка двоюродный братъ Степанъ Исакіевъ»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1658,
+   "side": null,
+   "what": "household 6: «у него братъ Исай вдовъ 30; у него дѣти сыны Григорій 6, Степанъ 4»"
+  },
+  {
+   "volume": "DAKO_280-2-286",
+   "frame": 472,
+   "side": null,
+   "what": "head of household 6 Василій Прокофьевъ Третякъ"
+  }
+ ],
+ "lead_notes": "In 1834 reader A wrote «Якова Исакиева» in the head line of household 9, B «Якова Васильева»; the crop shows Васильева, and household 8 is Яков Васильев. The names of the chain (Лев, Степан, Исакий) agree in both readings in every revision. 1795: readers read the head surname «Притыка/Притака» (crop: «тритякъ»); FF is «Исай» in both 1795 readings (B: Исай/Исаак) against «Исакий» in 1811.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Лев",
+     "reader1": "Лев",
+     "reader2": "Лев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Мария",
+     "reader1": "Мария",
+     "reader2": "Мария",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Исакий",
+     "reader1": "Исай",
+     "reader2": "Исай",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Both readers read «Исай» (B: Исай/Исаак, hard); the crop shows «Иссай вдовъ 30». 1811 calls the same man «Исакий»: same place in the household (brother of Василий Прокофьев), same age 30 for 1795, same sons Григорий 6 and Степан 4. Name forms Исай/Исакий treated as one man."
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Исакий",
+     "reader1": "Исакий",
+     "reader2": "Исакий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 26,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Исакиев",
+     "reader1": "Исакиев",
+     "reader2": "Исакиев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "marginal",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Прокофьев",
+     "reader1": "Прокофьев",
+     "reader2": "Прокофьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "marginal",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Прокофьев",
+     "reader1": "Прокофьев",
+     "reader2": "Прокофьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (4.0 of 4), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

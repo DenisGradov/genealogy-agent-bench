@@ -1,0 +1,423 @@
+{
+ "task": "pushkarna-2",
+ "note": "Built from two blind readings of the households in windows of frames around the family in each revision and the lead's own look at the deciding frames. The surname wanders: Журавель (1782, 1816), Журавленко (1795, 1811). The root is born after 1795 («вновь рожденный» 10 in 1811, «четвертый сынъ» 14 in 1816). Trap: in 1816, the only wife of the father is Дарья, 46, who brings «падчерицы Василия Яковлева дочери» Евдокия 18 and Агафия 8; she is a second wife married after about 1808 and is NOT the mother. The mother is taken from the record nearest to the birth of the root: the wife Анна Антонова of 1782 (22) and 1795 (35); she is not named after 1795, so the slot is likely. The age of the father is understated by about ten years in 1811 and 1816 (35 in 1795, but 41 in 1811 and 45 in 1816, clearly written so). The grandfather Данило Григорьев Журавель rests on the joint family of 1795 (his household continues from the left page to the right one and includes Григорей Даниловъ with his wife Анна Антонова and sons) and on the patronymic; no record says «его сынъ», so he is likely. The great-grandfather is known only by the patronymic Григорьев. The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Павел",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "proved",
+   "born": 1801,
+   "note": "Born after 1795: «вновь рожденный» 10 in 1811, 14 in 1816.",
+   "surname_variants": [
+    "Журавленко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "Его же четвертый сынъ Павелъ 10 — 14",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Его же четвертый сынъ Павелъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Его жъ четвертый сынъ Павелъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "Григорьевы дети … Павел вновь рожденный — 10",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Павел вновь рожденный — 10"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "павел [вновь рожденные] — 10"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Данилов",
+   "surname": "Журавель",
+   "status": "proved",
+   "born": 1760,
+   "note": "Ages: 22 in 1782, 35 in 1795 (consistent, born about 1760); 41 in 1811 and 45 in 1816 (written so; 35 + 16 would give 51). In 1816 his wife is Дарья 46 with stepdaughters, not the mother of the root.",
+   "given_variants": [
+    "Григорий"
+   ],
+   "surname_variants": [
+    "Журавленко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "Григорей Даниловъ Журавель 41 — 45; … Его же четвертый сынъ Павелъ 10 — 14",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Даниловъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Даниловъ Журавель"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "Григорей Данилов сын Журавленко 35 — 41; Григорьевы дети … Павел вновь рожденный — 10",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Данилов сын Журавленко 35 — 41"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей данилов сын Журавленко 35 — 41"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "Григорей Даниловъ сынъ Журавленко 22 — 35; у него дети рожденные после ревизии сыновья Марко 12, Лукьянъ 3",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 14,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Даниловъ сынъ Журавленко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Даниловъ сынъ Журавленко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "Григорей Даниловъ сынъ Журавель 22; жена его Анна Антонова дочь 22",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Даниловъ сынъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Даниловъ с[ы]нъ Ачкасевъ"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "born": 1760,
+   "note": "Wife of F in 1782 (22) and 1795 (35). The root is born after 1795; in 1816 the wife of F is Дарья 46 with «падчерицы Василия Яковлева дочери» 18 and 8, so Дарья married F after about 1808 and is a stepmother. Анна is the wife named nearest to the birth of the root; her death is not recorded in the read windows.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "Григорей Даниловъ сынъ Журавленко … у него жена Анна Антонова дочь 35",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 14,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Анна Антонова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Анна Антонова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "Григорей Даниловъ сынъ Журавель 22; жена его Анна Антонова дочь 22",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Анна Антонова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Анна Антонова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антон",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of M; the record does not say where she was taken from.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "жена его Анна Антонова дочь",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Анна Антонова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "жена его Анна Антонова дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "у него жена Анна Антонова дочь",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 14,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "у него жена Анна Антонова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "у него жена Анна Антонова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьев",
+   "surname": "Журавель",
+   "status": "likely",
+   "born": 1740,
+   "note": "F is «Григорей Даниловъ». In 1795 the family of Данило Григорьев Журавель (42 → 55) runs on from the left page to the right one and contains Данило Даниловъ, Григорей Даниловъ and Якимъ Даниловъ with their wives and children (Якимъ 20 is «у них сынъ» of Данило Григорьев in 1782); no line says «его сынъ» of Григорей, so the link rests on the joint family and the patronymic. Ages: 42 in 1782, 55 in 1795, died 1807 (1811 list). In 1811 the households 371–374 stand side by side: Данило Григорьев, Данило Данилов, Григорей Данилов, Яким Данилов.",
+   "given_variants": [
+    "Даниил",
+    "Данила"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "Данило Григорьевъ сынъ Журавель 42 — 55 … (на правой стороне той же семьи) Григорей Даниловъ сынъ Журавленко 22 — 35",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Данило Григорьевъ сынъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Данило Григорьевъ сынъ Журавель"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "Григорей Даниловъ сынъ Журавель 22",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Григорей Даниловъ сынъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Григорей Даниловъ с[ы]нъ Ачкасевъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "Данило Григорьев сын Журавель 55 умер 1807 года",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Данило Григорьев сын Журавель 55 умер 1807 года"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Данило григорьев сын Журавель 55 умер 1807 года"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "quote": "Данило Григорьевъ сынъ Журавель 42; у них дети сыновья Якимъ 20, Павелъ 11, Иванъ годъ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 24,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Данило Григорьевъ сынъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Данило Григорьевъ с[ы]нъ Ачкасевъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (whose own link is likely).",
+   "given_variants": [
+    "Григорий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "quote": "Данило Григорьевъ сынъ Журавель",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Данило Григорьевъ сынъ Журавель"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Данило Григорьевъ сынъ Журавель"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "quote": "Данило Григорьев сын Журавель",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Данило Григорьев сын Журавель 55 умер 1807 года"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Данило григорьев сын Журавель 55 умер 1807 года"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

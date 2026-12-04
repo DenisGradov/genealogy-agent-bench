@@ -1,0 +1,312 @@
+{
+ "task": "ternivka-7",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 45,
+   "side": "left",
+   "what": "household 82 at full resolution: Андрей Петровъ Уманскій, сынъ Николай; Николая Андреева сынъ Емельянъ"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1667,
+   "side": null,
+   "what": "household 44: Андрей Петровъ Уманской 40, жена Марья Самойлова 36, у нихъ дѣти сыны Тимофѣй 5, Савелій 2, Николай 3"
+  }
+ ],
+ "lead_notes": "1834 (frame 45): readers split on the father (A Никон / B Николай), the root (A Емельян / B Елисей) and the surname (A Цыганский / B Уманский); the crop gives Николай, Емельянъ, Уманскій. 1816 and 1811: both readers agree on Андрей Петров Уманский and Николай; 1816 wife of FF Марина (B: Марина/Марфа, crop Марина). The third/fourth son of FF is Иван 1811, Иосиф (A)/Касьян (B) 1816, Иван 1834 — outside the chain. 1795: both readers agree on Андрей Петров 40, Марья Самойлова 36, Николай 3; surname read Уменецкой (A) / Уманеной (B).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Емельян",
+     "reader1": "Емельян",
+     "reader2": "Елисей",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1 Емельян, reader 2 Елисей; assembler and lead both read «Емельянъ» on the full-resolution crop"
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Никон",
+     "reader2": "Николай",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "A Никон, B Николай; crop shows «николаи» with л like н; 1816 and 1811 both readers Николай"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Николай",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Николай",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Николай",
+     "reader1": "Николай",
+     "reader2": "Николай",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "marginal",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 485,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Петров",
+     "reader1": "Петров",
+     "reader2": "Петров",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "marginal",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Ксения",
+     "reader1": "Аксинья",
+     "reader2": "Аксенья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Ксения",
+     "reader1": "Ксения",
+     "reader2": "Ксения",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Марья",
+     "reader1": "Марья",
+     "reader2": "Марья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1667,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Самойлова",
+     "reader1": "Самойлова",
+     "reader2": "Самойлова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

@@ -1,0 +1,390 @@
+{
+ "task": "pushkarna-1",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 956,
+   "side": null,
+   "what": "household 227: Степанъ Ивановъ Колисниковъ 30-34; Степановы сыновья Гордѣй 3-7, Михайло 2, умер 1811"
+  },
+  {
+   "volume": "DAKhO_31-141-145",
+   "frame": 957,
+   "side": null,
+   "what": "household 227, women: Степана Иванова мать Евдокія Родіонова 80; жена Христина 32"
+  },
+  {
+   "volume": "DAKhO_31-141-123",
+   "frame": 873,
+   "side": "left",
+   "what": "households 276-277: Яковъ Михайловъ сынъ Колесниковъ 71, умер 1797; Иванъ Яковлевъ сынъ Колесниковъ 48, умер 1801; Ивановъ сынъ Степанъ 14-30; Степановы дети Гордей 3, Михайло 2"
+  }
+ ],
+ "lead_notes": "Readers agree on all names of the chain in 1782 (516#L1), 1795 (298#R1) and 1811 (873#276, 873#277). Disagreements: 1795 surname Полесник (reader 1) / Колесник (reader 2, crop); Евдокия's 1795 age 47 / 44 (crop 44); Варвара's death year 1789 / 1794; 1816 (956#227) surname Кулишенко / Ильиченко (crop: Колисник[овъ]) and root's name Евдоким / Егорий (crop: Егорїи). Against the «Корені» index: the index has the root as «Гордей» in 1816 too, the scan has Егорий; the index gives the mother of Степан in 1816 age 60, both readers 80; the index gives Евдокия 47 in 1795, the scan 44; the index splits 1795 into families 334 (Яков) and 335 (Иван), on the scan it is one record (298#R1, tail of Влас on 299#L0). Family numbers otherwise match (1811 276/277, 1816 227).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Гордей",
+     "reader1": "Гордей",
+     "reader2": "Гордей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Гордей",
+     "reader1": "Евдоким",
+     "reader2": "Егорий",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "Reader 1 «Евдоким», reader 2 «Егорий»; at full resolution the lead reads «Гордѣй» (capital Г shaped like Е, then «ордѣи» with a clear д). Same boy as Гордей of 1811: age 3 → 7, «Степановы сыновья», brother Михайло 2 «умер 1811»."
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Христина",
+     "reader1": "Христина",
+     "reader2": "Христина",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Евдокия",
+     "reader1": "Евдокия",
+     "reader2": "Евдокия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Евдокия",
+     "reader1": "Евдокия",
+     "reader2": "Евдокия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Евдокия",
+     "reader1": "Евдокия",
+     "reader2": "Евдокия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Захарьева",
+     "reader1": "Захарьева",
+     "reader2": "Захарьева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Захарьева",
+     "reader1": "Захарьева",
+     "reader2": "Захарьева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Reader 1 «Полесник», reader 2 «Колесник»; on the crop «Колесникъ» with a small к shaped like п; 1782 and 1811 give Колесник/Колесников."
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FFM": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Варвара",
+     "reader1": "Варвара",
+     "reader2": "Варвара",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Варвара",
+     "reader1": "Варвара",
+     "reader2": "Варвара",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Михайлов",
+     "reader1": "Михайлов",
+     "reader2": "Михайлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Михайлов",
+     "reader1": "Михайлов",
+     "reader2": "Михайлов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (8.0 of 8), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

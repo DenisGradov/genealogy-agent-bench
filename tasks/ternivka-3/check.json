@@ -1,0 +1,288 @@
+{
+ "task": "ternivka-3",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 25,
+   "side": "left",
+   "what": "household 8 at full resolution: Яковъ Васильевъ Третякъ; отъ первой жены сынъ Емельянъ; отъ второй жены сыновья Семенъ, Яковъ, Каленикъ"
+  },
+  {
+   "volume": "DAKO_280-2-286",
+   "frame": 472,
+   "side": null,
+   "what": "«6. Василій Прокофьевъ Третякъ 40, умеръ 1809»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1658,
+   "side": null,
+   "what": "household 6: Василій Прокофьевъ Третякъ 40, жена Ѡдотья Федорова 38, у нихъ дѣти сыны Иванъ 16, Яковъ 6, Федоръ 4, Матвѣй 2"
+  }
+ ],
+ "lead_notes": "Readers disagree on the surname in 1834 (A Ширетенко / B Третяк) and in 1811 (A Тустеля / B Пустельга); crops and the 1816 list (both readers Третяк) give Третякъ. The first-wife son in 1834 is Емельян (A) / Евдоким (B); 1816 gives Емельян newborn and the lead saw Емельянъ; he is not in the chain. The root's name: B notes Каленик/Калиник. 1795: readers read the head surname «Притыка/Притака» (crop: «тритякъ»), the wife «Одония» (A) / «Овдотья» (B) (crop: «Ѡдотья»), the youngest son Матвей (A) / Максим (B; not in the chain; 1811 has Матвей 2).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Каленик",
+     "reader1": "Каленик",
+     "reader2": "Каленик",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Яков",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Федосья",
+     "reader1": "Федосья",
+     "reader2": "Федосья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Федосья",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "A and B both read Василий Прокофьев; the surname they read «Притыка», the crop shows «тритякъ» (form of Третяк, same hand of т as 1811); same household as 1811 472#6/473#6 (Василий 40, sons Иван 16, Яков 6, Федор 4, Матвей 2, brother Исакий/Исай 30, his sons Григорий 6, Степан 4)."
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Василий",
+     "reader2": "Василий",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Both readers read the given name Василий and patronymic Прокофьев (A also Прокопьев); B marked the line marginal only for the surname (A Тустеля, B Пустельга). On the crop the surname reads «третякъ» (the lead saw the same); confirmed by 1816 and 1834 where Яков Васильев Третяк is the son, and by «Васильевы дѣти: Яковъ 6 — 22» on frame 473."
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Василий",
+     "reader1": "Яков",
+     "reader2": "Яков",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Васильев",
+     "reader1": "Васильев",
+     "reader2": "Васильев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "marginal",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Прокофьев",
+     "reader1": "Прокофьев",
+     "reader2": "Прокофьев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "marginal",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Авдотья",
+     "reader1": "Одония",
+     "reader2": "Авдотья",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1 Одония (= Авдотья?), reader 2 Авдотья; lead reads «Ѡдотья Федорова» at full resolution"
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Федорова",
+     "reader1": "Федорова",
+     "reader2": "Федорова",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

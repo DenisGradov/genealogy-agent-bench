@@ -1,0 +1,297 @@
+{
+ "task": "ternivka-17",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-687",
+   "frame": 31,
+   "side": "left",
+   "what": "«32. Илья Даниловъ Мельниченко. Ильи Данилова сыновья: Павелъ …»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1661,
+   "side": null,
+   "what": "household 17: «у него жена Анна Яковлева 28, у нихъ дѣти сынъ Павелъ 1»"
+  }
+ ],
+ "lead_notes": "Readers disagree on the 1834 head (Илья / Иван) and on the surname in 1834 (Мовчиченко / Мельниченко) and 1811 (Лисовниченко / Мельниченко); 1816 both have Илья Данилов Мельниченко. The 1834 wife of Андрей is an inserted line, read only by reader 2. The 1834 son aged 21 in 1816 is read Исаак / Исай; 1816 has Павел. 1795: both readers agree on Илья Данилов Мельниченко 35 and Анна Яковлева 28; they differ only on a daughter (Марья / Марфа), outside the line.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Максим",
+     "reader1": "Максим",
+     "reader2": "Максим",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Андрей",
+     "reader1": "Андрей",
+     "reader2": "Андрей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Афросинья",
+     "reader1": "",
+     "reader2": "Афросинья",
+     "reader1_matches": false,
+     "reader2_matches": true,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1: name unclear (Афросинья / Аграфена), reader 2: Афросинья (inserted line, small); the crop at full resolution reads Афросинья; no other revision names her (Андрей was 12 in 1816)"
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Илья",
+     "reader1": "Илья",
+     "reader2": "Илья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Илья",
+     "reader1": "Илья",
+     "reader2": "Илья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Илья",
+     "reader1": "Илья",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": false,
+     "readers_agree": false,
+     "legibility": "hard",
+     "settled": "reader 1: Илья Данилов Мовчиченко, reader 2: Иван Данилов Мельниченко (and «Андрея Ивина»); the crop shows Илья (the wife line on the right page reads clearly «Андрея Ильина жена»); 1816 and 1811 both readers have Илья Данилов"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Илья",
+     "reader1": "Илья",
+     "reader2": "Илья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Анна",
+     "reader1": "Анна",
+     "reader2": "Анна",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 476,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Данилов",
+     "reader1": "Данилов",
+     "reader2": "Данилов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Данилов",
+     "reader1": "Данилов",
+     "reader2": "Данилов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Данилов",
+     "reader1": "Данилов",
+     "reader2": "Данилов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1661,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Яковлева",
+     "reader1": "Яковлева",
+     "reader2": "Яковлева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

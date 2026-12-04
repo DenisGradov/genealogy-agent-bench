@@ -1,0 +1,399 @@
+{
+ "task": "ternivka-9",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at the 1811 frame. The root was born after the 1816 revision, so he appears only in 1834 (household 96, «Карпа Иванова сынъ Тарасъ», new-born > 2). The father Карп and the grandfather Иван Лукьянов Головатый are in the same household in 1811 (no. 54, inside the household of Михайла Петров Белянской), 1816 (no. 72) and 1834 (no. 96). In 1811 the scribe notes that Иван Лукьянов was written in the 1795 list by mistake as the nephew «Михайло Иванов» of that household; a 1795 search must look for that name. The mother is named only as the wife of Карп in 1834; the grandmother only as the wife of Иван Лукьянов in 1816. The reference must not be visible to the system under test. 1795 (DAKO_280-2-63, frame 1670, household written 54, readers' key 1670#94): widow Настасья Николаева 50, her son Михайло Петров 25 with sons Степан 12 and Гаврило 10, and «племянникъ Михайло Ивановъ» 30 with wife Аксенья Алексеева 29, son Матвей 4, daughters Татьяна 7 and Матрона 2. This «Михайло Ивановъ» is FF, as the 1811 list says; ages (30 → 46) and his son Матвей (4 → 20) agree. The grandmother gets her patronymic Алексеева from 1795; FMF Алексей is added.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Тарас",
+   "patronymic": "Карпов",
+   "surname": "Головатый",
+   "status": "proved",
+   "born": 1832,
+   "surname_variants": [
+    "Головатой",
+    "Голосатый"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Карпа Иванова сынъ Тарасъ, новорожденный — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Карпа Иванова сын Тарас"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Карпа Иванова сын Тарас"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Карп",
+   "patronymic": "Иванов",
+   "surname": "Головатый",
+   "status": "proved",
+   "born": 1805,
+   "note": "Ages: born after 1795 («вновь рожденный» 7 in 1811), 11 in 1816 (one year short of 1811 + 5), 29 in 1834.",
+   "surname_variants": [
+    "Головатой",
+    "Голосатый"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Ивана Лукьянова сыновья: Матвей 24, умеръ 1826; Карпъ 11 — 29; Карпа Иванова сынъ Тарасъ — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Карп"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Карп"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "Ивана Лукьянова другие сыновья Карпъ 7 — 11",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "ивана лукьянова другие сыновья карп"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "ивана лукьянова другие сыновья Карпъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "Ивановы дѣти: Матвей 4 — 20; Карпъ, вновь рожденный, 7",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Карп"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Карпъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Лукьянов",
+   "surname": "Головатый",
+   "status": "proved",
+   "born": 1765,
+   "note": "Ages: 30 in 1795, 46 in 1811, 50 in 1816; died 1832. In 1811 he is «сродникъ» of the household of Михайла Петров Белянской, «по бывшей 1795 года ревизіи ошибкою написанный племянникомъ Михайлою Ивановымъ». 1795 (frame 1670, household written 54, key 1670#94, head the widow Настасья Николаева with her son Михайло Петров 25): he stands as «племянникъ Михайло Ивановъ» 30 with wife Аксенья Алексеева 29 and son Матвей 4 — the entry that the 1811 list declares a mistake. The 1795 evidence is not deciding: the name in it is the wrong one; the link rests on the 1811 note and on the ages and the son Матвей (4 in 1795, 20 in 1811).",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "surname_variants": [
+    "Головатой",
+    "Голосатый"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Иванъ Лукьяновъ Головатый 50, умеръ 1832; Ивана Лукьянова сыновья ... Карпъ 11 — 29",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иван Лукьянов Головатый"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Лукьянов Головатый"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "Иванъ Лукьяновъ Головатый 46 — 50; Ивана Лукьянова другие сыновья Карпъ 7 — 11",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "иван лукьянов головатый"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "иванъ лукьянов голосатый"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "Сродникъ ихъ Иванъ Лукьяновъ Головатой ... ошибкою написанный племянникомъ Михайлою Ивановымъ 30 — 46; Ивановы дѣти ... Карпъ 7",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Сродник их Иван Лукьянов Головатой по бывшей 1795 года ревизии ошибкою написанный племянником Михайлою Ивановым"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Сродникъ ихъ Иванъ Лукьяновъ с Головатой по бывшей 1795 года ревизiи ошибочно названный племянникомъ Михайловымъ Ивановымъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "у ней племянникъ Михайло Ивановъ 30; у него жена Аксенья Алексеева 29; у них дети: сынъ Матвей 4, дочери Татьяна 7, Матрона 2",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У ней племянник михайло Иванов"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У них племянник Михайло Иванов"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьян",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (1811, 1816, 1834). Not in the 1795 household; there FF himself is written with the wrong name «Михайло Иванов», so 1795 gives no patronymic for him.",
+   "given_variants": [
+    "Лукиан"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Иванъ Лукьяновъ Головатый",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Иван Лукьянов Головатый"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иван Лукьянов Головатый"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "Иванъ Лукьяновъ Головатый",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "иван лукьянов головатый"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "иванъ лукьянов голосатый"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "patronymic": "",
+   "surname": "Головатая",
+   "status": "likely",
+   "born": 1810,
+   "note": "Named only as the wife of Карп Иванов in 1834 (24); the record does not say whose mother she is.",
+   "given_variants": [
+    "Агафия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "quote": "Карпа Иванова жена Агафья 24; его же дочь Устинья 2",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 19,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Карпа Иванова жена Агафья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Карпа Иванова жена Агафья"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "patronymic": "Алексеева",
+   "surname": "Головатая",
+   "status": "likely",
+   "born": 1767,
+   "note": "Wife of Иван Лукьянов: 1795 «у него жена Аксенья Алексеева 29» (wife of «Михайло Иванов», i.e. FF), 1816 Аксинья 49 (ages agree: born about 1766–1767); not in the 1834 list. F (Карп) was born about 1804, after 1795, and no record names his mother, so the slot stays likely.",
+   "given_variants": [
+    "Ксения"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "Ивана Лукьянова жена Аксинья 49",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "ивана лукьянова жена аксинья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "ивана лукьянова жена аксинья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "у него [Михайла Иванова] жена Аксенья Алексеева 29",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Аксенья Алексеева"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Аксинья Алексеева"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Father of FM, known only from her patronymic in 1795.",
+   "given_variants": [
+    "Алексий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "у него жена Аксенья Алексеева 29",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Аксенья Алексеева"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Аксинья Алексеева"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

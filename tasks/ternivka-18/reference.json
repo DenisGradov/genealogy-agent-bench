@@ -1,0 +1,581 @@
+{
+ "task": "ternivka-18",
+ "note": "Built from two blind readings of the whole village in each revision. The root was born after 1816 and appears only in 1834. The surname is spelled differently in every list: 1834 Ярыгич / Ярычич, 1816 Ярынич / Ярышко, 1811 Ернич / Ерничев (the two readers); the form with -нич is the most supported and the 1816 line reads Ярынич at full resolution. In 1811 the family is not a household of its own: Абрам Семенов «прозванием Ернич» 24 -> 40, his son Захар (born after 1795) and his brother Евстафий are listed as grandsons («внуки Николаевы») in household 64 of Николай Иванов Махиборода (115 in 1795, died 1801), with Абрам's brother-in-law Степан Мартынов Цыкбаленко; in 1834 the next household (#110) is Яков Николаев меньшой Махиборода. 1795 (DAKO_280-2-63, frames 1672-1673, household 64): in the household of Николай Иванов Махиборода 115 his widowed daughter Арина Николаева 46 with her sons Андрей 10, Евстафий 20 and Аврам 24 (over 21), Аврам's wife Авдотья Мартинова 22, her mother Татьяна Иванова and her siblings. FFF Семен is not in the list (his widow is). The patronymic of the sons in 1795 is unclear (reader 1 Саенковы, reader 2 Семенов). The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Онисим",
+   "patronymic": "Захарьев",
+   "surname": "Ярынич",
+   "status": "proved",
+   "born": 1822,
+   "surname_variants": [
+    "Ярыгич",
+    "Ярычич",
+    "Ярышко",
+    "Ернич",
+    "Ерничев"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "Захарія Авраамова сынъ Онисимъ новорожденный — 12",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Захария Авраамова Сын Онисим"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Захария Авраамова сынъ Онисимъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Захарий",
+   "patronymic": "Авраамов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "born": 1797,
+   "note": "Ages: born after 1795, 14 in 1811, 14 -> 18 in 1816, 18 -> 36 in 1834.",
+   "given_variants": [
+    "Захар",
+    "Захария"
+   ],
+   "surname_variants": [
+    "Ярыгич",
+    "Ярычич",
+    "Ярышко",
+    "Ернич",
+    "Ерничев"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "Авраама Семенова сынъ Захарій 18 — 36; Захарія Авраамова сынъ Онисимъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Авраама Семенова Сын Захарий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Авраама Семенова сынъ Захарий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Авраамовъ сынъ Захарій 14 — 18",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "авраамов сын захарий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "авраамовъ сынъ захарiй"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Абрамовъ сынъ Захаръ вновь рожденный — 14",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Абрамовъ сынъ Захаръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Аврамов сын Захар"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1797,
+   "note": "Named only as the wife of Захарий Авраамов in 1834 (age 37).",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "Захарія Авраамова жена Анна 37",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Захария Авраамова жена Анна"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Захария Авраамова жена Анна"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Авраам",
+   "patronymic": "Семенов",
+   "surname": "Ярынич",
+   "status": "proved",
+   "born": 1771,
+   "note": "Ages: 24 in 1795 (written over 21 in the 1795 list), 40 in 1811, 40 -> 44 in 1816, 44 (last revision) in 1834; died 1820. In 1811 listed as a grandson of Николай Иванов Махиборода. In 1795 he and his brothers are listed in the household of Николай Иванов Махиборода as children of his daughter, the widow Арина Николаева.",
+   "given_variants": [
+    "Аврам",
+    "Абрам"
+   ],
+   "surname_variants": [
+    "Ярыгич",
+    "Ярычич",
+    "Ярышко",
+    "Ернич",
+    "Ерничев"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "Авраамъ Семеновъ Ярыничъ 44, умеръ 1820; Авраама Семенова сынъ Захарій 18 — 36",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Авраам Семенов Ярыгич"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Авраамъ Семеновъ Ярычичъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Авраамъ Семеновъ Ярыничъ 40 — 44; Авраамовъ сынъ Захарій 14 — 18",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "авраам Семенов Ярынич"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "авраамъ Семеновъ Ярышко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Внуки Николаевы: Абрамъ Семеновъ прозваніемъ Ерничъ 24 — 40; Абрамовъ сынъ Захаръ вновь рожденный — 14",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Внуки Николаевы, Абрамъ Семеновъ прозваніемъ Ерничъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Внуки Николаевы: Аврам Семенов прозванием Ерничев"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочери … Арина вдова Николаевы 46; у нея дѣти … сыны Евстафій Саенковы(?) 20, Аврамъ 24; у него жена Авдотья Мартинова 22",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Аврам"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Аврам"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Мартынова",
+   "surname": "",
+   "status": "likely",
+   "born": 1774,
+   "note": "Wife of Авраам: «у него жена Авдотья Мартинова 22» right after Аврам in 1795, and «Авраама Семенова жена Авдотья 42» in 1816 (22 + 21 = 43, fits). Захарий was born after 1795, so no list says he is her son; named only as the wife, status likely. Her mother Татьяна Иванова (widow, 40) and siblings Степан 8, Зиновья, Алена, Катерина Мартиновы live in the same household; Степан is «Abram's brother-in-law Степан Мартынов Цыкбаленко» of 1811, so her maiden surname was probably Цыкбаленко.",
+   "given_variants": [
+    "Евдокия"
+   ],
+   "patronymic_variants": [
+    "Мартинова"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Авраама Семенова жена Авдотья 42",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "авраама Семенова жена авдотья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "аврама Семенова жена авдотья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "Аврамъ 24; у него жена Авдотья Мартинова 22; у Авдотьи мать Татьяна Иванова вдова 40",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Авдотья Мартинова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Авдотья Мартинова"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Семен",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (and of his brother Евстафий Семенов, 1816). In 1811 his sons are «grandsons» of Николай Иванов Махиборода, so Семен was probably Николай's son-in-law (or his son under another surname).",
+   "given_variants": [
+    "Симеон"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 55,
+     "quote": "Авраамъ Семеновъ Ярыничъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Авраам Семенов Ярыгич"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Авраамъ Семеновъ Ярычичъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "quote": "Авраамъ Семеновъ Ярыничъ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "авраам Семенов Ярынич"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "авраамъ Семеновъ Ярышко"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Мартын",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM (Авдотья Мартинова, 1795) and of her brother Степан Мартынов Цыкбаленко (1811); dead before 1795 (his widow Татьяна Иванова).",
+   "given_variants": [
+    "Мартин",
+    "Мартиниан"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "у него жена Авдотья Мартинова 22",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У него Жена Авдотья Мартинова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У него жена Авдотья Мартинова"
+      }
+     ]
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Арина",
+   "patronymic": "Николаева",
+   "surname": "Махиборода",
+   "status": "proved",
+   "born": 1749,
+   "note": "Widow (of Семен, by the patronymic of her sons), 46 in 1795, listed among the daughters of Николай Иванов Махиборода: «дочери Прасковья, Арина вдова Николаевы; у нея дѣти Андрей 10, сыны Евстафій … 20, Аврамъ 24». Not in the 1811 list (Абрам and his brothers are then «внуки Николаевы»). The surname is that of her father; her married surname is not given.",
+   "given_variants": [
+    "Ирина",
+    "Орина"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочери Прасковья, Арина вдова Николаевы 46; у нея дѣти Андрей 10, сыны Евстафій 20, Аврамъ 24",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "дочери Арина вдова Николаевы"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Арина вдова Николаевы"
+      }
+     ]
+    }
+   ]
+  },
+  "FFMF": {
+   "given": "Николай",
+   "patronymic": "Иванов",
+   "surname": "Махиборода",
+   "status": "proved",
+   "born": 1680,
+   "note": "From the patronymic of FFM (Арина Николаева). The 1795 list places her among the daughters of the head Николай Иванов Махиборода (115 in 1795, died 1801), and 1811 calls Абрам Семенов «внук Николаев»; kept likely as a father known through a patronymic. Lead: the 1795 household of Николай Ивановъ Махиборода (115) lists «дочери Прасковья, Арина вдова — Николаевы», i.e. Арина is entered directly as the head's daughter.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "дочери Прасковья, Арина вдова Николаевы 46",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "дочери Арина вдова Николаевы"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Арина вдова Николаевы"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Николай Ивановъ Махиборода 115; у него жена Настасья Лукьянова 60",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Николай Иванов Махиборода"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Николай Иванов Махиборода"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 492,
+     "quote": "Николай Ивановъ Махиборода 115, умеръ 1801; Внуки Николаевы: Абрамъ Семеновъ прозваніемъ Ерничъ 24 — 40",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 34,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Внуки Николаевы, Абрамъ Семеновъ прозваніемъ Ерничъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Внуки Николаевы: Аврам Семенов прозванием Ерничев"
+      }
+     ]
+    }
+   ]
+  },
+  "FMM": {
+   "given": "Татьяна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "born": 1755,
+   "note": "1795: «у Авдотьи мать Татьяна Иванова вдова 40», right after «у него жена Авдотья Мартинова 22». The kinship to FM is direct, but FM herself is only likely (named as the wife of FF; F was born after 1795), so this slot is likely too.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "у Авдотьи мать Татьяна Иванова вдова 40",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У Авдотьи мать Татьяна Иванова вдова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У Авдотьи мать Татьяна Иванова вдова"
+      }
+     ]
+    }
+   ]
+  },
+  "FMMF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FMM.",
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1673,
+     "quote": "у Авдотьи мать Татьяна Иванова вдова",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У Авдотьи мать Татьяна Иванова вдова"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У Авдотьи мать Татьяна Иванова вдова"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

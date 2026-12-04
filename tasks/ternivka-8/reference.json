@@ -1,0 +1,394 @@
+{
+ "task": "ternivka-8",
+ "note": "Built from two blind readings of the whole village in each revision and the assembler's look at the deciding frames. In 1811 the family is not a household of its own: Лаврентий Иванов Ремез (died 1799) and his brothers Афонасий and Семен are entered in the household of Яким Гаврилов Гавриленко as his brother-in-law (шурин) and his brothers; from 1816 Афонасий heads the household. The surname is spelled Ремезъ in 1816 and 1834 (crop); the readers' «Рогез», «Решез», «Репец» are misreadings of the same word (crops of 1811 and 1834 read «ремезъ»). The reference must not be visible to the system under test. 1795 (vol. 63): the brothers Лаврентий Иванов 30 (with wife Аксинья Степанова 25, son Трофим, daughters Анна 4 and Устинья 2), Афонасий Иванов 20 and Семен Иванов 18 are listed at the top of frame 1670 as the continuation of household 53 of Еким Гаврилов Гавриленко (35, frame 1669); no surname is written for them. Ages agree with 1811 exactly. Neither FFF nor FM is in this record, so no new slots come from 1795.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Петр",
+   "patronymic": "Демьянов",
+   "surname": "Ремез",
+   "status": "proved",
+   "born": 1832,
+   "surname_variants": [
+    "Ремезъ",
+    "Ремезь"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "Демьяна Афонасьева сыновья: Лаврентий новорожденный — 10, Петр новорожденный — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Петр"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Петр"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Демьян",
+   "patronymic": "Афонасьев",
+   "surname": "Ремез",
+   "status": "proved",
+   "born": 1801,
+   "note": "Ages: born after 1795 (newborn), 10 in 1811, 14 in 1816, 32 in 1834.",
+   "surname_variants": [
+    "Ремезъ",
+    "Ремезь"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "Афонасія Иванова сынъ Демьянъ 14 — 32; Демьяна Афонасьева сыновья ... Петр — 2",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афонасия Иванова сын Демьян"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афанасия Иванова сын Демьян"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "афонасiевъ сынъ Демьянъ 10 — 14",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "афанасиев сын демьян"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "афонасиевъ сынъ даниелъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "Афонасьевъ сынъ Демьянъ, вновь рожденный, 10",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афанасьев сын Демьян"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афонасьевъ сынъ Демьянъ"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афонасий",
+   "patronymic": "Иванов",
+   "surname": "Ремез",
+   "status": "proved",
+   "born": 1775,
+   "note": "Ages: 20 in 1795, 36 in 1811, 40 in 1816, 58 in 1834. Brothers Лаврентий (30 in 1795, died 1799) and Семен (18 in 1795, died 1826). 1795: unmarried, 20, in household 53 of Еким (Яким) Гаврилов Гавриленко, continued at the top of frame 1670; no surname written for the brothers there.",
+   "given_variants": [
+    "Афанасий",
+    "Афонасей"
+   ],
+   "surname_variants": [
+    "Ремезъ",
+    "Ремезь"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "Афонасій Ивановъ Ремезъ 40 — 58; Афонасія Иванова сынъ Демьянъ 14 — 32",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афонасий Иванов Ремез"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афанасий Иванов Репец"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "афонасiй ивановъ ремезъ 36 — 40; афонасiевъ сынъ демьянъ 10 — 14",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "афанасий иванов ремез"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "афонасий иванов ремезъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "Якимовъ шуринъ Лаврентiй Ивановъ Ремезъ ...; Лаврентьевы братья Афонасiй 20 — 36, Семенъ 18 — 34; Афонасьевъ сынъ Демьянъ",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 35,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Лаврентьевы братья Афанасий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Лаврентьевы братья Афонасiй"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "[двор 53 Екима Гаврилова, продолжение] братия 1й Лаврентій Ивановъ 30 ... 2й Афонасій Ивановъ 20, 3й Семенъ Ивановъ 18",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "2й Афанасий Иванов"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "2-й Афанасий Иванов"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иван",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF and of his brothers Лаврентий and Семен Ивановы; not listed in 1795 (the three brothers stand in the household of Еким/Яким Гаврилов without a father).",
+   "given_variants": [
+    "Иоанн"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "Афонасій Ивановъ Ремезъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 21,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афонасий Иванов Ремез"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афанасий Иванов Репец"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "афонасiй ивановъ ремезъ",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "афанасий иванов ремез"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "афонасий иванов ремезъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "2й Афонасій Ивановъ 20",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 32,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "2й Афанасий Иванов"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "2-й Афанасий Иванов"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1799,
+   "note": "Named only as the wife of F in 1834 (35). Reader 1 «Федосья», reader 2 «Федора»; the lead read «Ѳедосья» at full resolution. She is in no other list.",
+   "given_variants": [
+    "Феодосия",
+    "Федосия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "Демьяна Афонасьева жена Федосья 35",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Демьяна Афонасьева жена Федосья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Демьяна Афанасьева жена Федора"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Демьяна Афонасьева жена Ѳедосья"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1782,
+   "note": "Named only as the wife of FF (1816: 34; 1834: 52). Not in the 1795 household (Афонасий unmarried at 20; she was about 13).",
+   "given_variants": [
+    "Евдокия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "quote": "Афонасія Иванова жена Авдотья 52",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Афонасия Иванова жена Авдотья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Афанасия Иванова жена Авдотья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "quote": "афонасия иванова жена авдотья 34",
+     "deciding": false,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "афанасия иванова жена авдотья"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "афонасия иванова жена авдотья"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

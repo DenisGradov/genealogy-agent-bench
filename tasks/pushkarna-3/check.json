@@ -1,0 +1,267 @@
+{
+ "task": "pushkarna-3",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKhO_31-141-26",
+   "frame": 500,
+   "side": "left",
+   "what": "first family of the page at full resolution: Матвей Ивановъ сынъ Ночовченко 19, у него жена Ефросинья Федорова дочь 18"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 243,
+   "side": "left",
+   "what": "Матвей Ивановъ сынъ Ночовка 19-32; жена Ефросинья Федорова 18, умре въ 790 году; второбрачная жена Евдокия Григорьева дочь, взята Хотмыжской округи въ слободѣ Ивановской у подданного Григорья Хмеленка, 31"
+  },
+  {
+   "volume": "DAKhO_31-141-57",
+   "frame": 242,
+   "side": "right",
+   "what": "Иванъ Степановъ сынъ Ночовка 60, умре въ 792 году; жена Евдокия Демьянова дочь 58, умре въ 790 году"
+  }
+ ],
+ "lead_notes": "Both readers agree on the given names, patronymics and ages of the line in 1795 (242#R1 + 243#L0), 1811 (848#22) and 1816 (858#19). Surname: 1782 «Носаченко» (A) / «Носонченко» (B), the crop reads «ночовченко»; 1795 «Почовка» (A, 242) / «Ночовка» (B), «Ночовка» (A, 243) / «Ночовна» (B). Wife of Влас in 1795: Ксения (A) / Евгения (B) Демьянова; the index gives Евдокия Демьянова for 1782 — not on the line. Index «Корені»: 1782 family 17, 1795 family 27, 1811 household 22, 1816 family 19 — the readers' 1811 and 1816 numbers match (22, 19); for 1782 and 1795 the readers have no family numbers. The index gives Степан 15 in 1811 and 16 in the 1816 list's 1811 column, as the readers do. The index puts Иван Степанов Ночовка in 1782 family 14; that frame (between 498 and 500 of DAKhO_31-141-26) is not read, so his 1782 entry and his wife's 1782 age (index 59; 1795 list gives 53 as her 1782 age) are not used.",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Степан",
+     "reader1": "Степан",
+     "reader2": "Степан",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Матвей",
+     "reader1": "Матвей",
+     "reader2": "Матвей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "side": null,
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Матвеев",
+     "reader1": "Матвеев",
+     "reader2": "Матвеев",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Матвей",
+     "reader1": "Матвей",
+     "reader2": "Матвей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 500,
+     "side": "left",
+     "deciding": false,
+     "field": "given",
+     "reference": "Матвей",
+     "reader1": "Матвей",
+     "reader2": "Матвей",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Reader A read the surname «Носаченко», reader B «Носонченко»; on the full-resolution crop the word is «ночовченко» (ч written low, like с); given name, patronymic and age 19 agree in both readings, and the 1795 list carries the same man (19 → 32) with the same wife Евфросиния Федорова (18)."
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Евдокия",
+     "reader1": "Евдокия",
+     "reader2": "Евдокия",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "deciding": false,
+     "field": "given",
+     "reference": "Евдокия",
+     "reader1": "Матвей",
+     "reader2": "Матвей",
+     "reader1_matches": false,
+     "reader2_matches": false,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "MF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Григорьева",
+     "reader1": "Григорьева",
+     "reader2": "Григорьева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Иванов",
+     "reader1": "Иванов",
+     "reader2": "Иванов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": "Reader A read the surname «Почовка», reader B «Ночовка»; on the crop it is «Ночовка»; given name, patronymic, age 60 and «умре 1792» agree in both readings."
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Иванов",
+     "reader1": "Иванов",
+     "reader2": "Иванов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Степанов",
+     "reader1": "Степанов",
+     "reader2": "Степанов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (5.0 of 5), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

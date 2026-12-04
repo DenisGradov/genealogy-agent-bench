@@ -1,0 +1,282 @@
+{
+ "task": "ternivka-9",
+ "checked_on": "2026-12-04",
+ "readers": {
+  "reader1": "Claude Opus helper, blind (given frames only, no names), read tiles rendered from the PDF at full resolution",
+  "reader2": "another Claude Opus helper, blind (given frames only, no names, no access to reader 1), read the 2400 px frames a system gets; graded legibility",
+  "lead": "Claude (main session): compared the readings by code, looked at the deciding frames listed in lead_seen",
+  "caveat": "both readers are the same model family, so they are not fully independent; where an outside publication exists it is named in lead_notes"
+ },
+ "lead_seen": [
+  {
+   "volume": "DAKO_280-2-286",
+   "frame": 488,
+   "side": null,
+   "what": "note on the 1795 mistake and «Ивановы дѣти: Матвѣй 4 — 20, Карпъ 7»"
+  },
+  {
+   "volume": "DAKO_280-2-63",
+   "frame": 1670,
+   "side": null,
+   "what": "household 54: «у ней племянникъ Михайло Ивановъ 30, у него жена Аксенья Алексѣева 29, у нихъ дѣти сынъ Матвѣй 4»"
+  }
+ ],
+ "lead_notes": "Both readers agree on every male name of the line (Тарас, Карп, Иван Лукьянов) in 1811, 1816 and 1834. The surname differs: Головатый (A 1834, A 1816 with doubt, A 1811 Головатой), Гоноватый/Голосатый (B 1834, B 1816), «с Головатой» (B 1811); majority Головатый. In 1816 the eldest son is Матвей in A and Устин in B (not in the chain). The 1795 note about «Михайло Иванов» is read by A and uncertainly by B; the assembler's crop of frame 488 confirms it. 1795: both readers agree on Михайло Иванов 30, Аксенья/Аксинья Алексеева 29, Матвей 4 (A doubts 4 or 1; 1811 gives 4).",
+ "slots": {
+  "R": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Тарас",
+     "reader1": "Тарас",
+     "reader2": "Тарас",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "F": {
+   "status": "proved",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Карп",
+     "reader1": "Карп",
+     "reader2": "Карп",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Карп",
+     "reader1": "Карп",
+     "reader2": "Карп",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Карп",
+     "reader1": "Карп",
+     "reader2": "Карп",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FF": {
+   "status": "proved",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "side": null,
+     "deciding": true,
+     "field": "given",
+     "reference": "Иван",
+     "reader1": "Иван",
+     "reader2": "Иван",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Михайло",
+     "reader1": "Михайло",
+     "reader2": "Михайло",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FFF": {
+   "status": "likely",
+   "slot_legibility": "hard",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Лукьянов",
+     "reader1": "Лукьянов",
+     "reader2": "Лукьянов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "deciding": false,
+     "field": "patronymic",
+     "reference": "Лукьянов",
+     "reader1": "Лукьянов",
+     "reader2": "Лукьянов",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "hard",
+     "settled": ""
+    }
+   ]
+  },
+  "M": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Агафья",
+     "reader1": "Агафья",
+     "reader2": "Агафья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FM": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "right",
+     "deciding": true,
+     "field": "given",
+     "reference": "Аксинья",
+     "reader1": "Аксинья",
+     "reader2": "Аксинья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "side": null,
+     "deciding": false,
+     "field": "given",
+     "reference": "Аксинья",
+     "reader1": "Аксенья",
+     "reader2": "Аксинья",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  },
+  "FMF": {
+   "status": "likely",
+   "slot_legibility": "clear",
+   "records": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "side": null,
+     "deciding": true,
+     "field": "patronymic",
+     "reference": "Алексеева",
+     "reader1": "Алексеева",
+     "reader2": "Алексеева",
+     "reader1_matches": true,
+     "reader2_matches": true,
+     "readers_agree": true,
+     "legibility": "clear",
+     "settled": ""
+    }
+   ]
+  }
+ },
+ "self_check": "Score 100.0 % (6.0 of 6), false 0, false guesses 0, overclaim 0, detail errors 0, missed 0 (book in set 0, not in set 0), $ per scored ancestor None, minutes None, clean",
+ "scorer_warnings": [],
+ "open_problems": []
+}

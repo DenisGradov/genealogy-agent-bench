@@ -1,0 +1,531 @@
+{
+ "task": "cherep-5",
+ "note": "Built from two blind readings of the pages with the family in the confession lists of 1802, 1817 and 1855 and the lead's own look at the disputed frames. The line: 1855 Иосиф Данилов Присяжнюк 35 heads his own household; his parents Даниил Васильев 62 and Мария Ильева 61 live next door (not «отец его», so 1855 only supports). 1817, household 78: Даниил Васильев сын Присяжнюк 25, «жена его Мария Ильина дочь» 20, «Іосиф сын их» 2, in the household of Василий Васильев сын Присяжнюк 55 with his wife Феодосия Иоаннова 46. 1802, household 66: Василий Василиев сын Присяжнюк 36, «жена его Федора Федорова дочь» 32, «дѣти ихъ Даниил 15, Петр 8, Иван 6, Ирина 10». The grandmother is taken from 1802: there Даниил is written among «дети их» of Василий and Федора; in 1817 the wife of Василий is another name (Феодосия Иоаннова 46), a later wife or a clerk's change, but she is not named mother of Даниил in any list. Федора (≈1770) was about 17 at Даниил's birth by the 1802 ages and about 22 by the 1817/1855 ages: possible. The mother's maiden family is Столяр: 1802 household 107 «Илия Илиин сын Столяр» 29, «жена его Марфа Максимова дочь» 26, «дѣти ихъ Мария 6, Ксения 4»; in 1817 (household 110) Илия Илиин Столяр 47 is there with his wife 38 and daughters Ксения 17 and Татияна 9, and Мария is gone (married into the Присяжнюк household, 20). The link Мария Ильина = Мария, daughter of Илия Столяр, rests on name, patronymic and age (6 in 1802, 20 in 1817, 61 in 1855), so MF and MM are likely. Ages drift: Даниил 15 (1802) / 25 (1817) / 62 (1855); the root 2 (1817) / 35 (1855). The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Иосиф",
+   "patronymic": "Даниилович",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "born": 1820,
+   "note": "35 in 1855 (≈1820), 2 in 1817 (≈1815): the confession-list ages drift; the index has «4?» for 1817, both readers and the lead's crop read 2.",
+   "given_variants": [
+    "Іосиф",
+    "Осип"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Даниловъ Присяжнюкъ 35; жена его Марія Данилова 32; дѣти ихъ Симеонъ 4",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "[№ 445] Іосифъ Даниловъ Присяжнюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Іосифъ Даниловъ Присяжнюкъ"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даниил Васильев сын Присяжнюк 25; жена его Мария Ильина дочь 20; Іосиф сын их 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Іосиф сын их"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Иосиф сын их"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильевич",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "born": 1790,
+   "note": "Ages: 15 in 1802 (≈1787), 25 in 1817 (≈1792), 62 in 1855 (≈1793). In 1855 he lives in the household next to the root's with his wife Мария Ильева 61 and son Павел 16; his other sons Михаил (A: Максим) 31 and Галактион 28 Даниловы head households between them.",
+   "given_variants": [
+    "Данило",
+    "Данил",
+    "Даниїл"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даниил Васильев сын Присяжнюк 25; жена его Мария Ильина дочь 20; Іосиф сын их 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Даниил Васильев сын Присяжнюк"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Даниил Васильев сын Присяжнюк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36; дѣти ихъ Даніилъ 15",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "дѣти ихъ даніилъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Даниил"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62; жена его Марія Ильева 61",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Даніилъ Васильевъ Присяжнюкъ 62; жена его Марія Ильева 61; сынъ ихъ Павелъ 16 (household number not written on this household: reader 1 key ?4, reader 2 key ?3)"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильинична",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "born": 1796,
+   "note": "Maiden name Столяр (likely, see MF). Ages: 6 in 1802 (≈1796), 20 in 1817 (≈1797), 61 in 1855 (≈1794). Patronymic Ильина (1817) / Ильева (1855).",
+   "given_variants": [
+    "Марія"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даниил Васильев сын Присяжнюк 25; жена его Мария Ильина дочь 20; Іосиф сын их 2",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "жена его Мария Ильина дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Мария Ильина дочь"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "жена его Марфа Максимова дочь 26; дѣти ихъ Марія 6, Ксенія 4",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "дѣти ихъ марія"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Мария"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильевич",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "born": 1765,
+   "note": "Ages: 36 in 1802 (≈1766), 55 in 1817 (≈1762), +19 in 15 years. Not the Василий (5 in 1802), son of Никита Василиев Присяжнюк in the next household 65. In 1817 Даниил is not called «сын» of Василий but is listed in his household right after his younger sons.",
+   "given_variants": [
+    "Василій"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36; дѣти ихъ Даніилъ 15, Петръ 8, Иванъ 6",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василій василіевъ сынъ присяжнюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Васильев сын Присяжнюк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василий Васильев сын Присяжнюк 55; жена его Феодосия Іоаннова дочь 46; дети их Іоанн 17",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Васильев сын Присяжнюк"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Васильев сын Присяжнюк"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федоровна",
+   "surname": "Присяжнюк",
+   "status": "proved",
+   "born": 1770,
+   "note": "1802: «жена его Федора Федорова дочь» 32, then «дѣти ихъ Даніилъ 15 …». In 1817 the wife of Василий is Феодосия Іоаннова дочь 46: a later wife (Федора dead after 1802) or a clerk's change of name; she is not a slot, since no list writes Даниил as her child and the 1802 «дети их» already names his mother. Age at Даниил's birth: about 17 by the 1802 ages, about 22 by the 1817/1855 ages, so no sign that Даниил is a stepson. Lead: the 1817 wife of FF, Феодосія Іоаннова 46, has just the age the 1802 wife Федора Федорова 32 would have (32 + 15), so she may be the same woman under a varied name and patronymic rather than a second wife; the reference keeps the 1802 form, which stands in the entry with «дѣти ихъ Даніилъ».",
+   "given_variants": [
+    "Феодора",
+    "Феодосия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Федора Федорова дочь 32; дѣти ихъ Даніилъ 15",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его федора федорова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Федора Федорова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "Присяжнюк",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF (Василиев 1802, Васильев 1817). Никита Василиев Присяжнюк 39 in the next household 65 (1802) is probably a brother of FF, but no record says so.",
+   "given_variants": [
+    "Василій"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василій василіевъ сынъ присяжнюкъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Васильев сын Присяжнюк"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василий Васильев сын Присяжнюк 55",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Василий Васильев сын Присяжнюк"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Василий Васильев сын Присяжнюк"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федор",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM. Disputed: Федор by the 1802 patronymic of FM (Федорова); Иван if the 1817 wife Феодосія Іоаннова is the same woman.",
+   "given_variants": [
+    "Феодор"
+   ],
+   "disputed": true,
+   "alternatives": [
+    {
+     "given": "Иван"
+    }
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Федора Федорова дочь 32",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его федора федорова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Федора Федорова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "MF": {
+   "given": "Илия",
+   "patronymic": "Ильич",
+   "surname": "Столяр",
+   "status": "likely",
+   "born": 1772,
+   "note": "1802, household 107 (head line at the foot of frame 1751, family on 1752): Илія Иліинъ сынъ Столяръ 29, wife Марфа Максимова 26, «дѣти ихъ» Марія 6, Ксенія 4. 1817, household 110 (frame 1391, last lines): Илія Иліинъ сынъ Столяръ 47, wife 38, «дѣти ихъ» Ксенія 17, Татіяна 9; Мария is no longer there (married, 20, in the Присяжнюк household). Ages 29 → 47 (+18), Ксения 4 → 17. Мария Ильина 20 of 1817 is identified with Мария 6 of 1802 by name, patronymic and age only: likely. In the pages read, no other girl Мария with father Илья appears in 1802; the «Корені» index names three other Марии Ильины in 1802 (Малющук 12, Кравець 2, Белогруд 15), all in households not read here. Other Столяр families in 1817 (Іоанн Іоаннов 34, Иеремий Яковлев 24, frame 1380) do not fit.",
+   "given_variants": [
+    "Илья",
+    "Илія"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1751,
+     "quote": "Илія Иліинъ сынъ Столяръ 29 (продолжение на кадре 1752: жена его Марфа Максимова дочь 26; дѣти ихъ Марія 6, Ксенія 4)",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илія илииннъ сынъ столяръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Илия Илиин сын Столяр"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1391,
+     "quote": "Илія Иліинъ сынъ Столяръ 47; дѣти ихъ Ксенія 17",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 26,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илія Михайловъ сынъ Столяръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "426 Василій Іоанновъ сынъ Стодолъ"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Илія Иліинъ сынъ Столяръ 47; жена его Марѳа Максимова? 38; дѣти ихъ Ксенія 17, Татіяна? 9"
+      }
+     ]
+    }
+   ]
+  },
+  "MM": {
+   "given": "Марфа",
+   "patronymic": "Максимовна",
+   "surname": "Столяр",
+   "status": "likely",
+   "born": 1776,
+   "note": "1802: «жена его Марфа Максимова дочь» 26 (wife of Илия Илиин Столяр), followed by «дѣти ихъ Марія 6, Ксенія 4». Likely for the same reason as MF. In 1817 the readers have the wife of household 110 as «Марина Петрова» (A) / «Марина Мокиева» (B), 38; the lead's crop is closer to «Марѳа Максимова» but not clear, so 1817 is not used for her.",
+   "given_variants": [
+    "Марѳа"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "Жена его Марфа Максимова дочь 26; дѣти ихъ Марія 6, Ксенія 4",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его марфа максимова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Марфа Максимова дочь"
+      }
+     ]
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Илия",
+   "patronymic": "",
+   "surname": "Столяр",
+   "status": "likely",
+   "note": "Known only from the patronymic of MF (Иліинъ).",
+   "given_variants": [
+    "Илья",
+    "Илія"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1751,
+     "quote": "Илія Иліинъ сынъ Столяръ 29",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Илія илииннъ сынъ столяръ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Илия Илиин сын Столяр"
+      }
+     ]
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Максим",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of MM.",
+   "given_variants": [
+    "Максимъ"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1752,
+     "quote": "Жена его Марфа Максимова дочь 26",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 29,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Жена его марфа максимова дочь"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Жена его Марфа Максимова дочь"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "task": "pushkarna-4",
+ "note": "Built from two blind readings of the households in windows of frames around the family in each revision and the lead's own look at the deciding frames. This is an honest short task: the line cannot be taken past the second generation. The father Степан Степанов Пивень appears only from 1795, at the very end of the list, as a man «явившийся изъ бѣговъ» and attached to the sloboda by order of the Kharkov treasury chamber in 1793; he has no age of the 1782 revision and the record does not say where he came from or who his father was. The grandfather is therefore known only by the patronymic Степанов. The mother is not a slot: in 1795 the father is listed alone, without a wife; the root is born after 1795 («вновь рожденный» in 1811); the only wife ever recorded is «Степана Степанова жена» Марья (reader 1: Марфа), 38, in 1816, and the daughters are written «его же дочери», not «у них»; no record ties her to the birth of the root, and a first wife who died between 1795 and 1816 cannot be excluded. Father and son have the same name, Степан Степанов: in 1811 and 1816 they are told apart by age (41/45 and 11/15). The mother is a slot only as the wife of 1816 (likely, name disputed). The reference must not be visible to the system under test.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "born": 1800,
+   "note": "Born after 1795: «вновь рожденный» 11 in 1811, 15 in 1816.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "surname_variants": [
+    "Пивень",
+    "Пиненко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "Степанов сын Степан вновь рожденный — 11",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанов сын Степан вновь рожденный — 11"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "степанов сын степан вновь рожденный — 11"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "Степановы сыновья Степанъ 11 — 15",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степановы сыновья Степанъ"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степановы сыновья Степанъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Степан",
+   "patronymic": "Степанов",
+   "surname": "Пивненко",
+   "status": "proved",
+   "born": 1770,
+   "note": "Ages: 25 in 1795, 25 — 41 in 1811, 41 — 45 in 1816 (consistent, born about 1770). In 1795 the last entry of the list: «явившийся изъ бѣговъ», attached by order of the Kharkov treasury chamber in 1793; no age of 1782, origin not given. Surname Пивень (1795) → Пивненко (1811, 1816).",
+   "given_variants": [
+    "Стефан"
+   ],
+   "surname_variants": [
+    "Пивень",
+    "Пиненко"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "Степан Степанов сын Пивненко 25 — 41; Степанов сын Степан вновь рожденный — 11",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Степанов сын Пивненко 25 — 41"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан степанов сын пиненко 25 — 41"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "Степанъ Степановъ Пивненко 41 — 45; Степановы сыновья Степанъ 11 — 15",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанъ Степановъ Пивненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Степановъ Пивненко"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "Степанъ Степановъ сынъ Пивень явившийся изъ бѣговъ причисленъ по указу Харьковской казенной палаты въ 1793 году — 25",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанъ Степановъ сынъ Тывенъ явившейся изъ бѣговъ причисленъ по указу Харьковской казенной палаты въ 1793 году"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Степановъ сынъ Пивень явившийся кобзарь причисленъ по указу Харьковской казенной палаты въ 1793 году"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степан",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of F. The father came to the sloboda as a returned fugitive in 1793; no record names his father or his place of origin, so the line ends here.",
+   "given_variants": [
+    "Стефан"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "quote": "Степанъ Степановъ сынъ Пивень",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанъ Степановъ сынъ Тывенъ явившейся изъ бѣговъ причисленъ по указу Харьковской казенной палаты въ 1793 году"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Степановъ сынъ Пивень явившийся кобзарь причисленъ по указу Харьковской казенной палаты въ 1793 году"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "quote": "Степан Степанов сын Пивненко 25 — 41",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 20,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степан Степанов сын Пивненко 25 — 41"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степан степанов сын пиненко 25 — 41"
+      }
+     ]
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "Степанъ Степановъ Пивненко 41 — 45",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 27,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степанъ Степановъ Пивненко"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степанъ Степановъ Пивненко"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1778,
+   "note": "Named only as the wife of F in 1816 («Степана Степанова жена» 38); F was written alone in 1795 and the root was born about 1800, so she is taken as the mother, but no record says so. Reader 1 read Марфа, reader 2 Марья; the lead reads Марья at full resolution, the volunteer index has Марфа.",
+   "disputed": true,
+   "alternatives": [
+    {
+     "given": "Марфа"
+    }
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "Степана Степанова жена Марья 38",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 23,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Степана Степанова жена Марфа"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Степана Степанова жена Марья"
+      },
+      {
+       "by": "lead (full resolution)",
+       "blind": false,
+       "text": "Степана Степанова жена Марья — 38"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

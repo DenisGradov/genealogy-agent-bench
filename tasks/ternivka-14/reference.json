@@ -1,0 +1,469 @@
+{
+ "task": "ternivka-14",
+ "note": "Built from two blind readings of the whole village in each revision (no names given to the readers). The surname is written differently in each list: Пороскуй / Порошей (1811 readers), Порожний (1816, both readers), Чорочий / Чорнинкий (1834 readers); on the 1834 image it reads as Ч/Порожний, so the form agreed by both 1816 readers is used. Роман Алексеев fled in 1817, his son Андрей died in 1823, the other son Емельян was taken as a recruit in 1820; the root and his brother Семеон were born after 1816 and appear only in 1834. In 1811 Роман lives as 'зять' in the household of Яков Шемет, who in 1816 is called his 'шурин'. The mother M is named only as a wife; the grandmother FM is named in 1795 as mother of Андрей ('у них сын'). The reference must not be visible to the system under test. 1795: household 59 (frame 1671) of Яков Яковлев Шамет 40; his sister Катерина Яковлева 30 with her husband Роман Алексеев 39 and their son Андрей 9.",
+ "scan": {
+  "note": "legibility and px_per_line refer to frames rendered at 2400 px width (tools/fetch_volumes.py default); px_per_line = 80th percentile of the heights of ink components on the page, about the height of a letter with an ascender"
+ },
+ "people": {
+  "R": {
+   "given": "Ефим",
+   "patronymic": "Андреев",
+   "surname": "Порожний",
+   "status": "proved",
+   "born": 1821,
+   "given_variants": [
+    "Евфимий"
+   ],
+   "surname_variants": [
+    "Чорочий",
+    "Чорнинкий",
+    "Пороскуй",
+    "Порошей",
+    "Порожей"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "Андрея Романова сыновья: Семеонъ, Ефимъ, новорожденный — 13",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Ефим"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Ефимъ"
+      }
+     ]
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романов",
+   "surname": "Порожний",
+   "status": "proved",
+   "born": 1787,
+   "note": "Ages: 9 in 1795, 25 in 1811, 29 in 1816; died 1823.",
+   "surname_variants": [
+    "Чорочий",
+    "Чорнинкий",
+    "Пороскуй",
+    "Порошей"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "Романа Алексеева сынъ Андрей 29, умеръ 1823; Андрея Романова сыновья: Семеонъ, Ефимъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романа Алексеева сын Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романа Алексеева сынъ Андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "романовъ сынъ андрей 25 — 29",
+     "deciding": true,
+     "side": "left",
+     "legibility": "clear",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "романов сын андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "романовъ сынъ андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "Зять Яковлевъ Романъ Алексѣевъ сынъ Пороскуй 39 — 55; Романовы дѣти: Андрей 9 — 25",
+     "deciding": false,
+     "legibility": "clear",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Романовы дѣти: Андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романовы дѣти: Андрей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "Катерина Яковлева 30; у нея мужъ Романъ Алексѣевъ 39; у нихъ сынъ Андрей 9",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У них Сын андрей"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У них сын Андрей"
+      }
+     ]
+    }
+   ]
+  },
+  "FF": {
+   "given": "Роман",
+   "patronymic": "Алексеев",
+   "surname": "Порожний",
+   "status": "proved",
+   "born": 1756,
+   "note": "Ages: 39 in 1795, 55 in 1811, 59 in 1816; fled 1817 (1834 list). In 1795 and 1811 he lives in the household of his wife's brother Яков Яковлев Шамет/Шемет.",
+   "surname_variants": [
+    "Чорочий",
+    "Чорнинкий",
+    "Пороскуй",
+    "Порошей"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "Романъ Алексеевъ Чорожний 59, бежалъ 1817; Романа Алексеева сынъ Андрей 29",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Роман Алексеев Чорочий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романъ Алексеевъ Чорнинкий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "романъ алексеевъ порожний 55 — 59; романовъ сынъ андрей 25 — 29",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "роман алексеев порожний"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "романъ алексеевъ порожний"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 490,
+     "quote": "Зять Яковлевъ Романъ Алексѣевъ сынъ Пороскуй 39 — 55; Романовы дѣти: Андрей 9 — 25",
+     "deciding": true,
+     "legibility": "marginal",
+     "px_per_line": 37,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Зять Яковлевъ Романъ Алексѣевъ сынъ Пороскуй"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Зять Яковлевъ Романъ Алексеевъ сынъ Порошей"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "Катерина Яковлева 30; у нея мужъ Романъ Алексѣевъ 39; у нихъ сынъ Андрей 9",
+     "deciding": true,
+     "legibility": "hard",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У нея муж роман Алексеев"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У нея муж Роман Алексеев"
+      }
+     ]
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FF.",
+   "given_variants": [
+    "Алексий"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "Романъ Алексеевъ",
+     "deciding": true,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Роман Алексеев Чорочий"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Романъ Алексеевъ Чорнинкий"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "романъ алексеевъ порожний",
+     "deciding": false,
+     "side": "left",
+     "legibility": "hard",
+     "px_per_line": 15,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "роман алексеев порожний"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "романъ алексеевъ порожний"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "у нея мужъ Романъ Алексѣевъ 39",
+     "deciding": false,
+     "legibility": "hard",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "У нея муж роман Алексеев"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "У нея муж Роман Алексеев"
+      }
+     ]
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимия",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "born": 1789,
+   "note": "Named only as the wife of F (1816 age 27, 1834 age 45); the 1834 list does not say from which wife the sons are.",
+   "given_variants": [
+    "Ефимия",
+    "Евфимья",
+    "Афимия"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "quote": "Андрея Романова жена Евфимья 45",
+     "deciding": true,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 22,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Андрея Романова жена Евфрасия"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Андрея Романова жена Евфаамья"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "андрея романова жена Афимия 27",
+     "deciding": false,
+     "side": "right",
+     "legibility": "hard",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "андрея романова жена Ефимия"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "андрея романова жена [Архипида?]"
+      }
+     ]
+    }
+   ]
+  },
+  "FM": {
+   "given": "Екатерина",
+   "patronymic": "Яковлева",
+   "surname": "",
+   "status": "proved",
+   "born": 1765,
+   "note": "1795: 'Катерина Яковлева 30; у нея мужъ Романъ Алексѣевъ 39; у нихъ сынъ Андрей 9' — mother of F stated directly. She is listed among the sisters of the head Яков Яковлев Шамет ('у него сестры Марфа Яковлева вдова …, Катерина Яковлева'), which agrees with 'зять' (1811) and 'шурин' (1816). 1816: wife of FF Екатерина 50 (30 → 50 agrees); not in the 1834 list.",
+   "given_variants": [
+    "Катерина"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "Катерина Яковлева 30; у нея мужъ Романъ Алексѣевъ 39; у нихъ сынъ Андрей 9",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Катерина Яковлева"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Катерина Яковлева"
+      }
+     ]
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "quote": "романа алексеева жена Екатерина 50",
+     "deciding": true,
+     "side": "right",
+     "legibility": "clear",
+     "px_per_line": 16,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "романа алексеева жена Екатерина"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "романа алексеева жена Катерина"
+      }
+     ]
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Яков",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "note": "Known only from the patronymic of FM in 1795; also the father of her brother Яков Яковлев Шамет (head of the 1795 household).",
+   "given_variants": [
+    "Иаков"
+   ],
+   "book_in_set": true,
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1671,
+     "quote": "Катерина Яковлева 30",
+     "deciding": true,
+     "legibility": "clear",
+     "px_per_line": 33,
+     "readings": [
+      {
+       "by": "reader 1 (full-resolution tiles)",
+       "blind": true,
+       "text": "Катерина Яковлева"
+      },
+      {
+       "by": "reader 2 (2400 px frame)",
+       "blind": true,
+       "text": "Катерина Яковлева"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
