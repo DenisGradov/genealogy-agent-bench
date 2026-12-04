@@ -47,7 +47,7 @@ def command(m, task_path, volumes, out, keys_file):
     cmd = [sys.executable, os.path.join(ROOT, 'agents', 'simple_agent.py'), task_path,
            '--volumes', volumes, '--out', out, '--provider', m['provider'], '--model', m['model'],
            '--max-usd', str(m['max_usd']), '--max-steps', str(m.get('max_steps', 60))]
-    for key in ('price', 'effort', 'base_url', 'api_key_env'):
+    for key in ('price', 'effort', 'thinking', 'base_url', 'api_key_env'):
         if m.get(key):
             cmd += ['--' + key.replace('_', '-'), str(m[key])]
     if keys_file:

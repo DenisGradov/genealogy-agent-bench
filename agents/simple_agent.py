@@ -39,6 +39,14 @@ PRICES = {
     'claude-opus-5-5': (4.0, 0.20, 5.0, 20.0),
     'claude-sonnet-5-5': (2.0, 0.10, 2.5, 10.0),
     'claude-haiku-5-5': (0.50, 0.05, 0.625, 2.50),  # the over-100K-prompt rate, on purpose
+    'claude-fable-5-2': (8.0, 0.20, 10.0, 40.0),
+    'claude-opus-5': (5.0, 0.50, 6.25, 25.0),
+    'claude-opus-4-8': (5.0, 0.50, 6.25, 25.0),
+    'claude-opus-4-7': (5.0, 0.50, 6.25, 25.0),
+    'claude-opus-4-6': (5.0, 0.50, 6.25, 25.0),
+    'claude-sonnet-5': (2.0, 0.20, 2.5, 10.0),
+    'claude-sonnet-4-6': (3.0, 0.30, 3.75, 15.0),
+    'claude-haiku-4-5': (1.0, 0.10, 1.25, 5.0),
 }
 GOOGLE_COMPAT_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/'
 KEY_ENV = {'anthropic': 'ANTHROPIC_API_KEY', 'openai': 'OPENAI_API_KEY', 'google': 'GEMINI_API_KEY'}
@@ -191,12 +199,13 @@ class AnthropicProvider:
     """Messages API, manual tool loop, append-only history, automatic prompt caching.
     No fallback model on purpose: a benchmark row must be one model."""
 
-    def __init__(self, model, system, effort=None, api_key_env=None):
+    def __init__(self, model, system, effort=None, api_key_env=None, thinking=None):
         import anthropic
         if api_key_env and not os.environ.get(api_key_env):
             raise AgentError(f'environment variable {api_key_env} is not set')
         self.client = anthropic.Anthropic(api_key=os.environ[api_key_env]) if api_key_env             else anthropic.Anthropic()
         self.model, self.system, self.effort = model, system, effort
+        self.thinking = thinking
         self.messages = []
         self.tools = [{'name': t['name'], 'description': t['description'],
                        'input_schema': t['parameters']} for t in TOOLS]
@@ -223,6 +232,8 @@ class AnthropicProvider:
 
     def turn(self, meter):
         kw = {'output_config': {'effort': self.effort}} if self.effort else {}
+        if self.thinking:
+            kw['thinking'] = {'type': self.thinking}
         r = self.client.messages.create(
             model=self.model, max_tokens=MAX_OUTPUT_TOKENS, system=self.system, tools=self.tools,
             cache_control={'type': 'ephemeral'}, messages=self.messages, **kw)
@@ -373,7 +384,7 @@ def instruction(steps):
 
 def make_provider(a, system):
     if a.provider == 'anthropic':
-        return AnthropicProvider(a.model, system, a.effort, a.api_key_env)
+        return AnthropicProvider(a.model, system, a.effort, a.api_key_env, a.thinking)
     if a.provider == 'openai':
         return OpenAIProvider(a.model, system, a.base_url, a.api_key_env or KEY_ENV['openai'])
     if a.provider == 'google':
@@ -398,6 +409,8 @@ def main(argv=None):
     ap.add_argument('--api-key-env', help='name of the environment variable with the key')
     ap.add_argument('--keys-file', help='KEY=VALUE file loaded into the environment')
     ap.add_argument('--effort', help='anthropic only: low, medium, high, xhigh, max')
+    ap.add_argument('--thinking', choices=('adaptive',),
+                    help='anthropic only: needed on models where thinking is off unless asked for')
     a = ap.parse_args(argv)
     try:
         if a.max_usd <= 0 or a.max_steps < 2:
@@ -434,6 +447,7 @@ def main(argv=None):
               'missing_books': (answer or {}).get('missing_books', []),
               'run': {'stop': stop, 'steps': steps, 'max_steps': a.max_steps, 'max_usd': a.max_usd,
                       'tokens': meter.tokens, 'image_max_px': IMAGE_MAX, 'effort': a.effort,
+                      'thinking': a.thinking,
                       'error': error}}
     json.dump(result, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f"{stop}: {len(result['people'])} slots, ${result['cost_usd']}, {result['minutes']} min -> {a.out}")
