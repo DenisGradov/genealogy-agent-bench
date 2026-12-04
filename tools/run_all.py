@@ -10,7 +10,7 @@ models.json: a list of
 `name` is the folder under results/. `max_usd` is the hard limit of one run.
 
 Results: results/<name>/<task>/runN.json (+ .log.jsonl). A result that exists
-is never run again. --max-total-usd is a hard limit of this invocation: a
+is never run again, unless it ended in an API error. --max-total-usd is a hard limit of this invocation: a
 run starts only if the money spent so far plus its own limit fits.
 --volumes DIR holds <volume id>/NNNN.jpg for every task (tools/fetch_volumes.py).
 """
@@ -24,6 +24,13 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+def finished(out):
+    """A result exists and is not a run that died on an API error (those are run again)."""
+    if not os.path.exists(out):
+        return False
+    return (json.load(open(out, encoding='utf-8')).get('run') or {}).get('stop') != 'error'
+
+
 def plan(models, tasks, runs, results):
     """-> [(model, task id, run number, out path)] still to do, run 1 of everything first."""
     todo = []
@@ -31,7 +38,7 @@ def plan(models, tasks, runs, results):
         for task in tasks:
             for m in models:
                 out = os.path.join(results, m['name'], task, f'run{n}.json')
-                if not os.path.exists(out):
+                if not finished(out):
                     todo.append((m, task, n, out))
     return todo
 

@@ -31,6 +31,8 @@ def collect(results, tasks_dir):
         if not m or not os.path.exists(ref_path):
             continue
         res = json.load(open(path, encoding='utf-8'))
+        if (res.get('run') or {}).get('stop') == 'error':
+            continue  # the run died on an API error: not a result
         o = score.score(json.load(open(ref_path, encoding='utf-8')), res)
         o['cost_usd'], o['run_minutes'] = res.get('cost_usd'), res.get('minutes')
         out.setdefault(system, {}).setdefault(int(m.group(1)), {})[task] = o

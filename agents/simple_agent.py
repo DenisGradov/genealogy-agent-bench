@@ -191,9 +191,11 @@ class AnthropicProvider:
     """Messages API, manual tool loop, append-only history, automatic prompt caching.
     No fallback model on purpose: a benchmark row must be one model."""
 
-    def __init__(self, model, system, effort=None):
+    def __init__(self, model, system, effort=None, api_key_env=None):
         import anthropic
-        self.client = anthropic.Anthropic()
+        if api_key_env and not os.environ.get(api_key_env):
+            raise AgentError(f'environment variable {api_key_env} is not set')
+        self.client = anthropic.Anthropic(api_key=os.environ[api_key_env]) if api_key_env             else anthropic.Anthropic()
         self.model, self.system, self.effort = model, system, effort
         self.messages = []
         self.tools = [{'name': t['name'], 'description': t['description'],
@@ -371,7 +373,7 @@ def instruction(steps):
 
 def make_provider(a, system):
     if a.provider == 'anthropic':
-        return AnthropicProvider(a.model, system, a.effort)
+        return AnthropicProvider(a.model, system, a.effort, a.api_key_env)
     if a.provider == 'openai':
         return OpenAIProvider(a.model, system, a.base_url, a.api_key_env or KEY_ENV['openai'])
     if a.provider == 'google':
