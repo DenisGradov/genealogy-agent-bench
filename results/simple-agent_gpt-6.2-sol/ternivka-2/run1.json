@@ -1,0 +1,162 @@
+{
+ "task": "ternivka-2",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.0838,
+ "minutes": 4.4,
+ "people": {
+  "R": {
+   "given": "Михайло",
+   "patronymic": "Алексеевъ",
+   "surname": "Бугеръ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Алексеевъ сынъ Михайла … 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "Алексея романова о другой жены сынъ михайло … 6",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Алексея романова отъ второй жены сынъ михайло … 6 … 24",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Алексей",
+   "patronymic": "Романовъ",
+   "surname": "Бугеръ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "романовъ сынъ Алексей … 18 … 34; Алексеевъ сынъ Михайла … 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Романа Самойлова сынъ Алексей … 38 … 56; Алексея романова отъ второй жены сынъ михайло",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Романъ",
+   "patronymic": "Самойловъ",
+   "surname": "Бугеръ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Романъ Самойловъ бугера … 65 … У нихъ сынъ Алексей … 18",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "романъ Самойловъ бугеръ … 65 … 81; романовъ сынъ Алексей … 18 … 34",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Романъ Самойловъ Бугеръ … 85 … умеръ 1818",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Харитасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Харитинья"
+    },
+    {
+     "given": "Хартасья"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "У него жена харитасья иванова … 50; У нихъ сынъ Алексей … 18",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "Романъ Самойловъ бугера",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Романъ Самойловъ Бугеръ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "У него жена харитасья иванова",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: the 1816 and 1834 revisions explicitly identify Mikhailo as a son of Aleksei's second wife, but do not name her. Agafya, the wife present in both revisions, cannot be assigned as his mother.",
+  "FFM and earlier ancestors: no further named links established in the examined records."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 24,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 338620,
+   "cached": 3009775,
+   "cache_write": 0,
+   "output": 10554
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

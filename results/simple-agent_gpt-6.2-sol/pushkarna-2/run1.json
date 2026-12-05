@@ -1,0 +1,252 @@
+{
+ "task": "pushkarna-2",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3515,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Павелъ",
+   "patronymic": "Григорьевъ",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "Григорьевы дети … Павелъ … 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "Его же четвертой сынъ Паве[лъ] … 10 … 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорей",
+   "patronymic": "Даниловъ",
+   "surname": "Журавленко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко … Григорьевы дети … Павелъ … 10",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 994,
+     "quote": "312. Григорей Даниловъ … Григорія Данилова второй сынъ Лукьянъ … Его же четвертой сынъ Паве[лъ]",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко … Марко … Лукьянъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Григорей Даниловъ сынъ Журавель … жена ево Анна Антонова дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко … у него жена Анна Антонова дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 995,
+     "quote": "Григорія Данилова жена Дарья … 46",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Данило",
+   "patronymic": "Григорьевъ",
+   "surname": "Журавель",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель … 42 … 55",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "Григорей Даниловъ сынъ Журавленко … 22 … 35",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель … Григорей Даниловъ сынъ Журавель",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "Данило Григорьевъ сынъ Журавель … 55 … умеръ 1807 года",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Арина",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель … жена ево Арина Терентьева дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "quote": "у него жена Арина Терентьева дочь … 41 … 54",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "quote": "Данило Григорьевъ сынъ Журавель",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 882,
+     "side": "right",
+     "quote": "Данило Григорьевъ сынъ Журавель",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Ксения",
+   "patronymic": "Фомина",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ксения",
+     "patronymic": "Федорова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 325,
+     "side": "left",
+     "quote": "у Степана мать Ксеня Фомина дочь … 70",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "Степанъ Григорьевъ сынъ Журавель … у Степана мать Ксения … дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Терентий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 522,
+     "side": "left",
+     "quote": "жена ево Арина Терентьева дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "left",
+     "quote": "у него жена Арина Терентьева дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антон",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 324,
+     "side": "right",
+     "quote": "у него жена Анна Антонова дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: в 1795 году жена Григория — Анна Антонова, а в 1816 году — Дарья; ревизия 1811 года содержит только мужчин. Записи, прямо называющей мать Павла, в предоставленных книгах нет.",
+  "FFM: Ксения прямо названа матерью Степана, не Данилы; её отождествление с матерью Данилы основано на вероятном братстве Степана и Данилы.",
+  "Дальнейшие поколения: ревизии не устанавливают родителей Григория, отца Данилы, и не дают надёжных сведений о матерях Арины и Анны или о родителях их отцов."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 10,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 130598,
+   "cached": 467824,
+   "cache_write": 0,
+   "output": 4351
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

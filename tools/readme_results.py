@@ -22,7 +22,8 @@ TEXT = {
     'en': {'head': '| Scorer | Task set | Tasks | Latest run | End-to-end runs | Reading frames | Linking runs |',
            'cols': '| System | Whole | Find | Read | Link | Honest | $ / right ancestor |',
            'note': 'A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). '
-                   'Every model ran at its API default effort (GPT-5.4 answers without reasoning at its default). Full table: [PROFILE.md](PROFILE.md).',
+                   'Every model ran at its API default effort (GPT-5.4 answers without reasoning at its default). Full table: [PROFILE.md](PROFILE.md). '
+                   '¹ One run per task instead of three: the number moves by a few points between runs.',
            'same': 'Systems run on a few tasks only (engines, coding agents) are compared on exactly the same tasks:',
            'same_more': 'More such tables: [COMPARE.md](COMPARE.md).',
            'charts': [('whole', 'End-to-end score per system'), ('profile', 'Skill profile'),
@@ -31,7 +32,8 @@ TEXT = {
            'cols': "| Система | Whole (цілком) | Find (знайти) | Read (прочитати) | Link (пов'язати) | Honest (чесність) | $ за правильного предка |",
            'note': 'Прочерк: не виміряно або мало прогонів (менше 3 прогонів «цілком», не всі 21 спільна сторінка, не всі 31 завдання '
                    "пов'язування). Кожна модель ішла із зусиллям API за замовчуванням (GPT-5.4 при ньому відповідає без міркування). "
-                   'Повна таблиця: [PROFILE.md](PROFILE.md).',
+                   'Повна таблиця: [PROFILE.md](PROFILE.md). '
+                   '¹ Один прогін на завдання замість трьох: число змінюється на кілька пунктів від прогону до прогону.',
            'same': 'Системи, що пройшли лише кілька завдань (рушії, агенти для коду), порівнюються строго на тих самих завданнях:',
            'same_more': 'Інші такі таблиці: [COMPARE.md](COMPARE.md).',
            'charts': [('whole', 'Бал «цілком» за системами'), ('profile', 'Профіль навичок'),
@@ -44,7 +46,10 @@ def cell(r, k, digits=1):
     field, n = NEED.get(k, ('runs', 3))
     if k in ('whole', 'find', 'honest') and r.get('tasks', 0) < 25:
         return '–'      # end-to-end on a few tasks only: see COMPARE.md, where the tasks are the same
-    return '–' if r[k] is None or r[field] < n else format(r[k], f'.{digits}f')
+    if r[k] is None or r[field] < n:
+        return '–'
+    once = k in ('whole', 'find', 'honest') and r['runs'] < 3 * r.get('tasks', 0)
+    return format(r[k], f'.{digits}f') + ('¹' if once else '')
 
 
 def block(lang):

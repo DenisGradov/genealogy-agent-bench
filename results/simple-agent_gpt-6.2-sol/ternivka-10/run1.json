@@ -1,0 +1,146 @@
+{
+ "task": "ternivka-10",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.4705,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Ефимъ",
+   "patronymic": "Андреевъ",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвей Савельевъ шевченко … Матвѣя Савельева сынъ Андрей … Андрея матвѣева сынъ Ефимъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Матвѣевъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвѣя Савельева сынъ Андрей … Андрея матвѣева сынъ Ефимъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "матвѣевъ сынъ андрей",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Акулина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Андрея матвѣева жена акулина",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Матвей",
+   "patronymic": "Савельевъ",
+   "surname": "Шевченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвей Савельевъ шевченко … Матвѣя Савельева сынъ Андрей",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "матвѣй савельевъ Шевченко … матвѣевъ сынъ андрей",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "right",
+     "quote": "матвѣя савельева жена феодосія",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Матвѣя Савельева жена федосья",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Савелій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Матвей Савельевъ шевченко … Матвѣя Савельева братъ мартынъ Савельевъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "матвѣй савельевъ Шевченко",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Запись этой семьи в сказках 1811 и 1795 годов не найдена; имя Савелія выводится только из отчества сыновей.",
+  "Родители Акулины и Феодосіи не установлены; в найденных записях обе названы только как жёны. Мать Матвея также не установлена."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 171612,
+   "cached": 905341,
+   "cache_write": 0,
+   "output": 3670
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

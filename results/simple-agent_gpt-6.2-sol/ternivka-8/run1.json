@@ -1,0 +1,139 @@
+{
+ "task": "ternivka-8",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.4645,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Петръ",
+   "patronymic": "Демьяновъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Демьяна Афонасьева сыновья: Лаврентій … Петръ … 2",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Демьянъ",
+   "patronymic": "Афонасьевъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афонасій Ивановъ Ремезъ … Афонасія Иванова сынъ Демьянъ … 14 … 32. Демьяна Афонасьева сыновья: Лаврентій … Петръ … 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "Афонасіевъ снъ Демьянъ … 10 … 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федорья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "quote": "Демьяна Афонасьева жена Федорья … 35",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афонасій",
+   "patronymic": "Ивановъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афонасій Ивановъ Ремезъ … 40 … 58. Афонасія Иванова сынъ Демьянъ … 14 … 32",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "Афонасей Ивановъ Ремезъ … 36 … 40. Афонасіевъ снъ Демьянъ … 10 … 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "right",
+     "quote": "Афонасія Иванова жена Евдотья … 34",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "quote": "Афонасія Иванова жена Авдотья … 52",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афонасій Ивановъ Ремезъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFF and earlier paternal line: Ivan is inferred from the patronymic only; the 1795 and 1811 entries for this family were not located in this run.",
+  "MF, MM, FMF, FMM, FFM: no parentage established from the entries located. The 1834 and 1816 entries identify wives but do not give their birth families."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 15,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 162698,
+   "cached": 1039944,
+   "cache_write": 0,
+   "output": 3513
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

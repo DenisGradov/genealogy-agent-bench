@@ -1,0 +1,70 @@
+{
+ "task": "cherep-3",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3583,
+ "minutes": 1.7,
+ "people": {
+  "F": {
+   "given": "Іоакимъ",
+   "patronymic": "Герасимовъ",
+   "surname": "Галунъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": ""
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1393,
+     "quote": "дѣти его Іоакимъ",
+     "legibility": "hard",
+     "note": "Двор № 125. Іоакимъ записан среди детей главы двора. Связь с Давидом основана на отчестве Давида и предположительном чтении фамилии главы двора."
+    }
+   ]
+  },
+  "FF": {
+   "given": "Герасимъ",
+   "patronymic": "Іоанновъ",
+   "surname": "Галунъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": ""
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1393,
+     "quote": "Герасимъ Іоанновъ сынъ … вдовъ … дѣти его Іоакимъ",
+     "legibility": "hard",
+     "note": "Двор № 125. Родство с Іоакимом указано прямо, но фамилия главы двора читается неуверенно и связь этого двора с Давидом не подтверждена."
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "R: прямую запись о Давиде Якимовиче Галуне не удалось подтвердить.",
+  "M, FM и более ранние поколения: записи, надёжно связывающие их с Давидом, не установлены."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 11,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 138178,
+   "cached": 474149,
+   "cache_write": 0,
+   "output": 3451
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

@@ -142,11 +142,12 @@ def chart_whole(rows, stamp):
         if len(rs) > 1:
             a1.plot([min(rs), max(rs)], [i, i], color=INK, lw=1.2, solid_capstyle='butt')
         a1.text(max([r['whole']] + rs) + 1.5, i, f"{r['whole']:.1f}", va='center', fontsize=9.5)
-    a1.set_yticks(range(len(full_rows)), [label(r['name']) for r in full_rows])
+    a1.set_yticks(range(len(full_rows)), [label(r['name']) + (' (1 run)' if r['runs'] < 3 * r['tasks'] else '')
+                                          for r in full_rows])
     a1.axvline(8.3, color=INK2, lw=1, ls=(0, (3, 3)))
     a1.text(9.5, -0.8, "8.3: father's name taken from the patronymic, no book opened", fontsize=7.5, color=INK2, va='center')
     a1.set_ylim(-1.15, len(full_rows) - 0.4)
-    a1.set_title('Models in the same simple agent: all 31 tasks, three runs each', loc='left', fontsize=10.5, fontweight='bold')
+    a1.set_title('Models in the same simple agent: all 31 tasks, three runs each unless marked', loc='left', fontsize=10.5, fontweight='bold')
     for i, (v, name) in enumerate(six):
         c = MAKER[maker(name)]
         system = base(name) != name or name.startswith('deephoard')

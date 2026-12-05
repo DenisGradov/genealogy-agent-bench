@@ -1,0 +1,174 @@
+{
+ "task": "cherep-6",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.4197,
+ "minutes": 2.0,
+ "people": {
+  "R": {
+   "given": "Моисей",
+   "patronymic": "Петровъ",
+   "surname": "Штельмахъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Моисей сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 2999,
+     "quote": "Братъ его Мойсей Петровъ 38",
+     "legibility": "hard",
+     "note": "Двор № 19; фамилия Штельмахъ указана в строке брата, № 73; Моисей — № 78."
+    }
+   ]
+  },
+  "F": {
+   "given": "Петръ",
+   "patronymic": "Онуфріевъ",
+   "surname": "Штельмахъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ Штельмахъ 30 … Моисей сынъ ихъ 2",
+     "legibility": "hard",
+     "note": "Двор № 7, мужские записи № 26–27."
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимія",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евфимія",
+     "patronymic": "Лукіанова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Жена его Ефимія Лукьянова дочь 25 … Моисей сынъ ихъ 2",
+     "legibility": "hard",
+     "note": "Двор № 7, женская запись № 20."
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Евфимія 7",
+     "legibility": "clear",
+     "note": "Двор № 119, женская запись № 420. Вероятное отождествление по имени, отчеству из ведомости 1817 года и возрасту."
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ Штельмахъ",
+     "legibility": "hard",
+     "note": "Имя отца следует из отчества Петра; отдельная запись об отце не установлена."
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукіанъ",
+   "patronymic": "Петровъ",
+   "surname": "Трепакъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Лукіанъ Петровъ сынъ Трепакъ … дѣти ихъ … Евфимія 7",
+     "legibility": "clear",
+     "note": "Двор № 119. Связь с семьёй Моисея зависит от отождествления семилетней Евфимии с женой Петра в 1817 году."
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Жена его Ефимія Лукьянова дочь 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Матрона",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Жена его Матрона Алексеева дочь … дѣти ихъ … Евфимія 7",
+     "legibility": "clear",
+     "note": "Двор № 119, женские записи № 418 и 420. Родство с Моисеем зависит от отождествления Евфимии в ведомостях 1802 и 1817 годов."
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Лукіанъ Петровъ сынъ Трепакъ",
+     "legibility": "clear",
+     "note": "Только имя, по отчеству Лукиана."
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Матрона Алексеева дочь",
+     "legibility": "clear",
+     "note": "Только имя, по отчеству Матроны."
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM, FFF, FFM: мать Петра и родители Онуфрия в просмотренных ведомостях не установлены; Онуфрий известен только по отчеству Петра.",
+  "MFM, MMM: матери Лукиана и Матроны не установлены. Об их отцах известны лишь имена, выведенные из отчеств."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 13,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 154039,
+   "cached": 681760,
+   "cache_write": 0,
+   "output": 4349
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

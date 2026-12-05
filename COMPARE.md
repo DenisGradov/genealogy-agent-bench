@@ -10,6 +10,7 @@ ternivka-1, ternivka-3, ternivka-18, pushkarna-1, pushkarna-5, cherep-5 (6 tasks
 |---|---|---|---|---|---|---|---|
 | codex-cli_gpt-6.2-astra | 84.0 | 0.0 | 4.0 | 3.04 | 8.1 | 1 | log checked |
 | deephoard-core-0.4dev_opus-5.5 | 77.0 | 0.0 | 4.0 | 11.10 | 21.0 | 1 | log checked |
+| simple-agent_gpt-6.2-sol | 71.0 | 1.0 | 2.0 | 0.71 | 3.5 | 1 |  |
 | simple-agent_claude-opus-5-5 | 57.7 | 0.0 | 0.3 | 0.90 | 2.2 | 3 |  |
 | simple-agent_claude-sonnet-5-5 | 40.0 | 0.3 | 0.3 | 0.51 | 2.5 | 3 |  |
 | simple-agent_claude-haiku-5-5 | 10.3 | 0.7 | 0.0 | 0.13 | 1.7 | 3 |  |
@@ -34,6 +35,7 @@ ternivka-1, pushkarna-5, cherep-5 (3 tasks).
 | System | Score % | Wrong ancestors | Overclaims | $ / task | Min / task | Runs | Offline check |
 |---|---|---|---|---|---|---|---|
 | codex-cli_gpt-6.2-astra | 76.9 | 0.0 | 3.0 | 3.04 | 7.9 | 1 | log checked |
+| simple-agent_gpt-6.2-sol | 75.0 | 1.0 | 2.0 | 0.58 | 3.1 | 1 |  |
 | antigravity_gemini-4-neon | 69.2 | 0.0 | 5.0 | – | – | 1 | no log |
 | simple-agent_claude-opus-5-5 | 62.2 | 0.0 | 0.3 | 0.84 | 2.3 | 3 |  |
 | deephoard-core-0.4dev_opus-5.5 | 61.5 | 0.0 | 4.0 | 10.28 | 19.4 | 1 | log checked |

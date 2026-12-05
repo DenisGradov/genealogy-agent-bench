@@ -1,0 +1,157 @@
+{
+ "task": "ternivka-15",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.0948,
+ "minutes": 4.0,
+ "people": {
+  "R": {
+   "given": "Данило",
+   "patronymic": "Романовъ",
+   "surname": "Ободовскій",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "side": "left",
+     "quote": "Романа Иванова отъ первой жены сыновья: Иванъ … Данило … 14",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Романъ",
+   "patronymic": "Ивановъ",
+   "surname": "Ободовскій",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "side": "left",
+     "quote": "Романъ Ивановъ Ободовскій … 50. Романа Иванова отъ первой жены сыновья: Иванъ … Данило … 14",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "Петра Иванова братъ Романъ Ивановъ Ободовскій … 28 … 32",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "right",
+     "quote": "Романа Иванова жена Анна",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "side": "left",
+     "quote": "Романа Иванова отъ первой жены сыновья: Иванъ … Данило",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 38,
+     "side": "right",
+     "quote": "Романа Иванова жена Марья … Романа Иванова отъ первой жены дочери: Марина",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Евстафіевъ",
+   "surname": "Ободовскій",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "25 Иванъ Евстафіевъ Ободовскій … 56 … умеръ 1796 года. Ивановы дѣти: Петръ … 18 … 34; Романъ … 12 … 28",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "Петра Иванова братъ Романъ Ивановъ Ободовскій … 28 … 32",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Прасковья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 607,
+     "side": "right",
+     "quote": "Петра Иванова мать Прасковья … 60",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "Петра Иванова братъ Романъ Ивановъ Ободовскій",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Ивановы дѣти: Петръ … Романъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Евстафій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 480,
+     "quote": "Иванъ Евстафіевъ Ободовскій",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "1795: the 1811 return gives prior-revision ages for Ivan and Roman, but the corresponding 1795 household was not located in DAKO_280-2-63.",
+  "The records located do not identify Anna's or Praskovya's parents, Ivan's mother, or Evstafiy's parents."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 23,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 348867,
+   "cached": 3182275,
+   "cache_write": 0,
+   "output": 7885
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

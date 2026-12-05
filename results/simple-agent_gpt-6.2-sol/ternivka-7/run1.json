@@ -1,0 +1,139 @@
+{
+ "task": "ternivka-7",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3993,
+ "minutes": 1.5,
+ "people": {
+  "R": {
+   "given": "Емельянъ",
+   "patronymic": "Николаевъ",
+   "surname": "Уманский",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "quote": "Николая андрѣева сынъ емельянъ … 13",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Николай",
+   "patronymic": "Андреевъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "quote": "Андрея петрова сынъ николай … 23 … 41; Николая андрѣева сынъ емельянъ … 13",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "quote": "андрея петрова сыновья … николай … 19 … 23",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Аксенья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "right",
+     "quote": "Николая андрѣева жена аксенья … 38",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "right",
+     "quote": "Николая андрѣева жена Ксенія … 20",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Андрей",
+   "patronymic": "Петровъ",
+   "surname": "Уманскій",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "quote": "Андрей петровъ уманскій … 60 … бѣжалъ 1821. Андрея петрова сынъ николай … 23 … 41",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "left",
+     "quote": "андрей петровъ уманскій … 56 … 60; андрея петрова сыновья … николай … 19 … 23",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 613,
+     "side": "right",
+     "quote": "андрея петрова жена марина … 56",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 45,
+     "side": "left",
+     "quote": "Андрей петровъ уманскій",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "The family was not located in the 1811 or 1795 volumes during this search. Петръ is inferred from Андрей’s patronymic; no separate entry for him was verified.",
+  "MF, MM and FFM: the located entries do not identify the parents of Аксенья (Ксенія) or the mother of Андрей. The parents of Марина were likewise not identified."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 13,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 145155,
+   "cached": 803366,
+   "cache_write": 0,
+   "output": 2870
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

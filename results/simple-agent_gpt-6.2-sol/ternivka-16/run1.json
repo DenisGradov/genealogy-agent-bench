@@ -1,0 +1,117 @@
+{
+ "task": "ternivka-16",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.2983,
+ "minutes": 1.4,
+ "people": {
+  "R": {
+   "given": "Ефимъ",
+   "patronymic": "Демидовъ",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "quote": "Демида федорова сынъ Ефимъ … 2.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Демидъ",
+   "patronymic": "Федоровъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "quote": "федора петрова сынъ Демидъ … 26. Демида федорова сынъ Ефимъ … 2.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Лукерія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "right",
+     "quote": "Демида федорова жена лукерія … 24.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Федоръ",
+   "patronymic": "Петровъ",
+   "surname": "Безвершенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "quote": "федоръ Петровъ Безвершенко … 58. федора петрова сынъ Демидъ … 26.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "right",
+     "quote": "федора петрова жена Пелагея … 56.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 46,
+     "side": "left",
+     "quote": "федоръ Петровъ Безвершенко",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "The relevant household entries were not located in the 1816, 1811, or 1795 volumes during this search. The 1834 entry does not identify the parents of Лукерія or Пелагея, or give a separate entry for Федоръ’s father."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 10,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 113722,
+   "cached": 376794,
+   "cache_write": 0,
+   "output": 3316
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

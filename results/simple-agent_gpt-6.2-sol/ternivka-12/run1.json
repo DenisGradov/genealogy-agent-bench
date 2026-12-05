@@ -1,0 +1,139 @@
+{
+ "task": "ternivka-12",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.0663,
+ "minutes": 3.5,
+ "people": {
+  "R": {
+   "given": "Елеазаръ",
+   "patronymic": "Никифоровъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Никифора Алексеева сынъ Елеазаръ … 12.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Никифоръ",
+   "patronymic": "Алексеевъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексея Григорьева сынъ Никифоръ … 16. умеръ 1827. Никифора Алексеева сынъ Елеазаръ … 12.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "Алексеевъ сынъ Никифоръ … 12 … 16.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Домка",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "right",
+     "quote": "Никифора Алексеева жена Домка … 29.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Алексей",
+   "patronymic": "Григорьевъ",
+   "surname": "Заграничный",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексей Григорьевъ Заграничный … 50 … 68. Алексея Григорьева сынъ Никифоръ … 16. умеръ 1827.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "Алексей Григорьевъ Заграничный … 46 … 50. Алексеевъ сынъ Никифоръ … 12 … 16.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "right",
+     "quote": "Алексея Григорьева жена Марья … 48.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 608,
+     "side": "left",
+     "quote": "Алексей Григорьевъ Заграничный",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 40,
+     "side": "left",
+     "quote": "Алексей Григорьевъ Заграничный",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: родители Домки не установлены; в ревизии 1834 года она названа только женой Никифора.",
+  "FFM и более ранние предки: запись этой семьи в предоставленных томах 1811 и 1795 годов не локализована. Имя Григория известно только по отчеству Алексея."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 20,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 362625,
+   "cached": 2748805,
+   "cache_write": 0,
+   "output": 6619
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

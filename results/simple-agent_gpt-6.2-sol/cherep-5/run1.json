@@ -1,0 +1,176 @@
+{
+ "task": "cherep-5",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3531,
+ "minutes": 1.7,
+ "people": {
+  "R": {
+   "given": "Іосифъ",
+   "patronymic": "Даніиловъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Даніиловъ Присяжнюкъ 38",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даніилъ",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ … жена его Марія Ильина дочь … Іосифъ сынъ ихъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62 … Іосифъ Даніиловъ Присяжнюкъ 38",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Ильина",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Иліева"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Ильина дочь … Іосифъ сынъ ихъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Иліева 61",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ 36 … дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ … Даніилъ Васильевъ сынъ Присяжнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его федора федорова дочь 32 … дѣти ихъ даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Илія",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "жена его Марія Ильина дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "жена его Марія Иліева",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій василіевъ сынъ присяжнюкъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его федора федорова дочь",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FFM и MM: имена матерей Василия Васильева и Марии не установлены по представленным ведомостям.",
+  "FFF, FMF и MF: известны только имена из отчеств детей; отдельных записей, надёжно устанавливающих их полные имена и родителей, не найдено."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 11,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 130192,
+   "cached": 542750,
+   "cache_write": 0,
+   "output": 3844
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

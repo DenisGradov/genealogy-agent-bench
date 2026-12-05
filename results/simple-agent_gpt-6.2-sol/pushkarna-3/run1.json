@@ -1,0 +1,236 @@
+{
+ "task": "pushkarna-3",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.2988,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Матвеевъ",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "22. Матвей Ивановъ сынъ Начовка … Матвеевы дети Осипъ … Степанъ … 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 858,
+     "quote": "19. Осипъ Матвеевъ Начовка … Осипа Матвеева братъ Степанъ Матвеевъ Начовка … 16",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Матвей",
+   "patronymic": "Ивановъ",
+   "surname": "Начовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "22. Матвей Ивановъ сынъ Начовка … 32 … умеръ 1798 года … Матвеевы дети Осипъ … Степанъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "quote": "Матвей Ивановъ сынъ Ночовка … 19 … 32 … Осипъ … 2",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 500,
+     "side": "left",
+     "quote": "Матвей Ивановъ снъ Ночовенко … 19",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Еврония",
+   "patronymic": "Григорьева",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Евфония"
+    },
+    {
+     "given": "Евфрония"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "quote": "у него жена Ефросинья Федорова дочь … умре въ 1790 году … у него второбрачная жена Евронія Григорьева дочь … 31",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 848,
+     "side": "right",
+     "quote": "Матвеевы дети … Степанъ … 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Степановъ",
+   "surname": "Ночовка",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 499,
+     "side": "right",
+     "quote": "Иванъ Степановъ снъ Ночовка … 60",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 500,
+     "side": "left",
+     "quote": "Матвей Ивановъ снъ Ночовенко … 19",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "Иванъ Степановъ сынъ Ночовка … 60 … умеръ 1792 году",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "quote": "Матвей Ивановъ сынъ Ночовка … 19 … 32",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Демянова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 499,
+     "side": "right",
+     "quote": "Иванъ Степановъ снъ Ночовка … у него жена Евдохия Демянова дочь … 59",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "у него жена Евдокия Демянова дочь … 59 … умре въ 1790 году",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Григорий",
+   "patronymic": "",
+   "surname": "Хмеленко",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "surname": "Хмеленок"
+    },
+    {
+     "surname": "Хмеленка"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 243,
+     "side": "left",
+     "quote": "Евронія Григорьева дочь … взятая Хотмыжской округи … подданнаго Григорья Хмеленка",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 499,
+     "side": "right",
+     "quote": "Иванъ Степановъ снъ Ночовка",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "Иванъ Степановъ сынъ Ночовка",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Демянъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 499,
+     "side": "right",
+     "quote": "у него жена Евдохия Демянова дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 242,
+     "side": "right",
+     "quote": "у него жена Евдокия Демянова дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Для прямого подтверждения имени матери нужна метрическая запись о рождении Степана около 1796 года. В сказке 1795 года названа вторая жена Матвея; ревизия 1811 года перечисляет только мужчин.",
+  "Для проверки семьи Григория Хмеленко и установления матери Евронии нужна отдельная сказка по слободе Хотмыжской округи, откуда была взята вторая жена Матвея. В записи о переселении братьев в 1813 году названа слобода Ивановка Хотмыжского уезда Курской губернии (DAKhO_31-141-145, кадр 858).",
+  "Фамилии и отчества Степана, отца Ивана, и Демьяна, отца Евдокии, не установлены: известны лишь имена из отчеств. Матери Ивана и Евдокии не установлены; для продолжения нужны более ранние ревизии."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 11,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 102947,
+   "cached": 386214,
+   "cache_write": 0,
+   "output": 5433
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

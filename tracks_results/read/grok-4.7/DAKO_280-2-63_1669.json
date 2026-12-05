@@ -1,1 +1,1 @@
-{"volume": "DAKO_280-2-63", "frame": 1669, "system": "grok-4.7", "error": "APITimeoutError: Request timed out.", "cost_usd": 0.0}
+{"volume": "DAKO_280-2-63", "frame": 1669, "system": "grok-4.7", "error": "APITimeoutError: Request timed out.", "cost_usd": 0.0, "max_out": 16000}

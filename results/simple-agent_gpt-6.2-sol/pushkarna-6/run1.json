@@ -1,0 +1,179 @@
+{
+ "task": "pushkarna-6",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.4156,
+ "minutes": 1.7,
+ "people": {
+  "R": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Васильевъ сынъ Яковъ … 3",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "277. Василій Якимовъ Кнуренко … Васильевы сыновья Яковъ … 3 … 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Якимовъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "277. Василій Якимовъ Кнуренко … Васильевы сыновья Яковъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимовы дѣти … Василій … 10 … 26 … Васильевъ сынъ Яковъ … 3",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "277. Василія Якимова жена Матрена … 28",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "277. Василій Якимовъ Кнуренко … Васильевы сыновья Яковъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Якимъ",
+   "patronymic": "Артемовъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "332. Якимъ Артемовъ сынъ Кнуренко … Якимовы дѣти … Василій … 10 … 26",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко … рожденные послѣ ревизіи сыновья Дмитрей … 12, Василій … 10",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ снъ Кнуренко … 26",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федосія",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "у него жена Федосія Петрова дочь … 25 … умерла въ 791 году; у него второбрачная жена … рожденные послѣ ревизіи сыновья Дмитрей … 12, Василій … 10",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ снъ Кнуренко … жена ево … Петрова дочь … 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Артемъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ снъ Кнуренко",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимъ Артемовъ сынъ Кнуренко",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "у него жена Федосія Петрова дочь",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: Матрена названа женой Василия в 1816 г.; прямого указания, что она мать Якова, нет. Её отчество, девичья фамилия и родители не установлены.",
+  "FM: Федосия Петрова — вероятная мать Василия: ему 10 лет в 1795 г., а её смерть отмечена в 1791 г. В той же сказке у Якима записана второбрачная жена; мать Василия по имени не указана.",
+  "FFF и FMF: Артем и Петр известны по отчествам своих детей; отдельных записей, позволяющих установить их полные имена или родителей, не найдено."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 12,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 150679,
+   "cached": 730506,
+   "cache_write": 0,
+   "output": 4121
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

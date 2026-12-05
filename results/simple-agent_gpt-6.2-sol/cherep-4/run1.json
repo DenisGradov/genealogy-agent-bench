@@ -1,0 +1,195 @@
+{
+ "task": "cherep-4",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3528,
+ "minutes": 1.8,
+ "people": {
+  "R": {
+   "given": "Несторъ",
+   "patronymic": "Никитовъ",
+   "surname": "Матохнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ — 34",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавріиловъ",
+   "surname": "Матухнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ — 34",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавріиловъ сынъ Матухнюкъ — 26",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гавріилъ петровъ сынъ Матухнюкъ ... дѣти ихъ Никита ... Тимоѳей",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Никитова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавріиловъ сынъ Матухнюкъ ... жена Марія Никитова ... Ѳеодосій сынъ ихъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гавріилъ",
+   "patronymic": "Петровъ",
+   "surname": "Матухнюкъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Васильевъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гавріилъ петровъ сынъ Матухнюкъ ... жена его евдокія иванова дочь ... дѣти ихъ Никита ... Тимоѳей",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гавріилъ Васильевъ сынъ Матухнюкъ ... жена его Евдокія Іоаннова дочь ... дѣти ихъ Тимоѳей ... Никита Гавріиловъ сынъ Матухнюкъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3026,
+     "quote": "Тимоѳей Гавріиловъ Матохнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокія",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его евдокія иванова дочь ... дѣти ихъ Никита ... Тимоѳей",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Евдокія Іоаннова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Василій"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гавріилъ петровъ сынъ Матухнюкъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гавріилъ Васильевъ сынъ Матухнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его евдокія иванова дочь",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена его Евдокія Іоаннова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "жена Марія Никитова",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F, M: между ведомостями 1817 и 1855 годов нет записи, где Нестор назван ребёнком Никиты Гавриилова и Марии Никитовой.",
+  "FFF: отчество Гавриила в двух ведомостях расходится; отдельная запись, разрешающая это расхождение, не найдена.",
+  "MM, FFM, FMM: матери Марии, Гавриила и Евдокии не установлены. Отцы Марии и Евдокии известны только по их отчествам; уверенно отождествить их с конкретными домохозяевами не удалось."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 11,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 130250,
+   "cached": 478631,
+   "cache_write": 0,
+   "output": 4448
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

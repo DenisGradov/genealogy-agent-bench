@@ -1,0 +1,153 @@
+{
+ "task": "ternivka-17",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3678,
+ "minutes": 1.5,
+ "people": {
+  "R": {
+   "given": "Максимъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "quote": "Андрея ильина сыновья: Антонъ … Максимъ … 3.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Ильинъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "quote": "Илья даниловъ мельниченко … Ильи данилова сыновья: … Андрей … 12. … 30. Андрея ильина сыновья: … Максимъ … 3.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "quote": "ильи данилова сыновья … андрей … 8. … 12.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Афросиния",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ефросиния"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "right",
+     "quote": "Андрея Ильина жена: Афросиния … 31",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Илья",
+   "patronymic": "Даниловъ",
+   "surname": "Мельниченко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "quote": "Илья даниловъ мельниченко … 55. умеръ 1833. Ильи данилова сыновья: … Андрей … 12. … 30.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "quote": "илья даниловъ мельниченко … 51. … 55. ильи данилова сыновья … андрей … 8. … 12.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "right",
+     "quote": "ильи данилова жена Анна … 48.",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "quote": "ильи данилова сыновья … андрей … 12.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Данило",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 31,
+     "side": "left",
+     "quote": "Илья даниловъ мельниченко",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 603,
+     "side": "left",
+     "quote": "илья даниловъ мельниченко … ильи данилова братъ григорій даниловъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF/MM: the 1834 entry gives only the name of Андрей Ильинъ’s wife, not her parents.",
+  "FMF/FMM and FFM: no parental links established in the entries located.",
+  "FFF: Данило is inferred from the patronymic, not found in a separate entry. The family's original entries in the 1795 and 1811 volumes were not located; the 1816 entry gives ages from the preceding revision."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 12,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 138217,
+   "cached": 602740,
+   "cache_write": 0,
+   "output": 3105
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

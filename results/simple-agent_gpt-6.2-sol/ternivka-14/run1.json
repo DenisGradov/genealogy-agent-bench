@@ -1,0 +1,145 @@
+{
+ "task": "ternivka-14",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.0086,
+ "minutes": 3.3,
+ "people": {
+  "R": {
+   "given": "Ефимъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Андрея Романова сыновья: Семенъ … Ефимъ … 13",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Андрей",
+   "patronymic": "Романовъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романа Алексеева сынъ Андрей … 29 … умеръ 1823. Андрея Романова сыновья: Семенъ … Ефимъ … 13",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "quote": "Романовъ сынъ Андрей … 25 … 29",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Евфимья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Ефимія"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "right",
+     "quote": "Андрея Романова жена Евфимья … 45",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "quote": "Андрея Романова жена Ефимія … 27",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Романъ",
+   "patronymic": "Алексеевъ",
+   "surname": "Порожний",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожний … 59 … Бѣжалъ 1817. Романа Алексеева сынъ Андрей",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожний … 55 … 59 … Романовъ сынъ Андрей",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 618,
+     "side": "right",
+     "quote": "Романа Алексеева жена Катерина … 50",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 53,
+     "side": "left",
+     "quote": "Романъ Алексеевъ Порожний",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Запись семьи Порожних в сказках 1811 и 1795 годов не найдена; прежние возрасты Романа и Андрея указаны в сказке 1816 года.",
+  "Родители жены Андрея и жены Романа в найденных записях не названы. Отец Романа известен только по отчеству Романа."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 18,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 346437,
+   "cached": 2558603,
+   "cache_write": 0,
+   "output": 5987
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

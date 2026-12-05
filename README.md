@@ -50,22 +50,23 @@ hands in `result.json`).
 
 | Scorer | Task set | Tasks | Latest run | End-to-end runs | Reading frames | Linking runs |
 |---|---|---|---|---|---|---|
-| 1.0 | 1.0 | 31 | 2026-12-05 | 342 | 478 | 799 |
+| 1.0 | 1.0 | 31 | 2026-12-05 | 360 | 481 | 800 |
 
 | System | Whole | Find | Read | Link | Honest | $ / right ancestor |
 |---|---|---|---|---|---|---|
+| gpt-6.2-sol | 68.4¹ | 78.3¹ | 80.6 | 87.9 | 89.7¹ | 0.12 |
 | claude-opus-5-5 | 65.3 | 69.7 | 89.7 | 67.4 | 94.4 | 0.21 |
 | claude-sonnet-5-5 | 43.7 | 60.6 | 83.0 | 58.6 | 89.7 | 0.15 |
 | claude-haiku-5-5 | 5.6 | 17.3 | 50.2 | 40.7 | 76.8 | 0.21 |
 | claude-fable-5-2 | – | – | 88.5 | 76.8 | – | – |
 | gemini-4-carbon | – | – | 86.0 | 86.6 | – | – |
-| gpt-6.2-sol | – | – | 80.6 | 87.9 | – | – |
 | gemini-3.8-flash | – | – | 76.5 | 60.1 | – | – |
 | claude-opus-4-8 | – | – | 74.5 | 63.6 | – | – |
 | gemini-3.1-pro-preview | – | – | 69.6 | 65.7 | – | – |
 | qwen4-max | – | – | 60.7 | 71.0 | – | – |
+| grok-4.7 | – | – | – | 84.1 | – | – |
 | kimi-k3.1-pro | – | – | 42.5 | 78.0 | – | – |
-| grok-4.3 | – | – | – | 33.1 | – | – |
+| grok-4.3 | – | – | 40.5 | 33.1 | – | – |
 | gpt-5.4 | – | – | 32.2 | 27.5 | – | – |
 | mistral-large-4-0 | – | – | 32.0 | 66.7 | – | – |
 | deepseek-flash | – | – | 29.8 | 80.1 | – | – |
@@ -79,7 +80,7 @@ hands in `result.json`).
 | claude-opus-5-5_effort-high | – | – | – | 72.5 | – | – |
 | deepseek-v4-pro | – | – | – | 69.4 | – | – |
 
-A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). Every model ran at its API default effort (GPT-5.4 answers without reasoning at its default). Full table: [PROFILE.md](PROFILE.md).
+A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). Every model ran at its API default effort (GPT-5.4 answers without reasoning at its default). Full table: [PROFILE.md](PROFILE.md). ¹ One run per task instead of three: the number moves by a few points between runs.
 
 Systems run on a few tasks only (engines, coding agents) are compared on exactly the same tasks:
 
@@ -90,6 +91,7 @@ ternivka-1, ternivka-3, ternivka-18, pushkarna-1, pushkarna-5, cherep-5 (6 tasks
 |---|---|---|---|---|---|---|---|
 | codex-cli_gpt-6.2-astra | 84.0 | 0.0 | 4.0 | 3.04 | 8.1 | 1 | log checked |
 | deephoard-core-0.4dev_opus-5.5 | 77.0 | 0.0 | 4.0 | 11.10 | 21.0 | 1 | log checked |
+| simple-agent_gpt-6.2-sol | 71.0 | 1.0 | 2.0 | 0.71 | 3.5 | 1 |  |
 | simple-agent_claude-opus-5-5 | 57.7 | 0.0 | 0.3 | 0.90 | 2.2 | 3 |  |
 | simple-agent_claude-sonnet-5-5 | 40.0 | 0.3 | 0.3 | 0.51 | 2.5 | 3 |  |
 | simple-agent_claude-haiku-5-5 | 10.3 | 0.7 | 0.0 | 0.13 | 1.7 | 3 |  |

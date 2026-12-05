@@ -1,0 +1,132 @@
+{
+ "task": "ternivka-9",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.4175,
+ "minutes": 1.7,
+ "people": {
+  "R": {
+   "given": "Тарасъ",
+   "patronymic": "Карповъ",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Карпа иванова сынъ тарасъ … 2.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Карпъ",
+   "patronymic": "Ивановъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Ивана Лукьянова сыновья: матьвѣй … Карпъ … 29. Карпа иванова сынъ тарасъ … 2.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "ивана лукьянова другіе сыновья Карпъ … 7 … 11.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Агафья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "right",
+     "quote": "Карпа иванова жена Агафья … 24.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Иванъ",
+   "patronymic": "Лукьяновъ",
+   "surname": "Головатый",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Иванъ Лукьяновъ Головатый … 50. … умеръ 1832. Ивана Лукьянова сыновья: матьвѣй … Карпъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "иванъ лукьяновъ головатый … 46. … 50 … ивана лукьянова другіе сыновья Карпъ … 7 … 11.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Аксинья",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "right",
+     "quote": "ивана лукьянова жена аксинья … 49.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Лукьянъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 50,
+     "side": "left",
+     "quote": "Иванъ Лукьяновъ Головатый",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "иванъ лукьяновъ головатый",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "Родители Агафьи и Аксиньи в найденных записях не названы; сами женщины записаны как жёны, а не как матери искомых детей.",
+  "Лукьян известен только по отчеству Ивана; его жена, отчество и родители не установлены. Запись семьи в книгах 1811 и 1795 годов не локализована; возраст за предыдущую ревизию известен из записи 1816 года."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 14,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 148871,
+   "cached": 856122,
+   "cache_write": 0,
+   "output": 3414
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

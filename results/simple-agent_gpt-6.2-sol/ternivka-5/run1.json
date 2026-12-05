@@ -1,0 +1,140 @@
+{
+ "task": "ternivka-5",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3678,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Андрей",
+   "patronymic": "Григорьевъ",
+   "surname": "Зосичъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Григорія Ефимова сынъ Андрей … 6.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Григорій",
+   "patronymic": "Ефимовъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Ефима Павлова сынъ Григорій … 16. … 34. Григорія Ефимова сынъ Андрей … 6.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Ефима Павлова сыновья Григорій … 12. … 16.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Настасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "quote": "Григорія Ефимова жена Настасья … 32.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Ефимъ",
+   "patronymic": "Павловъ",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Лукьянъ Павловъ Зосичъ … Лукьяна братъ Ефимъ Павловъ … Ефима Павлова сынъ Григорій",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Лукьяновъ братъ Ефимъ Павловъ … Ефима Павлова сыновья Григорій",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анастасья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "right",
+     "quote": "Ефима Павлова жена Анастасья … 40.",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Павелъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Лукьянъ Павловъ Зосичъ … Лукьяна братъ Ефимъ Павловъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Лукьянъ Павловъ Зосичъ … Лукьяновъ братъ Ефимъ Павловъ",
+     "legibility": "hard"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: запись 1834 года называет Настасью женой Григория, но не называет её родителей.",
+  "FMF, FMM: запись 1816 года называет Анастасью женой Ефима, но не называет её родителей.",
+  "FFM и более ранние поколения: семейная запись в томах 1811 и 1795 годов не установлена; Павел известен только по отчествам Лукьяна и Ефима."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 12,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 134329,
+   "cached": 611342,
+   "cache_write": 0,
+   "output": 3800
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

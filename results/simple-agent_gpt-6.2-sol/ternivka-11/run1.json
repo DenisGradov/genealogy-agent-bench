@@ -1,0 +1,133 @@
+{
+ "task": "ternivka-11",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 1.047,
+ "minutes": 3.4,
+ "people": {
+  "R": {
+   "given": "Давыдъ",
+   "patronymic": "Васильевъ",
+   "surname": "Алексѣенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Василія Степанова сынъ Давыдъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Степановъ",
+   "surname": "Алексѣенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Степана Алексѣева другой сынъ Василій ... Василія Степанова сынъ Давыдъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "Степановъ другой сынъ Василій",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Фекла",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "right",
+     "quote": "Василія Степанова жена Фекла",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "Алексѣевъ",
+   "surname": "Алексѣенко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Степанъ Алексѣевъ Алексѣенко ... Степана Алексѣева другой сынъ Василій",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "left",
+     "quote": "Степанъ Алексѣевъ Алексѣенко ... Степановъ другой сынъ Василій",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Катерина",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 617,
+     "side": "right",
+     "quote": "Степана Алексѣева жена Катерина",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Алексѣй",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 52,
+     "side": "left",
+     "quote": "Степанъ Алексѣевъ Алексѣенко",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: Фекла названа женой Василия, но её родители в найденной записи не указаны.",
+  "FMF, FMM: Катерина названа женой Степана, но её родители в найденной записи не указаны.",
+  "FFM и более ранние предки: нужная семья в сказках 1795 и 1811 годов не найдена; имя отца Степана известно только по отчеству."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 21,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 350597,
+   "cached": 2882550,
+   "cache_write": 0,
+   "output": 5751
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}
