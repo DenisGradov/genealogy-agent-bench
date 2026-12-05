@@ -224,10 +224,10 @@ the village name is not unique in the guberniya.
 | Model | Uezd withheld, % | Questions | Files found, % | Answer not wrong, % |
 |---|---|---|---|---|
 | gemini-3.8-flash | 95.8 | 24 | 95.8 | 95.8 |
-| gpt-6.2-sol | 90.9 | 11 | – | – |
+| gpt-6.2-sol | 90.9 | 11 | 90.9 | 90.9 |
 | claude-opus-5-5 | 64.6 | 24 | 87.5 | 64.6 |
-| gpt-6-luna | 62.5 | 24 | – | – |
-| grok-4.7 | 57.1 | 7 | – | – |
+| gpt-6-luna | 62.5 | 24 | 62.5 | 62.5 |
+| grok-4.7 | 57.1 | 7 | 57.1 | 62.9 |
 | claude-haiku-5-5 | 25.0 | 24 | 81.1 | 26.2 |
 
 One run per question. gpt-6.2-sol and grok-4.7 stopped early (credit and
