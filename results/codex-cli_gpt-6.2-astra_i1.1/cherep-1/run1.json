@@ -1,0 +1,167 @@
+{
+ "task": "cherep-1",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 3.0,
+ "minutes": 10.2,
+ "people": {
+  "R": {
+   "given": "Никита",
+   "patronymic": "Василіевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Василіевъ Кривенчукъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "дѣти ихъ Никита",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Стефановъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василій Стефановъ сынъ Кривенчукъ … дѣти ихъ Никита",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Василіевъ Кривенчукъ … Отецъ его Василій Стефановъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасія",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Акилина"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его … дочь … дѣти ихъ Никита",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасія [?] … дочь",
+     "legibility": "marginal"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Василіевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ василіевъ сынъ кривенчукъ … жена его ксенія феодорова дочь … дѣти ихъ афанасій василій иванъ максимъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василій Стефановъ сынъ Кривенчукъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксенія",
+   "patronymic": "Феодорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "жена его ксенія феодорова дочь … дѣти ихъ афанасій василій иванъ максимъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ василіевъ сынъ кривенчукъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Василіевъ сынъ Кривенчукъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Феодоръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "жена его ксенія феодорова дочь",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: В ведомости 1817 года (кадр 1383) Никита записан среди детей супругов. Чтение имени матери неуверенное. В ее отчестве возможно чтение «Кирилова», но буквы сливаются. С родительским двором в ведомости 1802 года отождествить ее не удалось.",
+  "FFM, FMM: В записи 1802 года (кадр 1736) указаны отчества Стефана и Ксении. Их матери в этой записи не названы.",
+  "FFF, FMF: Имена Василій и Феодоръ восстанавливаются по отчествам детей. Для установления их собственных родителей нужны более ранние записи."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 175,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 3778163,
+   "cached_input_tokens": 3654912,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 13733,
+   "reasoning_output_tokens": 8037
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

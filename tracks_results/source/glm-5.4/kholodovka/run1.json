@@ -1,0 +1,18 @@
+{
+ "item": "kholodovka",
+ "system": "glm-5.4 (source track)",
+ "cost_usd": 0.15077,
+ "minutes": 3.99,
+ "files": [
+  "DAKhmO_315-1-6677",
+  "DAKhmO_315-1-6730",
+  "DAKhmO_315-1-6779"
+ ],
+ "tokens": {
+  "input": 209,
+  "cached": 13120,
+  "cache_write": 0,
+  "output": 30024
+ },
+ "error": null
+}

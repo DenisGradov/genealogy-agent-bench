@@ -12,6 +12,7 @@ sys.path.insert(0, ROOT)
 import score  # noqa: E402
 
 SETS = [('Six tasks of three places', ['ternivka-1', 'ternivka-3', 'ternivka-18', 'pushkarna-1', 'pushkarna-5', 'cherep-5']),
+        ('23 tasks (the others ran instruction 1.0, codex-cli …_i1.1 ran 1.1)', ['cherep-1', 'cherep-2', 'cherep-3', 'cherep-4', 'cherep-5', 'cherep-6', 'pushkarna-1', 'pushkarna-2', 'pushkarna-3', 'pushkarna-4', 'pushkarna-5', 'pushkarna-6', 'pushkarna-7', 'ternivka-1', 'ternivka-2', 'ternivka-3', 'ternivka-4', 'ternivka-5', 'ternivka-7', 'ternivka-8', 'ternivka-11', 'ternivka-12', 'ternivka-18']),
         ('Five tasks (without cherep-5)', ['ternivka-1', 'ternivka-3', 'ternivka-18', 'pushkarna-1', 'pushkarna-5']),
         ('Three tasks, one per place', ['ternivka-1', 'pushkarna-5', 'cherep-5'])]
 

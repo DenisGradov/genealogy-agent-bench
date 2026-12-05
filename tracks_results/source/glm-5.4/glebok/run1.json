@@ -1,0 +1,17 @@
+{
+ "item": "glebok",
+ "system": "glm-5.4 (source track)",
+ "cost_usd": 0.04032,
+ "minutes": 0.7,
+ "files": [
+  "DAKhmO_315-1-6963",
+  "DAKhmO_315-1-7029"
+ ],
+ "tokens": {
+  "input": 205,
+  "cached": 13120,
+  "cache_write": 0,
+  "output": 4924
+ },
+ "error": null
+}

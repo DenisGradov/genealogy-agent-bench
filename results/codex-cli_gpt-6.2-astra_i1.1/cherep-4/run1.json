@@ -1,0 +1,194 @@
+{
+ "task": "cherep-4",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 3.32,
+ "minutes": 7.5,
+ "people": {
+  "R": {
+   "given": "Несторъ",
+   "patronymic": "Никитовъ",
+   "surname": "Матохнюкъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Никитинъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ 34",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Никита",
+   "patronymic": "Гавриловъ",
+   "surname": "Матухнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3027,
+     "quote": "Несторъ Никитовъ Матохнюкъ 34",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавриловъ сынъ Матухнюкъ 26",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46 / Жена его евдокіа иванова дочь 40 / дѣти ихъ / Никита 9 / Тимофей 7 / Евфиміа 8",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3026,
+     "quote": "Тимофей Гавриловъ Матохнюкъ 60",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Никитина",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Никитова"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавриловъ сынъ Матухнюкъ 26 … жена Марія Никитина 20",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Гаврилъ",
+   "patronymic": "Петровъ",
+   "surname": "Матухнюкъ",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Васильевъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46 / Жена его евдокіа иванова дочь 40 / дѣти ихъ / Никита 9 / Тимофей 7 / Евфиміа 8",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гаврилъ Васильевъ сынъ Матухнюкъ … дѣти ихъ Тимофей … Никита Гавриловъ сынъ Матухнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокіа",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ 46 / Жена его евдокіа иванова дочь 40 / дѣти ихъ / Никита 9 / Тимофей 7 / Евфиміа 8",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Никита",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Никита Гавриловъ сынъ Матухнюкъ 26 … жена Марія Никитина 20",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Василій"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Гаврилъ петровъ сынъ матухнюкъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1398,
+     "quote": "Гаврилъ Васильевъ сынъ Матухнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1763,
+     "quote": "Жена его евдокіа иванова дочь",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "F, M — В 1855 году Несторъ записан со своей женой и детьми. Его отчество, фамилия и соседство с Тимофеем Гавриловым связывают его с семьёй Никиты из росписи 1817 года. Росписи за детские годы Нестора в наборе нет. Марія названа женой Никиты до рождения Нестора.",
+  "MF, MM — Имя отца Маріи выводится лишь из её отчества. Её девичья фамилия и мать в записи 1817 года не указаны. В том же приходе записана и другая замужняя Марія с таким отчеством (1817, кадр 1390), поэтому детскую запись нельзя выбрать по одному имени и возрасту.",
+  "FFF — В 1802 году у Гаврила отчество Петровъ, в 1817 году — Васильевъ. Более ранней росписи, в которой Гаврилъ записан ребёнком с родителями, в наборе нет.",
+  "FFM, FMM — Матери Гаврила и Евдокіи не названы. Об отце Евдокіи известно лишь имя из её отчества в росписи 1802 года."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 59,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 4952339,
+   "cached_input_tokens": 4824704,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 9140,
+   "reasoning_output_tokens": 4736
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

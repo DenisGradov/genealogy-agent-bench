@@ -1,0 +1,174 @@
+{
+ "task": "cherep-5",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 2.84,
+ "minutes": 6.5,
+ "people": {
+  "R": {
+   "given": "Іосифъ",
+   "patronymic": "Даніиловъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Іосифъ Даніиловъ Присяжнюкъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ … жена его Марія … Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Даніилъ",
+   "patronymic": "Васильевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ … жена его Марія … Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Васильевъ Присяжнюкъ … жена его Марія Иванова … Іосифъ Даніиловъ Присяжнюкъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36 / Жена его Федора Федорова дочь 32 / дѣти ихъ / Даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марія",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ … жена его Марія … Іосифъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Васильевъ Присяжнюкъ … жена его Марія Иванова … Іосифъ Даніиловъ Присяжнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Василіевъ",
+   "surname": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36 / Жена его Федора Федорова дочь 32 / дѣти ихъ / Даніилъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ … Даніилъ Васильевъ сынъ Присяжнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Федора",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36 / Жена его Федора Федорова дочь 32 / дѣти ихъ / Даніилъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "quote": "Даніилъ Васильевъ Присяжнюкъ … жена его Марія Иванова",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "quote": "Жена его Федора Федорова дочь 32",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, FFF, FMF — имена выведены из отчеств. Отдельных записей, позволяющих установить, какой именно Иванъ, Василій или Федоръ был отцом, в этих росписях не найдено.",
+  "MM, FFM, FMM — матери Маріи Ивановой, Василія Василіева и Федоры Федоровой не установлены. Самая ранняя из данных росписей относится к 1802 году."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 55,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 4256616,
+   "cached_input_tokens": 4146560,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 7569,
+   "reasoning_output_tokens": 3350
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

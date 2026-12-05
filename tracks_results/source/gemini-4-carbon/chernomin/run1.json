@@ -1,0 +1,26 @@
+{
+ "item": "chernomin",
+ "system": "gemini-4-carbon (source track)",
+ "cost_usd": 0.14639,
+ "minutes": 0.77,
+ "files": [
+  "DAKhmO_315-1-6993",
+  "DAKhmO_315-1-7281",
+  "DAKhmO_315-1-6862",
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6671",
+  "DAKhmO_315-1-7864",
+  "DAKhmO_315-1-11817",
+  "DAKhmO_315-1-12011",
+  "DAKhmO_315-1-12143"
+ ],
+ "tokens": {
+  "input": 14897,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 4340
+ },
+ "error": null
+}

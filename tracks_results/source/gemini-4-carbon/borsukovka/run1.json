@@ -1,0 +1,19 @@
+{
+ "item": "borsukovka",
+ "system": "gemini-4-carbon (source track)",
+ "cost_usd": 0.28581,
+ "minutes": 1.99,
+ "files": [
+  "DAKhmO_315-1-6740",
+  "DAKhmO_315-1-6731",
+  "DAKhmO_315-1-6712",
+  "DAKhmO_315-1-6707"
+ ],
+ "tokens": {
+  "input": 14898,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 11311
+ },
+ "error": null
+}

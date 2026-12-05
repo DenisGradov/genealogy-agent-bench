@@ -1,0 +1,20 @@
+{
+ "item": "cheremoshnoe",
+ "system": "glm-5.4 (source track)",
+ "cost_usd": 0.0919,
+ "minutes": 2.29,
+ "files": [
+  "DAKhmO_315-1-8827",
+  "DAKhmO_315-1-11862",
+  "DAKhmO_315-1-11834",
+  "DAKhmO_315-1-8721",
+  "DAKhmO_315-1-8724"
+ ],
+ "tokens": {
+  "input": 209,
+  "cached": 13120,
+  "cache_write": 0,
+  "output": 16646
+ },
+ "error": null
+}

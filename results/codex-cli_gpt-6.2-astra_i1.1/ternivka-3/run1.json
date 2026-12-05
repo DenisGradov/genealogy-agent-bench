@@ -1,0 +1,167 @@
+{
+ "task": "ternivka-3",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 3.95,
+ "minutes": 9.6,
+ "people": {
+  "R": {
+   "given": "Каленикъ",
+   "patronymic": "Яковлевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ васильевъ Третякъ … Его же отъ второй жены сыновья: Семеонъ … Яковъ … Каленикъ … 1.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Яковъ",
+   "patronymic": "Васильевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ васильевъ Третякъ … Его же отъ второй жены сыновья: Семеонъ … Яковъ … Каленикъ … 1.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "left",
+     "quote": "Яковъ васильевъ третякъ … 22 … 26 … Якова васильева братъ федоръ васильевъ … 20 … 24",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федосья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "left",
+     "quote": "Яковъ васильевъ Третякъ … Его же отъ второй жены сыновья: Семеонъ … Яковъ … Каленикъ … 1.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 25,
+     "side": "right",
+     "quote": "Якова васильева жена федосья … 37. Его же отъ второй жены дочери: Авдотья … федосья … Прасковья",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 599,
+     "side": "right",
+     "quote": "якова васильева жена Анна … 23",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Прохорьевъ",
+   "surname": "Третякъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Василий прохорьевъ третякъ … 40. У него Жена авдотья федорова … 38. У нихъ дѣти … Сыны … иванъ … 16. Яковъ … 6. федоръ … 4. матвѣй … 2.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Василій Прохорьевъ третякъ … 40. Умеръ 1809 года",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 473,
+     "quote": "Васильевы Дѣти: Иванъ … Яковъ … 6 … 22. Федоръ … 4 … 20. Матвѣй",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Василий прохорьевъ третякъ … 40. У него Жена авдотья федорова … 38. У нихъ дѣти … Сыны … иванъ … 16. Яковъ … 6. федоръ … 4. матвѣй … 2.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Прохоръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "Василий прохорьевъ третякъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 472,
+     "quote": "Василій Прохорьевъ третякъ … 40. Умеръ 1809 года",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1658,
+     "quote": "У него Жена авдотья федорова",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MF, MM: В 1834 году Каленикъ назван сыном Якова от второй жены. В женской половине той же семьи женой Якова записана Федосья, без отчества, девичьей фамилии и имён родителей. В 1816 году женой Якова была Анна.",
+  "FFF, FFM: Имя Прохоръ выводится из отчества Василия. Отдельной записи, связывающей Василия с семьёй Прохора и называющей его мать, в данных книгах не найдено.",
+  "FMF, FMM: Имя Федоръ выводится из отчества Авдотьи. Её мать и семья её отца не установлены. До сказки 1795 года книг в наборе нет."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 80,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 6547116,
+   "cached_input_tokens": 6422784,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 9679,
+   "reasoning_output_tokens": 3343
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

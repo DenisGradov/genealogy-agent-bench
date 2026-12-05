@@ -1,0 +1,19 @@
+{
+ "item": "florino",
+ "system": "glm-5.4 (source track)",
+ "cost_usd": 0.14343,
+ "minutes": 4.23,
+ "files": [
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6862"
+ ],
+ "tokens": {
+  "input": 201,
+  "cached": 13120,
+  "cache_write": 0,
+  "output": 28360
+ },
+ "error": null
+}

@@ -1,0 +1,18 @@
+{
+ "item": "krasnostavtsy",
+ "system": "glm-5.4 (source track)",
+ "cost_usd": 0.04562,
+ "minutes": 0.83,
+ "files": [
+  "DAKhmO_315-1-7599",
+  "DAKhmO_315-1-7652",
+  "DAKhmO_315-1-7709"
+ ],
+ "tokens": {
+  "input": 209,
+  "cached": 13120,
+  "cache_write": 0,
+  "output": 6128
+ },
+ "error": null
+}

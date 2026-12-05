@@ -1,0 +1,182 @@
+{
+ "task": "pushkarna-6",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 1.97,
+ "minutes": 4.6,
+ "people": {
+  "R": {
+   "given": "Яковъ",
+   "patronymic": "Василіевъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Василіевъ сынъ Яковъ … 3",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Василій Якимовъ Кнуренко … Василіевы сыновья Яковъ … 3 … 7",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Якимовъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "Василій Якимовъ Кнуренко … Василіевы сыновья Яковъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимовы дѣти … Василей … Василіевъ сынъ Яковъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Матрена",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 981,
+     "quote": "Василія Якимова жена Матрена … 28",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 980,
+     "quote": "277. Василій Якимовъ Кнуренко … Василіевы сыновья Яковъ",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Матрена записана женой Василія в семье № 277 в 1816 году. Сказка прямо называет отца Якова, а мать при его имени не указывает."
+  },
+  "FF": {
+   "given": "Якимъ",
+   "patronymic": "Артемовъ",
+   "surname": "Кнуренко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимъ артемовъ сынъ кнуренко … Якимовы дѣти Дмитрій … Василей … Василіевъ сынъ Яковъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "Якимъ артемовъ сынъ кнуренко … рожденные послѣ ревизіи сыновья Дмитрей … Василей",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосья",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ … Кнуренко … жена его Ѳеодосия петрова дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "у него жена феодосья петрова дочь … умре въ 791 году … у него второбрачная жена … рожденные послѣ ревизіи сыновья … Василей … 10",
+     "legibility": "hard"
+    }
+   ],
+   "note": "В 1795 году Василею 10 лет. Его рождение приходится на первый брак Якима. В сказке указаны обе жены и год смерти первой, но сыновья не распределены по бракам."
+  },
+  "FFF": {
+   "given": "Артемъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "Якимъ Артемовъ … Кнуренко",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 878,
+     "side": "right",
+     "quote": "Якимъ артемовъ сынъ кнуренко",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя отца следует из отчества Якима."
+  },
+  "FMF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 520,
+     "side": "left",
+     "quote": "жена его Ѳеодосия петрова дочь",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 314,
+     "side": "left",
+     "quote": "у него жена феодосья петрова дочь",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя отца следует из записи о Феодосье. Ее собственная связь с Василіем установлена по хронологии первого брака."
+  }
+ },
+ "missing_books": [
+  "MF, MM: в семье № 277 у Матрены указаны только имя и возраст. Связать ее с родительским двором по этим сведениям нельзя.",
+  "FFM: в самой ранней сказке 1782 года Якимъ уже записан со своей женой и дочерью. Имя его матери в этой записи отсутствует.",
+  "FMM: записи о Феодосье называют ее Петровой дочерью. Имя матери и родительский двор не установлены.",
+  "FFF и FMF: для Артема и Петра не найдено отдельных записей, позволяющих установить их отчества, фамилии или родителей. Книги до 1782 года в наборе нет."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 57,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 2154335,
+   "cached_input_tokens": 2041472,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 6276,
+   "reasoning_output_tokens": 2386
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

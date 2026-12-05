@@ -1,0 +1,19 @@
+{
+ "item": "florino",
+ "system": "gemini-4-carbon (source track)",
+ "cost_usd": 0.36496,
+ "minutes": 2.54,
+ "files": [
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6862"
+ ],
+ "tokens": {
+  "input": 14899,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 15268
+ },
+ "error": null
+}

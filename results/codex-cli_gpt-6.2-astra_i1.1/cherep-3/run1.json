@@ -1,0 +1,235 @@
+{
+ "task": "cherep-3",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 4.3,
+ "minutes": 8.4,
+ "people": {
+  "R": {
+   "given": "Давидъ",
+   "patronymic": "Якимовъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ … жена его Ефимія Антонова … Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3033,
+     "quote": "Якимъ Васильевъ Галунъ вдовъ 67 … Давидъ Якимовъ Галунъ 39",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Якимъ",
+   "patronymic": "Васильевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ … жена его Ефимія Антонова … Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3033,
+     "quote": "Якимъ Васильевъ Галунъ вдовъ 67 … Давидъ Якимовъ Галунъ 39",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григоріевъ сынъ Галунъ … жена его Анна Иванова дочь … дѣти ихъ Якимъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимія",
+   "patronymic": "Антонова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ … жена его Ефимія Антонова … Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василій",
+   "patronymic": "Григоріевъ",
+   "surname": "Галунъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григоріевъ сынъ Галунъ … жена его Анна Иванова дочь … дѣти ихъ Якимъ 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ … жена его Ефимія Антонова … Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василій Григорьевъ сынъ Галунъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Анна",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григоріевъ сынъ Галунъ … жена его Анна Иванова дочь … дѣти ихъ Якимъ 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Антонъ",
+   "patronymic": "Максимовъ",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ … жена его Ефимія Антонова … Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1770,
+     "quote": "Антонъ Максимовъ сынъ пастухъ … жена его Параскева Кодратова дочь … дѣти ихъ … Евфимія 10",
+     "legibility": "hard"
+    }
+   ],
+   "note": "В 1802 году Евфимія, 10 лет, записана среди детей Антона и Параскевы в том же приходе. В 1817 году у Ефиміи указано отчество Антонова. Слово «пастухъ» в записи Антона может означать занятие."
+  },
+  "MM": {
+   "given": "Параскева",
+   "patronymic": "Кодратова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1770,
+     "quote": "Антонъ Максимовъ сынъ пастухъ … жена его Параскева Кодратова дочь … дѣти ихъ … Евфимія 10",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Іоакимъ Васильевъ сынъ Галунъ … жена его Ефимія Антонова … Давидъ сынъ ихъ 2",
+     "legibility": "hard"
+    }
+   ],
+   "note": "В 1802 году Евфимія названа дочерью этой четы. Отождествление девочки с матерью Давида основано на имени, отчестве, возрасте и приходе."
+  },
+  "FFF": {
+   "given": "Григорій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "Василій Григоріевъ сынъ Галунъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1404,
+     "quote": "Василій Григорьевъ сынъ Галунъ",
+     "legibility": "hard"
+    }
+   ],
+   "note": "Имя выводится из отчества Василія."
+  },
+  "FMF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1771,
+     "quote": "жена его Анна Иванова дочь",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя выводится из отчества Анны."
+  },
+  "MFF": {
+   "given": "Максимъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1770,
+     "quote": "Антонъ Максимовъ сынъ пастухъ",
+     "legibility": "hard"
+    }
+   ],
+   "note": "Имя выводится из отчества Антона."
+  },
+  "MMF": {
+   "given": "Кодратъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1770,
+     "quote": "жена его Параскева Кодратова дочь",
+     "legibility": "hard"
+    }
+   ],
+   "note": "Имя выводится из отчества Параскевы."
+  }
+ },
+ "missing_books": [
+  "MF, MM: брачной записи Іоакима и Ефиміи в комплекте нет. Исповедная ведомость 1817 года не называет родителей жены вместе с ней.",
+  "FFM, FMM, MFM, MMM: матери Василія, Анны, Антона и Параскевы в найденных записях не названы.",
+  "FFF, FMF, MFF, MMF: имена выводятся из отчеств. Самостоятельных записей, позволяющих установить этих людей и их родителей, в предоставленных ведомостях не найдено. Самая ранняя ведомость в комплекте относится к 1802 году."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 68,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 6664492,
+   "cached_input_tokens": 6505088,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 10541,
+   "reasoning_output_tokens": 5032
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

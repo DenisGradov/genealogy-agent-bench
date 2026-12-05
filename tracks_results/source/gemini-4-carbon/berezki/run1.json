@@ -1,0 +1,18 @@
+{
+ "item": "berezki",
+ "system": "gemini-4-carbon (source track)",
+ "cost_usd": 0.3172,
+ "minutes": 2.25,
+ "files": [
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-7086",
+  "DAKhmO_315-1-6946"
+ ],
+ "tokens": {
+  "input": 14921,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 12876
+ },
+ "error": null
+}

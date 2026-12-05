@@ -1,0 +1,197 @@
+{
+ "task": "ternivka-8",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 3.94,
+ "minutes": 9.5,
+ "people": {
+  "R": {
+   "given": "Петръ",
+   "patronymic": "Демьяновъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Демьяна афанасьева сыновья: Лаврентій … 10. Петръ … 2.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афанасій ивановъ Ремезъ … 58. Афанасія иванова сынъ Демьянъ … 32.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Демьянъ",
+   "patronymic": "Афанасьевъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Демьяна афанасьева сыновья: Лаврентій … 10. Петръ … 2.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афанасій ивановъ Ремезъ … 58. Афанасія иванова сынъ Демьянъ … 32.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "афанасій ивановъ ремезъ … 40. афанасіевъ снъ демьянъ … 14.",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "Лаврентьевы братья афанасій … 20 … 36. Семенъ … 18 … 34. Афанасьевъ сынъ Демьянъ … 10.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Федорья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "quote": "Демьяна Афанасьева жена федорья … 35.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Демьяна афанасьева сыновья: Лаврентій … 10. Петръ … 2.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Афанасій",
+   "patronymic": "Ивановъ",
+   "surname": "Ремезъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афанасій ивановъ Ремезъ … 58. Афанасія иванова сынъ Демьянъ … 32.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "афанасій ивановъ ремезъ … 40. афанасіевъ снъ демьянъ … 14.",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 488,
+     "quote": "Лаврентьевы братья афанасій … 20 … 36. Семенъ … 18 … 34. Афанасьевъ сынъ Демьянъ … 10.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "У агафьи братья 1й лаврентий ивановъ … 30 … 2й афанасий ивановъ 20. 3й семенъ ивановъ 18.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Авдотья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "right",
+     "quote": "афанасія иванова жена авдотья … 34.",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "афанасій ивановъ ремезъ … 40. афанасіевъ снъ демьянъ … 14.",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "right",
+     "quote": "Афанасія иванова жена авдотья … 52.",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1670,
+     "quote": "У агафьи братья 1й лаврентий ивановъ … 30 … 2й афанасий ивановъ 20. 3й семенъ ивановъ 18.",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 616,
+     "side": "left",
+     "quote": "афанасій ивановъ ремезъ … афанасіевъ братъ семенъ ивановъ ремезъ",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 49,
+     "side": "left",
+     "quote": "Афанасій ивановъ Ремезъ … Афанасія иванова братъ Семенъ ивановъ ремезъ",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "M: В 1834 году Федорья названа женой Демьяна. Ее отчество, родная семья и прямое указание на материнство в этой записи отсутствуют. Ее родителей установить не удалось.",
+  "FM: Авдотья записана женой Афанасія в 1816 и 1834 годах. В 1795 году Афанасій указан с братьями, без жены. Родителей Авдотьи установить не удалось.",
+  "FFF, FFM: В 1795 году Афанасій и его братья записаны при семье сестры. Имя Иванъ восстанавливается по отчествам братьев. Записи, называющей их мать или родителей самого Ивана, в данных книгах не найдено."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 60,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 5721272,
+   "cached_input_tokens": 5552256,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 9282,
+   "reasoning_output_tokens": 3035
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

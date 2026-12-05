@@ -50,7 +50,7 @@
 
 | Лічильник | Набір завдань | Завдань | Останній прогін | Прогонів «цілком» | Сторінок читання | Прогонів пов'язування |
 |---|---|---|---|---|---|---|
-| 1.0.1 | 1.0.1 | 31 | 2026-12-05 | 372 | 481 | 800 |
+| 1.0.1 | 1.0.1 | 31 | 2026-12-05 | 395 | 481 | 800 |
 
 | Система | Whole (цілком) | Find (знайти) | Read (прочитати) | Link (пов'язати) | Honest (чесність) | $ за правильного предка |
 |---|---|---|---|---|---|---|
@@ -91,6 +91,7 @@ ternivka-1, ternivka-3, ternivka-18, pushkarna-1, pushkarna-5, cherep-5 (6 tasks
 
 | System | Score % | Wrong ancestors | Overclaims | $ / task | Min / task | Runs | Offline check |
 |---|---|---|---|---|---|---|---|
+| codex-cli_gpt-6.2-astra_i1.1 | 86.0 | 2.0 | 1.0 | 2.75 | 6.8 | 1 | log checked |
 | codex-cli_gpt-6.2-astra | 84.0 | 0.0 | 4.0 | 3.04 | 8.1 | 1 | log checked |
 | deephoard-core-0.5_opus-5.5 | 80.0 | 0.0 | 5.0 | 12.81 | 24.8 | 1 | log checked |
 | deephoard-core-0.4dev_opus-5.5 | 77.0 | 0.0 | 4.0 | 11.10 | 21.0 | 1 | log checked |

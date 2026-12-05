@@ -1,0 +1,163 @@
+{
+ "task": "ternivka-2",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 4.33,
+ "minutes": 12.4,
+ "people": {
+  "R": {
+   "given": "Михайло",
+   "patronymic": "Алексеевъ",
+   "surname": "Бугеръ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романовъ сынъ Алексѣй\nАлексѣевъ сынъ михайло",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "алексея романова ѿ другой жены сынъ михайло",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Алексея романова отъ второй жены сынъ михайло",
+     "legibility": "clear"
+    }
+   ],
+   "note": "В 1811 году ему 2 года, в 1816 году 6 лет, в 1834 году 24 года."
+  },
+  "F": {
+   "given": "Алексѣй",
+   "patronymic": "Романовъ",
+   "surname": "Бугеръ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романовъ сынъ Алексѣй\nАлексѣевъ сынъ михайло",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 620,
+     "side": "left",
+     "quote": "романовъ снъ алексей\nалексея романова ѿ другой жены сынъ михайло",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Алексея романова отъ второй жены сынъ михайло",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Романъ",
+   "patronymic": "Самойловъ",
+   "surname": "Бугеръ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романъ Самойловъ Бугеръ\nРомановъ сынъ Алексѣй",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Романъ Самойловъ бугеръ\nРомана Самойлова Сынъ Алексей",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Натасья",
+   "patronymic": "Иванова",
+   "surname": "",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Настасья"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "У него Жена натасья иванова\nУ нихъ Сынъ Алексей",
+     "legibility": "hard"
+    }
+   ],
+   "note": "В семье № 62 Алексей, 18 лет, записан словами «У нихъ Сынъ». Сомнение относится к буквам в имени матери."
+  },
+  "FFF": {
+   "given": "Самойло",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 491,
+     "quote": "Романъ Самойловъ Бугеръ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 54,
+     "side": "left",
+     "quote": "Романъ Самойловъ бугеръ",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Имя выводится из отчества Романа."
+  },
+  "FMF": {
+   "given": "Иванъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1672,
+     "quote": "У него Жена натасья иванова\nУ нихъ Сынъ Алексей",
+     "legibility": "hard"
+    }
+   ],
+   "note": "Имя выводится из отчества Иванова."
+  }
+ },
+ "missing_books": [
+  "M, MF, MM: В 1834 году Михайло назван сыном Алексея от второй жены (ДАКО 280-2-687, кадр 54, слева). Справа в той же семье записаны жена Агафья и дочери от второй и третьей жён. Уже в 1816 году указаны дочери от трёх жён (ДАКО 280-2-369, кадр 620, справа). Имени второй жены и имён её родителей установить не удалось.",
+  "FFM, FMM: В семье № 62 в 1795 году перечислены Романъ, его жена и их сын. Матери Романа и его жены не названы.",
+  "FFF, FMF: Самойло и Иванъ известны только по отчествам их детей. Связать их с отдельными дворами или установить их родителей по этим книгам не удалось."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 77,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 7037799,
+   "cached_input_tokens": 6909824,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 13513,
+   "reasoning_output_tokens": 6481
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

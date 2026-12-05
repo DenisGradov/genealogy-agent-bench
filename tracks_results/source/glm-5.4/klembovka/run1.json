@@ -1,0 +1,21 @@
+{
+ "item": "klembovka",
+ "system": "glm-5.4 (source track)",
+ "cost_usd": 0.02688,
+ "minutes": 0.3,
+ "files": [
+  "DAKhmO_315-1-7189",
+  "DAKhmO_315-1-7195",
+  "DAKhmO_315-1-7071",
+  "DAKhmO_315-1-7021",
+  "DAKhmO_315-1-7063",
+  "DAKhmO_315-1-6874"
+ ],
+ "tokens": {
+  "input": 212,
+  "cached": 13120,
+  "cache_write": 0,
+  "output": 1866
+ },
+ "error": null
+}

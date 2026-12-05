@@ -1,0 +1,112 @@
+{
+ "task": "pushkarna-4",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 1.43,
+ "minutes": 2.5,
+ "people": {
+  "R": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "Степанъ Степановъ сынъ пивненко … Степановъ сынъ Степанъ … 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "Степанъ Степановъ пивненко … Степановы сыновья Степанъ … 11 … 15",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "F": {
+   "given": "Степанъ",
+   "patronymic": "Степановъ",
+   "surname": "Пивненко",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "Степанъ Степановъ сынъ пивненко … Степановъ сынъ Степанъ … 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1002,
+     "quote": "Степанъ Степановъ пивненко … Степановы сыновья Степанъ … 11 … 15",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ … явился изъ бѣговъ … въ 793 году … 25",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Марья",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 1003,
+     "quote": "Степана Степанова жена Марья … 36",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Степанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 330,
+     "side": "left",
+     "quote": "Степанъ Степановъ сынъ … явился изъ бѣговъ … въ 793 году … 25",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 884,
+     "side": "right",
+     "quote": "Степанъ Степановъ сынъ пивненко … 25 … 41",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FF: имя Степанъ выводится из отчества отца. В сказке 1795 года сказано, что отец явился из бегов и был причислен в 1793 году. В сказке Пушкарной за 1782 год семью деда установить не удалось. Его отчество, фамилия и родители неизвестны.",
+  "FM: мать Степана, которому в 1795 году было 25 лет, не указана в его записи.",
+  "M, MF, MM: в 1816 году Марья названа женой отца. Прямой записи о материнстве, её отчестве или родителях не найдено."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 50,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 1294508,
+   "cached_input_tokens": 1194624,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 3781,
+   "reasoning_output_tokens": 965
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## Codex CLI with instruction 1.1 (2026-12-05)
+
+`results/codex-cli_gpt-6.2-astra_i1.1`: 23 of the 31 tasks, one run each
+(the subscription's usage limit stopped the rest): 81.2 %. COMPARE.md has the
+table on these 23 tasks; the other systems there ran instruction 1.0.
+
 ## 1.0.1 (2026-12-05)
 
 - Task set: pushkarna-5, slot MFM accepts the reading «Евгения Сидорова» of

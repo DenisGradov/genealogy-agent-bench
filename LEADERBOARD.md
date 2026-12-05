@@ -6,6 +6,7 @@ Scorer 1.0.1; task set 1.0.1: 31 tasks. 3 runs per task; score = mean over runs,
 |---|---|---|---|---|---|---|---|---|
 | antigravity_gemini-4-carbon (incomplete) | 100.0 | 100.0–100.0 | 0.0 | 0.0 | – | – | 1 | 1/31 |
 | codex-cli_gpt-6.2-astra (incomplete) | 84.0 | 84.0–84.0 | 0.0 | 4.0 | 3.04 | 8.1 | 1 | 6/31 |
+| codex-cli_gpt-6.2-astra_i1.1 (incomplete) | 81.2 | 81.2–81.2 | 9.0 | 4.0 | 3.39 | 8.2 | 1 | 23/31 |
 | deephoard-core-0.5_opus-5.5 (incomplete) | 80.0 | 80.0–80.0 | 0.0 | 5.0 | 12.81 | 24.8 | 1 | 6/31 |
 | deephoard-core-0.4dev_opus-5.5 (incomplete) | 77.0 | 77.0–77.0 | 0.0 | 4.0 | 11.10 | 21.0 | 1 | 6/31 |
 | simple-agent_claude-fable-5-2 (incomplete) | 74.5 | 74.5–74.5 | 0.0 | 0.0 | 2.22 | 3.4 | 1 | 8/31 |

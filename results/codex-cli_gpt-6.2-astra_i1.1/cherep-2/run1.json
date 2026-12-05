@@ -1,0 +1,234 @@
+{
+ "task": "cherep-2",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 5.29,
+ "minutes": 12.1,
+ "people": {
+  "R": {
+   "given": "Иванъ",
+   "patronymic": "Ивановъ",
+   "surname": "Штокало",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иванъ Ивановъ Штокало 39",
+     "legibility": "clear"
+    }
+   ],
+   "note": "The 1855 age gives a birth about 1816."
+  },
+  "F": {
+   "given": "Іоаннъ",
+   "patronymic": "Стефановъ",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3022,
+     "quote": "Иванъ Ивановъ Штокало 39",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ штокало",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ федоровъ сынъ штокало 45 / Жена его анастасіа данилова дочь 35 / дѣти ихъ / Иванъ 16",
+     "legibility": "clear"
+    }
+   ],
+   "note": "The adult head in 1817 has the given name and surname indicated by the 1855 entry. The 1802 list names Иванъ as a child of Стефанъ Штокало. The 1817 entry does not name the younger Иванъ as his son."
+  },
+  "M": {
+   "given": "Софія",
+   "patronymic": "Афанасіева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ штокало … жена его Софія Афанасіева дочь 26",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1735,
+     "quote": "Афанасій стефановъ сынъ клик 46 / Жена его параскева петрова дочь 40 / дѣти ихъ … Софіа 11",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Named as the elder Иван’s wife. The daughter Софіа in 1802 also matches her patronymic and age.",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Афанасова"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Федоровъ",
+   "surname": "Штокало",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ федоровъ сынъ штокало 45 / Жена его анастасіа данилова дочь 35 / дѣти ихъ / Иванъ 16",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ штокало",
+     "legibility": "hard"
+    }
+   ],
+   "note": "The 1802 list explicitly includes Иванъ under the couple’s children. The 1817 surname and patronymic agree."
+  },
+  "FM": {
+   "given": "Анастасіа",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ федоровъ сынъ штокало 45 / Жена его анастасіа данилова дочь 35 / дѣти ихъ / Иванъ 16",
+     "legibility": "clear"
+    }
+   ],
+   "note": "The heading дѣти ихъ applies to Иванъ."
+  },
+  "MF": {
+   "given": "Афанасій",
+   "patronymic": "Стефановъ",
+   "surname": "Клик",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1735,
+     "quote": "Афанасій стефановъ сынъ клик 46 / Жена его параскева петрова дочь 40 / дѣти ихъ … Софіа 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ штокало … жена его Софія Афанасіева дочь 26",
+     "legibility": "hard"
+    }
+   ],
+   "note": "His daughter Софіа was 11 in 1802. The wife of Іоаннъ Штокало was 26 in 1817."
+  },
+  "MM": {
+   "given": "Параскева",
+   "patronymic": "Петрова",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1735,
+     "quote": "Афанасій стефановъ сынъ клик 46 / Жена его параскева петрова дочь 40 / дѣти ихъ … Софіа 11",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1396,
+     "quote": "Іоаннъ Стефановъ сынъ штокало … жена его Софія Афанасіева дочь 26",
+     "legibility": "hard"
+    }
+   ],
+   "note": "The 1802 list includes Софіа among the children of Афанасій and Параскева."
+  },
+  "FFF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Стефанъ федоровъ сынъ штокало",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Given name inferred from Федоровъ."
+  },
+  "FMF": {
+   "given": "Данилъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1759,
+     "quote": "Жена его анастасіа данилова дочь",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Given name inferred from Данилова."
+  },
+  "MFF": {
+   "given": "Стефанъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1735,
+     "quote": "Афанасій стефановъ сынъ клик",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Given name inferred from Стефановъ."
+  },
+  "MMF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1735,
+     "quote": "Жена его параскева петрова дочь",
+     "legibility": "clear"
+    }
+   ],
+   "note": "Given name inferred from Петрова."
+  }
+ },
+ "missing_books": [
+  "The supplied books are confession lists for 1802, 1817 and 1855. The 1817 Штокало entry does not list the infant Иванъ, and the set contains no baptismal entry naming his parents.",
+  "FFM, FMM, MFM, MMM: the 1802 households identify the two couples and their children. They give no identifiable mothers for the four adults.",
+  "FFF, FMF, MFF, MMF: the patronymics supply given names only. No earlier list or other record in the supplied set identifies these men’s parents."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 169,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 7710975,
+   "cached_input_tokens": 7497344,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 14660,
+   "reasoning_output_tokens": 7891
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

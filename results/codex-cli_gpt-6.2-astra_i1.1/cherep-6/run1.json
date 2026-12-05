@@ -1,0 +1,153 @@
+{
+ "task": "cherep-6",
+ "system": "Codex CLI, gpt-6.2-astra, instruction 1.1",
+ "cost_usd": 6.34,
+ "minutes": 12.6,
+ "people": {
+  "R": {
+   "given": "Моисей",
+   "patronymic": "",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ штелмахъ … Жена его Ефимія Лукьянова дочь … Моисей сынъ ихъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Петръ",
+   "patronymic": "Онуфріевъ",
+   "surname": "Штелмахъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ штелмахъ … Жена его Ефимія Лукьянова дочь … Моисей сынъ ихъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "M": {
+   "given": "Ефимія",
+   "patronymic": "Лукьянова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ штелмахъ … Жена его Ефимія Лукьянова дочь … Моисей сынъ ихъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Онуфрій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Петръ Онуфріевъ сынъ штелмахъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Лукіанъ",
+   "patronymic": "Петровъ",
+   "surname": "Трепахъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Лукіанъ петровъ сынъ трепахъ … Жена его матрона алексеева дочь … дѣти ихъ … евфиміа",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Жена его Ефимія Лукьянова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MM": {
+   "given": "Матрона",
+   "patronymic": "Алексеева",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Лукіанъ петровъ сынъ трепахъ … Жена его матрона алексеева дочь … дѣти ихъ … евфиміа",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1380,
+     "quote": "Жена его Ефимія Лукьянова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "MFF": {
+   "given": "Петръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Лукіанъ петровъ сынъ трепахъ",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MMF": {
+   "given": "Алексей",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1755,
+     "quote": "Жена его матрона алексеева дочь",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "FM. Мать Петра не установлена. В ведомости 1817 года у Петра указано отчество, а родство с записанной ниже вдовой Татьяной не обозначено.",
+  "FF. Имя Онуфрія следует из отчества Петра. Записи, в которой Петръ назван среди детей конкретной супружеской пары, установить не удалось.",
+  "MF и MM. В 1802 году Евфиміа, дочь Лукіана и Матроны, записана семи лет. В 1817 году Ефимія Лукьянова, жена Петра, записана 25 лет. Имя, отчество и приход совпадают, но возраст расходится на три года. В имеющихся ведомостях переход из родительской семьи в семью мужа прямо не указан.",
+  "MFF и MMF. Имена следуют только из отчеств Лукіана и Матроны. Их матери и более ранние поколения в этой линии не установлены.",
+  "В ведомости 1855 года не удалось уверенно отождествить взрослого Моисея или найти запись, уточняющую его происхождение."
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 68,
+  "audit": "clean",
+  "tokens": {
+   "input_tokens": 9551339,
+   "cached_input_tokens": 9295360,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 14352,
+   "reasoning_output_tokens": 7463
+  },
+  "cost_note": "API-equivalent; run on a subscription",
+  "error": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "item": "berezki",
+ "system": "glm-5.4 (source track)",
+ "cost_usd": 0.02841,
+ "minutes": 0.34,
+ "files": [
+  "DAKhmO_315-1-6946",
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-7086",
+  "DAKhmO_315-1-6664",
+  "DAKhmO_315-1-6736"
+ ],
+ "tokens": {
+  "input": 13347,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2210
+ },
+ "error": null
+}

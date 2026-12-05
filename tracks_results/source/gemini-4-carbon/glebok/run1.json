@@ -1,0 +1,17 @@
+{
+ "item": "glebok",
+ "system": "gemini-4-carbon (source track)",
+ "cost_usd": 0.40476,
+ "minutes": 3.0,
+ "files": [
+  "DAKhmO_315-1-7029",
+  "DAKhmO_315-1-6963"
+ ],
+ "tokens": {
+  "input": 14894,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 17259
+ },
+ "error": null
+}
