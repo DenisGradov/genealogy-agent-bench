@@ -1,10 +1,12 @@
+**English** | [Українська](README.uk.md)
+
 # Genealogy Agent Bench
 
 A benchmark for building family trees from scanned handwritten archive books.
 Any system can take it: a model with tools, a pipeline, a person. It measures
 how much of the provable tree is found and how much is invented.
 
-Scorer 1.0, task set 1.0 ([CHANGELOG.md](CHANGELOG.md)). Українською: [README.uk.md](README.uk.md).
+Scorer 1.0, task set 1.0 ([CHANGELOG.md](CHANGELOG.md)).
 
 ## A task
 
