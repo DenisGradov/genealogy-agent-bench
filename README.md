@@ -135,6 +135,11 @@ scorer and task set versions.
 
 ## Limitations
 
+- **Finding the sources is not measured.** Every task hands the system the
+  volumes that hold the family. Which books exist for a village, where they
+  are kept and where a family moved from is a large part of real research,
+  and no score here covers it. The scores say how well a system works once
+  the right books are on the table.
 - Three villages, eleven volumes, revision and confession lists only. No
   parish registers yet. Tasks of one village share volumes.
 - The references were read by models: twice blind, the lead looked at the
