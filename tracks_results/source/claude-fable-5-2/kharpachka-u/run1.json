@@ -1,0 +1,18 @@
+{
+ "item": "kharpachka-u",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.01537,
+ "minutes": 0.06,
+ "files": [
+  "DAKhmO_315-1-6960",
+  "DAKhmO_315-1-6995",
+  "DAKhmO_315-1-7070"
+ ],
+ "tokens": {
+  "input": 245,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 261
+ },
+ "error": null
+}

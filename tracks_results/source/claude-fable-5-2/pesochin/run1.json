@@ -1,0 +1,17 @@
+{
+ "item": "pesochin",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.02902,
+ "minutes": 0.17,
+ "files": [
+  "DAKhmO_315-1-6856",
+  "DAKhmO_315-1-6879"
+ ],
+ "tokens": {
+  "input": 242,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 603
+ },
+ "error": null
+}

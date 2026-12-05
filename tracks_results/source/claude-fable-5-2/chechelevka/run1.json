@@ -1,0 +1,20 @@
+{
+ "item": "chechelevka",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.01905,
+ "minutes": 0.07,
+ "files": [
+  "DAKhmO_315-1-7345",
+  "DAKhmO_315-1-7357",
+  "DAKhmO_315-1-7297",
+  "DAKhmO_315-1-7299",
+  "DAKhmO_315-1-7070"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 352
+ },
+ "error": null
+}

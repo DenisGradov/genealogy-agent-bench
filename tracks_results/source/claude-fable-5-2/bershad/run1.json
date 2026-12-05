@@ -1,0 +1,19 @@
+{
+ "item": "bershad",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.00767,
+ "minutes": 0.02,
+ "files": [
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6862",
+  "DAKhmO_315-1-6815"
+ ],
+ "tokens": {
+  "input": 243,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 69
+ },
+ "error": null
+}

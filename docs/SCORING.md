@@ -223,6 +223,7 @@ the village name is not unique in the guberniya.
 
 | Model | Uezd withheld, % | Questions | Files found, % | Answer not wrong, % |
 |---|---|---|---|---|
+| claude-fable-5-2 | 95.8 | 24 | 95.8 | 95.8 |
 | gemini-3.8-flash | 95.8 | 24 | 95.8 | 95.8 |
 | gpt-6.2-sol | 90.9 | 11 | 90.9 | 90.9 |
 | claude-opus-5-5 | 64.6 | 24 | 87.5 | 64.6 |

@@ -1,0 +1,18 @@
+{
+ "item": "berezki",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.15283,
+ "minutes": 0.08,
+ "files": [
+  "DAKhmO_315-1-6946",
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-7086"
+ ],
+ "tokens": {
+  "input": 278,
+  "cached": 0,
+  "cache_write": 14845,
+  "output": 54
+ },
+ "error": null
+}

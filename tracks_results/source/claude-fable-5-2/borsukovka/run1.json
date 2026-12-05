@@ -1,0 +1,19 @@
+{
+ "item": "borsukovka",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.01497,
+ "minutes": 0.06,
+ "files": [
+  "DAKhmO_315-1-6707",
+  "DAKhmO_315-1-6712",
+  "DAKhmO_315-1-6731",
+  "DAKhmO_315-1-6740"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 250
+ },
+ "error": null
+}

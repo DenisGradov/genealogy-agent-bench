@@ -1,0 +1,17 @@
+{
+ "item": "chernomin",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.00647,
+ "minutes": 0.02,
+ "files": [
+  "DAKhmO_315-1-6993",
+  "DAKhmO_315-1-7281"
+ ],
+ "tokens": {
+  "input": 242,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 39
+ },
+ "error": null
+}

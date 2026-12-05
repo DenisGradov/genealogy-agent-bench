@@ -1,0 +1,20 @@
+{
+ "item": "klembovka",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.00828,
+ "minutes": 0.03,
+ "files": [
+  "DAKhmO_315-1-7071",
+  "DAKhmO_315-1-7195",
+  "DAKhmO_315-1-7021",
+  "DAKhmO_315-1-7063",
+  "DAKhmO_315-1-6874"
+ ],
+ "tokens": {
+  "input": 244,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 84
+ },
+ "error": null
+}

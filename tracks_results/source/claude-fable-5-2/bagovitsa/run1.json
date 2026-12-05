@@ -1,0 +1,18 @@
+{
+ "item": "bagovitsa",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.15244,
+ "minutes": 0.07,
+ "files": [
+  "DAKhmO_315-1-6864",
+  "DAKhmO_315-1-6883",
+  "DAKhmO_315-1-6959"
+ ],
+ "tokens": {
+  "input": 244,
+  "cached": 0,
+  "cache_write": 14845,
+  "output": 51
+ },
+ "error": null
+}

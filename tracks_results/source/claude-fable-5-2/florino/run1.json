@@ -1,0 +1,19 @@
+{
+ "item": "florino",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.02635,
+ "minutes": 0.11,
+ "files": [
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6862"
+ ],
+ "tokens": {
+  "input": 237,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 537
+ },
+ "error": null
+}

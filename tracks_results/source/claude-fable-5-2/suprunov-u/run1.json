@@ -1,0 +1,21 @@
+{
+ "item": "suprunov-u",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.02632,
+ "minutes": 0.09,
+ "files": [
+  "DAKhmO_315-1-12190",
+  "DAKhmO_315-1-12354",
+  "DAKhmO_315-1-12370",
+  "DAKhmO_315-1-11912",
+  "DAKhmO_315-1-11971",
+  "DAKhmO_315-1-12233"
+ ],
+ "tokens": {
+  "input": 244,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 535
+ },
+ "error": null
+}

@@ -1,0 +1,17 @@
+{
+ "item": "kudievtsy",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.00653,
+ "minutes": 0.02,
+ "files": [
+  "DAKhmO_315-1-7028",
+  "DAKhmO_315-1-7037"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 39
+ },
+ "error": null
+}

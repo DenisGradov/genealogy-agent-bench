@@ -1,0 +1,21 @@
+{
+ "item": "tsekinovka",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.0087,
+ "minutes": 0.03,
+ "files": [
+  "DAKhmO_315-1-6859",
+  "DAKhmO_315-1-6943",
+  "DAKhmO_315-1-6944",
+  "DAKhmO_315-1-6945",
+  "DAKhmO_315-1-6961",
+  "DAKhmO_315-1-6874"
+ ],
+ "tokens": {
+  "input": 251,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 93
+ },
+ "error": null
+}

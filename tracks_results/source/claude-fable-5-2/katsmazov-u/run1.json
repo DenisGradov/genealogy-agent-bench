@@ -1,0 +1,19 @@
+{
+ "item": "katsmazov-u",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.03637,
+ "minutes": 0.14,
+ "files": [
+  "DAKhmO_315-1-6719",
+  "DAKhmO_315-1-6721",
+  "DAKhmO_315-1-6750",
+  "DAKhmO_315-1-6813"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 785
+ },
+ "error": null
+}

@@ -1,0 +1,17 @@
+{
+ "item": "glebok",
+ "system": "claude-fable-5-2 (source track)",
+ "cost_usd": 0.02539,
+ "minutes": 0.11,
+ "files": [
+  "DAKhmO_315-1-6963",
+  "DAKhmO_315-1-7029"
+ ],
+ "tokens": {
+  "input": 238,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 513
+ },
+ "error": null
+}
