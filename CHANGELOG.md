@@ -1,5 +1,22 @@
 # Changelog
 
+## Instruction 1.1 (2026-12-05)
+
+`AGENT.md` now states a rule the references always applied: no ancestor is
+proved more firmly than the link below (a mother named outright as the
+mother of a woman who is herself only the father's wife is `likely`). 36 of
+the 198 reference ancestors are `likely` for this reason alone. Scorer and
+task set are unchanged (1.0).
+
+Every result published so far was run with instruction 1.0, which did not
+state the rule, so such `proved` answers were scored as overclaims (0 instead
+of 1). Share of the lost points that comes from this: Opus 5.5 10 of 11
+overclaims in 93 runs (about 1.7 points of the score), GPT-6.2 Sol 6 of 9 in
+31 runs (about 3 points), Codex CLI 4 of 4 on six tasks (8 points), DeepHoard
+Core 0.5 2 of 5 on six tasks (4 points), Sonnet 5.5 0 of 3. Old runs are not
+rescored: the systems did not see the rule. New runs use instruction 1.1 and
+are reported as such.
+
 ## 1.0 (2026-12-04)
 
 One scoring change since 0.2.1: forms of one first name are one name

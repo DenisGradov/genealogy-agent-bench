@@ -82,6 +82,8 @@ hands in `result.json`).
 
 A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). Every model ran at its API default effort (GPT-5.4 answers without reasoning at its default). Full table: [PROFILE.md](PROFILE.md). ¹ One run per task instead of three: the number moves by a few points between runs.
 
+All runs here used instruction 1.0, which did not yet state that no ancestor is proved more firmly than the link below; the strongest systems lost 2 to 8 points to it ([CHANGELOG.md](CHANGELOG.md)).
+
 Systems run on a few tasks only (engines, coding agents) are compared on exactly the same tasks:
 
 **Six tasks of three places**

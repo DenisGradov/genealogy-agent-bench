@@ -24,6 +24,8 @@ TEXT = {
            'note': 'A dash: not measured or too few runs (fewer than 3 end-to-end runs, the 21 common frames, all 31 linking tasks). '
                    'Every model ran at its API default effort (GPT-5.4 answers without reasoning at its default). Full table: [PROFILE.md](PROFILE.md). '
                    '¹ One run per task instead of three: the number moves by a few points between runs.',
+           'instr': 'All runs here used instruction 1.0, which did not yet state that no ancestor is proved more firmly than '
+                    'the link below; the strongest systems lost 2 to 8 points to it ([CHANGELOG.md](CHANGELOG.md)).',
            'same': 'Systems run on a few tasks only (engines, coding agents) are compared on exactly the same tasks:',
            'same_more': 'More such tables: [COMPARE.md](COMPARE.md).',
            'charts': [('whole', 'End-to-end score per system'), ('profile', 'Skill profile'),
@@ -34,6 +36,8 @@ TEXT = {
                    "пов'язування). Кожна модель ішла із зусиллям API за замовчуванням (GPT-5.4 при ньому відповідає без міркування). "
                    'Повна таблиця: [PROFILE.md](PROFILE.md). '
                    '¹ Один прогін на завдання замість трьох: число змінюється на кілька пунктів від прогону до прогону.',
+           'instr': 'Усі прогони тут ішли з інструкцією 1.0, де ще не було правила «жоден предок не доведений міцніше за ланку '
+                    'під ним»; найсильніші системи втратили на цьому від 2 до 8 пунктів ([CHANGELOG.md](CHANGELOG.md)).',
            'same': 'Системи, що пройшли лише кілька завдань (рушії, агенти для коду), порівнюються строго на тих самих завданнях:',
            'same_more': 'Інші такі таблиці: [COMPARE.md](COMPARE.md).',
            'charts': [('whole', 'Бал «цілком» за системами'), ('profile', 'Профіль навичок'),
@@ -69,7 +73,7 @@ def block(lang):
         usd = '–' if r['usd_right'] is None or r['runs'] < 3 or r.get('tasks', 0) < 25 else format(r['usd_right'], '.2f')
         out.append(f"| {r['name']} | {cell(r, 'whole')} | {cell(r, 'find')} | {cell(r, 'read')} | {cell(r, 'link')} | "
                    f"{cell(r, 'honest')} | {usd} |")
-    out += ['', t['note'], '']
+    out += ['', t['note'], '', t['instr'], '']
     cmp_path = os.path.join(ROOT, 'COMPARE.md')
     if os.path.exists(cmp_path):
         c = open(cmp_path, encoding='utf-8').read()

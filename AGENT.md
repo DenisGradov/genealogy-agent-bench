@@ -24,6 +24,9 @@ missing one.
   names the children of a couple), or two independent records agree on it.
 - `likely`: anything weaker: a patronymic only, a woman named only as the
   father's wife, a match on name and age without a stated link.
+- No ancestor is proved more firmly than the link below: if a person is only
+  `likely`, everyone above that person is at most `likely`, even when a record
+  states their kinship to that person outright.
 
 Points per ancestor:
 - right person: 1 if your status equals the reference's; 0.5 for `likely` where it is `proved`
