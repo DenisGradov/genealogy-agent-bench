@@ -44,7 +44,9 @@ PRETTY = {'gpt-6.2-sol': 'GPT-6.2 Sol', 'gpt-6-luna': 'GPT-6 Luna', 'gpt-5.4': '
           'grok-4.7': 'Grok 4.7', 'grok-4.3': 'Grok 4.3', 'qwen4-max': 'Qwen 4 Max', 'kimi-k3.1-pro': 'Kimi K3.1 Pro',
           'glm-5.4': 'GLM 5.4', 'gemini-4-neon': 'Gemini 4 Neon', 'gemini-4-hydrogen': 'Gemini 4 Hydrogen',
           'grok-4.6': 'Grok 4.6', 'grok-4.5': 'Grok 4.5', 'composer-2.5': 'Composer 2.5', 'gpt-6.2-astra': 'GPT-6.2 Astra',
-          'deephoard-core_0.4': 'DeepHoard Core 0.4 (Opus)', 'mistral-large-4-0': 'Mistral Large 4', 'hy4': 'Tencent HY4', 'minimax-m4': 'MiniMax M4'}
+          'deephoard-core-0.4dev_opus-5.5': 'DeepHoard Core 0.4-dev (Opus 5.5)',
+          'deephoard-core-0.5_opus-5.5': 'DeepHoard Core 0.5 (Opus 5.5)',
+          'deephoard-core-0.5_gpt-6.2-astra': 'DeepHoard Core 0.5 (GPT-6.2 Astra via Codex)', 'mistral-large-4-0': 'Mistral Large 4', 'hy4': 'Tencent HY4', 'minimax-m4': 'MiniMax M4'}
 
 
 def base(name):
@@ -55,7 +57,7 @@ def base(name):
 def maker(name):
     n = base(name)
     if name.startswith('deephoard'):
-        return 'Anthropic'      # the engine drives Opus
+        return 'OpenAI' if 'gpt' in name else 'Anthropic'      # by the model the engine drives
     for prefix, who in (('claude', 'Anthropic'), ('gpt', 'OpenAI'), ('o3', 'OpenAI'), ('gemini', 'Google'),
                         ('deepseek', 'DeepSeek'), ('grok', 'xAI')):
         if n.startswith(prefix):

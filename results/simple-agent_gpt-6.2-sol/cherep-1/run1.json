@@ -1,0 +1,182 @@
+{
+ "task": "cherep-1",
+ "system": "simple_agent/1.0 openai:gpt-6.2-sol",
+ "cost_usd": 0.3273,
+ "minutes": 1.6,
+ "people": {
+  "R": {
+   "given": "Никита",
+   "patronymic": "Василіевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Василіевъ Кривенчукъ — 49",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "дѣти ихъ Никита — 8",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "F": {
+   "given": "Василій",
+   "patronymic": "Стефановъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3003,
+     "quote": "Никита Василіевъ Кривенчукъ … Отецъ его Василій Стефановъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василій Стефановъ сынъ Кривенчукъ … дѣти ихъ Никита",
+     "legibility": "hard"
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ василіевъ сынъ кривенчукъ … дѣти ихъ … василій — 18",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "M": {
+   "given": "Анастасія",
+   "patronymic": "Данилова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "Василій Стефановъ сынъ Кривенчукъ … жена его Анастасія Данилова дочь … дѣти ихъ Никита",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Стефанъ",
+   "patronymic": "Василіевъ",
+   "surname": "Кривенчукъ",
+   "status": "proved",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "patronymic": "Іоанновъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ василіевъ сынъ кривенчукъ — 51 … дѣти ихъ … василій — 18",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Іоанновъ сынъ Кривенчукъ — 74",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Ксенія",
+   "patronymic": "Федорова",
+   "surname": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Жена его ксенія федорова дочь — 42; дѣти ихъ … василій — 18",
+     "legibility": "clear"
+    }
+   ]
+  },
+  "MF": {
+   "given": "Данилъ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1383,
+     "quote": "жена его Анастасія Данилова дочь",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Василій",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "uncertain": true,
+   "alternatives": [
+    {
+     "given": "Іоаннъ"
+    }
+   ],
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "Стефанъ василіевъ сынъ кривенчукъ",
+     "legibility": "clear"
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1384,
+     "quote": "Стефанъ Іоанновъ сынъ Кривенчукъ",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Федоръ",
+   "patronymic": "",
+   "surname": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1736,
+     "quote": "ксенія федорова дочь",
+     "legibility": "clear"
+    }
+   ]
+  }
+ },
+ "missing_books": [
+  "MM: мать Анастасии не установлена; ведомость 1817 г. называет Анастасию по отчеству, но не связывает её с родительским двором.",
+  "FFM, FMM: матери Стефана и Ксении не установлены. Для проверки следующего поколения нужны более ранние ведомости или метрические записи; для отца Стефана особенно важно расхождение между записями 1802 и 1817 гг."
+ ],
+ "run": {
+  "stop": "submitted",
+  "steps": 9,
+  "max_steps": 60,
+  "max_usd": 2.5,
+  "tokens": {
+   "input": 127140,
+   "cached": 336681,
+   "cache_write": 0,
+   "output": 3931
+  },
+  "image_max_px": 1568,
+  "effort": null,
+  "thinking": null,
+  "error": null
+ }
+}

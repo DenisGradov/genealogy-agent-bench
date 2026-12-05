@@ -1,6 +1,6 @@
 {
  "task": "pushkarna-5",
- "system": "DeepHoard Core, conductor 0.4 (Opus by subscription)",
+ "system": "DeepHoard Core, conductor, development code between versions 0.4 and 0.5 (the code changed between these runs); every model call was claude-opus-5-5 at default effort, by subscription",
  "cost_usd": 11.84,
  "minutes": 21.1,
  "people": {
