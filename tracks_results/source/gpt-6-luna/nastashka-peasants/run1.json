@@ -1,0 +1,37 @@
+{
+ "item": "nastashka-peasants",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00826,
+ "minutes": 0.34,
+ "files": [
+  "DAKO_280-2-840",
+  "DAKO_280-2-458",
+  "DAKO_280-2-124",
+  "DAKO_280-2-461",
+  "DAKO_280-2-462",
+  "DAKO_280-2-460",
+  "DAKO_280-2-251",
+  "DAKO_280-2-302",
+  "DAKO_280-2-303",
+  "DAKO_280-2-303а",
+  "DAKO_280-2-304",
+  "DAKO_280-2-305",
+  "DAKO_280-2-306",
+  "DAKO_280-2-308",
+  "DAKO_280-2-309",
+  "DAKO_280-2-309а",
+  "DAKO_280-2-310",
+  "DAKO_280-2-1",
+  "DAKO_280-2-2",
+  "DAKO_280-2-2а",
+  "DAKO_280-2-3",
+  "DAKO_280-2-4"
+ ],
+ "tokens": {
+  "input": 66768,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 3158
+ },
+ "error": null
+}

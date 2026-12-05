@@ -9,7 +9,8 @@ on Wikimedia Commons) and a person, and names the files in which the family is l
     python tools/source.py run MODELS.json --max-total-usd N [--runs N] [--keys-file F]
     python tools/source.py score
 
-Labels. Positive: the files the task's reference was built from (the family is known to be there). Negative:
+Labels. Positive: the files the task's reference was built from (the family is known to be there); for the
+village questions of tracks/source/villages.json, the files whose title names the village and the estate. Negative:
 files known not to be the place to look, by a rule on the title (another uezd, another named place, another
 estate, a volume for villages of other letters); where two uploads share one number, both titles must say so. Everything else is not judged: nobody has read those files.
 Score of one answer = share of the positives named x share of the answer that is not negative; an id that is
@@ -141,6 +142,24 @@ def rule_cherep(t):
     return None
 
 
+def rule_village(t, v):
+    """A village question (tracks/source/villages.json): the files of the village itself are labelled by hand there;
+    this rule adds what is surely elsewhere: another uezd, another named place, villages of other letters."""
+    low = t.lower()
+    if any(o in low for o in v['ours']):
+        return None
+    if re.search(r'повіт|уезд', low) and not any(u in low for u in v['uezd']):
+        return 'neg'
+    if _named_place(t, v['ours']):
+        return 'neg'
+    m = re.search(r'[Сс]ела ([А-ЯІЇЄҐ])\s*[-–]\s*([А-ЯІЇЄҐ])', t)
+    if m:
+        a, b, c = UK.index(m.group(1).lower()), UK.index(m.group(2).lower()), UK.index(v['ours'][0][0])
+        if a <= b and not a <= c <= b:
+            return 'neg'
+    return None
+
+
 PLACES = {'ternivka': ('DAKO_280-2', rule_ternivka), 'pushkarna': ('DAKhO_31-141', rule_pushkarna),
           'cherep': ('DAKhmO_315-1', rule_cherep)}
 
@@ -166,6 +185,16 @@ def label():
         items.append({'id': place, 'task': task['task'], 'catalog': cat, 'root': task['root'],
                       'questionnaire': task['questionnaire'], 'positives': sorted(pos), 'negatives': neg})
         print(place, 'catalogue', len(entries), 'positives', len(pos), 'negatives', len(neg), 'not judged', len(entries) - len(pos) - len(neg))
+    for v in json.load(open(os.path.join(DIR, 'villages.json'), encoding='utf-8')):
+        entries = catalog(v['catalog'])
+        ids = {e['id'] for e in entries}
+        fixed = set(v['positives']) | set(v['negatives']) | set(v.get('neutral', []))
+        assert fixed <= ids, f"{v['id']}: not in the catalogue: {sorted(fixed - ids)}"
+        neg = set(v['negatives']) | {e['id'] for e in entries
+                                     if e['id'] not in fixed and all(rule_village(t, v) == 'neg' for t in e['titles'])}
+        items.append({'id': v['id'], 'catalog': v['catalog'], 'root': v['root'], 'questionnaire': v['questionnaire'],
+                      'positives': sorted(v['positives']), 'negatives': sorted(neg)})
+        print(v['id'], 'catalogue', len(entries), 'positives', len(v['positives']), 'negatives', len(neg))
     json.dump(items, open(os.path.join(DIR, 'items.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 
 
@@ -203,6 +232,8 @@ def run(a):
                 out = os.path.join(OUT, m['name'], it['id'], f'run{n}.json')
                 if not os.path.exists(out) or json.load(open(out, encoding='utf-8')).get('error'):
                     jobs.append((m, it, out))
+
+    jobs.sort(key=lambda j: (j[0]['name'], j[1]['catalog']))      # one catalogue in a row: the provider's cache is reused
 
     def one(job):
         m, it, out = job

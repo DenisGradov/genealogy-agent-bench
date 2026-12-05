@@ -1,0 +1,18 @@
+{
+ "item": "kharpachka-1860s",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00768,
+ "minutes": 0.16,
+ "files": [
+  "DAKhmO_315-1-8823",
+  "DAKhmO_315-1-6957",
+  "DAKhmO_315-1-7024"
+ ],
+ "tokens": {
+  "input": 70259,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1307
+ },
+ "error": null
+}

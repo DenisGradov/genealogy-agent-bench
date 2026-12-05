@@ -1,0 +1,32 @@
+{
+ "item": "ustimovka",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00805,
+ "minutes": 0.31,
+ "files": [
+  "DAKO_280-2-483",
+  "DAKO_280-2-1096",
+  "DAKO_280-2-396",
+  "DAKO_280-2-397",
+  "DAKO_280-2-398",
+  "DAKO_280-2-423",
+  "DAKO_280-2-755",
+  "DAKO_280-2-449",
+  "DAKO_280-2-449а",
+  "DAKO_280-2-452",
+  "DAKO_280-2-476",
+  "DAKO_280-2-469",
+  "DAKO_280-2-1365",
+  "DAKO_280-2-1364",
+  "DAKO_280-2-1541",
+  "DAKO_280-2-1542",
+  "DAKO_280-2-1543"
+ ],
+ "tokens": {
+  "input": 66741,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2755
+ },
+ "error": null
+}

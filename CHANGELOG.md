@@ -5,8 +5,10 @@
 `tools/source.py`, `tracks/source/`: which files of an archive catalogue to
 open for a person, without the network. The catalogue is frozen: titles of
 2837 files of three archive inventories as published on Wikimedia Commons.
-Three places so far, so three questions per system; not part of the profile
-table yet. Rules in docs/SCORING.md, «Source track».
+20 questions: the three families of the task set and 17 villages
+(`tracks/source/villages.json`). The track turned out saturated (the cheapest
+model scores 94.9 %), so it is kept as a probe and stays out of the profile
+table. Rules and result in docs/SCORING.md, «Source track».
 
 ## Instruction 1.1 (2026-12-05)
 

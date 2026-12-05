@@ -1,0 +1,29 @@
+{
+ "item": "savarka-peasants",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00757,
+ "minutes": 0.21,
+ "files": [
+  "DAKO_280-2-846",
+  "DAKO_280-2-523б",
+  "DAKO_280-2-212",
+  "DAKO_280-2-461",
+  "DAKO_280-2-462",
+  "DAKO_280-2-308",
+  "DAKO_280-2-309",
+  "DAKO_280-2-309а",
+  "DAKO_280-2-310",
+  "DAKO_280-2-1",
+  "DAKO_280-2-2",
+  "DAKO_280-2-2а",
+  "DAKO_280-2-3",
+  "DAKO_280-2-4"
+ ],
+ "tokens": {
+  "input": 66765,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1794
+ },
+ "error": null
+}

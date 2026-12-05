@@ -35,3 +35,15 @@ def test_rules_keep_the_right_shelf_unjudged():
     assert source.rule_cherep('ДАХмО 315-1-12190. 1878. Метричні книги православних церков Вінницького повіту. Села С-Я') is None
     assert source.rule_pushkarna('ДАХО 31-141-18. 1782. Ревізькі казки черкас Ізюмського повіту') == 'neg'
     assert source.rule_pushkarna('ДАХО 31-141-26. 1782. Ревізькі казки черкас Миропільського повіту') is None
+
+
+def test_village_rule():
+    v = {'ours': ['саварк'], 'uezd': ['васильків']}
+    assert source.rule_village('ДАКО 280-2-77. 1811. Ревізька казка селян села Яцки Васильківського повіту', v) == 'neg'
+    assert source.rule_village('ДАКО 280-2-696 Ревізькі казки поміщицьких селян Черкаського повіту (1834)', v) == 'neg'
+    assert source.rule_village('ДАКО 280-2-301. 1816. Ревізькі казки шляхти Васильківського повіту', v) is None
+    assert source.rule_village('ДАКО 280-2-846 Ревізькі казки селян графів Браницьких с. Саварки Васильківського повіту (1850)', v) is None
+
+
+def test_twenty_questions():
+    assert len(ITEMS) == 20 and len({it["id"] for it in ITEMS}) == 20

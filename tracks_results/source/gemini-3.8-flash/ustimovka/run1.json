@@ -1,0 +1,32 @@
+{
+ "item": "ustimovka",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.07152,
+ "minutes": 0.43,
+ "files": [
+  "DAKO_280-2-1096",
+  "DAKO_280-2-483",
+  "DAKO_280-2-185",
+  "DAKO_280-2-452",
+  "DAKO_280-2-1365",
+  "DAKO_280-2-396",
+  "DAKO_280-2-397",
+  "DAKO_280-2-398",
+  "DAKO_280-2-423",
+  "DAKO_280-2-755",
+  "DAKO_280-2-301",
+  "DAKO_280-2-311",
+  "DAKO_280-2-299",
+  "DAKO_280-2-250",
+  "DAKO_280-2-95",
+  "DAKO_280-2-69",
+  "DAKO_280-2-6"
+ ],
+ "tokens": {
+  "input": 76174,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 3837
+ },
+ "error": null
+}

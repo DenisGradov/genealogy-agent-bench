@@ -1,0 +1,19 @@
+{
+ "item": "katsmazov",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00751,
+ "minutes": 0.13,
+ "files": [
+  "DAKhmO_315-1-6812",
+  "DAKhmO_315-1-6929",
+  "DAKhmO_315-1-6813",
+  "DAKhmO_315-1-6750"
+ ],
+ "tokens": {
+  "input": 70247,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 979
+ },
+ "error": null
+}

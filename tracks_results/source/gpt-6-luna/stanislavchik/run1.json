@@ -1,0 +1,28 @@
+{
+ "item": "stanislavchik",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00839,
+ "minutes": 0.31,
+ "files": [
+  "DAKhmO_315-1-6891",
+  "DAKhmO_315-1-6896",
+  "DAKhmO_315-1-7398",
+  "DAKhmO_315-1-7514",
+  "DAKhmO_315-1-8084",
+  "DAKhmO_315-1-8087",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7391",
+  "DAKhmO_315-1-7516",
+  "DAKhmO_315-1-8063",
+  "DAKhmO_315-1-8330",
+  "DAKhmO_315-1-8359",
+  "DAKhmO_315-1-11912"
+ ],
+ "tokens": {
+  "input": 70260,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2726
+ },
+ "error": null
+}

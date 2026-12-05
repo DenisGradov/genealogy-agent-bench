@@ -1,0 +1,34 @@
+{
+ "item": "ternivka",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00736,
+ "minutes": 0.17,
+ "files": [
+  "DAKO_280-2-1035",
+  "DAKO_280-2-1037",
+  "DAKO_280-2-1038",
+  "DAKO_280-2-1039",
+  "DAKO_280-2-1505",
+  "DAKO_280-2-1506",
+  "DAKO_280-2-1507",
+  "DAKO_280-2-1508",
+  "DAKO_280-2-687",
+  "DAKO_280-2-696",
+  "DAKO_280-2-697",
+  "DAKO_280-2-698",
+  "DAKO_280-2-369",
+  "DAKO_280-2-370",
+  "DAKO_280-2-371",
+  "DAKO_280-2-286",
+  "DAKO_280-2-287",
+  "DAKO_280-2-63",
+  "DAKO_280-2-64"
+ ],
+ "tokens": {
+  "input": 66773,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1359
+ },
+ "error": null
+}

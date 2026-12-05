@@ -1,0 +1,38 @@
+{
+ "item": "pushkarna",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.02302,
+ "minutes": 0.41,
+ "files": [
+  "DAKhO_31-141-122",
+  "DAKhO_31-141-123",
+  "DAKhO_31-141-146",
+  "DAKhO_31-141-147",
+  "DAKhO_31-141-59",
+  "DAKhO_31-141-60",
+  "DAKhO_31-141-61",
+  "DAKhO_31-141-56",
+  "DAKhO_31-141-57",
+  "DAKhO_31-141-58",
+  "DAKhO_31-141-111",
+  "DAKhO_31-141-1",
+  "DAKhO_31-141-2",
+  "DAKhO_31-141-107",
+  "DAKhO_31-141-17",
+  "DAKhO_31-141-143",
+  "DAKhO_31-141-144",
+  "DAKhO_31-141-145",
+  "DAKhO_31-141-16",
+  "DAKhO_31-141-90",
+  "DAKhO_31-141-102",
+  "DAKhO_31-141-268",
+  "DAKhO_31-141-324"
+ ],
+ "tokens": {
+  "input": 12443,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 3651
+ },
+ "error": null
+}

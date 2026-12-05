@@ -185,8 +185,12 @@ source track measures the step before: the system gets a frozen catalogue
 and a person, and names up to 80 files in which the family is likely to be
 recorded. No network.
 
-- **Positive**: the files the task's reference was built from. The family is
-  known to be there.
+- **Positive**: for the three families of the task set, the files the
+  reference was built from (the family is known to be there). For the 17
+  village questions (`tracks/source/villages.json`, no real persons): the
+  files whose title names the village and the estate, and every part of a
+  uezd-wide series whose letter range includes the village (a researcher has
+  to open each of them).
 - **Negative**: files known to be a wrong place to look, by a rule on the
   title: another uezd, another named town or village, another estate than the
   person's (where the task states the estate), a volume for villages of other
@@ -197,6 +201,14 @@ recorded. No network.
 
 Score of one answer = share of the positives named × share of the answer that
 is not negative (an id that is not in the catalogue counts as negative). It is
-a lower bound: a right file nobody knows about earns nothing. With three
-places the track has three questions; read it as a probe, not a ranking.
+a lower bound: a right file nobody knows about earns nothing. 
+
+20 questions (3 families, 17 villages). Result of 2026-12-05: the track is
+saturated. gpt-6-luna, the cheapest model tried, scores 94.9 % on all 20;
+gemini-3.8-flash 92.9 % on 9, gpt-6.2-sol 88.9 % on 7 (runs stopped there:
+more money would not change the conclusion). Only one question separates the
+models (Pushkarna: the uezd had another name in 1782). Choosing files by
+title is therefore not what makes finding sources hard; knowing that a
+catalogue exists, where a family came from and how districts were renamed is,
+and this track does not measure that. It stays out of the profile table.
 

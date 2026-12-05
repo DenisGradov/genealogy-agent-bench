@@ -1,0 +1,23 @@
+{
+ "item": "cherep",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.0077,
+ "minutes": 0.17,
+ "files": [
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7391",
+  "DAKhmO_315-1-7516",
+  "DAKhmO_315-1-8063",
+  "DAKhmO_315-1-8330",
+  "DAKhmO_315-1-8359",
+  "DAKhmO_315-1-11912"
+ ],
+ "tokens": {
+  "input": 70308,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1342
+ },
+ "error": null
+}

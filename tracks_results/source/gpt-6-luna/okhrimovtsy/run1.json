@@ -1,0 +1,26 @@
+{
+ "item": "okhrimovtsy",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00787,
+ "minutes": 0.2,
+ "files": [
+  "DAKhmO_315-1-8725",
+  "DAKhmO_315-1-6971",
+  "DAKhmO_315-1-8792",
+  "DAKhmO_315-1-6897",
+  "DAKhmO_315-1-7044",
+  "DAKhmO_315-1-8815",
+  "DAKhmO_315-1-8333",
+  "DAKhmO_315-1-6774",
+  "DAKhmO_315-1-6808",
+  "DAKhmO_315-1-6863",
+  "DAKhmO_315-1-6875"
+ ],
+ "tokens": {
+  "input": 70277,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1693
+ },
+ "error": null
+}

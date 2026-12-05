@@ -1,0 +1,32 @@
+{
+ "item": "fastov",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00769,
+ "minutes": 0.25,
+ "files": [
+  "DAKO_280-2-551",
+  "DAKO_280-2-737",
+  "DAKO_280-2-1126",
+  "DAKO_280-2-396",
+  "DAKO_280-2-397",
+  "DAKO_280-2-398",
+  "DAKO_280-2-423",
+  "DAKO_280-2-755",
+  "DAKO_280-2-449",
+  "DAKO_280-2-449а",
+  "DAKO_280-2-476",
+  "DAKO_280-2-773",
+  "DAKO_280-2-775",
+  "DAKO_280-2-1364",
+  "DAKO_280-2-1541",
+  "DAKO_280-2-1542",
+  "DAKO_280-2-1543"
+ ],
+ "tokens": {
+  "input": 66737,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2037
+ },
+ "error": null
+}

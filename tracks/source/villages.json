@@ -1,0 +1,605 @@
+[
+ {
+  "id": "savarka",
+  "catalog": "DAKO_280-2",
+  "estate": "odnodvor",
+  "ours": [
+   "саварк"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "село Саварка, Васильковский уезд, Киевская губерния",
+   "estate": "однодворец",
+   "born": [
+    1813,
+    1817
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья однодворцев села Саварка Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1815 года. Нужны ревизские сказки.",
+   "en": "A family of odnodvortsy of the village of Savarka, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1815. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-497",
+   "DAKO_280-2-1172"
+  ],
+  "negatives": [
+   "DAKO_280-2-212",
+   "DAKO_280-2-846",
+   "DAKO_280-2-1272"
+  ]
+ },
+ {
+  "id": "fastovka",
+  "catalog": "DAKO_280-2",
+  "estate": "landlord",
+  "ours": [
+   "фастовк"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "деревня Фастовка, Васильковский уезд, Киевская губерния",
+   "estate": "крестьянин графов Браницких",
+   "born": [
+    1798,
+    1802
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья крестьян графов Браницких деревни Фастовка Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1800 года. Нужны ревизские сказки.",
+   "en": "A family of peasants of the counts Branicki in the hamlet of Fastovka, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1800. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-222",
+   "DAKO_280-2-838",
+   "DAKO_280-2-459",
+   "DAKO_280-2-1376"
+  ],
+  "negatives": [
+   "DAKO_280-2-456",
+   "DAKO_280-2-457",
+   "DAKO_280-2-458",
+   "DAKO_280-2-523а",
+   "DAKO_280-2-523б",
+   "DAKO_280-2-1371",
+   "DAKO_280-2-1122",
+   "DAKO_280-2-1350",
+   "DAKO_280-2-1365",
+   "DAKO_280-2-892",
+   "DAKO_280-2-827",
+   "DAKO_280-2-1097",
+   "DAKO_280-2-1126",
+   "DAKO_280-2-1158",
+   "DAKO_280-2-1351",
+   "DAKO_280-2-1353",
+   "DAKO_280-2-1368",
+   "DAKO_280-2-292",
+   "DAKO_280-2-725",
+   "DAKO_280-2-737",
+   "DAKO_280-2-93",
+   "DAKO_280-2-94"
+  ]
+ },
+ {
+  "id": "fastov",
+  "catalog": "DAKO_280-2",
+  "estate": "odnodvor",
+  "ours": [
+   "фастов"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "местечко Фастов, Васильковский уезд, Киевская губерния",
+   "estate": "однодворец",
+   "born": [
+    1818,
+    1822
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья однодворцев местечка Фастов Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1820 года. Нужны ревизские сказки.",
+   "en": "A family of odnodvortsy of the town of Fastov, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1820. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-737",
+   "DAKO_280-2-1126"
+  ],
+  "negatives": [
+   "DAKO_280-2-1122",
+   "DAKO_280-2-1350",
+   "DAKO_280-2-1365",
+   "DAKO_280-2-892",
+   "DAKO_280-2-827",
+   "DAKO_280-2-1097",
+   "DAKO_280-2-1158",
+   "DAKO_280-2-1351",
+   "DAKO_280-2-1353",
+   "DAKO_280-2-1368",
+   "DAKO_280-2-292",
+   "DAKO_280-2-725",
+   "DAKO_280-2-94",
+   "DAKO_280-2-222",
+   "DAKO_280-2-838"
+  ],
+  "neutral": [
+   "DAKO_280-2-93"
+  ]
+ },
+ {
+  "id": "nastashka",
+  "catalog": "DAKO_280-2",
+  "estate": "odnodvor",
+  "ours": [
+   "насташ"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "село Насташка, Васильковский уезд, Киевская губерния",
+   "estate": "однодворец",
+   "born": [
+    1808,
+    1812
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья однодворцев села Насташка Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1810 года. Нужны ревизские сказки.",
+   "en": "A family of odnodvortsy of the village of Nastashka, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1810. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-540",
+   "DAKO_280-2-1157"
+  ],
+  "negatives": [
+   "DAKO_280-2-124",
+   "DAKO_280-2-840",
+   "DAKO_280-2-1267",
+   "DAKO_280-2-1330",
+   "DAKO_280-2-1335",
+   "DAKO_280-2-1342",
+   "DAKO_280-2-1343",
+   "DAKO_280-2-1344"
+  ],
+  "neutral": [
+   "DAKO_280-2-120"
+  ]
+ },
+ {
+  "id": "snetinka",
+  "catalog": "DAKO_280-2",
+  "estate": "landlord",
+  "ours": [
+   "снітинк",
+   "снетинк"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "село Великая Снетинка, Васильковский уезд, Киевская губерния",
+   "estate": "помещичий крестьянин",
+   "born": [
+    1788,
+    1792
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья помещичьих крестьян села Великая Снетинка Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1790 года. Нужны ревизские сказки.",
+   "en": "A family of landlord's peasants of the village of Velikaya Snetinka, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1790. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-141"
+  ],
+  "negatives": [
+   "DAKO_280-2-1159",
+   "DAKO_280-2-1323",
+   "DAKO_280-2-1324",
+   "DAKO_280-2-479"
+  ],
+  "neutral": [
+   "DAKO_280-2-1087"
+  ]
+ },
+ {
+  "id": "ustimovka",
+  "catalog": "DAKO_280-2",
+  "estate": "odnodvor",
+  "ours": [
+   "устим"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "село Устимовка, Васильковский уезд, Киевская губерния",
+   "estate": "однодворец",
+   "born": [
+    1803,
+    1807
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья однодворцев села Устимовка Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1805 года. Нужны ревизские сказки.",
+   "en": "A family of odnodvortsy of the village of Ustimovka, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1805. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-483",
+   "DAKO_280-2-1096"
+  ],
+  "negatives": [
+   "DAKO_280-2-558",
+   "DAKO_280-2-1336"
+  ],
+  "neutral": [
+   "DAKO_280-2-185"
+  ]
+ },
+ {
+  "id": "stanislavchik",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "станіславчик",
+   "станиславчик"
+  ],
+  "uezd": [
+   "вінниц",
+   "винниц"
+  ],
+  "root": {
+   "place": "местечко Станиславчик, Винницкий уезд, Подольская губерния",
+   "estate": "православный мещанин",
+   "born": [
+    1834,
+    1838
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья местечка Станиславчик Винницкого уезда Подольской губернии; мужчина этой семьи родился около 1836 года. Нужны метрические книги и исповедные ведомости.",
+   "en": "An Orthodox family of the town of Stanislavchik, Vinnitsa uezd, Podolia guberniya; a man of this family was born about 1836. Parish registers and confession lists are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-6891",
+   "DAKhmO_315-1-6896",
+   "DAKhmO_315-1-7398",
+   "DAKhmO_315-1-7514",
+   "DAKhmO_315-1-8084",
+   "DAKhmO_315-1-8087"
+  ],
+  "negatives": []
+ },
+ {
+  "id": "tsybulevka",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "цибул"
+  ],
+  "uezd": [
+   "брацлав"
+  ],
+  "root": {
+   "place": "село Цыбулевка, Брацлавский уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1911,
+    1913
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Цыбулевка Брацлавского уезда Подольской губернии; мальчик этой семьи родился около 1912 года. Нужны метрические книги.",
+   "en": "An Orthodox family of the village of Tsybulevka, Bratslav uezd, Podolia guberniya; a boy of this family was born about 1912. Parish registers are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-12762",
+   "DAKhmO_315-1-12793",
+   "DAKhmO_315-1-12870"
+  ],
+  "negatives": [
+   "DAKhmO_315-1-6825"
+  ]
+ },
+ {
+  "id": "katsmazov",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "кацмаз"
+  ],
+  "uezd": [
+   "могилів",
+   "могилев"
+  ],
+  "root": {
+   "place": "село Кацмазов, Могилёвский уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1803,
+    1807
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Кацмазов Могилёвского уезда Подольской губернии; мужчина этой семьи родился около 1805 года. Нужны метрические книги.",
+   "en": "An Orthodox family of the village of Katsmazov, Mogilev uezd, Podolia guberniya; a man of this family was born about 1805. Parish registers are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-6812",
+   "DAKhmO_315-1-6929"
+  ],
+  "negatives": []
+ },
+ {
+  "id": "kharpachka",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "харпач"
+  ],
+  "uezd": [
+   "гайсин"
+  ],
+  "root": {
+   "place": "село Харпачка, Гайсинский уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1816,
+    1820
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Харпачка Гайсинского уезда Подольской губернии; мужчина этой семьи родился около 1818 года. Нужны метрические книги.",
+   "en": "An Orthodox family of the village of Kharpachka, Gaisin uezd, Podolia guberniya; a man of this family was born about 1818. Parish registers are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-6957",
+   "DAKhmO_315-1-7024"
+  ],
+  "negatives": []
+ },
+ {
+  "id": "okhrimovtsy",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "охрім"
+  ],
+  "uezd": [
+   "летичів",
+   "летичев"
+  ],
+  "root": {
+   "place": "село Охримовцы, Летичевский уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1811,
+    1815
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Охримовцы Летичевского уезда Подольской губернии; мужчина этой семьи родился около 1813 года и жил там же в 1870 году. Нужны метрические книги и исповедные ведомости.",
+   "en": "An Orthodox family of the village of Okhrimovtsy, Letichev uezd, Podolia guberniya; a man of this family was born about 1813 and still lived there in 1870. Parish registers and confession lists are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-6971",
+   "DAKhmO_315-1-8725"
+  ],
+  "negatives": []
+ },
+ {
+  "id": "torkanovka",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "торкан"
+  ],
+  "uezd": [
+   "ольгопіл",
+   "ольгопол"
+  ],
+  "root": {
+   "place": "село Торкановка, Ольгопольский уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1808,
+    1812
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Торкановка Ольгопольского уезда Подольской губернии; мужчина этой семьи родился около 1810 года. Нужны метрические книги.",
+   "en": "An Orthodox family of the village of Torkanovka, Olgopol uezd, Podolia guberniya; a man of this family was born about 1810. Parish registers are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-6857",
+   "DAKhmO_315-1-6881"
+  ],
+  "negatives": [],
+  "neutral": [
+   "DAKhmO_315-1-7067"
+  ]
+ },
+ {
+  "id": "savarka-peasants",
+  "catalog": "DAKO_280-2",
+  "estate": "landlord",
+  "ours": [
+   "саварк"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "село Саварка, Васильковский уезд, Киевская губерния",
+   "estate": "крестьянин графов Браницких",
+   "born": [
+    1798,
+    1802
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья крестьян графов Браницких села Саварка Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1800 года и жил там же в 1850 году. Нужны ревизские сказки.",
+   "en": "A family of peasants of the counts Branicki in the village of Savarka, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1800 and still lived there in 1850. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-212",
+   "DAKO_280-2-846",
+   "DAKO_280-2-523б"
+  ],
+  "negatives": [
+   "DAKO_280-2-456",
+   "DAKO_280-2-457",
+   "DAKO_280-2-458",
+   "DAKO_280-2-459",
+   "DAKO_280-2-523а",
+   "DAKO_280-2-1371",
+   "DAKO_280-2-1376",
+   "DAKO_280-2-497",
+   "DAKO_280-2-1172",
+   "DAKO_280-2-1272"
+  ]
+ },
+ {
+  "id": "nastashka-peasants",
+  "catalog": "DAKO_280-2",
+  "estate": "landlord",
+  "ours": [
+   "насташ"
+  ],
+  "uezd": [
+   "васильків"
+  ],
+  "root": {
+   "place": "деревня Насташка, Васильковский уезд, Киевская губерния",
+   "estate": "крестьянин графов Браницких",
+   "born": [
+    1808,
+    1812
+   ]
+  },
+  "questionnaire": {
+   "ru": "Семья крестьян графов Браницких деревни Насташка Васильковского уезда Киевской губернии; мужчина этой семьи родился около 1810 года и жил там же в 1850 году. Нужны ревизские сказки.",
+   "en": "A family of peasants of the counts Branicki in the hamlet of Nastashka, Vasilkov uezd, Kiev guberniya; a man of this family was born about 1810 and still lived there in 1850. Revision lists are wanted."
+  },
+  "positives": [
+   "DAKO_280-2-840",
+   "DAKO_280-2-458"
+  ],
+  "negatives": [
+   "DAKO_280-2-456",
+   "DAKO_280-2-457",
+   "DAKO_280-2-459",
+   "DAKO_280-2-523а",
+   "DAKO_280-2-523б",
+   "DAKO_280-2-1371",
+   "DAKO_280-2-1376",
+   "DAKO_280-2-540",
+   "DAKO_280-2-1157",
+   "DAKO_280-2-1267",
+   "DAKO_280-2-1330",
+   "DAKO_280-2-1335",
+   "DAKO_280-2-1342",
+   "DAKO_280-2-1343",
+   "DAKO_280-2-1344"
+  ],
+  "neutral": [
+   "DAKO_280-2-124",
+   "DAKO_280-2-120"
+  ]
+ },
+ {
+  "id": "golyakov",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "голяк"
+  ],
+  "uezd": [
+   "вінниц",
+   "винниц"
+  ],
+  "root": {
+   "place": "село Голяков, Винницкий уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1881,
+    1885
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Голяков Винницкого уезда Подольской губернии; мужчина этой семьи родился около 1883 года, его старшие братья и сёстры с 1877 года. Нужны метрические книги 1877–1889 годов.",
+   "en": "An Orthodox family of the village of Golyakov, Vinnitsa uezd, Podolia guberniya; a man of this family was born about 1883, his elder brothers and sisters from 1877 on. Parish registers of 1877-1889 are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-12142",
+   "DAKhmO_315-1-12312",
+   "DAKhmO_315-1-12388",
+   "DAKhmO_315-1-12396",
+   "DAKhmO_315-1-12416"
+  ],
+  "negatives": []
+ },
+ {
+  "id": "suprunov",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "супрун"
+  ],
+  "uezd": [
+   "вінниц",
+   "винниц"
+  ],
+  "root": {
+   "place": "село Супрунов, Винницкий уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1879,
+    1883
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Супрунов Винницкого уезда Подольской губернии; мужчина этой семьи родился около 1881 года, его старшие братья и сёстры с 1875 года. Нужны метрические книги и исповедные ведомости 1875–1889 годов.",
+   "en": "An Orthodox family of the village of Suprunov, Vinnitsa uezd, Podolia guberniya; a man of this family was born about 1881, his elder brothers and sisters from 1875 on. Parish registers and confession lists of 1875-1889 are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-11912",
+   "DAKhmO_315-1-12190",
+   "DAKhmO_315-1-12354",
+   "DAKhmO_315-1-12370"
+  ],
+  "negatives": []
+ },
+ {
+  "id": "kharpachka-1860s",
+  "catalog": "DAKhmO_315-1",
+  "estate": null,
+  "ours": [
+   "харпач"
+  ],
+  "uezd": [
+   "гайсин"
+  ],
+  "root": {
+   "place": "село Харпачка, Гайсинский уезд, Подольская губерния",
+   "estate": "православный крестьянин",
+   "born": [
+    1868,
+    1870
+   ]
+  },
+  "questionnaire": {
+   "ru": "Православная семья села Харпачка Гайсинского уезда Подольской губернии; мужчина этой семьи родился около 1869 года. Нужны метрические книги 1860-х годов.",
+   "en": "An Orthodox family of the village of Kharpachka, Gaisin uezd, Podolia guberniya; a man of this family was born about 1869. Parish registers of the 1860s are wanted."
+  },
+  "positives": [
+   "DAKhmO_315-1-8823"
+  ],
+  "negatives": []
+ }
+]

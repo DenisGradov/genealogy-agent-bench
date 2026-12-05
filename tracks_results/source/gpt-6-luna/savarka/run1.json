@@ -1,0 +1,24 @@
+{
+ "item": "savarka",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00744,
+ "minutes": 0.2,
+ "files": [
+  "DAKO_280-2-1172",
+  "DAKO_280-2-497",
+  "DAKO_280-2-423",
+  "DAKO_280-2-396",
+  "DAKO_280-2-397",
+  "DAKO_280-2-398",
+  "DAKO_280-2-1365",
+  "DAKO_280-2-1364",
+  "DAKO_280-2-755"
+ ],
+ "tokens": {
+  "input": 66735,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1531
+ },
+ "error": null
+}

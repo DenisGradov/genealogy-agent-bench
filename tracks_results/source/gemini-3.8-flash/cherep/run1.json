@@ -1,0 +1,23 @@
+{
+ "item": "cherep",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.08949,
+ "minutes": 0.83,
+ "files": [
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7391",
+  "DAKhmO_315-1-7516",
+  "DAKhmO_315-1-8063",
+  "DAKhmO_315-1-8330",
+  "DAKhmO_315-1-8359",
+  "DAKhmO_315-1-11912"
+ ],
+ "tokens": {
+  "input": 80965,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 7672
+ },
+ "error": null
+}
