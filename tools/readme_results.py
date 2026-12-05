@@ -1,4 +1,4 @@
-"""Refresh the results block of README.md and README.ru.md from the stored results.
+"""Refresh the results block of README.md and README.uk.md from the stored results.
 
 Usage: python tools/readme_results.py     (run tools/profile.py and tools/charts.py first)
 
@@ -27,14 +27,15 @@ TEXT = {
            'same_more': 'More such tables: [COMPARE.md](COMPARE.md).',
            'charts': [('whole', 'End-to-end score per system'), ('profile', 'Skill profile'),
                       ('cost', 'Score against cost'), ('generations', 'Reading and linking by model generation')]},
-    'ru': {'head': '| Счётчик | Набор задач | Задач | Последний прогон | Прогонов «целиком» | Страниц чтения | Прогонов связывания |',
-           'cols': '| Система | Whole (целиком) | Find (найти) | Read (прочитать) | Link (связать) | Honest (честность) | $ за верного предка |',
-           'note': 'Прочерк: не измерено или мало прогонов (меньше 3 прогонов «целиком», не все 21 общая страница, не все 31 задача '
-                   'связывания). Каждая модель шла с усилием API по умолчанию (GPT-5.4 при нём отвечает без размышления). Полная таблица: [PROFILE.md](PROFILE.md).',
-           'same': 'Системы, прошедшие только несколько задач (движки, агенты для кода), сравниваются строго на одних и тех же задачах:',
-           'same_more': 'Другие такие таблицы: [COMPARE.md](COMPARE.md).',
-           'charts': [('whole', 'Балл «целиком» по системам'), ('profile', 'Профиль навыков'),
-                      ('cost', 'Балл и цена'), ('generations', 'Чтение и связывание по поколениям моделей')]},
+    'uk': {'head': "| Лічильник | Набір завдань | Завдань | Останній прогін | Прогонів «цілком» | Сторінок читання | Прогонів пов'язування |",
+           'cols': "| Система | Whole (цілком) | Find (знайти) | Read (прочитати) | Link (пов'язати) | Honest (чесність) | $ за правильного предка |",
+           'note': 'Прочерк: не виміряно або мало прогонів (менше 3 прогонів «цілком», не всі 21 спільна сторінка, не всі 31 завдання '
+                   "пов'язування). Кожна модель ішла із зусиллям API за замовчуванням (GPT-5.4 при ньому відповідає без міркування). "
+                   'Повна таблиця: [PROFILE.md](PROFILE.md).',
+           'same': 'Системи, що пройшли лише кілька завдань (рушії, агенти для коду), порівнюються строго на тих самих завданнях:',
+           'same_more': 'Інші такі таблиці: [COMPARE.md](COMPARE.md).',
+           'charts': [('whole', 'Бал «цілком» за системами'), ('profile', 'Профіль навичок'),
+                      ('cost', 'Бал і ціна'), ('generations', "Читання і пов'язування за поколіннями моделей")]},
 }
 NEED = {'whole': ('runs', 3), 'find': ('runs', 3), 'honest': ('runs', 3), 'read': ('frames', 21), 'link': ('link_runs', 31)}
 
@@ -78,7 +79,7 @@ def block(lang):
 
 
 def main():
-    for lang, path in (('en', 'README.md'), ('ru', 'README.ru.md')):
+    for lang, path in (('en', 'README.md'), ('uk', 'README.uk.md')):
         p = os.path.join(ROOT, path)
         s = open(p, encoding='utf-8').read()
         if START not in s or END not in s:

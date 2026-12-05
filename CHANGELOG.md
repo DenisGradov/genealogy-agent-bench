@@ -20,6 +20,7 @@ only go up.
 - Skill profile: Whole, Find, Read, Link, Honest, with cost per right
   ancestor (docs/SCORING.md, «Skill profile»); reading track on 85 frames,
   linking track on transcriptions; `tools/tracks.py`, `tools/profile.py`.
+- Documentation in English and Ukrainian (`README.uk.md`, `AGENT.uk.md`).
 - Protocol: three runs per task, mean and spread; a score is always given
   with the task set version and the scorer version.
 
@@ -29,7 +30,7 @@ A runnable benchmark. Scoring is unchanged: every 0.2.1 score stays the same.
 
 - First public task `tasks/ternivka-1`: four revision lists 1795–1834 on
   Wikimedia Commons, 6 slots (3 clear, 3 hard).
-- `AGENT.md` / `AGENT.ru.md`: the instruction handed to the system under test.
+- `AGENT.md`: the instruction handed to the system under test.
 - `tools/fetch_volumes.py`: polite, resumable download from Commons with
   size and sha1 checks; renders pages to `volumes/<id>/NNNN.jpg`.
 - docs/PROTOCOL.md: how to run a system; the model API a system calls is the

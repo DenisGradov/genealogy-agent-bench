@@ -1,6 +1,6 @@
 # Test protocol
 
-1. The system gets `AGENT.md` (or `AGENT.ru.md`), the task's `task.json` and
+1. The system gets `AGENT.md` (or `AGENT.uk.md`), the task's `task.json` and
    the folder with volumes. Nothing else.
 2. No network, except the model API the system itself calls (no web search,
    no browsing). No published family trees, articles or third-party indexes of

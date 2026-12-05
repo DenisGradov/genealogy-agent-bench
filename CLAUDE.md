@@ -4,7 +4,7 @@ Read README.md first, then docs/SCORING.md, docs/PROTOCOL.md, docs/FORMAT.md.
 
 ## Layout
 - `score.py`: the scorer, standard library only. Keep it dependency-free.
-- `AGENT.md`, `AGENT.ru.md`: the instruction given to a system under test.
+- `AGENT.md`, `AGENT.uk.md`: the instruction given to a system under test.
   Keep the two in step and under ~60 lines.
 - `tasks/<id>/`: `task.json` (what the system gets), `reference.json` (the
   answer, never shown to the system), `README.md` (volumes, licences,
