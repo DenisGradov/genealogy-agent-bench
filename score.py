@@ -6,7 +6,7 @@ Rules: docs/SCORING.md.
 import json
 import sys
 
-__version__ = '1.0'
+__version__ = '1.0.1'
 
 # Old letters and look-alikes. Fita is often transcribed as Greek theta or as
 # the Cyrillic barred o; all of them stand for ф in names.
@@ -84,6 +84,8 @@ def same_patronymic(a, b):
 
 
 def same_surname(a, b):
+    if '/' in a or '/' in b:     # «Иванов/Петров»: two readings of one surname, either one counts
+        return any(same_surname(x.strip(), y.strip()) for x in a.split('/') for y in b.split('/') if x.strip() and y.strip())
     if norm(a) == norm(b):
         return True
     fa, fb = surname_forms(a), surname_forms(b)

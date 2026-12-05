@@ -6,7 +6,7 @@ A benchmark for building family trees from scanned handwritten archive books.
 Any system can take it: a model with tools, a pipeline, a person. It measures
 how much of the provable tree is found and how much is invented.
 
-Scorer 1.0, task set 1.0 ([CHANGELOG.md](CHANGELOG.md)).
+Scorer 1.0.1, task set 1.0.1 ([CHANGELOG.md](CHANGELOG.md)).
 
 ## A task
 
@@ -50,7 +50,7 @@ hands in `result.json`).
 
 | Scorer | Task set | Tasks | Latest run | End-to-end runs | Reading frames | Linking runs |
 |---|---|---|---|---|---|---|
-| 1.0 | 1.0 | 31 | 2026-12-05 | 372 | 481 | 800 |
+| 1.0.1 | 1.0.1 | 31 | 2026-12-05 | 372 | 481 | 800 |
 
 | System | Whole | Find | Read | Link | Honest | $ / right ancestor |
 |---|---|---|---|---|---|---|

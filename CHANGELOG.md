@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1 (2026-12-05)
+
+- Task set: pushkarna-5, slot MFM accepts the reading «Евгения Сидорова» of
+  1782 next to «Ксения Фомина» of 1795 (the first name on the page is
+  unclear; both readers gave it for the same line).
+- Scorer: a surname written as two readings through a slash («A/B») matches
+  if either reading does. Only the count of surname errors can change.
+- All stored results are rescored; the tables are rebuilt.
+
 ## Source track, experimental (2026-12-05)
 
 `tools/source.py`, `tracks/source/`: which files of an archive catalogue to

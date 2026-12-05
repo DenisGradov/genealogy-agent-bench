@@ -1,6 +1,6 @@
 # Skill profile
 
-Scorer 1.0, task set 1.0. Columns are explained in `tools/profile.py` and docs/SCORING.md. Sorted by Whole; Mean is the geometric mean of Find, Read, Link and Honest.
+Scorer 1.0.1, task set 1.0.1. Columns are explained in `tools/profile.py` and docs/SCORING.md. Sorted by Whole; Mean is the geometric mean of Find, Read, Link and Honest.
 
 | System | Whole | Find | Read | Link | Honest | Cited | $ / right ancestor | Min / task | Mean | Runs (whole / read frames / link) |
 |---|---|---|---|---|---|---|---|---|---|---|

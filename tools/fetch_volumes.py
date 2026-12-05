@@ -30,7 +30,7 @@ import sys
 import time
 import urllib.parse
 
-__version__ = '1.0'
+__version__ = '1.0.1'
 API = 'https://commons.wikimedia.org/w/api.php'
 USER_AGENT = (f'genealogy-agent-bench/{__version__} '
               '(https://github.com/DenisGradov/genealogy-agent-bench) python-requests')
