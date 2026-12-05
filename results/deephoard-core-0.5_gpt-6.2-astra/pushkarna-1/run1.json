@@ -1,0 +1,582 @@
+{
+ "task": "pushkarna-1",
+ "system": "DeepHoard Core 0.5 (commit 37080de), researcher GPT-6.2 Astra through Codex CLI (stand-in for the Claude CLI; the engine's prompts are written for Claude)",
+ "cost_usd": 13.94,
+ "minutes": 46.2,
+ "people": {
+  "F": {
+   "given": "Степан",
+   "patronymic": "Иванов",
+   "surname": "Колисник",
+   "given_orig": "Степанъ",
+   "patronymic_orig": "Ивановъ",
+   "surname_orig": "Колисникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ … Ивановъ сынъ Степанъ 14 … 30. Степановы дѣти Гордей … 3, Михайло … 2",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "side": "",
+     "quote": "Степанъ Ивановъ Колисникъ 30 … 34. Степановы сыновья Гордѣй 3 … 7, Михайло 2 … умеръ 1811го",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "quote": "Ивановъ сынъ Степанъ 14 … 30. Степановы дѣти Гордей … 3, Михайло … 2",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": "",
+     "quote": "Степана Иванова мать Евдокія Родіонова … 80. Степана Иванова жена христина … 32. Его же дочь Евдокія … 2",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "У нихъ дѣти сыновья Иванъ 8, Андрей 4, Степанъ году",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35 … 48. У него жена Евдокія Захарьева дочь 34 … 47. У нихъ дѣти написанные въ послѣднюю пред симъ ревизію сыновья Андрей 4 … умре въ 787 году, Степанъ 1 … 14",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": "",
+     "quote": "Степана Иванова жена христина … 32",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "entry": "277",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r2",
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "entry": "227",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ]
+  },
+  "M": {
+   "given": "Христина",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Христина",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": "",
+     "quote": "Степана Иванова жена христина … 32",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "side": "",
+     "quote": "Степанъ Ивановъ Колисникъ … Степановы сыновья Гордѣй",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": "",
+     "quote": "Степана Иванова жена христина … 32",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 956,
+     "side": "",
+     "quote": "Степанъ Ивановъ Колисникъ 30 … 34. Степановы сыновья Гордѣй 3 … 7",
+     "legibility": "hard",
+     "px_per_line": 29.0
+    }
+   ],
+   "legibility": "hard"
+  },
+  "FF": {
+   "given": "Иван",
+   "patronymic": "Яковлев",
+   "surname": "Колесников/Колесник",
+   "given_orig": "Иванъ",
+   "patronymic_orig": "Яковлевъ",
+   "surname_orig": "Колесниковъ/Колесникъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ 48 … умеръ 1801го года. Ивановъ сынъ Степанъ 14 … 30. Степановы дѣти Гордей … 3, Михайло … 2",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Яковъ Михайловъ снъ Колесникъ 58. Жена ево Варвара Терентьева дочь 57. У нихъ дѣти Иванъ 35. Жена ево Евдокія Захарьева дочь 34. У нихъ дѣти сыновья Иванъ 8, Андрей 4, Степанъ году. Дочь ихъ Дарья 14",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35 … 48. У него жена Евдокія Захарьева дочь 34 … 47. У нихъ дѣти написанные въ послѣднюю пред симъ ревизію сыновья Андрей 4 … умре въ 787 году, Степанъ 1 … 14",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Яковъ Михайловъ снъ Колесникъ 58. Жена ево Варвара Терентьева дочь 57. У нихъ дѣти Иванъ 35. Жена ево Евдокія Захарьева дочь 34. У нихъ дѣти сыновья Иванъ 8, Андрей 4, Степанъ году",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ 48 … умеръ 1801го года. Ивановъ сынъ Степанъ 14 … 30",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic",
+    "surname"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "entry": "277",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r4",
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "outcome": "not_checked",
+     "reason": "role_missing",
+     "legibility": "hard"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Евдокия",
+   "patronymic": "Родионова/Захарьева",
+   "surname": "",
+   "given_orig": "Евдокія",
+   "patronymic_orig": "Родіонова/Захарьева",
+   "surname_orig": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": "",
+     "quote": "Степана Иванова мать Евдокія Родіонова … 80",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Иванъ 35. Жена ево Евдокія Захарьева дочь 34. У нихъ дѣти сыновья Иванъ 8, Андрей 4, Степанъ году. Дочь ихъ Дарья 14",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "Иванъ Яковлевъ сынъ Колесникъ 35 … 48. У него жена Евдокія Захарьева дочь 34 … 47. У нихъ дѣти написанные въ послѣднюю пред симъ ревизію сыновья Андрей 4 … умре въ 787 году, Степанъ 1 … 14",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Иванъ 35. Жена ево Евдокія Захарьева дочь 34. У нихъ дѣти сыновья Иванъ 8, Андрей 4, Степанъ году",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r3",
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "entry": "227",
+     "outcome": "confirmed",
+     "reason": "role_unknown",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r4",
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Яков",
+   "patronymic": "Михайлов",
+   "surname": "Колесник/Колесник/Колесников",
+   "given_orig": "Яковъ",
+   "patronymic_orig": "Михайловъ",
+   "surname_orig": "Колесникъ/Колесникъ/Колесниковъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "quote": "Иванъ Яковлевъ сынъ Колесниковъ 48 … умеръ 1801го года. Ивановъ сынъ Степанъ 14 … 30",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Яковъ Михайловъ снъ Колесникъ 58. Жена ево Варвара Терентьева дочь 57. У нихъ дѣти Иванъ 35",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 … 71. У него жена Варвара Терентьева дочь 57 … умерла въ 789 году",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    },
+    {
+     "volume": "DAKhO_31-141-123",
+     "frame": 873,
+     "side": "L",
+     "quote": "Яковъ Михайловъ сынъ Колесниковъ 71 … умръ 1797го года",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Яковъ Михайловъ снъ Колесникъ 58. Жена ево Варвара Терентьева дочь 57. У нихъ дѣти Иванъ 35.",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 … 71. У него жена Варвара Терентьева дочь 57",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r4",
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r5",
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FFM": {
+   "given": "Варвара",
+   "patronymic": "Терентьева",
+   "surname": "",
+   "given_orig": "Варвара",
+   "patronymic_orig": "Терентьева",
+   "surname_orig": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Яковъ Михайловъ снъ Колесникъ 58. Жена ево Варвара Терентьева дочь 57. У нихъ дѣти Иванъ 35",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 … 71. У него жена Варвара Терентьева дочь 57 … умерла въ 789 году",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Яковъ Михайловъ снъ Колесникъ 58. Жена ево Варвара Терентьева дочь 57. У нихъ дѣти Иванъ 35.",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "У него жена Варвара Терентьева дочь 57 … 789 году",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    }
+   ],
+   "legibility": "hard",
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r4",
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r5",
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FMF": {
+   "given": "Родион",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Родіонъ",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-145",
+     "frame": 957,
+     "side": "",
+     "quote": "Степана Иванова мать Евдокія Родіонова … 80",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    }
+   ],
+   "legibility": "hard"
+  },
+  "FFFF": {
+   "given": "Михайло",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Михайло",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Яковъ Михайловъ снъ Колесникъ 58",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "Яковъ Михайловъ сынъ Колесникъ 58 … 71",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    }
+   ],
+   "legibility": "hard"
+  },
+  "FFMF": {
+   "given": "Терентий",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Терентій",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Жена ево Варвара Терентьева дочь 57. У нихъ дѣти Иванъ 35",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "У него жена Варвара Терентьева дочь 57 … умерла въ 789 году",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    },
+    {
+     "volume": "DAKhO_31-141-26",
+     "frame": 516,
+     "side": "L",
+     "quote": "Жена ево Варвара Терентьева дочь 57",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKhO_31-141-57",
+     "frame": 298,
+     "side": "R",
+     "quote": "У него жена Варвара Терентьева дочь 57",
+     "legibility": "hard",
+     "px_per_line": 6.0
+    }
+   ],
+   "legibility": "hard"
+  }
+ },
+ "missing_books": [
+  "F: Среди предоставленных томов нет метрик о рождении и крещении слободы Пушкарной за 1804–1810 годы.",
+  "F: Среди перечисленных томов нет метрических книг с записями о браках за 1782–1808 годы.",
+  "M: Нет метрики крещения Гордея около 1808 года. В ревизии 1811 года записаны только мужчины.",
+  "M: Среди перечисленных томов нет метрических книг с записями о браках за 1782–1808 годы.",
+  "FF: Среди предоставленных томов нет метрических книг Пушкарной с разделом браков за 1756–1782 годы.",
+  "FM: Нет записи о браке Ивана и Евдокии за 1756–1782 годы и метрической записи о рождении Степана около 1781 года.",
+  "MF: Среди перечисленных томов нет метрических книг с записями о браках за 1782–1808 годы.",
+  "MF: Среди предоставленных томов нет метрической книги с крещениями Пушкарной за 1781–1787 годы и записи о браке Степана с Христиной.",
+  "MF: Среди предоставленных томов нет метрик Пушкарной с крещениями Христины и её возможных братьев и сестёр около 1784 года.",
+  "MF: Нет метрической записи о браке Степана Иванова Колисника с Христиной и записей о крещении их детей с именами восприемников.",
+  "MM: Среди перечисленных томов нет метрических книг с записями о браках за 1782–1808 годы.",
+  "MM: Среди предоставленных томов нет метрической книги с крещениями Пушкарной за 1781–1787 годы и записи о браке Степана с Христиной.",
+  "MM: Среди предоставленных томов нет метрик Пушкарной с крещениями Христины и её возможных братьев и сестёр около 1784 года.",
+  "MM: Нет метрической записи о браке Христины со Степаном и записей о крещении их детей с именами восприемников.",
+  "FFF: Нет метрических книг с браками за 1722–1748 годы.",
+  "FFF: Нет ревизских сказок или исповедных ведомостей Пушкарной за 1742–1767 годы.",
+  "FFM: Нет метрических книг с браками за 1722–1748 годы.",
+  "FFM: Нет ревизских сказок или исповедных ведомостей Пушкарной за 1742–1767 годы.",
+  "FMF: нет томов (births/metrics/mixed) за 1733–1739 (±15 лет); нет томов (census/confession/revision) за 1733–1763 (±15 лет)",
+  "FMM: Нет метрической записи о браке Ивана и Евдокии за 1756–1782 годы и книги крещений за предполагаемые годы рождения Евдокии, около 1748 или 1736 года.",
+  "FMM: нет томов (births/metrics/mixed) за 1733–1739 (±15 лет); нет томов (census/confession/revision) за 1733–1763 (±15 лет)",
+  "FFFF: Нет метрических книг с браками за 1722–1748 годы и ведомостей Пушкарной за 1742–1767 годы.",
+  "FFFF: нет томов (births/metrics/mixed) за 1721–1727 (±15 лет); нет томов (census/confession/revision) за 1721–1747 (±15 лет)",
+  "FFFM: Нет метрических книг с браками за 1722–1748 годы.",
+  "FFFM: Нет ревизских сказок или исповедных ведомостей Пушкарной за 1742–1767 годы, когда Яков мог быть записан при родителях.",
+  "FFFM: нет томов (births/metrics/mixed) за 1721–1727 (±15 лет); нет томов (census/confession/revision) за 1721–1747 (±15 лет)",
+  "FFMF: Нет метрических книг с браками за 1722–1748 годы и ведомостей Пушкарной за 1742–1767 годы.",
+  "FFMF: нет томов (births/metrics/mixed) за 1722–1728 (±15 лет); нет томов (census/confession/revision) за 1722–1748 (±15 лет)",
+  "FFMM: Нет метрических книг с браками за 1722–1748 годы.",
+  "FFMM: Нет ревизских сказок или исповедных ведомостей Пушкарной за 1742–1767 годы.",
+  "FFMM: нет томов (births/metrics/mixed) за 1722–1728 (±15 лет); нет томов (census/confession/revision) за 1722–1748 (±15 лет)",
+  "FMFF: нет томов (births/metrics/mixed) за 1686–1720 (±15 лет); нет томов (census/confession/revision) за 1686–1744 (±15 лет)",
+  "FMFM: нет томов (births/metrics/mixed) за 1686–1720 (±15 лет); нет томов (census/confession/revision) за 1686–1744 (±15 лет)",
+  "FFFFF: нет томов (births/metrics/mixed) за 1674–1708 (±15 лет); нет томов (census/confession/revision) за 1674–1728 (±15 лет)",
+  "FFFFM: нет томов (births/metrics/mixed) за 1674–1708 (±15 лет); нет томов (census/confession/revision) за 1674–1728 (±15 лет)",
+  "FFMFF: нет томов (births/metrics/mixed) за 1675–1709 (±15 лет); нет томов (census/confession/revision) за 1675–1729 (±15 лет)",
+  "FFMFM: нет томов (births/metrics/mixed) за 1675–1709 (±15 лет); нет томов (census/confession/revision) за 1675–1729 (±15 лет)",
+  "B:FM: нет томов (marriages/metrics/mixed) за 1711–1737 (±15 лет); нет томов (census/confession/revision) за 1731–1763 (±15 лет)",
+  "B:FFF: нет томов (marriages/metrics/mixed) за 1699–1725 (±15 лет); нет томов (census/confession/revision) за 1719–1744 (±15 лет)",
+  "B:FFM: нет томов (marriages/metrics/mixed) за 1700–1726 (±15 лет); нет томов (census/confession/revision) за 1720–1745 (±15 лет)"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 9,
+  "cost_note": "API-equivalent; run on a subscription",
+  "audit": "offline",
+  "error": null
+ }
+}

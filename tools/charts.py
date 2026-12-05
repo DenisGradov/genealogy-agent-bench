@@ -46,7 +46,7 @@ PRETTY = {'gpt-6.2-sol': 'GPT-6.2 Sol', 'gpt-6-luna': 'GPT-6 Luna', 'gpt-5.4': '
           'grok-4.6': 'Grok 4.6', 'grok-4.5': 'Grok 4.5', 'composer-2.5': 'Composer 2.5', 'gpt-6.2-astra': 'GPT-6.2 Astra',
           'deephoard-core-0.4dev_opus-5.5': 'DeepHoard Core 0.4-dev (Opus 5.5)',
           'deephoard-core-0.5_opus-5.5': 'DeepHoard Core 0.5 (Opus 5.5)',
-          'deephoard-core-0.5_gpt-6.2-astra': 'DeepHoard Core 0.5 (GPT-6.2 Astra via Codex)', 'mistral-large-4-0': 'Mistral Large 4', 'hy4': 'Tencent HY4', 'minimax-m4': 'MiniMax M4'}
+          'deephoard-core-0.5_gpt-6.2-astra': 'DeepHoard Core 0.5 (GPT-6.2 Astra)', 'mistral-large-4-0': 'Mistral Large 4', 'hy4': 'Tencent HY4', 'minimax-m4': 'MiniMax M4'}
 
 
 def base(name):
@@ -147,7 +147,7 @@ def chart_whole(rows, stamp):
     a1.axvline(8.3, color=INK2, lw=1, ls=(0, (3, 3)))
     a1.text(9.5, -0.8, "8.3: father's name taken from the patronymic, no book opened", fontsize=7.5, color=INK2, va='center')
     a1.set_ylim(-1.15, len(full_rows) - 0.4)
-    a1.set_title('Models in one simple agent: all 31 tasks, three runs unless marked', loc='left', fontsize=10.5, fontweight='bold')
+    a1.set_title('One simple agent, 31 tasks, three runs unless marked', loc='left', fontsize=10.5, fontweight='bold')
     for i, (v, name) in enumerate(six):
         c = MAKER[maker(name)]
         system = base(name) != name or name.startswith('deephoard')

@@ -13,6 +13,7 @@ Scorer 1.0; task set 1.0: 31 tasks. 3 runs per task; score = mean over runs, spr
 | simple-agent_gpt-6.2-sol (incomplete) | 68.4 | 68.4–68.4 | 10.0 | 7.0 | 0.58 | 2.5 | 1 | 31/31 |
 | simple-agent_claude-opus-5-5 | 65.3 | 63.6–66.4 | 4.3 | 3.7 | 0.93 | 2.2 | 3 | 31/31 |
 | cursor_grok-4.5 (incomplete) | 65.0 | 65.0–65.0 | 0.0 | 0.0 | – | – | 1 | 2/31 |
+| deephoard-core-0.5_gpt-6.2-astra (incomplete) | 65.0 | 65.0–65.0 | 4.0 | 3.0 | 15.18 | 43.9 | 1 | 6/31 |
 | cursor_grok-4.6 (incomplete) | 53.8 | 53.8–53.8 | 2.0 | 1.0 | – | – | 1 | 3/31 |
 | antigravity_gemini-4-hydrogen (incomplete) | 50.0 | 50.0–50.0 | 0.0 | 0.0 | – | – | 1 | 1/31 |
 | simple-agent_claude-opus-4-8 (incomplete) | 43.8 | 43.8–43.8 | 1.0 | 0.0 | 2.61 | 9.0 | 1 | 3/31 |
