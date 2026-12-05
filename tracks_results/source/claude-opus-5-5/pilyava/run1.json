@@ -1,0 +1,23 @@
+{
+ "item": "pilyava",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.01716,
+ "minutes": 0.12,
+ "files": [
+  "DAKhmO_315-1-6771",
+  "DAKhmO_315-1-6792",
+  "DAKhmO_315-1-6797",
+  "DAKhmO_315-1-6774",
+  "DAKhmO_315-1-6788",
+  "DAKhmO_315-1-6808",
+  "DAKhmO_315-1-6863",
+  "DAKhmO_315-1-6875"
+ ],
+ "tokens": {
+  "input": 239,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 662
+ },
+ "error": null
+}

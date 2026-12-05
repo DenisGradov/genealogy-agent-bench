@@ -1,0 +1,19 @@
+{
+ "item": "borsukovka",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.02808,
+ "minutes": 0.64,
+ "files": [
+  "DAKhmO_315-1-6707",
+  "DAKhmO_315-1-6712",
+  "DAKhmO_315-1-6731",
+  "DAKhmO_315-1-6740"
+ ],
+ "tokens": {
+  "input": 15048,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 4479
+ },
+ "error": null
+}

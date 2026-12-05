@@ -1,0 +1,28 @@
+{
+ "item": "netrebovka",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.0042,
+ "minutes": 0.1,
+ "files": [
+  "DAKhmO_315-1-8468",
+  "DAKhmO_315-1-8469",
+  "DAKhmO_315-1-8470",
+  "DAKhmO_315-1-8559",
+  "DAKhmO_315-1-8560",
+  "DAKhmO_315-1-8561",
+  "DAKhmO_315-1-8564",
+  "DAKhmO_315-1-8589",
+  "DAKhmO_315-1-8591",
+  "DAKhmO_315-1-8721",
+  "DAKhmO_315-1-8724",
+  "DAKhmO_315-1-945",
+  "DAKhmO_315-1-827"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1333
+ },
+ "error": null
+}

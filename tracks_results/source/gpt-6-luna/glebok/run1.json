@@ -1,0 +1,17 @@
+{
+ "item": "glebok",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00247,
+ "minutes": 0.25,
+ "files": [
+  "DAKhmO_315-1-6874",
+  "DAKhmO_315-1-6961"
+ ],
+ "tokens": {
+  "input": 13121,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2314
+ },
+ "error": null
+}

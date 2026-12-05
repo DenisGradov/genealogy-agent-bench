@@ -1,0 +1,18 @@
+{
+ "item": "bagovitsa",
+ "system": "gpt-6.2-sol (source track)",
+ "cost_usd": 0.02736,
+ "minutes": 0.04,
+ "files": [
+  "DAKhmO_315-1-6864",
+  "DAKhmO_315-1-6883",
+  "DAKhmO_315-1-6959"
+ ],
+ "tokens": {
+  "input": 13126,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 111
+ },
+ "error": null
+}

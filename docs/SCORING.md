@@ -203,12 +203,37 @@ Score of one answer = share of the positives named × share of the answer that
 is not negative (an id that is not in the catalogue counts as negative). It is
 a lower bound: a right file nobody knows about earns nothing. 
 
-20 questions (3 families, 17 villages). Result of 2026-12-05: the track is
-saturated. gpt-6-luna, the cheapest model tried, scores 94.9 % on all 20;
-gemini-3.8-flash 92.9 % on 9, gpt-6.2-sol 88.9 % on 7 (runs stopped there:
-more money would not change the conclusion). Only one question separates the
-models (Pushkarna: the uezd had another name in 1782). Choosing files by
-title is therefore not what makes finding sources hard; knowing that a
-catalogue exists, where a family came from and how districts were renamed is,
-and this track does not measure that. It stays out of the profile table.
+44 questions of two kinds (2026-12-05).
+
+**Named place, 20 questions** (3 families, 17 villages): the question names
+the uezd, and the catalogue holds the files of the village. This part is
+saturated: gpt-6-luna, the cheapest model tried, scores 94.9 %. Choosing
+files by title is not what makes finding sources hard.
+
+**Uezd withheld, 24 questions** (`tracks/source/uezd_questions.json`): the
+question gives a village of Podolia guberniya and the years, not the uezd.
+The catalogue shown holds only the church books of whole uezds (250 files);
+every file that names the village is taken out. The system has to know which
+of twelve uezds the village belonged to. The uezd is known from the hidden
+titles. Positive: the uezd-wide parish registers and confession lists of that
+uezd in the years asked (the part for the village's letter where the series
+is split). Negative: the books of the other uezds. Four questions were
+dropped after the first runs: two models independently named another uezd and
+the village name is not unique in the guberniya.
+
+| Model | Uezd withheld, % | Questions | Files found, % | Answer not wrong, % |
+|---|---|---|---|---|
+| gemini-3.8-flash | 95.8 | 24 | 95.8 | 95.8 |
+| gpt-6.2-sol | 90.9 | 11 | – | – |
+| claude-opus-5-5 | 64.6 | 24 | 87.5 | 64.6 |
+| gpt-6-luna | 62.5 | 24 | – | – |
+| grok-4.7 | 57.1 | 7 | – | – |
+| claude-haiku-5-5 | 25.0 | 24 | 81.1 | 26.2 |
+
+One run per question. gpt-6.2-sol and grok-4.7 stopped early (credit and
+cost), so their rows are not comparable with the full ones. Opus and Haiku
+found most of the right books but listed the books of several uezds at once,
+which the score punishes. The track stays out of the profile table: one
+guberniya, one kind of record, and it still does not measure knowing that a
+catalogue exists or where a family came from.
 

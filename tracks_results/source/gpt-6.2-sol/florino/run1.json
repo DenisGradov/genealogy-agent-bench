@@ -1,0 +1,19 @@
+{
+ "item": "florino",
+ "system": "gpt-6.2-sol (source track)",
+ "cost_usd": 0.02766,
+ "minutes": 0.05,
+ "files": [
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6862"
+ ],
+ "tokens": {
+  "input": 13119,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 142
+ },
+ "error": null
+}

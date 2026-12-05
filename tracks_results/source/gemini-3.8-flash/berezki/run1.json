@@ -1,0 +1,18 @@
+{
+ "item": "berezki",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.02517,
+ "minutes": 0.51,
+ "files": [
+  "DAKhmO_315-1-6946",
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-7086"
+ ],
+ "tokens": {
+  "input": 15069,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 3699
+ },
+ "error": null
+}

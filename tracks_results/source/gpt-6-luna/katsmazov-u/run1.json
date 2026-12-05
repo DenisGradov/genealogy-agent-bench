@@ -1,0 +1,14 @@
+{
+ "item": "katsmazov-u",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00253,
+ "minutes": 0.29,
+ "files": [],
+ "tokens": {
+  "input": 13123,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2438
+ },
+ "error": null
+}

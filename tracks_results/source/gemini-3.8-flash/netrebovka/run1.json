@@ -1,0 +1,18 @@
+{
+ "item": "netrebovka",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.02169,
+ "minutes": 0.35,
+ "files": [
+  "DAKhmO_315-1-8469",
+  "DAKhmO_315-1-8721",
+  "DAKhmO_315-1-8724"
+ ],
+ "tokens": {
+  "input": 15053,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2774
+ },
+ "error": null
+}

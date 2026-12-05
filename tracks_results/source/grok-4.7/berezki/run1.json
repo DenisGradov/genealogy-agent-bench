@@ -1,0 +1,20 @@
+{
+ "item": "berezki",
+ "system": "grok-4.7 (source track)",
+ "cost_usd": 0.12943,
+ "minutes": 3.08,
+ "files": [
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-7086",
+  "DAKhmO_315-1-6946",
+  "DAKhmO_315-1-6664",
+  "DAKhmO_315-1-6736"
+ ],
+ "tokens": {
+  "input": 12491,
+  "cached": 1152,
+  "cache_write": 0,
+  "output": 17312
+ },
+ "error": null
+}

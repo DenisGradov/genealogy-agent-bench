@@ -1,0 +1,41 @@
+{
+ "item": "suprunov-u",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.03112,
+ "minutes": 0.22,
+ "files": [
+  "DAKhmO_315-1-11912",
+  "DAKhmO_315-1-11971",
+  "DAKhmO_315-1-12190",
+  "DAKhmO_315-1-12233",
+  "DAKhmO_315-1-12354",
+  "DAKhmO_315-1-12370",
+  "DAKhmO_315-1-12332",
+  "DAKhmO_315-1-8359",
+  "DAKhmO_315-1-8330",
+  "DAKhmO_315-1-8063",
+  "DAKhmO_315-1-7516",
+  "DAKhmO_315-1-7445",
+  "DAKhmO_315-1-7391",
+  "DAKhmO_315-1-7342",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7028",
+  "DAKhmO_315-1-6879",
+  "DAKhmO_315-1-6856",
+  "DAKhmO_315-1-6823",
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-6811",
+  "DAKhmO_315-1-6791",
+  "DAKhmO_315-1-6763",
+  "DAKhmO_315-1-6732",
+  "DAKhmO_315-1-6714",
+  "DAKhmO_315-1-6673а"
+ ],
+ "tokens": {
+  "input": 244,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1359
+ },
+ "error": null
+}

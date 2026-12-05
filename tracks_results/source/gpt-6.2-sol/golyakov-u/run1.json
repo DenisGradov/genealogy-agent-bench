@@ -1,0 +1,22 @@
+{
+ "item": "golyakov-u",
+ "system": "gpt-6.2-sol (source track)",
+ "cost_usd": 0.03104,
+ "minutes": 0.13,
+ "files": [
+  "DAKhmO_315-1-11971",
+  "DAKhmO_315-1-12142",
+  "DAKhmO_315-1-12233",
+  "DAKhmO_315-1-12312",
+  "DAKhmO_315-1-12388",
+  "DAKhmO_315-1-12396",
+  "DAKhmO_315-1-12416"
+ ],
+ "tokens": {
+  "input": 13118,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 480
+ },
+ "error": null
+}

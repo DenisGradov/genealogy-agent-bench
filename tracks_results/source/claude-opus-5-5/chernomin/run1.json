@@ -1,0 +1,22 @@
+{
+ "item": "chernomin",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.01718,
+ "minutes": 0.11,
+ "files": [
+  "DAKhmO_315-1-6993",
+  "DAKhmO_315-1-7281",
+  "DAKhmO_315-1-6862",
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6671"
+ ],
+ "tokens": {
+  "input": 242,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 662
+ },
+ "error": null
+}

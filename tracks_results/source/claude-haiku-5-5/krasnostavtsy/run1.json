@@ -1,0 +1,19 @@
+{
+ "item": "krasnostavtsy",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00328,
+ "minutes": 0.08,
+ "files": [
+  "DAKhmO_315-1-7587",
+  "DAKhmO_315-1-7599",
+  "DAKhmO_315-1-7652",
+  "DAKhmO_315-1-7709"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 967
+ },
+ "error": null
+}

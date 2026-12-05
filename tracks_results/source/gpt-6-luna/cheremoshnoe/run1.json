@@ -1,0 +1,17 @@
+{
+ "item": "cheremoshnoe",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00225,
+ "minutes": 0.21,
+ "files": [
+  "DAKhmO_315-1-8815",
+  "DAKhmO_315-1-8792"
+ ],
+ "tokens": {
+  "input": 13125,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1872
+ },
+ "error": null
+}

@@ -1,0 +1,18 @@
+{
+ "item": "yaltushkov",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.02195,
+ "minutes": 0.35,
+ "files": [
+  "DAKhmO_315-1-7515",
+  "DAKhmO_315-1-7966",
+  "DAKhmO_315-1-8295"
+ ],
+ "tokens": {
+  "input": 15056,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2842
+ },
+ "error": null
+}

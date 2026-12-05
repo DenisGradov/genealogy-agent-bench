@@ -1,0 +1,16 @@
+{
+ "item": "borsukovka",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00249,
+ "minutes": 0.26,
+ "files": [
+  "DAKhmO_315-1-6718"
+ ],
+ "tokens": {
+  "input": 13125,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2363
+ },
+ "error": null
+}

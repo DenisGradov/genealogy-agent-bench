@@ -1,0 +1,17 @@
+{
+ "item": "raykovtsy",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00169,
+ "minutes": 0.1,
+ "files": [
+  "DAKhmO_315-1-6861",
+  "DAKhmO_315-1-7300"
+ ],
+ "tokens": {
+  "input": 13118,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 758
+ },
+ "error": null
+}

@@ -1,0 +1,40 @@
+{
+ "item": "pesochin",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00403,
+ "minutes": 0.09,
+ "files": [
+  "DAKhmO_315-1-6848",
+  "DAKhmO_315-1-6856",
+  "DAKhmO_315-1-6859",
+  "DAKhmO_315-1-6860",
+  "DAKhmO_315-1-6861",
+  "DAKhmO_315-1-6862",
+  "DAKhmO_315-1-6863",
+  "DAKhmO_315-1-6864",
+  "DAKhmO_315-1-6865",
+  "DAKhmO_315-1-6874",
+  "DAKhmO_315-1-6875",
+  "DAKhmO_315-1-6879",
+  "DAKhmO_315-1-6883",
+  "DAKhmO_315-1-6919",
+  "DAKhmO_315-1-6943",
+  "DAKhmO_315-1-6944",
+  "DAKhmO_315-1-6945",
+  "DAKhmO_315-1-6946",
+  "DAKhmO_315-1-6949",
+  "DAKhmO_315-1-6955",
+  "DAKhmO_315-1-6958",
+  "DAKhmO_315-1-6959",
+  "DAKhmO_315-1-6960",
+  "DAKhmO_315-1-6961",
+  "DAKhmO_315-1-6963"
+ ],
+ "tokens": {
+  "input": 242,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1266
+ },
+ "error": null
+}

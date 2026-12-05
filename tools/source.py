@@ -142,6 +142,22 @@ def rule_cherep(t):
     return None
 
 
+def _uezd_wide(t, v):
+    """A church book of the whole uezd of the question (or the part for the village's letters), laity, nothing else named."""
+    low = t.lower()
+    m = re.search(r"(метричн|сповід)[^.]*?церков (\S+) (?:повіту|уезда)(.*)$", low)
+    if not m or not any(u in m.group(2) for u in v['uezd']) or re.search(r'церковнослуж|духовен|клір', low):
+        return False
+    tail = m.group(3).strip(' .')
+    if not tail or re.fullmatch(r'(частина|том|книга) \d+', tail):
+        return True
+    r = re.fullmatch(r'села ([а-яіїєґ])\s*[-–]\s*([а-яіїєґ])', tail)
+    if not r:
+        return False
+    a, b, c = UK.index(r.group(1)), UK.index(r.group(2)), UK.index(v['ours'][0][0])
+    return a <= c <= b
+
+
 def rule_village(t, v):
     """A village question (tracks/source/villages.json): the files of the village itself are labelled by hand there;
     this rule adds what is surely elsewhere: another uezd, another named place, villages of other letters."""
@@ -195,6 +211,33 @@ def label():
         items.append({'id': v['id'], 'catalog': v['catalog'], 'root': v['root'], 'questionnaire': v['questionnaire'],
                       'positives': sorted(v['positives']), 'negatives': sorted(neg)})
         print(v['id'], 'catalogue', len(entries), 'positives', len(v['positives']), 'negatives', len(neg))
+    # Questions that withhold the uezd: the files that name the village are taken out of the catalogue shown,
+    # so the system has to know which uezd the village belonged to. The uezd is known from those hidden titles.
+    qs = json.load(open(os.path.join(DIR, 'uezd_questions.json'), encoding='utf-8'))
+    for cat in sorted({v['catalog'] for v in qs}):
+        entries = catalog(cat)
+        mine = [v for v in qs if v['catalog'] == cat]
+        # shown: only the church books of whole uezds; nothing that names one of the villages asked about
+        entries = [e for e in entries if re.search(r'метричн|сповід', e['titles'][0].lower())
+                   and not _named_place(e['titles'][0], ())
+                   and not any(o in t.lower() for t in e['titles'] for v in mine for o in v['ours'])]
+        json.dump({'catalog': cat + '_uezd', 'source': f'{cat}: the church books of whole uezds only', 'entries': entries},
+                  open(os.path.join(DIR, 'catalog', cat + '_uezd.json'), 'w', encoding='utf-8', newline=chr(10)), ensure_ascii=False, indent=0)
+        for v in mine:
+            pos, neg = [], []
+            for e in entries:
+                t, low = e['titles'][0], e['titles'][0].lower()
+                y = re.search(r'\. (\d{4})', t)
+                verdicts = [rule_village(x, v) for x in e['titles']]
+                if all(x == 'neg' for x in verdicts):
+                    neg.append(e['id'])
+                elif (verdicts[0] is None and y and v['window'][0] <= int(y.group(1)) <= v['window'][1]
+                      and _uezd_wide(t, v)):
+                    pos.append(e['id'])
+            assert len(pos) >= 2, (v['id'], pos)
+            items.append({'id': v['id'], 'catalog': cat + '_uezd', 'kind': 'uezd withheld', 'root': v['root'], 'questionnaire': v['questionnaire'],
+                          'positives': sorted(pos), 'negatives': sorted(neg)})
+            print(v['id'], 'shown', len(entries), 'positives', len(pos), 'negatives', len(neg))
     json.dump(items, open(os.path.join(DIR, 'items.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 
 
@@ -221,10 +264,14 @@ def run(a):
                 k, v = line.strip().split('=', 1)
                 os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
     items = json.load(open(os.path.join(DIR, 'items.json'), encoding='utf-8'))
+    if a.withheld:
+        items = [it for it in items if it.get('kind')]
     budget = tr.Budget(a.max_total_usd)
     text = {}
     for it in items:
-        text[it['id']] = 'Catalogue:\n' + '\n'.join(f"{e['id']} | {e['titles'][0]}" for e in catalog(it['catalog']))
+        hide = set(it.get('hide', []))
+        text[it['id']] = 'Catalogue:\n' + '\n'.join(f"{e['id']} | {e['titles'][0]}" for e in catalog(it['catalog'])
+                                                    if e['id'] not in hide)
     jobs = []
     for m in models:
         for n in range(1, a.runs + 1):
@@ -233,7 +280,7 @@ def run(a):
                 if not os.path.exists(out) or json.load(open(out, encoding='utf-8')).get('error'):
                     jobs.append((m, it, out))
 
-    jobs.sort(key=lambda j: (j[0]['name'], j[1]['catalog']))      # one catalogue in a row: the provider's cache is reused
+    jobs.sort(key=lambda j: (j[0]['name'], j[1]['catalog'], j[1]['id']))    # one catalogue in a row: the provider's cache is reused
 
     def one(job):
         m, it, out = job
@@ -267,7 +314,7 @@ def run(a):
 
 def scores():
     items = {it['id']: it for it in json.load(open(os.path.join(DIR, 'items.json'), encoding='utf-8'))}
-    known = {i: {e['id'] for e in catalog(it['catalog'])} for i, it in items.items()}
+    known = {i: {e['id'] for e in catalog(it['catalog'])} - set(it.get('hide', [])) for i, it in items.items()}
     rows = {}
     for f in glob.glob(os.path.join(OUT, '*', '*', 'run*.json')):
         r = json.load(open(f, encoding='utf-8'))
@@ -282,7 +329,10 @@ def scores():
         for r in rs:
             per[r['item']].append(r)
         mean = lambda k: sum(sum(x[k] for x in v) / len(v) for v in per.values()) / len(per)
+        hard = [v for k, v in per.items() if items[k].get('kind')]
         out.append({'name': name, 'items': len(per), 'runs': len(rs), 'score': round(mean('score'), 1),
+                    'no_uezd': round(sum(sum(x['score'] for x in v) / len(v) for v in hard) / len(hard), 1) if hard else None,
+                    'no_uezd_items': len(hard),
                     'recall': round(mean('recall'), 1), 'clean': round(mean('clean'), 1), 'named': round(mean('named'), 1),
                     'usd': round(sum(r['usd'] for r in rs), 2),
                     'by_item': {k: round(sum(x['score'] for x in v) / len(v), 1) for k, v in sorted(per.items())}})
@@ -297,6 +347,7 @@ def main(argv=None):
     ap.add_argument('--runs', type=int, default=1)
     ap.add_argument('--threads', type=int, default=3)
     ap.add_argument('--keys-file')
+    ap.add_argument('--withheld', action='store_true', help='run only the questions that withhold the uezd')
     a = ap.parse_args(argv)
     if a.cmd == 'fetch':
         fetch()
@@ -309,7 +360,7 @@ def main(argv=None):
     else:
         for r in scores():
             print(f"source  {r['name']:28} score {r['score']:5.1f} %  found {r['recall']:5.1f} %  not wrong {r['clean']:5.1f} %  "
-                  f"files named {r['named']:5.1f}  items {r['items']}  runs {r['runs']}  ${r['usd']:.2f}  {r['by_item']}")
+                  f"files named {r['named']:5.1f}  uezd withheld {r['no_uezd']} ({r['no_uezd_items']})  items {r['items']}  runs {r['runs']}  ${r['usd']:.2f}  {r['by_item']}")
     return 0
 
 

@@ -1,0 +1,16 @@
+{
+ "item": "liskovtsy",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00205,
+ "minutes": 0.17,
+ "files": [
+  "DAKhmO_315-1-6813"
+ ],
+ "tokens": {
+  "input": 13124,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1466
+ },
+ "error": null
+}

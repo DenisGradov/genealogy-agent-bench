@@ -1,0 +1,19 @@
+{
+ "item": "raykovtsy",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.01666,
+ "minutes": 0.13,
+ "files": [
+  "DAKhmO_315-1-6861",
+  "DAKhmO_315-1-7300",
+  "DAKhmO_315-1-6863",
+  "DAKhmO_315-1-6875"
+ ],
+ "tokens": {
+  "input": 243,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 636
+ },
+ "error": null
+}

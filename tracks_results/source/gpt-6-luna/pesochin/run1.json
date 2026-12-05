@@ -1,0 +1,17 @@
+{
+ "item": "pesochin",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00281,
+ "minutes": 0.35,
+ "files": [
+  "DAKhmO_315-1-6863",
+  "DAKhmO_315-1-6875"
+ ],
+ "tokens": {
+  "input": 13123,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 3003
+ },
+ "error": null
+}

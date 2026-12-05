@@ -1,0 +1,20 @@
+{
+ "item": "pilyava",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00215,
+ "minutes": 0.18,
+ "files": [
+  "DAKhmO_315-1-6774",
+  "DAKhmO_315-1-6788",
+  "DAKhmO_315-1-6808",
+  "DAKhmO_315-1-6863",
+  "DAKhmO_315-1-6875"
+ ],
+ "tokens": {
+  "input": 13121,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1673
+ },
+ "error": null
+}

@@ -1,0 +1,26 @@
+{
+ "item": "golyakov-u",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00396,
+ "minutes": 0.09,
+ "files": [
+  "DAKhmO_315-1-12142",
+  "DAKhmO_315-1-12388",
+  "DAKhmO_315-1-12396",
+  "DAKhmO_315-1-12416",
+  "DAKhmO_315-1-11971",
+  "DAKhmO_315-1-12233",
+  "DAKhmO_315-1-12283",
+  "DAKhmO_315-1-12143",
+  "DAKhmO_315-1-12345",
+  "DAKhmO_315-1-12012",
+  "DAKhmO_315-1-11908"
+ ],
+ "tokens": {
+  "input": 239,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1239
+ },
+ "error": null
+}

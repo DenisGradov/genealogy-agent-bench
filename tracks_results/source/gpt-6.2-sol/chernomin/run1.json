@@ -1,0 +1,17 @@
+{
+ "item": "chernomin",
+ "system": "gpt-6.2-sol (source track)",
+ "cost_usd": 0.02845,
+ "minutes": 0.09,
+ "files": [
+  "DAKhmO_315-1-6993",
+  "DAKhmO_315-1-7281"
+ ],
+ "tokens": {
+  "input": 13121,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 221
+ },
+ "error": null
+}

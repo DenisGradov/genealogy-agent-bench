@@ -1,0 +1,18 @@
+{
+ "item": "krasnostavtsy",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00207,
+ "minutes": 0.18,
+ "files": [
+  "DAKhmO_315-1-7599",
+  "DAKhmO_315-1-7652",
+  "DAKhmO_315-1-7709"
+ ],
+ "tokens": {
+  "input": 13124,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1508
+ },
+ "error": null
+}

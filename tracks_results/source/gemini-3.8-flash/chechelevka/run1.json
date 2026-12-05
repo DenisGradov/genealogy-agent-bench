@@ -1,0 +1,20 @@
+{
+ "item": "chechelevka",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.02737,
+ "minutes": 0.62,
+ "files": [
+  "DAKhmO_315-1-7070",
+  "DAKhmO_315-1-7297",
+  "DAKhmO_315-1-7299",
+  "DAKhmO_315-1-7345",
+  "DAKhmO_315-1-7357"
+ ],
+ "tokens": {
+  "input": 15051,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 4289
+ },
+ "error": null
+}

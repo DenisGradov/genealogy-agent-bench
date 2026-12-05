@@ -1,0 +1,19 @@
+{
+ "item": "borsukovka",
+ "system": "gpt-6.2-sol (source track)",
+ "cost_usd": 0.03357,
+ "minutes": 0.23,
+ "files": [
+  "DAKhmO_315-1-6740",
+  "DAKhmO_315-1-6731",
+  "DAKhmO_315-1-6707",
+  "DAKhmO_315-1-6712"
+ ],
+ "tokens": {
+  "input": 13125,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 732
+ },
+ "error": null
+}

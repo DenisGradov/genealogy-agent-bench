@@ -1,0 +1,20 @@
+{
+ "item": "klembovka",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.01952,
+ "minutes": 0.27,
+ "files": [
+  "DAKhmO_315-1-7021",
+  "DAKhmO_315-1-7063",
+  "DAKhmO_315-1-6874",
+  "DAKhmO_315-1-7071",
+  "DAKhmO_315-1-7195"
+ ],
+ "tokens": {
+  "input": 15053,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2195
+ },
+ "error": null
+}

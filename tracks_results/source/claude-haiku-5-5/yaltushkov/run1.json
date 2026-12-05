@@ -1,0 +1,22 @@
+{
+ "item": "yaltushkov",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00436,
+ "minutes": 0.12,
+ "files": [
+  "DAKhmO_315-1-7516",
+  "DAKhmO_315-1-8063",
+  "DAKhmO_315-1-8330",
+  "DAKhmO_315-1-8359",
+  "DAKhmO_315-1-7445",
+  "DAKhmO_315-1-7391",
+  "DAKhmO_315-1-7342"
+ ],
+ "tokens": {
+  "input": 251,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1398
+ },
+ "error": null
+}

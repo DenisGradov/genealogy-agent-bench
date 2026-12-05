@@ -1,0 +1,31 @@
+{
+ "item": "borsukovka",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.01399,
+ "minutes": 0.08,
+ "files": [
+  "DAKhmO_315-1-6714",
+  "DAKhmO_315-1-6732",
+  "DAKhmO_315-1-6718",
+  "DAKhmO_315-1-6707",
+  "DAKhmO_315-1-6712",
+  "DAKhmO_315-1-6731",
+  "DAKhmO_315-1-6740",
+  "DAKhmO_315-1-6713",
+  "DAKhmO_315-1-6709",
+  "DAKhmO_315-1-6717",
+  "DAKhmO_315-1-6737",
+  "DAKhmO_315-1-6738",
+  "DAKhmO_315-1-6730",
+  "DAKhmO_315-1-6719",
+  "DAKhmO_315-1-6721",
+  "DAKhmO_315-1-6736"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 501
+ },
+ "error": null
+}

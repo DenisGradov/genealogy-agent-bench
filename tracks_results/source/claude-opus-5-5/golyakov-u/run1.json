@@ -1,0 +1,22 @@
+{
+ "item": "golyakov-u",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.02278,
+ "minutes": 0.16,
+ "files": [
+  "DAKhmO_315-1-11971",
+  "DAKhmO_315-1-12142",
+  "DAKhmO_315-1-12233",
+  "DAKhmO_315-1-12312",
+  "DAKhmO_315-1-12388",
+  "DAKhmO_315-1-12396",
+  "DAKhmO_315-1-12416"
+ ],
+ "tokens": {
+  "input": 239,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 943
+ },
+ "error": null
+}

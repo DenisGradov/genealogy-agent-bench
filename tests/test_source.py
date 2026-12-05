@@ -45,5 +45,15 @@ def test_village_rule():
     assert source.rule_village('ДАКО 280-2-846 Ревізькі казки селян графів Браницьких с. Саварки Васильківського повіту (1850)', v) is None
 
 
-def test_twenty_questions():
-    assert len(ITEMS) == 20 and len({it["id"] for it in ITEMS}) == 20
+def test_question_count():
+    assert len(ITEMS) == 44 and len({it["id"] for it in ITEMS}) == 44
+
+
+def test_uezd_questions_hide_the_village():
+    for it in ITEMS:
+        if it.get('kind'):
+            titles = ' '.join(e['titles'][0] for e in source.catalog(it['catalog'])).lower()
+            assert it['catalog'].endswith('_uezd') and len(it['positives']) >= 2
+            assert 'уезд' not in it['questionnaire']['ru'] and 'uezd' not in it['questionnaire']['en']
+            name = it['questionnaire']['ru'].split('укр. ')[1].split(')')[0].lower()
+            assert name[:5] not in titles

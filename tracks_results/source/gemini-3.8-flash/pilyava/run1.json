@@ -1,0 +1,22 @@
+{
+ "item": "pilyava",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.06098,
+ "minutes": 1.59,
+ "files": [
+  "DAKhmO_315-1-6763",
+  "DAKhmO_315-1-6791",
+  "DAKhmO_315-1-6811",
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-6823",
+  "DAKhmO_315-1-6856",
+  "DAKhmO_315-1-6879"
+ ],
+ "tokens": {
+  "input": 15045,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 13252
+ },
+ "error": null
+}

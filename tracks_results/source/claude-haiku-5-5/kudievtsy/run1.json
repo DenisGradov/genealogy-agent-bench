@@ -1,0 +1,18 @@
+{
+ "item": "kudievtsy",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00297,
+ "minutes": 0.07,
+ "files": [
+  "DAKhmO_315-1-7028",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7029"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 841
+ },
+ "error": null
+}

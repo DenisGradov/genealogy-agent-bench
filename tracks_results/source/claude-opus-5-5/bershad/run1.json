@@ -1,0 +1,24 @@
+{
+ "item": "bershad",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.01744,
+ "minutes": 0.13,
+ "files": [
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6862",
+  "DAKhmO_315-1-6671",
+  "DAKhmO_315-1-6793",
+  "DAKhmO_315-1-6762",
+  "DAKhmO_315-1-6787",
+  "DAKhmO_315-1-6860"
+ ],
+ "tokens": {
+  "input": 243,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 675
+ },
+ "error": null
+}

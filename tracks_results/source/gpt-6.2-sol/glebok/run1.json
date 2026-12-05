@@ -1,0 +1,17 @@
+{
+ "item": "glebok",
+ "system": "gpt-6.2-sol (source track)",
+ "cost_usd": 0.03173,
+ "minutes": 0.19,
+ "files": [
+  "DAKhmO_315-1-7029",
+  "DAKhmO_315-1-6963"
+ ],
+ "tokens": {
+  "input": 13121,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 549
+ },
+ "error": null
+}

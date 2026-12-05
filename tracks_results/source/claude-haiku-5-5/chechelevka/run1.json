@@ -1,0 +1,21 @@
+{
+ "item": "chechelevka",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00331,
+ "minutes": 0.08,
+ "files": [
+  "DAKhmO_315-1-7338",
+  "DAKhmO_315-1-7358",
+  "DAKhmO_315-1-7086",
+  "DAKhmO_315-1-7360",
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-6946"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 976
+ },
+ "error": null
+}

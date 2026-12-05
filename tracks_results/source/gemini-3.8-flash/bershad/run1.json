@@ -1,0 +1,19 @@
+{
+ "item": "bershad",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.01868,
+ "minutes": 0.26,
+ "files": [
+  "DAKhmO_315-1-6775",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6862"
+ ],
+ "tokens": {
+  "input": 15044,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1972
+ },
+ "error": null
+}

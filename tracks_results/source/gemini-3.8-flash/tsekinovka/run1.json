@@ -1,0 +1,21 @@
+{
+ "item": "tsekinovka",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.0189,
+ "minutes": 0.25,
+ "files": [
+  "DAKhmO_315-1-6859",
+  "DAKhmO_315-1-6874",
+  "DAKhmO_315-1-6943",
+  "DAKhmO_315-1-6944",
+  "DAKhmO_315-1-6945",
+  "DAKhmO_315-1-6961"
+ ],
+ "tokens": {
+  "input": 15050,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2030
+ },
+ "error": null
+}

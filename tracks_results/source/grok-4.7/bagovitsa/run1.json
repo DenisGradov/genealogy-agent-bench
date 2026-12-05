@@ -1,0 +1,28 @@
+{
+ "item": "bagovitsa",
+ "system": "grok-4.7 (source track)",
+ "cost_usd": 0.21108,
+ "minutes": 7.33,
+ "files": [
+  "DAKhmO_315-1-6864",
+  "DAKhmO_315-1-6883",
+  "DAKhmO_315-1-6959",
+  "DAKhmO_315-1-6795",
+  "DAKhmO_315-1-7059",
+  "DAKhmO_315-1-6672",
+  "DAKhmO_315-1-6682",
+  "DAKhmO_315-1-7599",
+  "DAKhmO_315-1-7652",
+  "DAKhmO_315-1-7709",
+  "DAKhmO_315-1-8817",
+  "DAKhmO_315-1-11908",
+  "DAKhmO_315-1-12283"
+ ],
+ "tokens": {
+  "input": 12472,
+  "cached": 1152,
+  "cache_write": 0,
+  "output": 30927
+ },
+ "error": null
+}

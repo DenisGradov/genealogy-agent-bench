@@ -141,9 +141,10 @@ scorer and task set versions.
   and the scores in the table do not cover it: they say how well a system
   works once the right books are on the table. A first, experimental measure
   of that step is the source track (`tools/source.py`, docs/SCORING.md): a
-  frozen catalogue of 2837 archive files and 20 questions. It turned out too
-  easy to rank systems (the cheapest model scores 95 %): picking files by
-  title is not the hard part of finding sources.
+  frozen catalogue of 2837 archive files and 44 questions. Where the
+  question names the district the track is too easy (the cheapest model
+  scores 95 %); where the district is withheld the models spread from 25 %
+  to 96 %. One guberniya so far, not in the table.
 - Three villages, eleven volumes, revision and confession lists only. No
   parish registers yet. Tasks of one village share volumes.
 - The references were read by models: twice blind, the lead looked at the

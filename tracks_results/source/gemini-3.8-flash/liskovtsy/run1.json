@@ -1,0 +1,18 @@
+{
+ "item": "liskovtsy",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.01943,
+ "minutes": 0.28,
+ "files": [
+  "DAKhmO_315-1-6795",
+  "DAKhmO_315-1-6864",
+  "DAKhmO_315-1-6883"
+ ],
+ "tokens": {
+  "input": 15051,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2170
+ },
+ "error": null
+}

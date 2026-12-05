@@ -1,0 +1,18 @@
+{
+ "item": "bagovitsa",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.08052,
+ "minutes": 0.06,
+ "files": [
+  "DAKhmO_315-1-6864",
+  "DAKhmO_315-1-6883",
+  "DAKhmO_315-1-6959"
+ ],
+ "tokens": {
+  "input": 244,
+  "cached": 0,
+  "cache_write": 14845,
+  "output": 266
+ },
+ "error": null
+}

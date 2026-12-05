@@ -1,0 +1,30 @@
+{
+ "item": "cheremoshnoe",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.02336,
+ "minutes": 0.15,
+ "files": [
+  "DAKhmO_315-1-11839",
+  "DAKhmO_315-1-8589",
+  "DAKhmO_315-1-8591",
+  "DAKhmO_315-1-8721",
+  "DAKhmO_315-1-8724",
+  "DAKhmO_315-1-8738",
+  "DAKhmO_315-1-8792",
+  "DAKhmO_315-1-8815",
+  "DAKhmO_315-1-8827",
+  "DAKhmO_315-1-11817",
+  "DAKhmO_315-1-11818",
+  "DAKhmO_315-1-11821",
+  "DAKhmO_315-1-11834",
+  "DAKhmO_315-1-11846",
+  "DAKhmO_315-1-11862"
+ ],
+ "tokens": {
+  "input": 248,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 970
+ },
+ "error": null
+}

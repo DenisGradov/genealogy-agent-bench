@@ -1,0 +1,18 @@
+{
+ "item": "berezki",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.01692,
+ "minutes": 0.12,
+ "files": [
+  "DAKhmO_315-1-6946",
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-7086"
+ ],
+ "tokens": {
+  "input": 278,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 642
+ },
+ "error": null
+}

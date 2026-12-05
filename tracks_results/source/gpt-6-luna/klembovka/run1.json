@@ -1,0 +1,20 @@
+{
+ "item": "klembovka",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00173,
+ "minutes": 0.1,
+ "files": [
+  "DAKhmO_315-1-6874",
+  "DAKhmO_315-1-7021",
+  "DAKhmO_315-1-7063",
+  "DAKhmO_315-1-7071",
+  "DAKhmO_315-1-7195"
+ ],
+ "tokens": {
+  "input": 13129,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 828
+ },
+ "error": null
+}

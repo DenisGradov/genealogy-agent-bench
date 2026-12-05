@@ -1,0 +1,18 @@
+{
+ "item": "berezki",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.01234,
+ "minutes": 0.17,
+ "files": [
+  "DAKhmO_315-1-6993",
+  "DAKhmO_315-1-7281",
+  "DAKhmO_315-1-7864"
+ ],
+ "tokens": {
+  "input": 278,
+  "cached": 0,
+  "cache_write": 14845,
+  "output": 1168
+ },
+ "error": null
+}

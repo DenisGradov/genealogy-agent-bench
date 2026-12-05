@@ -1,0 +1,18 @@
+{
+ "item": "krasnostavtsy",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.01489,
+ "minutes": 0.11,
+ "files": [
+  "DAKhmO_315-1-7599",
+  "DAKhmO_315-1-7652",
+  "DAKhmO_315-1-7709"
+ ],
+ "tokens": {
+  "input": 250,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 546
+ },
+ "error": null
+}

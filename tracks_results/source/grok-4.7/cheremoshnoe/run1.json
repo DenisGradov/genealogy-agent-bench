@@ -1,0 +1,17 @@
+{
+ "item": "cheremoshnoe",
+ "system": "grok-4.7 (source track)",
+ "cost_usd": 0.15107,
+ "minutes": 15.04,
+ "files": [
+  "DAKhmO_315-1-8589",
+  "DAKhmO_315-1-11818"
+ ],
+ "tokens": {
+  "input": 12476,
+  "cached": 1152,
+  "cache_write": 0,
+  "output": 20924
+ },
+ "error": null
+}

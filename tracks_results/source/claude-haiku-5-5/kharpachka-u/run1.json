@@ -1,0 +1,38 @@
+{
+ "item": "kharpachka-u",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00428,
+ "minutes": 0.1,
+ "files": [
+  "DAKhmO_315-1-6955",
+  "DAKhmO_315-1-6958",
+  "DAKhmO_315-1-6959",
+  "DAKhmO_315-1-6960",
+  "DAKhmO_315-1-6961",
+  "DAKhmO_315-1-6963",
+  "DAKhmO_315-1-6974",
+  "DAKhmO_315-1-6993",
+  "DAKhmO_315-1-6994",
+  "DAKhmO_315-1-6995",
+  "DAKhmO_315-1-7021",
+  "DAKhmO_315-1-7028",
+  "DAKhmO_315-1-7029",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7042",
+  "DAKhmO_315-1-7044",
+  "DAKhmO_315-1-7045",
+  "DAKhmO_315-1-7046",
+  "DAKhmO_315-1-7049",
+  "DAKhmO_315-1-7059",
+  "DAKhmO_315-1-7063",
+  "DAKhmO_315-1-7070",
+  "DAKhmO_315-1-7071"
+ ],
+ "tokens": {
+  "input": 245,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1367
+ },
+ "error": null
+}

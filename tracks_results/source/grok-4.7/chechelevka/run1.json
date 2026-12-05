@@ -1,0 +1,27 @@
+{
+ "item": "chechelevka",
+ "system": "grok-4.7 (source track)",
+ "cost_usd": 0.10312,
+ "minutes": 13.13,
+ "files": [
+  "DAKhmO_315-1-7070",
+  "DAKhmO_315-1-7297",
+  "DAKhmO_315-1-7299",
+  "DAKhmO_315-1-7345",
+  "DAKhmO_315-1-7357",
+  "DAKhmO_315-1-6995",
+  "DAKhmO_315-1-6960",
+  "DAKhmO_315-1-6860",
+  "DAKhmO_315-1-6787",
+  "DAKhmO_315-1-6762",
+  "DAKhmO_315-1-6748",
+  "DAKhmO_315-1-6694"
+ ],
+ "tokens": {
+  "input": 58,
+  "cached": 13568,
+  "cache_write": 0,
+  "output": 16037
+ },
+ "error": null
+}

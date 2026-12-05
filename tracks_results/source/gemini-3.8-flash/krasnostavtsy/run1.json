@@ -1,0 +1,18 @@
+{
+ "item": "krasnostavtsy",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.01767,
+ "minutes": 0.21,
+ "files": [
+  "DAKhmO_315-1-7599",
+  "DAKhmO_315-1-7652",
+  "DAKhmO_315-1-7709"
+ ],
+ "tokens": {
+  "input": 15046,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1704
+ },
+ "error": null
+}

@@ -1,0 +1,26 @@
+{
+ "item": "glebok",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00319,
+ "minutes": 0.08,
+ "files": [
+  "DAKhmO_315-1-6955",
+  "DAKhmO_315-1-6958",
+  "DAKhmO_315-1-6959",
+  "DAKhmO_315-1-6960",
+  "DAKhmO_315-1-6961",
+  "DAKhmO_315-1-6963",
+  "DAKhmO_315-1-6993",
+  "DAKhmO_315-1-6994",
+  "DAKhmO_315-1-6995",
+  "DAKhmO_315-1-7028",
+  "DAKhmO_315-1-7029"
+ ],
+ "tokens": {
+  "input": 238,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 931
+ },
+ "error": null
+}

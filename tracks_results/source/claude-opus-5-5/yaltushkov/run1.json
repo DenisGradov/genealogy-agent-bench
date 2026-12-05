@@ -1,0 +1,27 @@
+{
+ "item": "yaltushkov",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.02065,
+ "minutes": 0.14,
+ "files": [
+  "DAKhmO_315-1-7515",
+  "DAKhmO_315-1-7966",
+  "DAKhmO_315-1-8295",
+  "DAKhmO_315-1-7401",
+  "DAKhmO_315-1-8468",
+  "DAKhmO_315-1-8560",
+  "DAKhmO_315-1-8589",
+  "DAKhmO_315-1-7257",
+  "DAKhmO_315-1-6813",
+  "DAKhmO_315-1-6750",
+  "DAKhmO_315-1-6719",
+  "DAKhmO_315-1-6721"
+ ],
+ "tokens": {
+  "input": 251,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 834
+ },
+ "error": null
+}

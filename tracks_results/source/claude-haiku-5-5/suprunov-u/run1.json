@@ -1,0 +1,28 @@
+{
+ "item": "suprunov-u",
+ "system": "claude-haiku-5-5 (source track)",
+ "cost_usd": 0.00518,
+ "minutes": 0.13,
+ "files": [
+  "DAKhmO_315-1-11834",
+  "DAKhmO_315-1-11862",
+  "DAKhmO_315-1-11879",
+  "DAKhmO_315-1-11910",
+  "DAKhmO_315-1-11912",
+  "DAKhmO_315-1-11971",
+  "DAKhmO_315-1-12011",
+  "DAKhmO_315-1-12012",
+  "DAKhmO_315-1-12143",
+  "DAKhmO_315-1-12190",
+  "DAKhmO_315-1-12233",
+  "DAKhmO_315-1-12354",
+  "DAKhmO_315-1-12370"
+ ],
+ "tokens": {
+  "input": 244,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1728
+ },
+ "error": null
+}

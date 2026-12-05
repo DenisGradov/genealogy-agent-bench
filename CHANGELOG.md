@@ -5,10 +5,11 @@
 `tools/source.py`, `tracks/source/`: which files of an archive catalogue to
 open for a person, without the network. The catalogue is frozen: titles of
 2837 files of three archive inventories as published on Wikimedia Commons.
-20 questions: the three families of the task set and 17 villages
-(`tracks/source/villages.json`). The track turned out saturated (the cheapest
-model scores 94.9 %), so it is kept as a probe and stays out of the profile
-table. Rules and result in docs/SCORING.md, «Source track».
+44 questions. 20 name the place and the uezd (three families of the task
+set, 17 villages): saturated, the cheapest model scores 94.9 %. 24 withhold
+the uezd and hide the village's own files (`tracks/source/uezd_questions.json`,
+`--withheld`): models spread from 25 % to 96 %. Not part of the profile
+table. Rules and results in docs/SCORING.md, «Source track».
 
 ## Instruction 1.1 (2026-12-05)
 

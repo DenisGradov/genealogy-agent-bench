@@ -1,0 +1,16 @@
+{
+ "item": "yaltushkov",
+ "system": "gpt-6-luna (source track)",
+ "cost_usd": 0.00173,
+ "minutes": 0.1,
+ "files": [
+  "DAKhmO_315-1-8269"
+ ],
+ "tokens": {
+  "input": 13124,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 836
+ },
+ "error": null
+}

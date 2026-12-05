@@ -1,0 +1,41 @@
+{
+ "item": "liskovtsy",
+ "system": "claude-opus-5-5 (source track)",
+ "cost_usd": 0.0288,
+ "minutes": 0.21,
+ "files": [
+  "DAKhmO_315-1-6795",
+  "DAKhmO_315-1-6864",
+  "DAKhmO_315-1-6883",
+  "DAKhmO_315-1-6788",
+  "DAKhmO_315-1-6808",
+  "DAKhmO_315-1-6863",
+  "DAKhmO_315-1-6875",
+  "DAKhmO_315-1-6861",
+  "DAKhmO_315-1-6813",
+  "DAKhmO_315-1-6859",
+  "DAKhmO_315-1-6874",
+  "DAKhmO_315-1-6792",
+  "DAKhmO_315-1-6797",
+  "DAKhmO_315-1-6787",
+  "DAKhmO_315-1-6860",
+  "DAKhmO_315-1-6791",
+  "DAKhmO_315-1-6811",
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-6823",
+  "DAKhmO_315-1-6856",
+  "DAKhmO_315-1-6879",
+  "DAKhmO_315-1-6809",
+  "DAKhmO_315-1-6815",
+  "DAKhmO_315-1-6862",
+  "DAKhmO_315-1-6848",
+  "DAKhmO_315-1-6865"
+ ],
+ "tokens": {
+  "input": 248,
+  "cached": 14845,
+  "cache_write": 0,
+  "output": 1242
+ },
+ "error": null
+}

@@ -1,0 +1,21 @@
+{
+ "item": "katsmazov-u",
+ "system": "gpt-6.2-sol (source track)",
+ "cost_usd": 0.03882,
+ "minutes": 0.39,
+ "files": [
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-6714",
+  "DAKhmO_315-1-6732",
+  "DAKhmO_315-1-6763",
+  "DAKhmO_315-1-6791",
+  "DAKhmO_315-1-6811"
+ ],
+ "tokens": {
+  "input": 13123,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1257
+ },
+ "error": null
+}

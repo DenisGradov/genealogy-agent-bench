@@ -1,0 +1,17 @@
+{
+ "item": "raykovtsy",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.01954,
+ "minutes": 0.3,
+ "files": [
+  "DAKhmO_315-1-6861",
+  "DAKhmO_315-1-7300"
+ ],
+ "tokens": {
+  "input": 15050,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 2201
+ },
+ "error": null
+}

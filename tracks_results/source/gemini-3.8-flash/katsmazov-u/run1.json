@@ -1,0 +1,19 @@
+{
+ "item": "katsmazov-u",
+ "system": "gemini-3.8-flash (source track)",
+ "cost_usd": 0.03119,
+ "minutes": 0.5,
+ "files": [
+  "DAKhmO_315-1-6719",
+  "DAKhmO_315-1-6721",
+  "DAKhmO_315-1-6750",
+  "DAKhmO_315-1-6813"
+ ],
+ "tokens": {
+  "input": 15050,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 5306
+ },
+ "error": null
+}
