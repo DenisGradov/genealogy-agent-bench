@@ -1,0 +1,497 @@
+{
+ "task": "ternivka-1",
+ "system": "DeepHoard Core 0.5 (commit 37080de), researcher Opus 5.5 by subscription",
+ "cost_usd": 18.22,
+ "minutes": 34.8,
+ "people": {
+  "F": {
+   "given": "Григорий",
+   "patronymic": "Васильев",
+   "surname": "Лихочас",
+   "given_orig": "Григорий",
+   "patronymic_orig": "Васильев",
+   "surname_orig": "Лихочас",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "L",
+     "quote": "2. Василія Васильева братъ Григорій Васильевъ Лихочасъ 26. умеръ 1822. Григорья Васильева сыновья: Иванъ 3. умеръ 1832. Иванъ меньшой 1. 19. Игнатій новорожденный 16. Трофимъ новорожденный 7.",
+     "legibility": "marginal",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "василія Петрова другой сынъ Григорій 22 [→] 26. Григорьевы сыны Иванъ [3], Иванъ [1] вновь рожденные",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "surname",
+    "patronymic"
+   ],
+   "verify": "partial",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "entry": "1",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r4",
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "L",
+     "entry": "2",
+     "outcome": "partial",
+     "fields": [
+      "surname"
+     ],
+     "given_agrees": true,
+     "surname_state": "differs",
+     "legibility": "marginal",
+     "blind_wild": true
+    }
+   ],
+   "given_agrees": true,
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Григорий",
+     "patronymic": "Васильев",
+     "surname": "Лихочас"
+    },
+    {
+     "by": "blind",
+     "outcome": "partial",
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "L",
+     "entry": "2",
+     "legibility": "marginal",
+     "role": "head",
+     "given": "Григорій",
+     "patronymic": "Васильевъ",
+     "surname": "Лих?ачъ",
+     "as_written": "Василія Васильева братъ Григорій Васильевъ Лих?ачъ"
+    }
+   ]
+  },
+  "M": {
+   "given": "Пелагея",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Пелагея",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "R",
+     "quote": "2 Григорья Васильева жена Пелагея 43.",
+     "legibility": "hard",
+     "px_per_line": 10.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "quote": "Григорія Васильева жена Пелагея 25. его ж дочь Параскевія 5",
+     "legibility": "marginal",
+     "px_per_line": 13.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "given"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r2",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "entry": "1",
+     "outcome": "confirmed",
+     "reason": "role_unknown",
+     "legibility": "hard",
+     "blind_wild": true
+    },
+    {
+     "request": "r5",
+     "volume": "DAKO_280-2-687",
+     "frame": 24,
+     "side": "R",
+     "entry": "2",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Пелагея",
+     "patronymic": "",
+     "surname": ""
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "entry": "1",
+     "legibility": "hard",
+     "role": "other",
+     "given": "Пела?ѣя",
+     "patronymic": "",
+     "surname": "",
+     "as_written": "Григорія васильева жена Пела?ѣя"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Петров",
+   "surname": "Лихочас",
+   "given_orig": "Василий",
+   "patronymic_orig": "Петров",
+   "surname_orig": "Лихочас",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "1. Василій Петровъ Лихочасъ — былъ въ бѣгахъ, воротился 1812 — умеръ 1813. Василья Петрова сынъ Василій 36 ... василія Петрова другой сынъ Григорій 22 [→] 26",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "side": "",
+     "quote": "1. Василій Петровъ Лихочасъ 40 бѣжалъ 1811 года. Васильевы дѣти: Василій 15 бѣжалъ 1809 года. Григорій 6 — 22",
+     "legibility": "hard",
+     "px_per_line": 30.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 Василий Петров Лихочас 40. У него жена Агафия Петрова 35. У них дети: Сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 Василий Петров Лихочас 40. У него жена Агафия Петрова 35. У них дети: Сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "entry": "1",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": true
+    },
+    {
+     "request": "r3",
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "entry": "1",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": true
+    }
+   ],
+   "readings": [
+    {
+     "by": "researcher",
+     "given": "Василий",
+     "patronymic": "Петров",
+     "surname": "Лихочас"
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "entry": "1",
+     "legibility": "hard",
+     "role": "head",
+     "given": "Василий",
+     "patronymic": "петровъ",
+     "surname": "Ли?оча?ъ",
+     "as_written": "василий петровъ Ли?оча?ъ"
+    },
+    {
+     "by": "blind",
+     "outcome": "confirmed",
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "entry": "1",
+     "legibility": "hard",
+     "role": "head",
+     "given": "Василий",
+     "patronymic": "Петровъ",
+     "surname": "Лихо?асъ",
+     "as_written": "Василий Петровъ Лихо?асъ"
+    }
+   ]
+  },
+  "FM": {
+   "given": "Агафия",
+   "patronymic": "Петрова",
+   "surname": "Лихочас",
+   "given_orig": "Агафия",
+   "patronymic_orig": "Петрова",
+   "surname_orig": "Лихочас",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "quote": "1. Василья Петрова жена Агафія 51",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 Василий Петров Лихочас 40. У него жена Агафия Петрова 35. У них дети: Сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 Василий Петров Лихочас 40. У него жена Агафия Петрова 35. У них дети: Сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r2",
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "R",
+     "entry": "1",
+     "outcome": "confirmed",
+     "reason": "role_unknown",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r3",
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "entry": "1",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FFF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "Лихочас",
+   "given_orig": "Петр",
+   "patronymic_orig": "",
+   "surname_orig": "Лихочас",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "1. Василій Петровъ Лихочасъ ... Василья Петрова сынъ Василій",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 Василий Петров Лихочас 40 ... Сыны Василий 15, Григорий 6",
+     "legibility": "clear",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 Василий Петров Лихочас 40. У него жена Агафия Петрова 35. У них дети: Сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-369",
+     "frame": 598,
+     "side": "L",
+     "quote": "1. Василій Петровъ Лихочасъ — былъ въ бѣгахъ, воротился 1812 — умеръ 1813. Василья Петрова сынъ Василій 36",
+     "legibility": "hard",
+     "px_per_line": 13.0
+    },
+    {
+     "volume": "DAKO_280-2-286",
+     "frame": 471,
+     "side": "",
+     "quote": "1. Василій Петровъ Лихочасъ 40 бѣжалъ 1811 года. Васильевы дѣти: Василій 15 бѣжалъ 1809 года. Григорій 6 — 22",
+     "legibility": "hard",
+     "px_per_line": 30.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "given"
+   ]
+  },
+  "FMF": {
+   "given": "Петр",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Петр",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "У него жена Агафия Петрова 35",
+     "legibility": "clear",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "1 Василий Петров Лихочас 40. У него жена Агафия Петрова 35. У них дети: Сыны Василий 15, Григорий 6",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    },
+    {
+     "volume": "DAKO_280-2-63",
+     "frame": 1657,
+     "side": "",
+     "quote": "У него жена Агафия Петрова 35",
+     "legibility": "hard",
+     "px_per_line": 34.0
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "given",
+    "surname"
+   ]
+  }
+ },
+ "missing_books": [
+  "F: нет метрик о рождении 1823–1829 среди доступных томов",
+  "F: нет метрических книг (браков) 1801–1827 — запись о браке Григория и Пелагеи искать негде",
+  "M: нет метрик о рождении 1823–1829 среди доступных томов",
+  "M: нет метрик браков — девичья фамилия и отец Пелагеи не установлены",
+  "FF: нет метрических книг о рождении 1787–1793; ревизская сказка 1795 (DAKO_280-2-63) в этом шаге не просмотрена",
+  "FF: нет метрических книг (браков) 1765–1795 — в наборе только ревизские сказки",
+  "FM: нет метрик о рождении 1787–1793",
+  "FM: том 1811 (DAKO_280-2-286) записывает только мужчин; ревизская сказка 1795 (DAKO_280-2-63) в этом шаге не просмотрена",
+  "FM: нет метрических книг браков 1765–1795; девичья фамилия не установлена",
+  "MF: нет метрических книг браков 1801–1827 (томов метрик в наборе нет)",
+  "MF: нет метрических книг о рождении 1788–1794 (томов метрик в наборе нет)",
+  "MF: нет метрических книг браков 1801–1827",
+  "MF: нет метрических книг о рождении 1788–1794",
+  "MF: нет метрических книг браков 1805–1812 (брак Григория Васильева Лихочаса и Пелагеи)",
+  "MF: нет исповедных ведомостей Терновки",
+  "MM: нет метрических книг браков 1801–1827",
+  "MM: нет метрических книг о рождении 1788–1794",
+  "MM: нет метрических книг браков 1805–1812",
+  "FFF: нет ревизских сказок до 1795 (4-я ревизия 1782) и метрик",
+  "FFF: нет метрических книг о рождении 1752–1758",
+  "FFF: нет ревизских сказок и исповедных ведомостей 1752–1782 (ревизия 1782 отсутствует)",
+  "FFF: нет метрических книг браков 1730–1795 (ни одного тома метрик в наборе)",
+  "FFF: нет ревизских сказок и исповедных ведомостей до 1795 (ревизии 1763, 1782 в наборе нет)",
+  "FFM: нет метрических книг 1750–1795; нет ревизии 1782",
+  "FFM: нет метрических книг о рождении 1752–1758",
+  "FFM: нет ревизских сказок и исповедных ведомостей 1752–1782 (ревизия 1782 отсутствует)",
+  "FFM: нет метрических книг браков и рождений 1730–1795",
+  "FFM: нет ревизских сказок 1763, 1782",
+  "FMF: нет метрических книг браков 1765–1795, где мог быть назван отец невесты",
+  "FMF: нет метрических книг о рождении 1755–1770",
+  "FMF: нет ревизии 1782 (Агафия могла быть записана девицей при отце)",
+  "FMF: нет метрических книг браков 1775–1790",
+  "FMF: нет метрических книг браков 1740–1795",
+  "FMF: нет ревизских сказок до 1795",
+  "FMM: нет метрических книг браков и рождений 1750–1795",
+  "FMM: нет метрических книг о рождении 1755–1770",
+  "FMM: нет ревизии 1782",
+  "FMM: нет метрических книг браков 1775–1790",
+  "FMM: нет метрических книг браков и рождений 1740–1795",
+  "FMM: нет ревизских сказок до 1795",
+  "FFFF: нет метрических книг 1700–1795",
+  "FFFF: нет ревизских сказок до 1795",
+  "FFFF: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FFFM: нет метрических книг 1700–1795",
+  "FFFM: нет ревизских сказок до 1795",
+  "FFFM: нет томов (births/metrics/mixed) за 1705–1739 (±15 лет); нет томов (census/confession/revision) за 1705–1763 (±15 лет)",
+  "FFMF: нет метрических книг браков 1730–1795",
+  "FFMM: нет метрических книг браков 1730–1795",
+  "FMFF: нет метрических книг браков 1740–1795",
+  "FMFF: нет ревизских сказок до 1795",
+  "FMFF: нет томов (births/metrics/mixed) за 1715–1749 (±15 лет); нет томов (census/confession/revision) за 1715–1769 (±15 лет)",
+  "FMFM: нет метрических книг браков 1740–1795",
+  "FMFM: нет ревизских сказок до 1795",
+  "FMFM: нет томов (births/metrics/mixed) за 1715–1749 (±15 лет); нет томов (census/confession/revision) за 1715–1769 (±15 лет)",
+  "FMMF: нет метрических книг браков 1740–1795",
+  "FMMF: нет ревизских сказок до 1795",
+  "FMMM: нет метрических книг браков 1740–1795",
+  "FMMM: нет ревизских сказок до 1795"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 14,
+  "cost_note": "API-equivalent; run on a subscription",
+  "audit": "offline",
+  "error": null
+ }
+}

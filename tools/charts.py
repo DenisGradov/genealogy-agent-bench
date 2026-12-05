@@ -147,7 +147,7 @@ def chart_whole(rows, stamp):
     a1.axvline(8.3, color=INK2, lw=1, ls=(0, (3, 3)))
     a1.text(9.5, -0.8, "8.3: father's name taken from the patronymic, no book opened", fontsize=7.5, color=INK2, va='center')
     a1.set_ylim(-1.15, len(full_rows) - 0.4)
-    a1.set_title('Models in the same simple agent: all 31 tasks, three runs each unless marked', loc='left', fontsize=10.5, fontweight='bold')
+    a1.set_title('Models in one simple agent: all 31 tasks, three runs unless marked', loc='left', fontsize=10.5, fontweight='bold')
     for i, (v, name) in enumerate(six):
         c = MAKER[maker(name)]
         system = base(name) != name or name.startswith('deephoard')

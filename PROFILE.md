@@ -6,6 +6,7 @@ Scorer 1.0, task set 1.0. Columns are explained in `tools/profile.py` and docs/S
 |---|---|---|---|---|---|---|---|---|---|---|
 | antigravity_gemini-4-carbon | 100.0 | – | – | – | 100.0 | 100.0 | 0.00 | 0.0 | – | 1 / 0 / 0 |
 | codex-cli_gpt-6.2-astra | 84.0 | – | – | – | 91.3 | 95.7 | 0.40 | 8.1 | – | 6 / 0 / 0 |
+| deephoard-core-0.5_opus-5.5 | 80.0 | – | – | – | 89.4 | 95.7 | 1.64 | 24.8 | – | 6 / 0 / 0 |
 | deephoard-core-0.4dev_opus-5.5 | 77.0 | – | – | – | 91.1 | 100.0 | 1.48 | 21.0 | – | 6 / 0 / 0 |
 | claude-fable-5-2 | 74.5 | 70.6 | 88.5 | 76.8 | 100.0 | 94.9 | 0.46 | 3.4 | 83.2 | 8 / 21 / 31 |
 | antigravity_gemini-4-neon | 69.2 | – | – | – | 78.3 | 95.7 | 0.00 | 0.0 | – | 3 / 0 / 0 |

@@ -1,0 +1,477 @@
+{
+ "task": "cherep-5",
+ "system": "DeepHoard Core 0.5 (commit 37080de), researcher Opus 5.5 by subscription",
+ "cost_usd": 11.66,
+ "minutes": 19.2,
+ "people": {
+  "F": {
+   "given": "Даниил",
+   "patronymic": "Васильев",
+   "surname": "Присяжнюк",
+   "given_orig": "Даниил",
+   "patronymic_orig": "Васильев",
+   "surname_orig": "Присяжнюк",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62 ... Іосифъ Даниловъ Присяжнюкъ 35",
+     "legibility": "marginal",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62 ... Іосифъ Даниловъ Присяжнюкъ 35",
+     "legibility": "marginal",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25, жена его Марія Иліина дочь 20, Іосифъ сынъ ихъ 2",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62 ... Іосифъ Даниловъ Присяжнюкъ 35",
+     "legibility": "marginal",
+     "px_per_line": 20.0
+    }
+   ],
+   "legibility": "hard",
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r3",
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "entry": "112",
+     "outcome": "not_checked",
+     "reason": "role_unknown",
+     "legibility": "marginal"
+    },
+    {
+     "request": "r2",
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "entry": "78",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ]
+  },
+  "M": {
+   "given": "Мария",
+   "patronymic": "Ильева/Ивлева/Илиина",
+   "surname": "Присяжнюк",
+   "given_orig": "Мария",
+   "patronymic_orig": "Ильева/Ивлева/Иліина",
+   "surname_orig": "Присяжнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62, жена его Марія Ильева 61",
+     "legibility": "marginal",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62, жена его Марія Ильева 61",
+     "legibility": "marginal",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25, жена его Марія Иліина дочь 20, Іосифъ сынъ ихъ 2",
+     "legibility": "marginal",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "Даніилъ Васильевъ Присяжнюкъ 62, жена его Марія Ильева 61",
+     "legibility": "marginal",
+     "px_per_line": 20.0
+    }
+   ],
+   "legibility": "marginal",
+   "reason": "legibility",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r3",
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "entry": "109",
+     "outcome": "confirmed",
+     "reason": "role_unknown",
+     "legibility": "marginal",
+     "blind_wild": false
+    },
+    {
+     "request": "r2",
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "entry": "74",
+     "outcome": "not_checked",
+     "reason": "weak_anchor",
+     "legibility": "marginal"
+    }
+   ]
+  },
+  "FF": {
+   "given": "Василий",
+   "patronymic": "Васильев/Василиев",
+   "surname": "Присяжнюк",
+   "given_orig": "Василій",
+   "patronymic_orig": "Васильевъ/Василіевъ",
+   "surname_orig": "Присяжнюкъ",
+   "status": "proved",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "78 Василій Васильевъ сынъ Присяжнюкъ 55, жена его Ѳеодосія Іоаннова дочь 46, дѣти ихъ Іоаннъ 17 ... Даніилъ Васильевъ сынъ Присяжнюкъ 25",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "66 Василій Василіевъ сынъ Присяжнюкъ 36, Жена его Федора Федорова дочь 32, дѣти ихъ Даніилъ 15, Петръ 8, Иванъ 6, Ирина 10",
+     "legibility": "hard",
+     "px_per_line": 29.5
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "78 Василій Васильевъ сынъ Присяжнюкъ 55, жена его Ѳеодосія Іоаннова дочь 46, дѣти ихъ Іоаннъ 17 ... Даніилъ Васильевъ сынъ Присяжнюкъ 25",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "66 Василій Василіевъ сынъ Присяжнюкъ 36, Жена его Федора Федорова дочь 32, дѣти ихъ Даніилъ 15, Петръ 8, Иванъ 6, Ирина 10",
+     "legibility": "hard",
+     "px_per_line": 29.5
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic"
+   ],
+   "verify": "confirmed",
+   "verify_checks": [
+    {
+     "request": "r1",
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "entry": "66",
+     "outcome": "confirmed",
+     "legibility": "hard",
+     "blind_wild": false
+    },
+    {
+     "request": "r2",
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "entry": "78",
+     "outcome": "confirmed",
+     "legibility": "marginal",
+     "blind_wild": false
+    }
+   ]
+  },
+  "FM": {
+   "given": "Феодосия",
+   "patronymic": "Иоаннова/Федорова/Иоаннова/Иоаннова/Федорова",
+   "surname": "",
+   "given_orig": "Ѳеодосія",
+   "patronymic_orig": "Іоаннова/Федорова/Іоаннова/Іоаннова/Федорова",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55, жена его Ѳеодосія Іоаннова дочь 46",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36, Жена его Федора Федорова дочь 32, дѣти ихъ Даніилъ 15",
+     "legibility": "clear",
+     "px_per_line": 29.5
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55, жена его Ѳеодосія Іоаннова дочь 46",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36, Жена его Федора Федорова дочь 32, дѣти ихъ Даніилъ 15",
+     "legibility": "hard",
+     "px_per_line": 29.5
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "given",
+    "patronymic"
+   ]
+  },
+  "MF": {
+   "given": "Илия",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Илія",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "жена его Марія Иліина дочь 20",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "жена его Марія Ильева 61",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "Даніилъ Васильевъ сынъ Присяжнюкъ 25, жена его Марія Иліина дочь 20",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-8330",
+     "frame": 3014,
+     "side": "",
+     "quote": "жена его Марія Ильева 61",
+     "legibility": "hard",
+     "px_per_line": 20.0
+    }
+   ],
+   "legibility": "hard",
+   "uncertain": [
+    "patronymic"
+   ]
+  },
+  "FFF": {
+   "given": "Василий",
+   "patronymic": "",
+   "surname": "Присяжнюк",
+   "given_orig": "Василій",
+   "patronymic_orig": "",
+   "surname_orig": "Присяжнюкъ",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "Василій Васильевъ сынъ Присяжнюкъ 55",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "Василій Василіевъ сынъ Присяжнюкъ 36",
+     "legibility": "clear",
+     "px_per_line": 29.5
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "78 Василій Васильевъ сынъ Присяжнюкъ 55",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "66 Василій Василіевъ сынъ Присяжнюкъ 36",
+     "legibility": "hard",
+     "px_per_line": 29.5
+    }
+   ],
+   "legibility": "clear"
+  },
+  "FMF": {
+   "given": "Иоанн",
+   "patronymic": "",
+   "surname": "",
+   "given_orig": "Іоаннъ",
+   "patronymic_orig": "",
+   "surname_orig": "",
+   "status": "likely",
+   "evidence": [
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "жена его Ѳеодосія Іоаннова дочь 46",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "Жена его Федора Федорова дочь 32",
+     "legibility": "clear",
+     "px_per_line": 29.5
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "Жена его Федора Федорова дочь 32",
+     "legibility": "hard",
+     "px_per_line": 29.5
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "66 Василій Василіевъ сынъ Присяжнюкъ 36, Жена его Федора Федорова дочь 32",
+     "legibility": "clear",
+     "px_per_line": 29.5
+    },
+    {
+     "volume": "DAKhmO_315-1-7037",
+     "frame": 1387,
+     "side": "",
+     "quote": "78 Василій Васильевъ сынъ Присяжнюкъ 55, жена его Ѳеодосія Іоаннова дочь 46",
+     "legibility": "hard",
+     "px_per_line": 79.0
+    },
+    {
+     "volume": "DAKhmO_315-1-6816",
+     "frame": 1744,
+     "side": "",
+     "quote": "66 василій василіевъ сынъ присяжнюкъ 36, Жена его федора федорова дочь 32",
+     "legibility": "clear",
+     "px_per_line": 29.5
+    }
+   ],
+   "legibility": "clear",
+   "uncertain": [
+    "given"
+   ]
+  }
+ },
+ "missing_books": [
+  "F: нет метрик о рождении 1815–1822 по с. Черепашинцы",
+  "F: метрических книг (браки) Черепашинец 1805–1817 среди томов нет",
+  "M: нет метрик о рождении 1815–1822 по с. Черепашинцы",
+  "M: метрических книг (браки) 1805–1817 нет — девичья фамилия неизвестна",
+  "FF: ведомость 1802 г. (6816) прочитана лишь в к.1751–1766; к.1732–1750 и 1767–1773 не прочитаны",
+  "FF: нет метрик о рождении 1785–1796",
+  "FF: нет метрик о браке 1768–1794 (в наличии только исповедные ведомости 1802, 1817, 1855)",
+  "FM: нет метрик о рождении 1785–1796",
+  "FM: нет метрик о браке 1768–1794",
+  "MF: метрик о браке 1805–1817 нет",
+  "MF: к.1732–1750 и 1767–1773 тома 6816 не прочитаны",
+  "MF: нет метрик о рождении 1791–1800 по Черепашинцам",
+  "MF: нет метрик о браке 1805–1817",
+  "MF: нет метрик о браке 1805–1817 (тома — только исповедные ведомости 1802, 1817, 1855)",
+  "MM: метрик о браке 1805–1817 нет; к.1732–1750 и 1767–1773 тома 6816 не прочитаны",
+  "MM: нет метрик о рождении 1791–1800",
+  "MM: нет метрик о браке 1805–1817",
+  "FFF: нет метрик о браке 1768–1794",
+  "FFF: нет метрик о рождении 1759–1767",
+  "FFF: нет исповедных ведомостей/ревизских сказок до 1802",
+  "FFM: нет метрик о браке 1768–1794",
+  "FFM: нет ревизских сказок/ведомостей до 1802",
+  "FFM: нет метрик о рождении 1759–1767",
+  "FFM: нет метрик о браке до 1768",
+  "FFM: нет исповедных ведомостей/ревизских сказок до 1802",
+  "FMF: нет метрик о браке 1768–1794",
+  "FMF: нет метрик о рождении 1765–1777",
+  "FMF: нет ревизских сказок/исповедных ведомостей до 1802",
+  "FMF: нет метрик о браке 1746–1772 (брак Василия Присяжнюка и Федоры/Феодосии)",
+  "FMF: нет исповедных ведомостей и ревизских сказок 1766–1795",
+  "FMM: нет метрик о браке 1768–1794",
+  "FMM: нет метрик о рождении 1765–1777",
+  "FMM: нет метрик о браке 1765–1790",
+  "FMM: нет ревизских сказок/исповедных ведомостей до 1802",
+  "FMM: нет метрик о браке 1746–1772",
+  "FMM: нет исповедных ведомостей и ревизских сказок 1766–1795",
+  "MFF: нет метрик о браке 1805–1817",
+  "MFF: нет ведомостей до 1802",
+  "MFF: нет метрик о рождении 1744–1778",
+  "MFF: нет метрик о браке 1765–1800",
+  "MFF: нет ревизских сказок и исповедных ведомостей до 1802",
+  "MFM: нет ведомостей до 1802",
+  "MFM: нет метрик о рождении 1744–1778",
+  "MFM: нет ревизских сказок и исповедных ведомостей до 1802",
+  "MMF: нет метрик о браке 1769–1795",
+  "MMM: нет метрик о браке 1769–1795",
+  "FFFF: нет томов (births/metrics/mixed) за 1712–1746 (±15 лет); нет томов (census/confession/revision) за 1712–1766 (±15 лет)",
+  "FFFM: нет томов (births/metrics/mixed) за 1712–1746 (±15 лет); нет томов (census/confession/revision) за 1712–1766 (±15 лет)",
+  "FMFF: нет метрик и ведомостей до 1802 года",
+  "FMFF: нет томов (births/metrics/mixed) за 1721–1755 (±15 лет); нет томов (census/confession/revision) за 1721–1782 (±15 лет)",
+  "FMFM: нет метрик и ведомостей до 1802 года",
+  "FMFM: нет томов (births/metrics/mixed) за 1721–1755 (±15 лет); нет томов (census/confession/revision) за 1721–1782 (±15 лет)",
+  "FMMF: нет метрик и ведомостей до 1802 года",
+  "FMMM: нет метрик и ведомостей до 1802 года",
+  "B:FF: нет томов (marriages/metrics/mixed) за 1737–1763 (±15 лет); нет томов (census/confession/revision) за 1757–1782 (±15 лет)"
+ ],
+ "run": {
+  "stop": "finished",
+  "steps": 13,
+  "cost_note": "API-equivalent; run on a subscription",
+  "audit": "offline",
+  "error": null
+ }
+}
