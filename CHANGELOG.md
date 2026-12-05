@@ -1,5 +1,13 @@
 # Changelog
 
+## Source track, experimental (2026-12-05)
+
+`tools/source.py`, `tracks/source/`: which files of an archive catalogue to
+open for a person, without the network. The catalogue is frozen: titles of
+2837 files of three archive inventories as published on Wikimedia Commons.
+Three places so far, so three questions per system; not part of the profile
+table yet. Rules in docs/SCORING.md, «Source track».
+
 ## Instruction 1.1 (2026-12-05)
 
 `AGENT.md` now states a rule the references always applied: no ancestor is

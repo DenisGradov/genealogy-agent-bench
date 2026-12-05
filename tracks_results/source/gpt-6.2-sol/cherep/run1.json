@@ -1,0 +1,35 @@
+{
+ "item": "cherep",
+ "system": "simple-agent_gpt-6.2-sol (source track)",
+ "cost_usd": 0.14688,
+ "minutes": 0.19,
+ "files": [
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7391",
+  "DAKhmO_315-1-7516",
+  "DAKhmO_315-1-8063",
+  "DAKhmO_315-1-8330",
+  "DAKhmO_315-1-8359",
+  "DAKhmO_315-1-11912",
+  "DAKhmO_315-1-6856",
+  "DAKhmO_315-1-6879",
+  "DAKhmO_315-1-6823",
+  "DAKhmO_315-1-6811",
+  "DAKhmO_315-1-6791",
+  "DAKhmO_315-1-6763",
+  "DAKhmO_315-1-6732",
+  "DAKhmO_315-1-6714",
+  "DAKhmO_315-1-6673а",
+  "DAKhmO_315-1-7028",
+  "DAKhmO_315-1-7342",
+  "DAKhmO_315-1-7445"
+ ],
+ "tokens": {
+  "input": 70308,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 626
+ },
+ "error": null
+}

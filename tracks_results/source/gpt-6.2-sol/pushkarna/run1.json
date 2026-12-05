@@ -1,0 +1,33 @@
+{
+ "item": "pushkarna",
+ "system": "simple-agent_gpt-6.2-sol (source track)",
+ "cost_usd": 0.03282,
+ "minutes": 0.37,
+ "files": [
+  "DAKhO_31-141-146",
+  "DAKhO_31-141-147",
+  "DAKhO_31-141-122",
+  "DAKhO_31-141-123",
+  "DAKhO_31-141-59",
+  "DAKhO_31-141-60",
+  "DAKhO_31-141-61",
+  "DAKhO_31-141-2",
+  "DAKhO_31-141-107",
+  "DAKhO_31-141-56",
+  "DAKhO_31-141-111",
+  "DAKhO_31-141-57",
+  "DAKhO_31-141-58",
+  "DAKhO_31-141-1",
+  "DAKhO_31-141-90",
+  "DAKhO_31-141-102",
+  "DAKhO_31-141-63",
+  "DAKhO_31-141-17"
+ ],
+ "tokens": {
+  "input": 10727,
+  "cached": 0,
+  "cache_write": 0,
+  "output": 1137
+ },
+ "error": null
+}

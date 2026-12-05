@@ -1,0 +1,39 @@
+{
+ "item": "cherep",
+ "system": "grok-4.7 (source track)",
+ "cost_usd": 0.28092,
+ "minutes": 4.06,
+ "files": [
+  "DAKhmO_315-1-6816",
+  "DAKhmO_315-1-7037",
+  "DAKhmO_315-1-7391",
+  "DAKhmO_315-1-7516",
+  "DAKhmO_315-1-8063",
+  "DAKhmO_315-1-8330",
+  "DAKhmO_315-1-8359",
+  "DAKhmO_315-1-11912",
+  "DAKhmO_315-1-6856",
+  "DAKhmO_315-1-6879",
+  "DAKhmO_315-1-6823",
+  "DAKhmO_315-1-6811",
+  "DAKhmO_315-1-6791",
+  "DAKhmO_315-1-6763",
+  "DAKhmO_315-1-6732",
+  "DAKhmO_315-1-6714",
+  "DAKhmO_315-1-6673а",
+  "DAKhmO_315-1-7028",
+  "DAKhmO_315-1-7342",
+  "DAKhmO_315-1-7445",
+  "DAKhmO_315-1-12190",
+  "DAKhmO_315-1-12398",
+  "DAKhmO_315-1-11971",
+  "DAKhmO_315-1-12233"
+ ],
+ "tokens": {
+  "input": 67123,
+  "cached": 1152,
+  "cache_write": 0,
+  "output": 24349
+ },
+ "error": null
+}

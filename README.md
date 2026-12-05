@@ -138,8 +138,10 @@ scorer and task set versions.
 - **Finding the sources is not measured.** Every task hands the system the
   volumes that hold the family. Which books exist for a village, where they
   are kept and where a family moved from is a large part of real research,
-  and no score here covers it. The scores say how well a system works once
-  the right books are on the table.
+  and the scores in the table do not cover it: they say how well a system
+  works once the right books are on the table. A first, experimental measure
+  of that step is the source track (`tools/source.py`, docs/SCORING.md): a
+  frozen catalogue of 2837 archive files and three places so far.
 - Three villages, eleven volumes, revision and confession lists only. No
   parish registers yet. Tasks of one village share volumes.
 - The references were read by models: twice blind, the lead looked at the

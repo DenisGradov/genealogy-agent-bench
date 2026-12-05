@@ -176,3 +176,27 @@ system is weak; each is scored in points on its own.
 | Identify | choose the right person among namesakes, with decoys |
 | Link | connect generations with a status per link |
 | Stop | say "books missing" where the reference says so |
+
+## Source track (experimental)
+
+The end-to-end task hands the system the volumes that hold the family. The
+source track measures the step before: the system gets a frozen catalogue
+(one line per archive file: id and title, as published on Wikimedia Commons)
+and a person, and names up to 80 files in which the family is likely to be
+recorded. No network.
+
+- **Positive**: the files the task's reference was built from. The family is
+  known to be there.
+- **Negative**: files known to be a wrong place to look, by a rule on the
+  title: another uezd, another named town or village, another estate than the
+  person's (where the task states the estate), a volume for villages of other
+  letters of the alphabet. The rules are in `tools/source.py`; the lists they
+  produce are in `tracks/source/items.json`.
+- **Not judged**: everything else. Nobody has read those files, so naming one
+  neither earns nor costs anything.
+
+Score of one answer = share of the positives named × share of the answer that
+is not negative (an id that is not in the catalogue counts as negative). It is
+a lower bound: a right file nobody knows about earns nothing. With three
+places the track has three questions; read it as a probe, not a ranking.
+

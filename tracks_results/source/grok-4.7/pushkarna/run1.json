@@ -1,0 +1,23 @@
+{
+ "item": "pushkarna",
+ "system": "grok-4.7 (source track)",
+ "cost_usd": 0.11484,
+ "minutes": 3.04,
+ "files": [
+  "DAKhO_31-141-146",
+  "DAKhO_31-141-147",
+  "DAKhO_31-141-122",
+  "DAKhO_31-141-123",
+  "DAKhO_31-141-59",
+  "DAKhO_31-141-60",
+  "DAKhO_31-141-61",
+  "DAKhO_31-141-1"
+ ],
+ "tokens": {
+  "input": 10075,
+  "cached": 1152,
+  "cache_write": 0,
+  "output": 15686
+ },
+ "error": null
+}
